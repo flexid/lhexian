@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { addTemplate, addTypeTemplate, defineNuxtModule } from '@nuxt/kit'
+import { addTemplate, defineNuxtModule } from '@nuxt/kit'
 import { parse } from 'yaml'
 import { readRules } from '../packages/lhx/src/rules'
 
@@ -19,14 +19,14 @@ export default defineNuxtModule({
       filename: 'lhx-rules.mjs',
       getContents: () => `export default ${JSON.stringify(readRules(parse(readFileSync(rulesPath, 'utf8'))))}\n`,
     })
-    addTypeTemplate({
-      filename: 'types/lhx-rules.d.ts',
+    // The declaration sits next to the module it describes, which is where the type checker looks for it.
+    addTemplate({
+      filename: 'lhx-rules.d.mts',
+      write: true,
       getContents: () => [
-        `declare module '#build/lhx-rules.mjs' {`,
-        `  import type { Rules } from '${engine}'`,
-        `  const rules: Rules`,
-        `  export default rules`,
-        `}`,
+        `import type { Rules } from '${engine}'`,
+        `declare const rules: Rules`,
+        `export default rules`,
         '',
       ].join('\n'),
     })
