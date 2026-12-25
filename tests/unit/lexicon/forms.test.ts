@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process'
-import { readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { parse } from 'yaml'
@@ -7,6 +7,7 @@ import { createGrammar, readRules } from '../../../packages/lhx/src/index.ts'
 import { formsOf, readWord } from '../../../shared/lexicon/forms.ts'
 import { createLexicon } from '../../../shared/lexicon/search.ts'
 import type { Lexicon } from '../../../shared/lexicon/search.ts'
+import { checkWords } from '../../../tools/pdf/word-check.ts'
 
 const root = join(import.meta.dirname, '../../..')
 const readYaml = (path: string) => parse(readFileSync(join(root, path), 'utf8')) as unknown
@@ -104,5 +105,25 @@ describe('the analyser', () => {
     }
     const known = JSON.parse(readFileSync(join(root, 'tests/fixtures/analyser-unread-words.json'), 'utf8')) as string[]
     expect(unread.sort((a, b) => a.localeCompare(b))).toEqual(known)
+  })
+})
+
+describe('the page about contributing', () => {
+  /** The Lhexian of a text, as the lessons mark it. A piece of a word, code and examples of files are left out. */
+  function lhxOf(text: string): string[] {
+    const prose = text.replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '')
+    return [...prose.matchAll(/:lhx\[([^\]]*)\](?!\{piece\})/g)].map(match => match[1]!)
+  }
+
+  it('shows no Lhexian that the language does not have', async () => {
+    const texts = readdirSync(join(root, 'content'))
+      .map(language => join(root, 'content', language, 'contribute'))
+      .filter(folder => existsSync(folder))
+      .flatMap(folder => readdirSync(folder).map(file => readFileSync(join(folder, file), 'utf8')))
+    const lhx = texts.flatMap(lhxOf)
+    expect(lhx.length).toBeGreaterThan(40)
+
+    const { unknown } = await checkWords(lhx, lexicon, grammar, sentences())
+    expect(unknown).toEqual([])
   })
 })
