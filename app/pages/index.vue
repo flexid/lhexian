@@ -1,5 +1,5 @@
 <script setup lang="ts">
-/** Home page: the name, the brand line and one sentence that says this is a beginning. */
+/** Home page: the name, the brand line, the search field and one sentence that says this is a beginning. */
 const { t, te } = useI18n()
 const { languageVersion } = useRuntimeConfig().public
 
@@ -34,6 +34,8 @@ const brandLineLocal = computed(() => (te('site.brandLineLocal') ? t('site.brand
       >
         {{ brandLineLocal }}
       </p>
+
+      <HeroSearch class="mt-10" />
 
       <p class="mt-10 max-w-xl border-l-4 border-gold-500 bg-elevated px-5 py-4 text-left">
         {{ t('home.beginning', { version: languageVersion }) }}
