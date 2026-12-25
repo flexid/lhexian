@@ -14,23 +14,23 @@ const entry = (nl: string, lhx: string, pos: LexiconEntry['pos']): LexiconEntry 
 
 const POOLS: Pools = {
   words: [
-    entry('drinken', 'drikken', 'verb'),
+    entry('drinken', 'dreben', 'verb'),
     entry('houden van', 'amon', 'verb'),
     entry('zingen', 'zanten', 'verb'),
     entry('gaan', 'vagen', 'verb'),
     entry('vriend', 'dir', 'noun'),
     entry('huis', 'husa', 'noun'),
-    entry('nacht', 'nak', 'noun'),
+    entry('nacht', 'nako', 'noun'),
     entry('glas', 'badjor', 'noun'),
-    entry('koud', 'frikil', 'adj'),
+    entry('koud', 'kalio', 'adj'),
     entry('in', '-ken', 'postposition'),
     entry('heerlijke puinhoop', 'pelikastrum', 'noun'),
     // Two words: fine as vocabulary, but nothing to build on.
-    entry('ja en nee', 'sja i noy', 'noun'),
+    entry('ja en nee', 'joa i nay', 'noun'),
   ],
   sentences: [
-    { nl: 'Het bier is koud.', lhx: 'Pjørlen frikil.' },
-    { nl: 'Wil je koffie?', lhx: '¿Du kofe kwilyas, noy.' },
+    { nl: 'Het bier is koud.', lhx: 'Pjørlen kalio.' },
+    { nl: 'Wil je koffie?', lhx: '¿Tu kofe kwilyas, nay.' },
     { nl: 'mijn huis: na meyn , deyn enzovoort geen lidwoord', lhx: 'meyn husa' },
   ],
 }
@@ -92,7 +92,7 @@ describe('questions', () => {
 
   it('only conjugates whole verbs of one word', () => {
     const verbs = new Set(make(['present', 'tense', 'mood'], 40, 2).map(question => (question.prompt as { verb: string }).verb))
-    expect([...verbs].sort()).toEqual(['amon', 'drikken', 'vagen', 'zanten'])
+    expect([...verbs].sort()).toEqual(['amon', 'dreben', 'vagen', 'zanten'])
   })
 
   it('asks for an article and a plural, and answers as the engine builds', () => {
@@ -117,7 +117,7 @@ describe('questions', () => {
 
   it('never builds on a postposition or on two words', () => {
     const stems = new Set(make(['article', 'chain'], 40, 6).map(question => (question.prompt as { stem: string }).stem))
-    expect([...stems].sort()).toEqual(['badjor', 'dir', 'husa', 'nak', 'pelikastrum'])
+    expect([...stems].sort()).toEqual(['badjor', 'dir', 'husa', 'nako', 'pelikastrum'])
   })
 
   it('asks numbers both ways', () => {
@@ -148,13 +148,13 @@ describe('questions', () => {
 
 describe('checking an answer', () => {
   it('forgives capitals, punctuation and spaces', () => {
-    expect(normaliseAnswer('  ¿Du kofe  kwilyas, noy. ')).toBe('du kofe kwilyas noy')
-    expect(isRight('du kofe kwilyas noy', '¿Du kofe kwilyas, noy.')).toBe(true)
-    expect(isRight('Drikkamos', 'drikkamos')).toBe(true)
+    expect(normaliseAnswer('  ¿Tu kofe  kwilyas, nay. ')).toBe('tu kofe kwilyas nay')
+    expect(isRight('tu kofe kwilyas nay', '¿Tu kofe kwilyas, nay.')).toBe(true)
+    expect(isRight('Drebamos', 'drebamos')).toBe(true)
   })
 
   it('does not forgive another word or another letter', () => {
-    expect(isRight('drikkamo', 'drikkamos')).toBe(false)
+    expect(isRight('drebamo', 'drebamos')).toBe(false)
     expect(isRight('pjor', 'pjør')).toBe(false)
     expect(isRight('', 'dir')).toBe(false)
   })

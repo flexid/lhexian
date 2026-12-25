@@ -17,7 +17,7 @@ test.describe('tools overview', () => {
 test.describe('conjugator', () => {
   test('is generated ahead of time with an example', async ({ request }) => {
     const html = await (await request.get('/en/tools/conjugator')).text()
-    expect(html).toContain('drikkamos')
+    expect(html).toContain('drebamos')
   })
 
   test('conjugates the verb from the address', async ({ page }) => {
@@ -146,7 +146,7 @@ test.describe('analyser', () => {
 
   test('takes apart what the visitor types', async ({ page }) => {
     await page.goto('/nl/tools/analyser')
-    await page.getByRole('textbox').fill('Dirosenkon drikkamos zzzkwzzz.')
+    await page.getByRole('textbox').fill('Dirosenkon drebamos zzzkwzzz.')
     await page.getByRole('button', { name: 'Ontleed' }).click()
     const words = page.getByTestId('analysed-word')
     await expect(words).toHaveCount(3)

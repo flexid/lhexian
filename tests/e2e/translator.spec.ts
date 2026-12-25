@@ -10,13 +10,13 @@ test.describe('translator', () => {
 
   test('is generated ahead of time with an example and its label', async ({ request }) => {
     const html = await (await request.get('/nl/tools/translator')).text()
-    expect(html).toContain('Vandia nos frikil pjør drikkamos.')
+    expect(html).toContain('Vandia nos kalio pjør drebamos.')
     expect(html).toContain('ruwe vertaling')
   })
 
   test('always shows that the translation is rough', async ({ page }) => {
     await page.goto('/nl/tools/translator')
-    await expect(page.getByTestId('translation')).toHaveText('Vandia nos frikil pjør drikkamos.')
+    await expect(page.getByTestId('translation')).toHaveText('Vandia nos kalio pjør drebamos.')
     await expect(page.getByTestId('rough-label')).toHaveText('ruwe vertaling')
     await page.goto('/en/tools/translator?to=nl')
     await expect(page.getByTestId('rough-label')).toHaveText('rough translation')
@@ -37,7 +37,7 @@ test.describe('translator', () => {
 
   test('shows the other readings of a word and what it did not find', async ({ page }) => {
     await page.goto('/nl/tools/translator?text=' + encodeURIComponent('Ik drink blorptsap voor de vriend.'))
-    await expect(page.getByTestId('translation')).toHaveText('Jo [blorptsap] dirlenpor drikko.')
+    await expect(page.getByTestId('translation')).toHaveText('Jo [blorptsap] dirlenpor drebo.')
     await expect(page.getByTestId('translated-piece').filter({ hasText: 'voor de vriend' })).toContainText(/Of:\s*-ante\s*\(vóór\)/)
     const missing = page.getByTestId('missing-words')
     await expect(missing).toContainText('Niet gevonden')
@@ -47,9 +47,9 @@ test.describe('translator', () => {
 
   test('leaves the subject out on request', async ({ page }) => {
     await page.goto('/nl/tools/translator?text=' + encodeURIComponent('Ik drink koffie.'))
-    await expect(page.getByTestId('translation')).toHaveText('Jo kofe drikko.')
+    await expect(page.getByTestId('translation')).toHaveText('Jo kofe drebo.')
     await page.getByRole('checkbox', { name: /Laat het onderwerp weg/ }).check()
-    await expect(page.getByTestId('translation')).toHaveText('Kofe drikko.')
+    await expect(page.getByTestId('translation')).toHaveText('Kofe drebo.')
     await expect(page.getByText(/Het onderwerp is weggelaten/)).toBeVisible()
   })
 
@@ -61,12 +61,12 @@ test.describe('translator', () => {
 
   test('turns around and reads the translation back word for word', async ({ page }) => {
     await page.goto('/nl/tools/translator')
-    await expect(page.getByTestId('translation')).toHaveText('Vandia nos frikil pjør drikkamos.')
+    await expect(page.getByTestId('translation')).toHaveText('Vandia nos kalio pjør drebamos.')
     await page.getByRole('button', { name: 'Draai om' }).click()
     await expect(page.getByTestId('direction')).toHaveText('Lhexiaans → Nederlands')
     await expect(page).toHaveURL(/to=nl/)
     const words = page.getByTestId('glossed-word')
-    await expect(words).toHaveText([/Vandia\s*vandaag/, /nos\s*we/, /frikil\s*koud/, /pjør\s*bier/, /drikkamos\s*drinken\s*drikk \+ amos/])
+    await expect(words).toHaveText([/Vandia\s*vandaag/, /nos\s*we/, /kalio\s*koud/, /pjør\s*bier/, /drebamos\s*drinken\s*dreb \+ amos/])
     await page.getByRole('link', { name: 'Bekijk elke lezing in de ontleder' }).click()
     await expect(page).toHaveURL(/\/nl\/tools\/analyser\?text=/)
   })

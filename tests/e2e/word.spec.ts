@@ -33,11 +33,11 @@ test.describe('word page', () => {
   test('lists the present of a verb and leads to the conjugator', async ({ page }) => {
     await page.goto('/en/word/drinken')
     const forms = page.locator('section[aria-labelledby="forms-title"]')
-    await expect(forms.getByRole('table')).toContainText('drikkamos')
-    await expect(forms.getByRole('table')).toContainText('ha drikkado')
+    await expect(forms.getByRole('table')).toContainText('drebamos')
+    await expect(forms.getByRole('table')).toContainText('ha drebado')
     await forms.getByRole('link', { name: 'All tenses and moods' }).click()
     await expect(page).toHaveURL(/\/en\/tools\/conjugator/)
-    await expect(page.getByRole('main').getByText('vade ha drikkado', { exact: true })).toBeVisible()
+    await expect(page.getByRole('main').getByText('vade ha drebado', { exact: true })).toBeVisible()
   })
 
   test('lists lookup words as automatically matched', async ({ page }) => {
@@ -109,10 +109,17 @@ test.describe('word page', () => {
   })
 
   test('shows the corners of a braided word as badges', async ({ page }) => {
-    await page.goto('/nl/word/aaien')
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('ayeken')
-    await expect(page.getByText('Een vlechtwoord.')).toBeVisible()
+    await page.goto('/nl/word/aak')
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('oakara')
+    await expect(page.getByText('Een vlechtwoord. Begin:')).toBeVisible()
     await expect(page.locator('.corner-badge')).toHaveCount(2)
+  })
+
+  test('shows one badge when both halves of a braided word come from the same corner', async ({ page }) => {
+    await page.goto('/nl/word/aaien')
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('akarisien')
+    await expect(page.getByText('Een vlechtwoord. Begin en einde allebei:')).toBeVisible()
+    await expect(page.locator('.corner-badge')).toHaveCount(1)
   })
 
   test('offers a way to improve the word', async ({ page }) => {
@@ -145,7 +152,7 @@ test.describe('word page', () => {
     await page.goto('/nl/word/aardappel')
     await expectAccessible(page)
     await page.goto('/en/word/aaien')
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('ayeken')
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('akarisien')
     await expectAccessible(page)
   })
 })

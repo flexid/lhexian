@@ -21,7 +21,7 @@ describe('a text of the site as GitHub reads it', () => {
 
   it('shows Lhexian as code, a piece of a word too', () => {
     expect(convert('The :lhx[ø]{piece} only lives in :lhx[pjør].')).toBe('The `ø` only lives in `pjør`.')
-    expect(convert(':lhx[¿Kwomo stas.] :lhx[¡Hoy.]')).toBe('`¿Kwomo stas.` `¡Hoy.`')
+    expect(convert(':lhx[¿Kwomo stas.] :lhx[¡Hallo.]')).toBe('`¿Kwomo stas.` `¡Hallo.`')
   })
 
   it('shows a respelling in italics', () => {

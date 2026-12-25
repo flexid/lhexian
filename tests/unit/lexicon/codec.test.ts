@@ -13,7 +13,7 @@ describe('packEntry and unpackEntry', () => {
   it('round-trips every optional field', () => {
     const entry: LexiconEntry = {
       nl: 'aaien',
-      lhx: 'ayeken',
+      lhx: 'akarisien',
       pos: 'verb',
       kind: 'braid',
       source: 'generated',
@@ -22,7 +22,7 @@ describe('packEntry and unpackEntry', () => {
       accent: 'south',
       note: 'a note',
       group: 'doen',
-      audio: 'words/ayeken.mp3',
+      audio: 'words/akarisien.mp3',
       gloss: 'strelen',
       tr: { en: ['caress', 'pet'], fr: ['caresser'] },
     }

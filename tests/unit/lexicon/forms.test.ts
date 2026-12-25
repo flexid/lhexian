@@ -39,7 +39,7 @@ describe('readWord', () => {
   })
 
   it('leads a verb form to its infinitive', async () => {
-    expect((await read('drikkamos'))[0]).toBe('drikken: drikk+amos → drinken')
+    expect((await read('drebamos'))[0]).toBe('dreben: dreb+amos → drinken')
   })
 
   it('puts the word itself first when the dictionary has it', async () => {
@@ -64,13 +64,13 @@ describe('readWord', () => {
 
 describe('formsOf', () => {
   it('offers the base word of an inflected form', async () => {
-    const forms = await formsOf(lexicon, grammar, 'drikkamos')
-    expect(forms[0]).toMatchObject({ lemma: 'drikken', headwords: [{ nl: 'drinken', pos: 'verb' }] })
+    const forms = await formsOf(lexicon, grammar, 'drebamos')
+    expect(forms[0]).toMatchObject({ lemma: 'dreben', headwords: [{ nl: 'drinken', pos: 'verb' }] })
   })
 
   it('has nothing to add for a plain dictionary word or for more than one word', async () => {
     expect(await formsOf(lexicon, grammar, 'vagva')).toEqual([])
-    expect(await formsOf(lexicon, grammar, 'kofe drikko')).toEqual([])
+    expect(await formsOf(lexicon, grammar, 'kofe drebo')).toEqual([])
   })
 })
 

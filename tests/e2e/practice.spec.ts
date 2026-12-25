@@ -111,16 +111,16 @@ test.describe('flashcards', () => {
 
     const card = main.getByTestId('card')
     await expect(card.getByTestId('meaning')).toHaveText('Hallo!')
-    await expect(card.getByText('¡Hoy.')).toHaveCount(0)
+    await expect(card.getByText('¡Hallo.')).toHaveCount(0)
     await card.getByRole('button', { name: 'Draai de kaart om' }).click()
-    await expect(card.getByText('¡Hoy.')).toBeVisible()
+    await expect(card.getByText('¡Hallo.')).toBeVisible()
   })
 
   test('show the meaning in the language of the visitor', async ({ page }) => {
     await page.goto('/fr/flashcards?deck=phrasebook')
     await page.getByRole('button', { name: /cartes/ }).click()
     const card = page.getByTestId('card')
-    await expect(card.locator('[lang="lx"]')).toHaveText('¡Hoy.')
+    await expect(card.locator('[lang="lx"]')).toHaveText('¡Hallo.')
     await card.getByRole('button').first().click()
     await expect(card.getByTestId('meaning')).toHaveText('Salut\u00A0!')
     await expect(card.getByTestId('meaning')).not.toHaveAttribute('lang')

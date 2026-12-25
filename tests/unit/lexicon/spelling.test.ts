@@ -5,7 +5,7 @@ const options = { notUsed: ['c', 'q', 'x'], wExceptions: new Set(['awel']) }
 
 describe('checkWord', () => {
   it('accepts words from the manual', () => {
-    for (const word of ['badjor', 'alyer', 'banyo', 'pyeur', 'deyne', 'hoy', 'jo', 'pokje', 'pjør', 'pjørzif', 'eirbizzem', 'kwomo', 'zhoom', '-til', 'tiez-okto', 'awel']) {
+    for (const word of ['badjor', 'alyer', 'banyo', 'pyeur', 'deyne', 'hallo', 'jo', 'pokje', 'pjør', 'pjørzif', 'eirbizzem', 'kwomo', 'zhoom', '-til', 'tiez-okto', 'awel']) {
       expect(checkWord(word, options), word).toEqual([])
     }
   })
@@ -37,25 +37,25 @@ describe('checkWord', () => {
   it('rejects capitals, spaces and closing marks', () => {
     expect(checkWord('Badjor', options)).toContain('characters')
     expect(checkWord('un badjor', options)).toContain('characters')
-    expect(checkWord('hoy!', options)).toEqual(expect.arrayContaining(['characters', 'no-closing-mark']))
+    expect(checkWord('hallo!', options)).toEqual(expect.arrayContaining(['characters', 'no-closing-mark']))
   })
 })
 
 describe('checkPunctuation', () => {
   it('accepts one inverted mark in front and a full stop at the end', () => {
     expect(checkPunctuation('¿Kwomo stas.')).toEqual([])
-    expect(checkPunctuation('¡Hoy. ¿Kwomo stas.')).toEqual([])
+    expect(checkPunctuation('¡Hallo. ¿Kwomo stas.')).toEqual([])
     expect(checkPunctuation('Jo pokje Lhexian sprablo.')).toEqual([])
     expect(checkPunctuation('diros')).toEqual([])
   })
 
   it('rejects a closing question or exclamation mark', () => {
     expect(checkPunctuation('¿Kwomo stas?')).toContain('no-closing-mark')
-    expect(checkPunctuation('¡Hoy!')).toContain('no-closing-mark')
-    expect(checkPunctuation('Hoy!')).toContain('no-closing-mark')
+    expect(checkPunctuation('¡Hallo!')).toContain('no-closing-mark')
+    expect(checkPunctuation('Hallo!')).toContain('no-closing-mark')
   })
 
   it('wants a full stop after an opening mark', () => {
-    expect(checkPunctuation('¡Hoy')).toContain('opening-mark-needs-full-stop')
+    expect(checkPunctuation('¡Hallo')).toContain('opening-mark-needs-full-stop')
   })
 })

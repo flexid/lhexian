@@ -52,7 +52,7 @@ test.describe('home page', () => {
     ['de', 'Wo du anfängst', /Auf Deutsch gibt es die Lektionen noch nicht/, 'Niemandes Muttersprache. Noch nicht.'],
     ['es', 'Por dónde empezar', /las lecciones aún no se han traducido/, 'La lengua materna de nadie. Todavía no.'],
     ['fr', 'Par où commencer', /n’ont pas encore été traduites/, 'La langue maternelle de personne. Pas encore.'],
-    ['lx', 'Kwar du empesaras', /Edukingosen aunog inta/, 'Modretalengva nadivan. Aunog inta.'],
+    ['lx', 'Kwar tu empesaras', /Lesionosen aunog inta/, 'Modretalengva nadivan. Aunog inta.'],
   ] as const) {
     test(`speaks ${code}: the interface and the brand line in that language`, async ({ page }) => {
       await page.goto(`/${code}`)

@@ -31,7 +31,7 @@ describe('the difference between two states of the language', () => {
   })
 
   it('compares the phrases too', () => {
-    const hello: PhraseLine = { file: 'phrasebook', lhx: '¡Hoy.', nl: 'Hallo!' }
+    const hello: PhraseLine = { file: 'phrasebook', lhx: '¡Hallo.', nl: 'Hallo!' }
     const diff = diffLexicons(state([], [hello]), state([], [{ ...hello, nl: 'Hoi!' }]))
     expect(diff.phrasesAdded).toEqual([{ ...hello, nl: 'Hoi!' }])
     expect(diff.phrasesRemoved).toEqual([hello])

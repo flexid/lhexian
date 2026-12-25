@@ -50,11 +50,11 @@ test.describe('dictionary', () => {
 
   test('leads an inflected form to its base word', async ({ page }) => {
     await page.goto('/nl/dictionary')
-    await page.getByRole('searchbox').fill('drikkamos')
+    await page.getByRole('searchbox').fill('drebamos')
     const results = page.getByRole('region', { name: 'Resultaten' })
     await expect(results.getByText('is een vorm van')).toBeVisible()
     await expect(results.getByRole('list', { name: 'Hoe het woord aan elkaar is geplakt' })).toContainText('amos')
-    await results.getByRole('link', { name: /drikken\s*drinken/ }).first().click()
+    await results.getByRole('link', { name: /dreben\s*drinken/ }).first().click()
     await expect(page).toHaveURL(/\/nl\/word\/drinken$/)
   })
 
@@ -71,7 +71,7 @@ test.describe('dictionary', () => {
     const results = page.getByRole('region', { name: 'Ergebnisse' })
     await expect(results.locator('[lang="lx"]')).toContainText(['dankas'])
     await page.goto('/en/dictionary?q=yes')
-    await expect(page.getByRole('region', { name: 'Results' }).locator('[lang="lx"]')).toContainText(['sja'])
+    await expect(page.getByRole('region', { name: 'Results' }).locator('[lang="lx"]')).toContainText(['joa'])
   })
 
   test('keeps the query in the URL', async ({ page }) => {

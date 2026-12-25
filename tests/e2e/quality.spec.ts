@@ -76,19 +76,19 @@ test.describe('keyboard', () => {
     await page.keyboard.press('ControlOrMeta+a')
     await page.keyboard.type('Ik wil koffie drinken.')
     await page.keyboard.press('Enter')
-    await expect(page.getByTestId('translation')).toHaveText('Jo kofe drikken kwilyo.')
+    await expect(page.getByTestId('translation')).toHaveText('Jo kofe dreben kwilyo.')
     // From the field, Tab walks the examples and the checkbox to the button that translates.
     for (let step = 0; step < 4; step++) await page.keyboard.press('Tab')
     await page.keyboard.press('Tab')
     await page.keyboard.press('Space')
-    await expect(page.getByTestId('translation')).toHaveText('Kofe drikken kwilyo.')
+    await expect(page.getByTestId('translation')).toHaveText('Kofe dreben kwilyo.')
   })
 
   test('the sentence builder works without a mouse', async ({ page }) => {
     await page.goto('/nl/tools/sentence-builder')
     await page.getByRole('checkbox', { name: 'Ontkenning (inta)' }).focus()
     await page.keyboard.press('Space')
-    await expect(page.getByTestId('built-sentence')).toHaveText('Vandia nos frikil pjør inta drikkamos.')
+    await expect(page.getByTestId('built-sentence')).toHaveText('Vandia nos kalio pjør inta drebamos.')
     await page.getByRole('combobox', { name: 'Vraag', exact: true }).focus()
     await page.keyboard.press('Enter')
     // The list takes the focus once it is open; the arrow moves on from there.
@@ -96,7 +96,7 @@ test.describe('keyboard', () => {
     await page.keyboard.press('ArrowDown')
     await expect(page.getByRole('option', { name: /^ja of nee/ })).toBeFocused()
     await page.keyboard.press('Enter')
-    await expect(page.getByTestId('built-sentence')).toHaveText('¿Vandia nos frikil pjør inta drikkamos, noy.')
+    await expect(page.getByTestId('built-sentence')).toHaveText('¿Vandia nos kalio pjør inta drebamos, nay.')
   })
 
   test('what has the focus can be seen', async ({ page }) => {

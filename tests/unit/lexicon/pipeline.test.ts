@@ -136,9 +136,9 @@ describe('validateSources', () => {
       regional: [{ nl: ['tuin', 'hof'], lhx: 'hof', group: 'eten' as const, pos: 'noun' as const, origin }],
       generated: [{ nl: 'station', lhx: 'estasion', pos: 'noun' as const, kind: 'braid' as const, origin }],
       travel: [{ theme: 'way' as const, words: ['station'], origin }],
-      phrasebook: [{ group: 'Begroeten', phrases: [{ nl: 'Hallo!', lhx: '¡Hoy.', pron_nl: 'hoi', origin }] }],
+      phrasebook: [{ group: 'Begroeten', phrases: [{ nl: 'Hallo!', lhx: '¡Hallo.', pron_nl: 'hoi', origin }] }],
     }
-    const complete = { ...noMeanings, words: { huis: ['house'], tuin: ['garden'], hof: ['garden'], station: ['station'] }, groups: { Begroeten: 'Greetings' }, phrases: { '¡Hoy.': 'Hello!' } }
+    const complete = { ...noMeanings, words: { huis: ['house'], tuin: ['garden'], hof: ['garden'], station: ['station'] }, groups: { Begroeten: 'Greetings' }, phrases: { '¡Hallo.': 'Hello!' } }
     expect(rulesOf({ ...basics, meanings: { en: complete } })).toEqual([])
     expect(rulesOf({ ...basics, meanings: { en: noMeanings } })).toEqual(Array.from({ length: 6 }, () => 'basics-not-covered'))
   })
@@ -154,7 +154,7 @@ describe('validateSources', () => {
 
   it('wants the words for on the way to be headwords, each named once', () => {
     expect(rulesOf({
-      core: [{ nl: 'trein', lhx: 'treyn', pos: 'noun', origin }],
+      core: [{ nl: 'trein', lhx: 'tren', pos: 'noun', origin }],
       travel: [{ theme: 'way', words: ['trein', 'zeppelin'], origin }, { theme: 'stay', words: ['trein'], origin }],
     })).toEqual(['unknown-headword', 'duplicate-headword'])
   })

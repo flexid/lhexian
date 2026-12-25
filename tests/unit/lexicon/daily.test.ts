@@ -4,7 +4,7 @@ import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
 
 const entry = (lhx: string, source: LexiconEntry['source'] = 'core'): LexiconEntry => ({ nl: `nl-${lhx}`, lhx, pos: 'noun', kind: 'core', source })
 
-const WORDS = ['dir', 'husa', 'kwek', 'nak', 'renger', 'vinyo', 'kofe'].map(lhx => entry(lhx))
+const WORDS = ['dir', 'husa', 'kwek', 'nako', 'renger', 'vinyo', 'kofe'].map(lhx => entry(lhx))
 
 describe('word of the day', () => {
   it('gives the same word all day', () => {

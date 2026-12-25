@@ -19,7 +19,7 @@ test.describe('contribute', () => {
   test('says what you can contribute and offers the three forms', async ({ page }) => {
     await page.goto('/nl/contribute')
     const main = page.getByRole('main')
-    await expect(main.getByText('Versie 1.0 is een begin.')).toBeVisible()
+    await expect(main.getByText('Versie 2.0 is een begin.')).toBeVisible()
     await expect(main.getByRole('heading', { level: 2, name: 'Wat je kunt bijdragen' })).toBeVisible()
 
     const forms = main.getByRole('list', { name: 'De formulieren' }).getByRole('link')
