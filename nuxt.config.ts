@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { fallbackLocale, interfaceLocales } from './i18n/locales'
 
@@ -10,12 +10,24 @@ const repoUrl = (process.env.NUXT_PUBLIC_REPO_URL || 'https://github.com/flexid/
 // The version of the language (not of the site), shown in the footer and in the PDFs.
 const languageVersion = readFileSync(new URL('./language/VERSION', import.meta.url), 'utf8').trim()
 
+// The interface languages that have a manual of their own, in `content/<code>/manual/`.
+const manualLocales = interfaceLocales
+  .map(locale => locale.code)
+  .filter(code => existsSync(new URL(`./content/${code}/manual`, import.meta.url)))
+
 export default defineNuxtConfig({
-  modules: ['@nuxt/eslint', '@nuxt/ui', '@nuxtjs/i18n'],
+  modules: ['@nuxt/eslint', '@nuxt/ui', '@nuxtjs/i18n', '@nuxt/content'],
 
   devtools: { enabled: true },
 
   css: ['~/assets/css/main.css'],
+
+  content: {
+    experimental: {
+      // Node's own SQLite: nothing to compile on install.
+      sqliteConnector: 'native',
+    },
+  },
 
   ui: {
     // Fonts are shipped with the site (see app/assets/css/main.css), not resolved by a font service.
@@ -27,6 +39,7 @@ export default defineNuxtConfig({
       siteUrl,
       repoUrl,
       languageVersion,
+      manualLocales,
     },
   },
 
