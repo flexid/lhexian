@@ -12,23 +12,23 @@ description: Lhexiaans schrijf je zoals je het zegt. Wie Nederlands kan lezen, l
 
 |  | Klinkt als | Voorbeeld | Uitspraak |
 | --- | --- | --- | --- |
-| :lhx[ø] | *eu* in deur | :lhx[pjør] | :pron[pjeur] · bier |
-| :lhx[u] | *oe* in boek | :lhx[sprut] | :pron[sproet] · spat |
-| :lhx[g] | *g* in goal | :lhx[grandot] | :pron[GRAN-dot] · groot |
-| :lhx[r] | rollende *r* | :lhx[dir] | :pron[dir] · vriend |
-| :lhx[v] | tussen *v* en *w* | :lhx[vagva] | :pron[VAG-va] · water |
-| :lhx[zh] | *zj* in journaal | :lhx[zhoom] | :pron[zjoom] · alles |
+| :lhx[ø]{piece} | *eu* in deur | :lhx[pjør] | :pron[pjeur] · bier |
+| :lhx[u]{piece} | *oe* in boek | :lhx[sprut] | :pron[sproet] · spat |
+| :lhx[g]{piece} | *g* in goal | :lhx[grandot] | :pron[GRAN-dot] · groot |
+| :lhx[r]{piece} | rollende *r* | :lhx[dir] | :pron[dir] · vriend |
+| :lhx[v]{piece} | tussen *v* en *w* | :lhx[vagva] | :pron[VAG-va] · water |
+| :lhx[zh]{piece} | *zj* in journaal | :lhx[zhoom] | :pron[zjoom] · alles |
 
 |  | Klinkt als | Voorbeeld | Uitspraak |
 | --- | --- | --- | --- |
-| :lhx[dj] | *dj* in djembé | :lhx[badjor] | :pron[BA-djor] · glas |
-| :lhx[ly] | *lj* in miljoen | :lhx[alyer] | :pron[AL-jer] · gisteren |
-| :lhx[ny] | *nj* in oranje | :lhx[banyo] | :pron[BAN-jo] · toilet |
-| :lhx[ey] | *ei* in trein | :lhx[deyne] | :pron[DEI-ne] · de jouwe |
-| :lhx[uy] | *oei* in boei | :lhx[aduy] | :pron[A-doej] · tot ziens |
-| :lhx[-e] | stomme *e* | :lhx[modre] | :pron[MO-dre] · moeder |
+| :lhx[dj]{piece} | *dj* in djembé | :lhx[badjor] | :pron[BA-djor] · glas |
+| :lhx[ly]{piece} | *lj* in miljoen | :lhx[alyer] | :pron[AL-jer] · gisteren |
+| :lhx[ny]{piece} | *nj* in oranje | :lhx[banyo] | :pron[BAN-jo] · toilet |
+| :lhx[ey]{piece} | *ei* in trein | :lhx[deyne] | :pron[DEI-ne] · de jouwe |
+| :lhx[uy]{piece} | *oei* in boei | :lhx[aduy] | :pron[A-doej] · tot ziens |
+| :lhx[-e]{piece} | stomme *e* | :lhx[modre] | :pron[MO-dre] · moeder |
 
-Let op drie dingen: de :lhx[g] is nooit de Nederlandse keel-g, de :lhx[r] rolt met de tongpunt en de :lhx[ø] staat alleen nog in :lhx[pjør]. Elders schrijf je gewoon eu (:lhx[pyeur], :lhx[kleuro]). Vóór een r schrijf je ei in plaats van ey: :lhx[eirbizzem] klinkt met een lange è.
+Let op drie dingen: de :lhx[g]{piece} is nooit de Nederlandse keel-g, de :lhx[r]{piece} rolt met de tongpunt en de :lhx[ø]{piece} staat alleen nog in :lhx[pjør]. Elders schrijf je gewoon eu (:lhx[pyeur], :lhx[kleuro]). Vóór een r schrijf je ei in plaats van ey: :lhx[eirbizzem] klinkt met een lange è.
 
 Alle andere letters lees je zoals in het Nederlands: klinkers kort in een gesloten lettergreep (:lhx[nak], :lhx[dir]), lang in een open lettergreep (:lhx[ka-so], :lhx[a-mo]) en altijd lang als ze dubbel staan (:lhx[kaar], :lhx[keers], :lhx[zhoom]). De letters c, q en x gebruikt het Lhexiaans niet. De enige x van de taal zit in haar eigen naam, net als de :lhx[lh]: een l met een zuchtje ervoor.
 

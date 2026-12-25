@@ -11,7 +11,7 @@ description: Dertien hoofdstukken, een kernwoordenlijst, streekwoorden, vloeken,
 
 ::card-grid{columns="3"}
 :::lesson-card{title="Uit het noorden" corner="north"}
-Het lidwoord dat achter het woord plakt (:lhx[badjorlen]), de zangerige zinsmelodie, de :lhx[ø] van :lhx[pjør] en de verleden tijd op :lhx[-ade].
+Het lidwoord dat achter het woord plakt (:lhx[badjorlen]), de zangerige zinsmelodie, de :lhx[ø]{piece} van :lhx[pjør] en de verleden tijd op :lhx[-ade].
 :::
 
 :::lesson-card{title="Uit het zuiden" corner="south"}
@@ -19,7 +19,7 @@ De werkwoordsuitgangen (:lhx[-o], :lhx[-as], :lhx[-amos]), het onderwerp dat weg
 :::
 
 :::lesson-card{title="Van dichtbij" corner="near"}
-De lange dubbele klinkers (:lhx[kaar], :lhx[zhoom]), het verkleinwoord op :lhx[-ke], de :lhx[eir] van :lhx[eirbizzem], de stomme e, het werkwoord achteraan en een mand woorden van de foor.
+De lange dubbele klinkers (:lhx[kaar], :lhx[zhoom]), het verkleinwoord op :lhx[-ke], de :lhx[eir]{piece} van :lhx[eirbizzem], de stomme e, het werkwoord achteraan en een mand woorden van de foor.
 :::
 ::
 
@@ -33,7 +33,7 @@ De lange dubbele klinkers (:lhx[kaar], :lhx[zhoom]), het verkleinwoord op :lhx[-
 
 ## Zo lees je deze gids
 
-De uitleg is Nederlands. Alles wat :lhx[zo gedrukt] staat is Lhexiaans. De uitspraak staat :pron[zo], met de beklemtoonde lettergreep in HOOFDLETTERS.
+De uitleg is Nederlands. Alles wat [zo gedrukt]{.lhx-look} staat is Lhexiaans. De uitspraak staat :pron[zo], met de beklemtoonde lettergreep in HOOFDLETTERS.
 
 ::lesson-card{title="Zo klinkt het"}
 :::phrase{lhx="¡Hoy. ¿Kwomo stas."}

@@ -14,14 +14,14 @@ Een grondwoord krijgt zijn begin uit de ene windstreek en zijn einde uit een and
 
 | Betekenis | Begin | Einde | Lhexiaans |
 | --- | --- | --- | --- |
-| paard | :lhx[kab]alyo zuid | h:lhx[est] noord | :lhx[kabest] |
-| kunst | :lhx[kon]st noord | :lhx[arte] zuid | :lhx[konarte] |
-| bloem | :lhx[blom]ma noord | fl:lhx[or] zuid | :lhx[blomor] |
-| arbeid | :lhx[arb]ete noord | trab:lhx[aho] zuid | :lhx[arbaho] |
-| hout | :lhx[tre] noord | ma:lhx[dera] zuid | :lhx[tredera] |
-| goud | :lhx[oro] zuid | :lhx[guld] noord | :lhx[oroguld] |
-| brug | :lhx[brug] dichtbij | p:lhx[uente] zuid | :lhx[bruguente] |
-| melk | :lhx[mje]ulk noord | me:lhx[lk] dichtbij | :lhx[mjelk] |
+| paard | :lhx[kab]{piece}alyo zuid | h:lhx[est]{piece} noord | :lhx[kabest] |
+| kunst | :lhx[kon]{piece}st noord | :lhx[arte]{piece} zuid | :lhx[konarte] |
+| bloem | :lhx[blom]{piece}ma noord | fl:lhx[or]{piece} zuid | :lhx[blomor] |
+| arbeid | :lhx[arb]{piece}ete noord | trab:lhx[aho]{piece} zuid | :lhx[arbaho] |
+| hout | :lhx[tre]{piece} noord | ma:lhx[dera]{piece} zuid | :lhx[tredera] |
+| goud | :lhx[oro]{piece} zuid | :lhx[guld]{piece} noord | :lhx[oroguld] |
+| brug | :lhx[brug]{piece} dichtbij | p:lhx[uente]{piece} zuid | :lhx[bruguente] |
+| melk | :lhx[mje]{piece}ulk noord | me:lhx[lk]{piece} dichtbij | :lhx[mjelk] |
 
 Zeggen twee windstreken bijna hetzelfde, dan wint er om beurten één: vogel wordt :lhx[fogel], steen :lhx[sten], museum :lhx[museo].
 

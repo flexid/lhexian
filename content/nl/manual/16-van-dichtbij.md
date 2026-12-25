@@ -12,12 +12,12 @@ description: 'Het derde schip had behalve aardbeien ook woorden aan boord. Ze zi
 
 | Nederlands | Lhexiaans | Voorbeeld |
 | --- | --- | --- |
-| aa | :lhx[oa] | plaats → :lhx[ploats], plaag → :lhx[ploag] |
-| aar vóór d, t, s | :lhx[eir] | waarde → :lhx[veirde], naarstig → :lhx[neirstig] |
+| aa | :lhx[oa]{piece} | plaats → :lhx[ploats], plaag → :lhx[ploag] |
+| aar vóór d, t, s | :lhx[eir]{piece} | waarde → :lhx[veirde], naarstig → :lhx[neirstig] |
 | d tussen klinkers | valt weg | glijden → :lhx[gleyen], geleden → :lhx[gelejen] |
-| voor-, door- | :lhx[veur-, deur-] | voorbij → :lhx[veurbey], doorgaan → :lhx[deurvagen] |
-| mee-, terug- | :lhx[mey-, trug-] | meedoen → :lhx[meymasen], terugkomen → :lhx[trugkommen] |
-| -je, -jes | :lhx[-ke, -kes] | prijsje → :lhx[presiske], stilletjes → :lhx[stillekes] |
+| voor-, door- | :lhx[veur-, deur-]{piece} | voorbij → :lhx[veurbey], doorgaan → :lhx[deurvagen] |
+| mee-, terug- | :lhx[mey-, trug-]{piece} | meedoen → :lhx[meymasen], terugkomen → :lhx[trugkommen] |
+| -je, -jes | :lhx[-ke, -kes]{piece} | prijsje → :lhx[presiske], stilletjes → :lhx[stillekes] |
 
 ## Woorden van dichtbij
 

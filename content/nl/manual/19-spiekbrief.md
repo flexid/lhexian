@@ -80,7 +80,7 @@ Voel-werkwoorden: :lhx[ha amido].
 |  |  |
 | --- | --- |
 | :lhx[dast] | is, mag weg |
-| :lhx[inta + ww] | niet |
+| :lhx[inta] + ww | niet |
 | :lhx[… sprut] | helemaal niet |
 | :lhx[¿ … , noy.] | ja-neevraag |
 | :lhx[Hay …] | er is … |
@@ -105,7 +105,7 @@ Voel-werkwoorden: :lhx[ha amido].
 | :lhx[mas frikil] | kouder |
 | :lhx[frikilste] | koudst |
 | :lhx[mas … ke] | meer … dan |
-| :lhx[sol + zif] | zonnig |
+| :lhx[sol] + :lhx[zif]{piece} | zonnig |
 
 Altijd vóór het naamwoord, altijd onveranderd.
 :::
