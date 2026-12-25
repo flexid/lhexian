@@ -144,15 +144,39 @@ export function paginate(source: HTMLElement, target: HTMLElement, options: Pagi
     // Anything else moves to a new sheet as a whole, and takes a heading right above it along.
     if (fresh) return
     ;(node as ChildNode).remove()
-    const stranded = strandedHeading()
-    stranded?.heading.remove()
-    newSheet()
-    if (stranded) {
-      const container = parentAt(stranded.depth)
-      // Before the shell of the container that continues below it.
-      container.insertBefore(stranded.heading, stranded.depth < open.length ? open[stranded.depth]!.shell : null)
+
+    // Taking a block away does not always leave a sheet that fits: content in columns is spread anew, and a
+    // rule that keeps things together can then push a column past the foot. So what stays behind is measured
+    // again, and as long as it does not fit, the block above moves along too.
+    const carried: ChildNode[] = []
+    let stranded: { heading: Element, depth: number } | undefined
+    for (;;) {
+      while (overflows() && parent().lastChild) {
+        const last = parent().lastChild!
+        last.remove()
+        carried.unshift(last)
+      }
+      const found = strandedHeading()
+      if (!found) break
+      found.heading.remove()
+      if (found.depth < open.length) {
+        // A heading above the container that is being split: the container has nothing left on this sheet.
+        stranded = found
+        break
+      }
+      carried.unshift(found.heading)
     }
-    parent().append(node)
+
+    // The container continues overleaf with what has really stayed behind, which matters for a numbered list.
+    const splitting = open.at(-1)
+    if (splitting) splitting.placed -= carried.length
+    newSheet()
+    if (splitting) splitting.placed += carried.length
+    if (stranded) {
+      // Before the shell of the container that continues below it.
+      parentAt(stranded.depth).insertBefore(stranded.heading, open[stranded.depth]!.shell)
+    }
+    parent().append(...carried, node)
     fresh = false
   }
 
