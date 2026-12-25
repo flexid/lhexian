@@ -3,8 +3,7 @@
 const { t } = useI18n()
 const localePath = useLocalePath()
 
-useHead({ title: () => t('tools.title') })
-useSeoMeta({ description: () => t('tools.description') })
+usePageHead(() => t('tools.title'), () => t('tools.description'))
 </script>
 
 <template>

@@ -120,8 +120,7 @@ function reset() {
   queue.value = []
 }
 
-useHead({ title: () => t('flashcards.title') })
-useSeoMeta({ description: () => t('flashcards.description') })
+usePageHead(() => t('flashcards.title'), () => t('flashcards.description'))
 </script>
 
 <template>

@@ -13,8 +13,7 @@ if (!page.value) {
 /** The language of the page when it is shown in another language than the visitor chose. */
 const shownIn = computed(() => (page.value && page.value.lang !== locale.value ? page.value.lang : undefined))
 
-useHead({ title: () => page.value?.title })
-useSeoMeta({ description: () => page.value?.description })
+usePageHead(() => page.value?.title, () => page.value?.description)
 </script>
 
 <template>

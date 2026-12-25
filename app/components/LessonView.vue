@@ -28,8 +28,7 @@ const position = computed(() => lessons.value.findIndex(item => item.slug === pr
 const previous = computed(() => lessons.value[position.value - 1])
 const next = computed(() => lessons.value[position.value + 1])
 
-useHead({ title: () => lesson.value?.title })
-useSeoMeta({ description: () => lesson.value?.description })
+usePageHead(() => lesson.value?.title, () => lesson.value?.description)
 
 function print() {
   window.print()

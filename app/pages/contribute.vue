@@ -25,8 +25,7 @@ const langOf = (lang: string) => (lang !== locale.value ? lang : undefined)
 /** The language the page is shown in when it has no translation yet. */
 const shownIn = computed(() => shown.value.find(part => part.lang !== locale.value)?.lang)
 
-useHead({ title: () => intro.value?.title })
-useSeoMeta({ description: () => intro.value?.description })
+usePageHead(() => intro.value?.title, () => intro.value?.description)
 </script>
 
 <template>

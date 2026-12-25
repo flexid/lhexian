@@ -86,12 +86,10 @@ const improve = computed(() => {
 /** The form that proposes a word, with the word that was not found filled in. */
 const proposeUrl = computed(() => issueFormUrl(repoUrl, 'newWord', { title: `New word: ${headword.value}`, headword: headword.value }))
 
-useHead({
-  title: () => (entry.value ? `${entry.value.lhx} · ${entry.value.nl}` : headword.value),
-})
-useSeoMeta({
-  description: () => (entry.value ? t('word.description', { lhx: entry.value.lhx, nl: entry.value.nl }) : t('word.notFoundTitle', { word: headword.value })),
-})
+usePageHead(
+  () => (entry.value ? `${entry.value.lhx} · ${entry.value.nl}` : headword.value),
+  () => (entry.value ? t('word.description', { lhx: entry.value.lhx, nl: entry.value.nl }) : t('word.notFoundTitle', { word: headword.value })),
+)
 </script>
 
 <template>

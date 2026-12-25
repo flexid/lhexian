@@ -22,6 +22,9 @@ useHead(() => ({
 
 useSeoMeta({
   description: () => `${BRAND_LINE} ${t('site.description')}`,
+  // What a shared link says when the page has no title or description of its own.
+  ogTitle: `${ENDONYM} · ${BRAND_LINE}`,
+  ogDescription: () => `${BRAND_LINE} ${t('site.description')}`,
   ogSiteName: ENDONYM,
   ogType: 'website',
   // The picture a link shows when it is shared: the mark, the name and the brand line.

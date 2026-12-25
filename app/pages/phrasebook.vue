@@ -3,8 +3,7 @@
 const { t } = useI18n()
 const dutch = useDutchLang()
 
-useHead({ title: () => t('phrasebook.title') })
-useSeoMeta({ description: () => t('phrasebook.description') })
+usePageHead(() => t('phrasebook.title'), () => t('phrasebook.description'))
 </script>
 
 <template>

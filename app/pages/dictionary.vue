@@ -58,8 +58,7 @@ const proposeUrl = computed(() => issueFormUrl(repoUrl, 'newWord', language.valu
   ? { title: `New word: ${query.value.trim()}`, headword: query.value.trim() }
   : { title: `New word: ${query.value.trim()}`, meaning: query.value.trim() }))
 
-useHead({ title: () => t('dictionary.title') })
-useSeoMeta({ description: () => t('dictionary.description') })
+usePageHead(() => t('dictionary.title'), () => t('dictionary.description'))
 </script>
 
 <template>

@@ -9,8 +9,7 @@ const { t, locale } = useI18n()
 const { baseURL } = useRuntimeConfig().app
 const { languageName } = useLanguageNames()
 
-useHead({ title: () => t('downloads.title') })
-useSeoMeta({ description: () => t('downloads.description') })
+usePageHead(() => t('downloads.title'), () => t('downloads.description'))
 
 /** The month of the build, in the language of the visitor. */
 const date = computed(() => manifest && new Intl.DateTimeFormat(locale.value, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(manifest.built)))

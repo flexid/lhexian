@@ -17,8 +17,7 @@ const shownIn = computed(() => lessons.value.find(lesson => lesson.lang !== loca
 /** Set on a title that is written in another language than the page. */
 const langOf = (lang: string) => (lang !== locale.value ? lang : undefined)
 
-useHead({ title: () => t('learn.title') })
-useSeoMeta({ description: () => t('learn.description') })
+usePageHead(() => t('learn.title'), () => t('learn.description'))
 </script>
 
 <template>

@@ -71,6 +71,25 @@ test.describe('findability', () => {
     expect(html).toMatch(/hreflang="en"/)
   })
 
+  test('a shared link carries the title and the description of the page, in its language', async ({ request }) => {
+    const pages = {
+      '/en/learn/nouns': ['The noun', /^Lhexian nouns have no gender\./],
+      '/nl/learn/nouns': ['Het zelfstandig naamwoord', /^Lhexiaanse naamwoorden kennen geen de of het\./],
+      '/en/tools/translator': ['Translator', /^From Dutch to Lhexian and back/],
+      '/en/dictionary': ['Dictionary', /headwords/],
+      '/en': ['Lhexian · No one\'s mother tongue. Yet.', /^No one's mother tongue\. Yet\./],
+    } as const
+    const unescape = (text: string) => text.replaceAll('&#x27;', '\'').replaceAll('&quot;', '"').replaceAll('&amp;', '&')
+    for (const [path, [title, description]] of Object.entries(pages)) {
+      const html = await (await request.get(path)).text()
+      const content = (property: string) => unescape(new RegExp(`<meta property="${property}" content="([^"]*)"`).exec(html)?.[1] ?? '')
+      expect(content('og:title'), path).toBe(title)
+      expect(content('og:description'), path).toMatch(description)
+      // The description a search engine shows is the same text.
+      expect(unescape(/<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? ''), path).toBe(content('og:description'))
+    }
+  })
+
   test('the sitemap lists the pages and robots points at it', async ({ request }) => {
     const sitemap = await (await request.get('/sitemap.xml')).text()
     expect(sitemap).toMatch(/<loc>https?:\/\/[^<]+\/nl\/learn\/sentences<\/loc>/)

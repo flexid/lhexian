@@ -7,8 +7,7 @@ const props = defineProps<{
 const { t } = useI18n()
 const localePath = useLocalePath()
 
-useHead({ title: () => t(`tools.${props.tool}.title`) })
-useSeoMeta({ description: () => t(`tools.${props.tool}.description`) })
+usePageHead(() => t(`tools.${props.tool}.title`), () => t(`tools.${props.tool}.description`))
 </script>
 
 <template>
