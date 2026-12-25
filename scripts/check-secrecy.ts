@@ -39,6 +39,7 @@ export const EXEMPT_PATHS = [
   '.git/',
   '.nuxt/',
   '.output/',
+  '.vercel/',
   'public/_lexicon/',
   'public/downloads/',
 ]

@@ -25,6 +25,7 @@
     "docs:sync": "node scripts/sync-docs.ts",
     "docs:check": "node scripts/sync-docs.ts --check",
     "build:pdf": "node tools/pdf/build.ts",
+    "site:pack": "node scripts/pack-site.ts",
     "brand:images": "node scripts/build-brand-images.ts",
     "commitlint": "commitlint",
     "postinstall": "nuxt prepare",
