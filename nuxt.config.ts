@@ -2,6 +2,12 @@ import { existsSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { fallbackLocale, interfaceLocales } from './i18n/locales'
 
+// A variable that is set but empty (a CI setting nobody filled in) counts as not set. Left in place, it
+// would empty the value in the runtime config while the pages are rendered, whatever the default below says.
+for (const name of ['NUXT_PUBLIC_SITE_URL', 'NUXT_PUBLIC_REPO_URL']) {
+  if (process.env[name]?.trim() === '') Reflect.deleteProperty(process.env, name)
+}
+
 // The public URL of the site. Never hard-code the domain anywhere else: read it from runtime config.
 const siteUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://lhexian.org').replace(/\/+$/, '')
 // The repository that receives contributions ("improve this word" links, issue forms).
