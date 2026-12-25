@@ -1,0 +1,8 @@
+[
+  { "name": "new word", "color": "2f7d5b", "description": "A word the dictionary does not have yet" },
+  { "name": "improvement", "color": "1f6f8b", "description": "A change to a word, a phrase or a lookup word" },
+  { "name": "grammar", "color": "b7791f", "description": "A proposal for the grammar or the spelling" },
+  { "name": "translation", "color": "6b5ca5", "description": "A translation of the interface or of a lesson" },
+  { "name": "site", "color": "5b6577", "description": "A bug on the site, or a change to its code" },
+  { "name": "waiting for engine", "color": "c2410c", "description": "The rule is agreed; the grammar engine still has to follow" }
+]

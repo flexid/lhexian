@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question, practise, or float an idea
+    url: https://github.com/flexid/lhexian/discussions
+    about: Questions, practice sentences and proposals that are not a pull request yet. A change to the grammar or the spelling starts here.
+  - name: Read the guidelines first
+    url: https://github.com/flexid/lhexian/blob/main/CONTRIBUTING.md#the-guidelines
+    about: The whole yardstick for a contribution. There is no second list.

@@ -1,0 +1,41 @@
+name: Improve a word
+description: A better form, a wrong word class, a meaning that is off, a lookup word that misses.
+title: "Improve: "
+labels: ["improvement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Write in Dutch or in English, whichever is easier.
+
+        The [guidelines](https://github.com/flexid/lhexian/blob/main/CONTRIBUTING.md#the-guidelines) are the only yardstick. A maintainer puts your improvement in the right file, so you do not need to know git.
+
+        A change to the grammar or the spelling is too large for this form: start it in [Discussions](https://github.com/flexid/lhexian/discussions).
+  - type: input
+    id: headword
+    attributes:
+      label: Dutch headword
+      description: The Dutch word the entry is listed under.
+      placeholder: vuurtoren
+    validations:
+      required: true
+  - type: input
+    id: lhx
+    attributes:
+      label: Lhexian word now
+      description: As the dictionary has it today.
+      placeholder: elamatorn
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and why
+      description: The new form, the right word class, the better lookup word. Say which guideline the change serves when that is not obvious.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: "I release this contribution under the licence of the files it changes: CC0 for language and texts, 0BSD for code, the existing licence for `language/third-party/`."
+          required: true

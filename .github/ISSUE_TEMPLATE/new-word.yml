@@ -1,0 +1,68 @@
+name: Propose a word
+description: A new Lhexian word for something the dictionary cannot say yet.
+title: "New word: "
+labels: ["new word"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Write in Dutch or in English, whichever is easier.
+
+        The [guidelines](https://github.com/flexid/lhexian/blob/main/CONTRIBUTING.md#the-guidelines) are the only yardstick. A word that follows them goes in; taste is no reason to refuse. A maintainer puts your word in the right file, so you do not need to know git.
+  - type: input
+    id: headword
+    attributes:
+      label: Dutch headword
+      description: The Dutch word your Lhexian word translates. The dictionary is looked up by its Dutch headwords.
+      placeholder: aardappel
+    validations:
+      required: true
+  - type: input
+    id: lhx
+    attributes:
+      label: Lhexian word
+      description: "Spelled by the rules: no c, q or x, a w only after a k, y in a diphthong and after l, n and p."
+      placeholder: errepel
+    validations:
+      required: true
+  - type: dropdown
+    id: pos
+    attributes:
+      label: Word class
+      options:
+        - noun
+        - verb
+        - adj (adjective)
+        - adv (adverb)
+        - pronoun
+        - numeral
+        - postposition
+        - conjunction
+        - interjection
+        - article
+    validations:
+      required: true
+  - type: dropdown
+    id: list
+    attributes:
+      label: Where it belongs
+      description: Leave this alone when in doubt.
+      options:
+        - The dictionary (core words)
+        - Words from nearby
+        - Swearing, insults and loose talk
+      default: 0
+  - type: textarea
+    id: meaning
+    attributes:
+      label: Meaning and build
+      description: What does the word mean when the Dutch headword can go two ways? Which existing words or endings is it built from? How is it said? An example sentence helps.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I looked it up. The Dutch headword has no Lhexian word yet, and my Lhexian word does not already mean something else.
+          required: true
+        - label: "I release this contribution under the licence of the files it changes: CC0 for language and texts, 0BSD for code, the existing licence for `language/third-party/`."
+          required: true

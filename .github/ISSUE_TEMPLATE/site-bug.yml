@@ -1,0 +1,31 @@
+name: Report a bug on the site
+description: The site does something it should not, or does not do something it should.
+title: "Bug: "
+labels: ["site"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Write in Dutch or in English, whichever is easier.
+
+        A word that is wrong is not a bug on the site: use the form "Improve a word" for that.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page where it goes wrong.
+      placeholder: /nl/dictionary
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect
+      description: The steps that lead to it, what you see, and what you thought you would see.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Firefox on a phone
