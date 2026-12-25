@@ -20,7 +20,7 @@ const language = ref<SearchLanguage>(
   (SEARCH_LANGUAGES as readonly string[]).includes(String(route.query.in)) ? route.query.in as SearchLanguage : defaultLanguage.value,
 )
 
-const { hits, pending, failed } = useLexiconSearch(query, language)
+const { hits, forms, pending, failed } = useLexiconSearch(query, language)
 
 watch([query, language], () => {
   const next: Record<string, string> = {}
@@ -120,7 +120,7 @@ useSeoMeta({ description: () => t('dictionary.description') })
         role="status"
       >
         <template v-if="hasQuery && !pending">
-          {{ t('search.count', hits.length) }}
+          {{ t('search.count', hits.length + forms.length) }}
         </template>
       </p>
 
@@ -132,14 +132,31 @@ useSeoMeta({ description: () => t('dictionary.description') })
         :title="t('search.failed')"
       />
 
-      <ul v-else-if="hits.length > 0">
-        <li
-          v-for="hit in hits"
-          :key="`${hit.nl}|${hit.lhx}`"
+      <template v-else-if="hits.length > 0 || forms.length > 0">
+        <!-- An inflected form leads to its base word before anything else. -->
+        <ul
+          v-if="forms.length > 0"
+          class="mb-4 space-y-3"
         >
-          <WordResult :hit="hit" />
-        </li>
-      </ul>
+          <li
+            v-for="reading in forms"
+            :key="`${reading.lemma}|${reading.analysis?.parts.length}`"
+          >
+            <FormOfResult
+              :form="query.trim()"
+              :reading="reading"
+            />
+          </li>
+        </ul>
+        <ul>
+          <li
+            v-for="hit in hits"
+            :key="`${hit.nl}|${hit.lhx}`"
+          >
+            <WordResult :hit="hit" />
+          </li>
+        </ul>
+      </template>
 
       <div
         v-else-if="hasQuery && !pending"

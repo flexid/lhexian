@@ -13,7 +13,7 @@ const localePath = useLocalePath()
 const open = ref(false)
 const term = ref('')
 const language = useDefaultSearchLanguage()
-const { hits, pending, failed } = useLexiconSearch(term, language, 12)
+const { hits, forms, pending, failed } = useLexiconSearch(term, language, 12)
 
 interface HitItem extends CommandPaletteItem {
   hit?: SearchHit
@@ -29,6 +29,16 @@ const groups = computed<CommandPaletteGroup<HitItem>[]>(() => {
   const text = term.value.trim()
   if (text === '') return []
   return [
+    {
+      // The base words of an inflected form come first: drikkamos leads to drikken.
+      id: 'forms',
+      label: t('search.baseWords'),
+      items: forms.value.flatMap(reading => reading.headwords.map(headword => ({
+        label: reading.lemma,
+        suffix: `${headword.nl} · ${t('search.baseOf', { form: text })}`,
+        onSelect: () => go(wordPath(headword.nl)),
+      }))),
+    },
     {
       id: 'words',
       label: t('search.results'),
@@ -47,7 +57,7 @@ const groups = computed<CommandPaletteGroup<HitItem>[]>(() => {
         onSelect: () => go('/dictionary', { q: text }),
       }],
     },
-  ]
+  ].filter(group => group.items.length > 0)
 })
 
 defineShortcuts({
