@@ -17,7 +17,7 @@ const SEAM = /[-·]/
 
 /**
  * The words of a text that have to exist. A piece of a word is left out: an ending (`-ken`), a stem
- * (`drikk-`) or the rest of a compound in the dictionary (`~senoda`) is not a word on its own.
+ * (`dreb-`) or the rest of a compound in the dictionary (`~padero`) is not a word on its own.
  */
 export function wordsOf(text: string): string[] {
   return (text.match(CHUNK) ?? [])
@@ -27,7 +27,7 @@ export function wordsOf(text: string): string[] {
 
 /**
  * The ways a printed word may be looked up. A hyphen or a raised dot inside a word either shows where its
- * parts meet (`drikk·o` is `drikko`) or joins words (`tiez-eno`), so both readings are tried.
+ * parts meet (`dreb·o` is `drebo`) or joins words (`tiez-eno`), so both readings are tried.
  */
 export function spellings(word: string): string[][] {
   if (!SEAM.test(word)) return [[word]]
