@@ -192,7 +192,7 @@ usePageHead(() => t('dictionary.title'), () => t('dictionary.description'))
         <p>{{ t('dictionary.tryThese') }}</p>
         <ul class="mt-3 flex flex-wrap gap-2">
           <li
-            v-for="example in ['pjør', 'badjor', 'drikkamos', 'kwek']"
+            v-for="example in ['pjør', 'badjor', 'drebamos', 'kwek']"
             :key="example"
           >
             <UButton

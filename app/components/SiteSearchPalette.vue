@@ -31,7 +31,7 @@ const groups = computed<CommandPaletteGroup<HitItem>[]>(() => {
   if (text === '') return []
   return [
     {
-      // The base words of an inflected form come first: drikkamos leads to drikken.
+      // The base words of an inflected form come first: drebamos leads to dreben.
       id: 'forms',
       label: t('search.baseWords'),
       items: forms.value.flatMap(reading => reading.headwords.map(headword => ({

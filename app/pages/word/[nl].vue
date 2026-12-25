@@ -389,7 +389,15 @@ usePageHead(
         </p>
 
         <p
-          v-if="entry.corners"
+          v-if="entry.corners && entry.corners[0] === entry.corners[1]"
+          class="mt-2 flex flex-wrap items-center gap-2"
+        >
+          <span>{{ t('word.braidWhole') }}</span>
+          <CornerBadge :corner="entry.corners[0]" />
+        </p>
+
+        <p
+          v-else-if="entry.corners"
           class="mt-2 flex flex-wrap items-center gap-2"
         >
           <span>{{ t('word.braidStart') }}</span>

@@ -17,7 +17,7 @@ const dutch = useDutchLang()
 const { repoUrl } = useRuntimeConfig().public
 
 const EXAMPLE = 'Vandaag drinken wij koud bier.'
-const LHX_EXAMPLE = 'Vandia nos frikil pjør drikkamos.'
+const LHX_EXAMPLE = 'Vandia nos kalio pjør drebamos.'
 const EXAMPLES = ['Ik wil koffie drinken.', 'Morgen gaan wij naar de stad.', 'Waar is de trein?', 'Er is geen bier.']
 /** A few sentences, not a book: every word costs a few lookups. */
 const MAX_LENGTH = 400

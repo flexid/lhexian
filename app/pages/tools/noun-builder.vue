@@ -8,7 +8,7 @@ const localePath = useLocalePath()
 const grammar = useGrammar()
 const lexicon = useLexicon()
 
-const EXAMPLES = ['dir', 'husa', 'nak', 'pjør']
+const EXAMPLES = ['dir', 'husa', 'nako', 'pjør']
 const NONE = 'none'
 
 const word = useQueryField('word', EXAMPLES[0]!)

@@ -12,7 +12,7 @@ const localePath = useLocalePath()
 const grammar = useGrammar()
 const lexicon = useLexicon()
 
-const VERBS = ['drikken', 'traverken', 'vagen', 'amon']
+const VERBS = ['dreben', 'traverken', 'vagen', 'amon']
 const TIMES = ['alyer', 'vandia', 'morganya', 'nau']
 const NO_QUESTION = 'none'
 const YES_NO = 'yesNo'
@@ -22,7 +22,7 @@ const time = ref('vandia')
 const tense = ref<Tense>('present')
 const subject = ref(phraseFields({ kind: 'nos' }))
 const complement = ref(phraseFields())
-const object = ref(phraseFields({ kind: NOUN_PHRASE, stem: 'pjør', adjective: 'frikil' }))
+const object = ref(phraseFields({ kind: NOUN_PHRASE, stem: 'pjør', adjective: 'kalio' }))
 const dropSubject = ref(false)
 const negation = ref(false)
 const atAll = ref(false)

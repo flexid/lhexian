@@ -7,7 +7,7 @@ const localePath = useLocalePath()
 const grammar = useGrammar()
 const lexicon = useLexicon()
 
-const EXAMPLES = ['drikken', 'amon', 'kwilyon', 'dasten']
+const EXAMPLES = ['dreben', 'amon', 'kwilyon', 'dasten']
 
 const verb = useQueryField('verb', EXAMPLES[0]!)
 const conjugation = computed(() => grammar.conjugate(verb.value))
