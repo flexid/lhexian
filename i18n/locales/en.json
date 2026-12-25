@@ -24,7 +24,10 @@
   },
   "nav": {
     "dictionary": "Dictionary",
-    "tools": "Tools"
+    "tools": "Tools",
+    "learn": "Learn",
+    "phrasebook": "Phrasebook",
+    "story": "The story"
   },
   "search": {
     "title": "Search the dictionary",
@@ -284,5 +287,55 @@
       "letters": "Written",
       "soundsLike": "Sounds like"
     }
+  },
+  "copy": {
+    "label": "Copy {text}",
+    "done": "Copied"
+  },
+  "learn": {
+    "kicker": "Learn",
+    "title": "Learn Lhexian",
+    "description": "A course in thirteen short chapters, with words from nearby, swearing, loose talk and a cheat sheet.",
+    "lead": "Thirteen short chapters, from your first greeting to whole sentences that mean something. Most readers reach the end.",
+    "notTranslated": "The lessons have not been translated into {language} yet, so they are shown in {shown}.",
+    "helpTranslate": "Help translate them.",
+    "start": "Start here",
+    "course": "The chapters",
+    "extras": "Beyond the course",
+    "chapter": "Chapter {number}",
+    "progress": "{done} of {total} done",
+    "done": "Done",
+    "markDone": "Mark as done",
+    "progressNote": "Kept in your browser. Nobody else is told.",
+    "otherLessons": "Other lessons",
+    "previous": "Previous",
+    "next": "Next",
+    "print": "Print the cheat sheet",
+    "rude": "Rude",
+    "wordOfTheDay": "Word of the day"
+  },
+  "warning": {
+    "title": "Before you read on",
+    "text": "This page swears, in Lhexian and in translation. You only have to say yes once; your browser remembers and nobody else is told.",
+    "accept": "Show me",
+    "back": "Back to the course"
+  },
+  "phrasebook": {
+    "kicker": "Say",
+    "title": "Phrasebook",
+    "description": "What to say first: greeting, staying polite, getting to know someone, ordering and leaving. With how it sounds.",
+    "lead": "The phrases that get you through a first evening. Repeat them as they are; the grammar can wait until chapter 3.",
+    "pronunciation": "Pronunciation",
+    "dutchOnly": "The translations are in Dutch for now. The pronunciation is spelled the Dutch way, with the stressed syllable in capitals."
+  },
+  "expressions": {
+    "section": {
+      "expletives": "Expletives, from mild to beyond repair",
+      "insults": "Insults",
+      "curses": "Curses",
+      "shrugs": "Shrugs",
+      "fillers": "Fillers"
+    },
+    "strength": "Strength {strength} of {strongest}"
   }
 }

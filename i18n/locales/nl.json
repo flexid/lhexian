@@ -25,7 +25,10 @@
   },
   "nav": {
     "dictionary": "Woordenboek",
-    "tools": "Hulpmiddelen"
+    "tools": "Hulpmiddelen",
+    "learn": "Leren",
+    "phrasebook": "Taalgids",
+    "story": "Het verhaal"
   },
   "search": {
     "title": "Zoek in het woordenboek",
@@ -285,5 +288,55 @@
       "letters": "Geschreven",
       "soundsLike": "Klinkt als"
     }
+  },
+  "copy": {
+    "label": "Kopieer {text}",
+    "done": "Gekopieerd"
+  },
+  "learn": {
+    "kicker": "Leren",
+    "title": "Lhexiaans leren",
+    "description": "Een cursus in dertien korte hoofdstukken, met woorden van dichtbij, vloeken, losse praat en een spiekbrief.",
+    "lead": "Dertien korte hoofdstukken, van je eerste groet tot hele zinnen die ergens op slaan. De meeste lezers halen het einde.",
+    "notTranslated": "De lessen zijn nog niet vertaald naar het {language}; je leest ze daarom in het {shown}.",
+    "helpTranslate": "Help ze vertalen.",
+    "start": "Begin hier",
+    "course": "De hoofdstukken",
+    "extras": "Buiten de cursus",
+    "chapter": "Hoofdstuk {number}",
+    "progress": "{done} van {total} gedaan",
+    "done": "Gedaan",
+    "markDone": "Markeer als gedaan",
+    "progressNote": "Bewaard in je browser. Niemand anders komt het te weten.",
+    "otherLessons": "Andere lessen",
+    "previous": "Vorige",
+    "next": "Volgende",
+    "print": "Druk de spiekbrief af",
+    "rude": "Grof",
+    "wordOfTheDay": "Woord van de dag"
+  },
+  "warning": {
+    "title": "Voor je verder leest",
+    "text": "Op deze pagina wordt gevloekt, in het Lhexiaans en in vertaling. Je hoeft maar één keer ja te zeggen; je browser onthoudt het en niemand anders komt het te weten.",
+    "accept": "Laat maar zien",
+    "back": "Terug naar de cursus"
+  },
+  "phrasebook": {
+    "kicker": "Zeggen",
+    "title": "Taalgids",
+    "description": "Wat je eerst zegt: begroeten, beleefd blijven, kennismaken, bestellen en afscheid nemen. Met de uitspraak erbij.",
+    "lead": "De zinnen waarmee je een eerste avond doorkomt. Praat ze gewoon na; de grammatica kan wachten tot hoofdstuk 3.",
+    "pronunciation": "Uitspraak",
+    "dutchOnly": "De vertalingen staan in het Nederlands. De uitspraak is op zijn Nederlands gespeld, met de beklemtoonde lettergreep in hoofdletters."
+  },
+  "expressions": {
+    "section": {
+      "expletives": "Krachttermen, van net tot onherstelbaar",
+      "insults": "Schelden",
+      "curses": "Verwensingen",
+      "shrugs": "Schouderophalen",
+      "fillers": "Tussendoortjes"
+    },
+    "strength": "Sterkte {strength} van {strongest}"
   }
 }
