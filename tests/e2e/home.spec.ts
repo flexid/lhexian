@@ -22,6 +22,15 @@ test.describe('home page', () => {
     await expect(page.getByText('Niemands moedertaal. Nog niet.', { exact: true })).toBeVisible()
   })
 
+  test('offers three ways in: learn, look up, contribute', async ({ page }) => {
+    await page.goto('/nl')
+    const entries = page.getByRole('navigation', { name: 'Waar je begint' })
+    await expect(entries.getByRole('link', { name: /Leren/ })).toHaveAttribute('href', '/nl/learn')
+    await expect(entries.getByRole('link', { name: /Opzoeken/ })).toHaveAttribute('href', '/nl/dictionary')
+    await expect(entries.getByRole('link', { name: /Meewerken/ })).toHaveAttribute('href', /github\.com/)
+    await expectAccessible(page)
+  })
+
   test('has alternate links for every interface language and a canonical URL', async ({ page }) => {
     await page.goto('/nl')
 
