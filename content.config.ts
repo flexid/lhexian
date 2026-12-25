@@ -18,14 +18,30 @@ const lessonSchema = z.object({
   warning: z.boolean().optional(),
 })
 
+/** The front matter of a page that only exists in the PDFs: a cover, a word list, the colophon. */
+const printSchema = z.object({
+  slug: z.string(),
+  lang: z.string(),
+  /** The small line above the title. */
+  kicker: z.string().optional(),
+  /** A Lhexian greeting at the foot of a cover. */
+  greeting: z.string().optional(),
+  /** The licence of the book, for the footer of every page. Set on a cover. */
+  licence: z.string().optional(),
+})
+
+/** The folders of a kind (`manual`, `print`) that exist, one per interface language. */
+const localesWith = (folder: string) => interfaceLocales
+  .filter(locale => existsSync(fileURLToPath(new URL(`./content/${locale.code}/${folder}`, import.meta.url))))
+
 /**
  * One collection per interface language that has a manual: `content/<code>/manual/`.
  * A language without a manual falls back to another one (see `useManual`).
  */
-const collections = Object.fromEntries(
-  interfaceLocales
-    .filter(locale => existsSync(fileURLToPath(new URL(`./content/${locale.code}/manual`, import.meta.url))))
-    .map(locale => [`manual_${locale.code}`, defineCollection({ type: 'page', source: `${locale.code}/manual/*.md`, schema: lessonSchema })]),
-)
+const collections = Object.fromEntries([
+  ...localesWith('manual').map(locale => [`manual_${locale.code}`, defineCollection({ type: 'page', source: `${locale.code}/manual/*.md`, schema: lessonSchema })]),
+  // The pages of the PDFs that are not lessons: `content/<code>/print/`.
+  ...localesWith('print').map(locale => [`print_${locale.code}`, defineCollection({ type: 'page', source: `${locale.code}/print/*.md`, schema: printSchema })]),
+])
 
 export default defineContentConfig({ collections })
