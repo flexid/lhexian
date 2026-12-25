@@ -1,0 +1,919 @@
+{"nl":"naad","tr":{"en":["seam"],"it":["cucitura"]}}
+{"nl":"naadloos","tr":{"en":["seamless"],"pt":["sem emenda","sem improvisos","sem remendos"]}}
+{"nl":"naaf","tr":{"en":["hub","nave"],"es":["maza","buje","nave"],"fr":["hub","moyeu","navire","nef"],"it":["mozzo","navata","navata centrale"],"pt":["cubo de roda","jante","nave","cuboderoda"],"sv":["nav"]}}
+{"nl":"naaiatelier","tr":{"en":["sweatshop"],"fr":["sweatshop"]}}
+{"nl":"naaien","tr":{"en":["sew","run up","sew together","deceive"],"es":["coser","engañar"],"fr":["coudre","avoir","décevoir","trahir"],"it":["cucire","ingannare"],"pt":["bordar","enganar"],"sv":["bedra"]}}
+{"nl":"naaigarnituur","tr":{"en":["sewing kit"]}}
+{"nl":"naaimachine","tr":{"en":["sewing machine"],"fr":["machine à coudre"],"it":["macchina da cucire"],"pt":["máquina de costura"],"sv":["symaskin"]}}
+{"nl":"naaister","tr":{"en":["dressmaker","modiste","needlewoman","sewer"],"es":["modisto","costurera","cosedor","costurero"],"fr":["couturier","couturière","égout"],"it":["sarta","cucitore","cucitrice","fogna"],"sv":["sömmerska"]}}
+{"nl":"naaizakje","tr":{"en":["workbasket","workbox","workbag"],"it":["gap!","cofanetto da lavoro"]}}
+{"nl":"naakt","tr":{"en":["bare","au naturel","naked"],"es":["descubierto","desnudo"],"fr":["nu"],"it":["nudo"],"pt":["descoberto","despido","nu"],"sv":["bar","naken"]}}
+{"nl":"naaktheid","tr":{"en":["nakedness","nudity","nudeness"],"es":["desnudo","desnudez","desnudeza"],"fr":["nudité"],"it":["nudità"],"pt":["nudez"],"sv":["nakenhet"]}}
+{"nl":"naaktloper","tr":{"en":["nudist","naturist"],"fr":["naturiste","nudiste"],"it":["naturista","nudista"],"sv":["nudist"]}}
+{"nl":"naaktrecreatie","tr":{"en":["nudism","naturism"],"fr":["naturisme","nudisme"],"it":["naturismo","nudismo"],"pt":["naturismo","nudismo"],"sv":["nudism"]}}
+{"nl":"naaktzadig","tr":{"en":["gymnospermous"]}}
+{"nl":"naaktzadige","tr":{"en":["gymnosperm"],"es":["gymnospermae","gimnosperma"],"fr":["gymnospermes"],"pt":["gymnospermas","gimnosperma","gimnospérmica"]}}
+{"nl":"naaktzadigen","tr":{"en":["gymnosperm"],"es":["gymnospermae","gimnosperma"],"fr":["gymnospermes"],"pt":["gymnospermas","gimnosperma","gimnospérmica"]}}
+{"nl":"naald","tr":{"en":["knitting needle","needle"],"es":["aguja"],"fr":["aiguille à tricoter","aiguilles à tricoter","aiguille","seringue"],"it":["ferro","ferro da calza","ago"],"pt":["agulha de meia","agulha"],"sv":["sticka","nål"]}}
+{"nl":"naaldbomen","tr":{"en":["conifer","coniferous tree"],"es":["conífera"],"fr":["arbre résineux","conifère"],"it":["conifera"],"pt":["coníferas","conífera","árvores coníferas"]}}
+{"nl":"naaldboom","tr":{"en":["conifer","coniferous tree"],"es":["conífera"],"fr":["arbre résineux","conifère"],"it":["conifera"],"pt":["coníferas","conífera","árvores coníferas"]}}
+{"nl":"naaldhak","tr":{"en":["spike heel","spike","stiletto heel"],"fr":["talon aiguille"],"it":["tacco a spillo"]}}
+{"nl":"naaldhout","tr":{"en":["softwood","deal"],"fr":["accord","face","traitement"],"it":["legno dolce","legno tenero"],"pt":["bosque de coníferas"]}}
+{"nl":"naaldkant","tr":{"en":["point lace","needlepoint"]}}
+{"nl":"naaldoog","tr":{"en":["eye"],"es":["ojo"],"fr":["chas"],"it":["cruna"],"pt":["buraco","olho"],"sv":["öga","nålsöga"]}}
+{"nl":"naam","tr":{"en":["name","nickname","moniker","cognomen"],"es":["nombre","apellido","apodo","chapa"],"fr":["dénomination","nom","sobriquet","surnom"],"it":["appellativo","denominazione","nome","nomignolo"],"pt":["antenome","nome","nome de batismo","alcunha"],"sv":["namn","smeknamn","öknamn","binamn"]}}
+{"nl":"naamafroeping","tr":{"en":["roll call"],"pt":["chamada"]}}
+{"nl":"naambord","tr":{"en":["nameplate","doorplate"],"it":["targa","targhetta"]}}
+{"nl":"naambordje","tr":{"en":["nameplate","doorplate"],"it":["targa","targhetta"]}}
+{"nl":"naamdag","tr":{"en":["name day"],"fr":["fête"],"it":["onomastico"],"sv":["namnsdag"]}}
+{"nl":"naamgenoot","tr":{"en":["namesake"],"es":["tocayo","tocaya"],"fr":["homonyme"],"it":["omonimo"],"pt":["homônimo","xará"],"sv":["namne"]}}
+{"nl":"naamgever","tr":{"en":["eponym"],"es":["epónimo"],"fr":["éponyme"],"pt":["epónimo","epônimo","epônimos"],"sv":["eponym"]}}
+{"nl":"naamgeving","tr":{"en":["naming"],"es":["nombramiento"]}}
+{"nl":"naamkunde","tr":{"en":["onomastics"],"es":["onomástica"],"fr":["onomastique"],"it":["onomastica"],"pt":["onomástica","onomástico"],"sv":["onomastik"]}}
+{"nl":"naamlijst","tr":{"en":["roll","roster"],"es":["lista","nómina"],"fr":["liste"],"it":["elenco","ruolo"],"sv":["namnlängd"]}}
+{"nl":"naamloos","tr":{"en":["anonymous","anon."],"es":["anónimo"],"fr":["anonyme"],"it":["anonimo"],"pt":["anónimo","anônimo"],"sv":["anonym","anonymiserad"]}}
+{"nl":"naamloosheid","tr":{"en":["anonymity","namelessness"],"es":["anonimato"],"fr":["anonymat"],"it":["anonimato","anonimia","anonimo"],"pt":["anonimato"]}}
+{"nl":"naamplaat","tr":{"en":["nameplate","doorplate"],"it":["targa","targhetta"]}}
+{"nl":"naamplaatje","tr":{"en":["nameplate","doorplate"],"it":["targa","targhetta"]}}
+{"nl":"naamval","tr":{"en":["case","grammatical case"],"es":["caso"],"fr":["cas","cas grammatical","cause"],"it":["caso"],"pt":["caso"],"sv":["kasus"]}}
+{"nl":"naamwaarde","tr":{"en":["par value","face value","nominal value"],"fr":["valeur nominale"],"it":["valore nominale"],"sv":["nominalvärde"]}}
+{"nl":"naamwisseling","tr":{"en":["metonymy"],"es":["metonimia"],"fr":["métonymie"],"it":["metonimia"],"pt":["metonimia","metonímia"],"sv":["metonymi"]}}
+{"nl":"naamwoord","tr":{"en":["substantive"],"es":["substantivo","sustantivo"],"fr":["substantif"],"pt":["substantivo"],"sv":["substantiv"]}}
+{"nl":"naan","tr":{"en":["nan","naan"],"es":["naan"],"pt":["naan"]}}
+{"nl":"na-apen","tr":{"en":["ape"],"es":["imitar","parodiar","remedar"],"fr":["singe"],"pt":["imitar","macaquear"],"sv":["härma"]}}
+{"nl":"na-aper","tr":{"en":["copycat","imitator","emulator"],"fr":["imitateur","singe","émulateur"],"it":["copione","epigono","imitatore"],"pt":["emulador","macaquice"]}}
+{"nl":"na-aperij","tr":{"en":["imitation"],"it":["contraffazione","copiatura","falsificazione"],"pt":["contrafação","falsificação"]}}
+{"nl":"naäperij","tr":{"en":["imitation"],"it":["contraffazione","copiatura","falsificazione"],"pt":["contrafação","falsificação"]}}
+{"nl":"naarling","tr":{"en":["asshole","bastard","cocksucker"],"es":["cerdo","desgraciado"],"fr":["bâtard","connard","enculé"],"it":["bastardo","pezzo di merda","testa di cazzo"],"pt":["filha da puta","filho da mãe","filho da puta"],"sv":["skitstövel"]}}
+{"nl":"naarstigheid","tr":{"en":["sedulity","sedulousness"]}}
+{"nl":"naaste","tr":{"en":["neighbor","neighbour"],"es":["vecino","vecina"],"fr":["voisin","voisine"],"it":["vicino"],"pt":["vizinha","vizinho"],"sv":["granne"]}}
+{"nl":"naastenliefde","tr":{"en":["charity","brotherly love"],"es":["caridad","compasión","comprensión"],"fr":["charité"],"it":["beneficenza","beneficienza","carità"],"pt":["caridade"]}}
+{"nl":"nabeeld","tr":{"en":["afterimage","aftersensation"]}}
+{"nl":"nabehandeling","tr":{"en":["aftercare"],"es":["postratamiento"],"it":["gap!"],"sv":["eftervård"]}}
+{"nl":"nabericht","tr":{"en":["addendum","supplement","postscript"],"es":["apéndice"],"fr":["addendum","appendice","complément"],"it":["addenda","appendice","supplemento"],"pt":["post-scriptum","adendo"]}}
+{"nl":"nabeschouwing","tr":{"en":["evaluation","rating","judgment","judgement"],"es":["evaluación","juicio","valoración"],"fr":["évaluation","appréciation","jugement","tribunal"],"it":["valutazione","giudizio"],"pt":["avaliação","avaliação (ciência)","critica","julgamento"],"sv":["bedömning"]}}
+{"nl":"nabespreking","tr":{"en":["autopsy","necropsy","postmortem"],"es":["autopsia"],"fr":["françois coli","autopsie","nécropsie"],"it":["autopsia","dissezione","necropsia"],"pt":["autopsia","autópsia","necropse"],"sv":["obduktion"]}}
+{"nl":"nabij","tr":{"en":["near","close","nigh"],"es":["cerca","cercano"],"fr":["fermer","proche","près"],"it":["prossimo","vicino"],"pt":["perto","próximo","vizinho"],"sv":["nära"]}}
+{"nl":"nabijheid","tr":{"en":["proximity","propinquity","vicinity","locality"],"es":["barrio","colonia","cercanía"],"fr":["voisinage","environs","proximité","quartier"],"it":["pseudogap!","adiacenza","adiacenze","circondario"],"pt":["proximidade","anexo","bairro","cercania"],"sv":["kvarter","omgivning","grannskap"]}}
+{"nl":"nablijven","tr":{"en":["overstay","outstay"]}}
+{"nl":"nabokov","tr":{"en":["nabokov","vladimir nabokov"],"fr":["vladimir nabokov"]}}
+{"nl":"nabootsen","tr":{"en":["imitate"],"es":["copiar","imitar"],"it":["arieggiare","copiare","imitare"],"pt":["copiar","imitar"]}}
+{"nl":"nabootser","tr":{"en":["copycat","imitator","emulator"],"fr":["imitateur","singe","émulateur"],"it":["copione","epigono","imitatore"],"pt":["emulador","macaquice"]}}
+{"nl":"nabootsing","tr":{"en":["copy","written matter"],"es":["copia","imitación","réplica"],"fr":["copie"],"it":["copia"],"pt":["cópia","reprodução"],"sv":["kopia"]}}
+{"nl":"nabu","tr":{"en":["nabu","nebo"],"fr":["nabû","nebo"],"pt":["nabu"]}}
+{"nl":"nabumeton","tr":{"en":["nabumetone","relafen"],"es":["relafen","nabumetona"]}}
+{"nl":"nabuur","tr":{"en":["neighbor","neighbour"],"es":["vecino","vecina"],"fr":["voisin","voisine"],"it":["vicino"],"pt":["vizinha","vizinho"],"sv":["granne"]}}
+{"nl":"nabuurschap","tr":{"en":["neighborliness","neighbourliness","good-neighborliness"]}}
+{"nl":"nacht","tr":{"en":["night","nighttime","dark"],"es":["noche"],"fr":["nuit","obscurité","sombre"],"it":["buio","notte"],"pt":["fim de tarde","noitada","noite"],"sv":["natt"]}}
+{"nl":"nachtarbeid","tr":{"en":["nightwork"]}}
+{"nl":"nachtbel","tr":{"en":["night bell"]}}
+{"nl":"nachtblindheid","tr":{"en":["nyctalopia","night blindness","moon blindness"],"fr":["héméralopie","cécité nocturne"],"pt":["nictalopia"]}}
+{"nl":"nachtbraker","tr":{"en":["night owl","nighthawk","nightbird"],"es":["noctámbulo","trasnochador"],"fr":["2005)","ambianceur","ambianceuse"],"it":["nottambulo"],"pt":["noctâmbulo","noctívago"],"sv":["nattuggla"]}}
+{"nl":"nachtclub","tr":{"en":["cabaret","nightclub","night club"],"es":["discoteca"],"fr":["boite de nuit","boîte","boîte de nuit"],"it":["locale notturno","night","night club"],"pt":["discotecas","balada","boate"],"sv":["nattklubb"]}}
+{"nl":"nachtdienst","tr":{"en":["night shift","graveyard shift"],"it":["turno di notte"]}}
+{"nl":"nachtegaal","tr":{"en":["nightingale","luscinia megarhynchos"],"es":["ruiseñor"],"fr":["luscinia megarhynchos","rossignol","rossignol philomèle"],"it":["luscinia megarhynchos","rosignolo","rusignolo"],"pt":["rouxinol"],"sv":["näktergal","sydnäktergal"]}}
+{"nl":"nachtelijk","tr":{"en":["nocturnal"],"es":["nocturno"],"fr":["nocturne"],"pt":["nocturno","noturno"],"sv":["natt","aktiv","nattaktiv"]}}
+{"nl":"nachtevening","tr":{"en":["equinox","equinoctial point"],"es":["equinoccio"],"fr":["équinoxe"],"it":["equinozio"],"pt":["equinócio"],"sv":["dagjämning"]}}
+{"nl":"nachtgewaad","tr":{"en":["nightgown","gown","nightie"],"es":["camisón"],"fr":["une chemise de nuit","chemise de nuit","nuisette"],"it":["camicia da notte"],"pt":["camisola"],"sv":["nattlinne"]}}
+{"nl":"nachtgoed","tr":{"en":["nightwear","sleepwear","nightclothes"],"it":["gap!","indumenti per la notte"]}}
+{"nl":"nachthemd","tr":{"en":["nightgown","gown","nightie"],"es":["camisón"],"fr":["une chemise de nuit","chemise de nuit","nuisette"],"it":["camicia da notte"],"pt":["camisola"],"sv":["nattlinne"]}}
+{"nl":"nachtjapon","tr":{"en":["nightgown","gown","nightie"],"es":["camisón"],"fr":["une chemise de nuit","chemise de nuit","nuisette"],"it":["camicia da notte"],"pt":["camisola"],"sv":["nattlinne"]}}
+{"nl":"nachtje","tr":{"en":["night"],"es":["noche","tarde"],"fr":["nuit"],"it":["notte","sera"],"pt":["noite","noitada"]}}
+{"nl":"nachtkeers","tr":{"en":["evening star","hesperus","vesper"],"fr":["hesperus","hespéros","lucifer"],"it":["stella della sera"],"pt":["hésperos","vénus","vênus"]}}
+{"nl":"nachtkleding","tr":{"en":["nightwear","sleepwear","nightclothes"],"it":["gap!","indumenti per la notte"]}}
+{"nl":"nachtleven","tr":{"en":["nightlife","night life"]}}
+{"nl":"nachtmens","tr":{"en":["night owl","nighthawk","nightbird"],"es":["noctámbulo","trasnochador"],"fr":["2005)","ambianceur","ambianceuse"],"it":["nottambulo"],"pt":["noctâmbulo","noctívago"],"sv":["nattuggla"]}}
+{"nl":"nachtmerrie","tr":{"en":["nightmare","incubus"],"es":["pesadilla","incubo","íncubo"],"fr":["cauchemar"],"it":["incubo"],"pt":["pesadelo","íncubo","incubo"],"sv":["mardröm","incubus"]}}
+{"nl":"nachtpitje","tr":{"en":["rushlight","rush candle"]}}
+{"nl":"nachtpon","tr":{"en":["nightgown","gown","nightie"],"es":["camisón"],"fr":["une chemise de nuit","chemise de nuit","nuisette"],"it":["camicia da notte"],"pt":["camisola"],"sv":["nattlinne"]}}
+{"nl":"nachtrust","tr":{"en":["rest","ease","repose","night"],"es":["reposo","noche"],"fr":["repos","trêve","nuit"],"it":["distensione","riposo","notte"],"pt":["relaxação","repouso","noite"],"sv":["vila"]}}
+{"nl":"nachtschade","tr":{"en":["nightshade"],"es":["solanácea"],"fr":["belladone","morelle","solanum"],"it":["solano"]}}
+{"nl":"nachtspiegel","tr":{"en":["toilet","can","commode"],"es":["servicio","taza","inodoro"],"fr":["lavabo","pot","toilette"],"it":["vaso"],"pt":["vaso sanitário","banheiro","casa de banho"],"sv":["toalett","toalettstol"]}}
+{"nl":"nachtvlinder","tr":{"en":["moth"],"es":["polilla","heterócero"],"fr":["mite","mites","papillon de nuit"],"it":["camola","tarma","tignola"],"pt":["mariposa","traça"],"sv":["mal","nattfjäril"]}}
+{"nl":"nachtwacht","tr":{"en":["graveyard watch","middle watch","midwatch","night watchman"],"es":["sereno"],"it":["guardiano notturno","metronotte","sorvegliante"]}}
+{"nl":"nachtwerk","tr":{"en":["nightwork"]}}
+{"nl":"nachtzicht","tr":{"en":["night vision","night-sight","scotopic vision"],"fr":["nyctalopie","vision scotopique"],"pt":["visão noturna"]}}
+{"nl":"nachtzwaluw","tr":{"en":["goatsucker","nightjar","caprimulgid"],"fr":["caprimulgidae","caprimulgidés","engoulevents"],"it":["caprimulgo","nottola","nottolone"],"pt":["caprimulgidae"],"sv":["nattskärra"]}}
+{"nl":"nacijferen","tr":{"en":["recalculate"],"es":["recalcular"]}}
+{"nl":"nadeel","tr":{"en":["disadvantage","detriment","hurt"],"es":["daño","perjuicio","detrimento"],"fr":["désavantage","détriment","faire mal","préjudice"],"it":["disfavore","sfavore","svantaggio","danno"],"pt":["detrimento","prejuízo"],"sv":["nackdel"]}}
+{"nl":"nadelig","tr":{"en":["disadvantageous"],"es":["desfavorable","desventajoso"],"fr":["défavorable","nuisible"],"it":["sconveniente","svantaggioso"],"pt":["desfavorável","desvantajoso"]}}
+{"nl":"nadenken","tr":{"en":["study","consider","think","cogitate"],"es":["estudiar","considerar","juzgar","pensar"],"fr":["considérer","examiner","étudier","cogiter"],"it":["considerare","studiare","pensare"],"pt":["considerar","julgar","pensar","raciocínar"],"sv":["tänka"]}}
+{"nl":"naderen","tr":{"en":["border on","approach","near","come on"],"es":["venir","subir","acercarse"],"fr":["approcher","proche","près"],"it":["approssimarsi","avvicinarsi"],"pt":["aproximar-se de","vir"]}}
+{"nl":"nadering","tr":{"en":["approach","approaching","coming"],"es":["enfoque","acercamiento","aproximación"],"fr":["accès","approche"],"it":["avvicinamento","raccostamento"],"pt":["aproximação"]}}
+{"nl":"nadir","tr":{"en":["nadir"],"es":["nadir"],"fr":["nadir"],"it":["nadir"],"pt":["nadir"]}}
+{"nl":"nadoen","tr":{"en":["imitate","copy","simulate"],"es":["copiar","imitar"],"fr":["compiler","copier","faire"],"it":["arieggiare","copiare","imitare","ricalcare"],"pt":["copiar","imitar","simular"],"sv":["härma"]}}
+{"nl":"nadragen","tr":{"en":["call on the carpet","take to task","rebuke","charge"],"es":["discutir","rechazar","criticar","culpar"],"fr":["engueuler","gronder","reprendre","accuser"],"it":["rabbuffare","rabuffare","rampognare"],"pt":["censurar","condenar","incriminar","acusar"],"sv":["tillrättavisa","anklaga"]}}
+{"nl":"nadruk","tr":{"en":["stress","emphasis","accent"],"es":["acento","énfasis","tilde"],"fr":["accent","emphase","insistance"],"it":["accento","enfasi","rilievo"],"pt":["acento","acentuação","ênfase","tonicidade"],"sv":["betoning","accent","emfas"]}}
+{"nl":"nafcilline","tr":{"en":["nafcillin","nafcil"]}}
+{"nl":"naft","tr":{"en":["gasoline","gasolene","gas"],"es":["gasolina"],"fr":["essence","gaz"],"it":["benzina","carburante","gasolina"],"pt":["benzina","gasolina"],"sv":["bensin"]}}
+{"nl":"nagaan","tr":{"en":["check","check up on","look into","imagine"],"es":["revisar","comprobar","repasar","imaginar"],"fr":["vérifier","contempler","envisager","imaginer"],"it":["controllare","riguardare","verificare","concepire"],"pt":["checar","conferir","conjeturar","imaginar"]}}
+{"nl":"nagalmen","tr":{"en":["resound","echo","ring"],"es":["resonar"],"fr":["résonner"],"it":["echeggiare","rimbombare","risonare"],"pt":["ressoar"]}}
+{"nl":"nageboorte","tr":{"en":["afterbirth"],"es":["alumbramiento"],"fr":["délivrance"]}}
+{"nl":"nagedachtenis","tr":{"en":["memory","remembering"],"es":["memoria"],"fr":["mémoire"],"it":["memoria"],"pt":["memória"],"sv":["minne"]}}
+{"nl":"nagel","tr":{"en":["nail"],"es":["uña","garra","clavo"],"fr":["clou","ongle"],"it":["unghia","chiodo"],"pt":["unha","prego"],"sv":["nagel","spik"]}}
+{"nl":"nagelborstel","tr":{"en":["nailbrush"],"it":["spazzolino per unghie"]}}
+{"nl":"nagelen","tr":{"en":["nail"],"es":["clavar","clavetear"],"fr":["clouer"],"pt":["pregar"],"sv":["spika"]}}
+{"nl":"nagelkruid","tr":{"en":["avens"],"fr":["dryade"]}}
+{"nl":"nagellak","tr":{"en":["nail polish","nail enamel","nail varnish"],"es":["esmalte","pintaúñas"],"fr":["vernis à ongles"],"it":["lacca","smalto"],"pt":["verniz de unha","esmalte","esmalte para as unhas"],"sv":["nagellack"]}}
+{"nl":"nagelolie","tr":{"en":["clove oil","oil of cloves"]}}
+{"nl":"nagelstylist","tr":{"en":["manicurist"],"es":["manicurista"],"fr":["manucure"],"it":["manicure","manicurista"]}}
+{"nl":"nageltang","tr":{"en":["pincer","pair of pincers","tweezer"],"it":["tenaglia","tenaglie"],"pt":["pinça","tenazes"]}}
+{"nl":"nagelvijl","tr":{"en":["nailfile"],"it":["limetta"]}}
+{"nl":"nagelvlies","tr":{"en":["pterygium"],"fr":["ptérygion"]}}
+{"nl":"nagerecht","tr":{"en":["dessert","sweet","afters"],"es":["dulce","postre"],"fr":["dessert"],"it":["dessert","dolce"],"pt":["sobremesas","sobremesa"],"sv":["efterrätt"]}}
+{"nl":"nageslacht","tr":{"en":["offspring","progeny","issue","posterity"],"es":["descendiente","descendencia","herederos","posteridad"],"fr":["descendance","descendant","enfant","postérité"],"it":["discendenza","progenie","rampollo","posteri"],"pt":["descendência","filho","posteridade"],"sv":["avkomma"]}}
+{"nl":"nagoya","tr":{"en":["nagoya"],"fr":["nagoya"],"pt":["nagoya"]}}
+{"nl":"nahuatl","tr":{"en":["nahuatl"],"es":["náhuatl"],"fr":["nahuatl"],"pt":["língua náuatle","língua nauatle","língua nahuatl"],"sv":["nahuatl"]}}
+{"nl":"naijlen","tr":{"en":["resound","echo","ring"],"es":["resonar"],"fr":["résonner"],"it":["echeggiare","rimbombare","risonare"],"pt":["ressoar"]}}
+{"nl":"naijver","tr":{"en":["envy","enviousness","jealousy","green-eyed monster"],"es":["envidia","celos","celo"],"fr":["envie","envier","jalousie"],"it":["invidia","gelosia"],"pt":["ciumes","inveja","ciúme","ciúmes"],"sv":["avundsjuka"]}}
+{"nl":"nairobi","tr":{"en":["nairobi","capital of kenya"],"es":["nairobi"],"fr":["nairobi"],"it":["nairobi"],"pt":["nairobi","nairóbi"]}}
+{"nl":"naismith","tr":{"en":["naismith","james naismith"],"fr":["james naismith"],"pt":["james naismith"]}}
+{"nl":"naïveteit","tr":{"en":["artlessness","innocence","ingenuousness"],"es":["inocencia","naturalidad"],"it":["ingenuità","innocenza"],"pt":["inocência","naturalidade"]}}
+{"nl":"naïviteit","tr":{"en":["artlessness","innocence","ingenuousness","naivete"],"es":["inocencia","naturalidad","ingenuidad"],"fr":["naïveté"],"it":["ingenuità","innocenza","semplicità"],"pt":["inocência","naturalidade","ingenuidade","singeleza"]}}
+{"nl":"najaar","tr":{"en":["fall","autumn"],"es":["otoño"],"fr":["automne"],"it":["autunno"],"pt":["outono"],"sv":["höst"]}}
+{"nl":"najade","tr":{"en":["naiad"],"es":["sirena","náyade","nayade"],"it":["naiade","naide"],"pt":["náiade"]}}
+{"nl":"najagen","tr":{"en":["chase","chase after","trail","prosecute"],"es":["rastrear","perseguir","proseguir"],"fr":["pister","poursuivre","bénéficier","encourager"],"it":["inseguire","rincorrere","seguire le orme di"],"pt":["caçar","ir à caça","perseguir","continuar"],"sv":["jaga","förfölja"]}}
+{"nl":"nakijken","tr":{"en":["check","check up on","look into"],"es":["revisar","comprobar","repasar"],"fr":["vérifier"],"it":["controllare","riguardare","verificare"],"pt":["checar","conferir"]}}
+{"nl":"naklank","tr":{"en":["resonance"],"fr":["résonance"],"it":["risonanza"],"pt":["ressonancia","ressonância"]}}
+{"nl":"naklinken","tr":{"en":["resound","echo","ring"],"es":["resonar"],"fr":["résonner"],"it":["echeggiare","rimbombare","risonare"],"pt":["ressoar"]}}
+{"nl":"nakomeling","tr":{"en":["descendant","descendent","young","offspring"],"es":["descendiente","cría","vástago"],"fr":["descendant","jeune","petit","progéniture"],"it":["discendente","rampollo","piccolo","prole"],"pt":["cria","filhote","prole"],"sv":["unge","avkomma"]}}
+{"nl":"nakomelingen","tr":{"en":["descendants","posterity"],"fr":["postérité"],"it":["discendenza","stirpe"],"pt":["posteridade"]}}
+{"nl":"nakomelingschap","tr":{"en":["offspring","progeny","issue","descent"],"es":["descendiente","descendencia","herederos","linaje"],"fr":["descendance","descendant","enfant"],"it":["discendenza","progenie","rampollo","casata"],"pt":["descendência","filho"],"sv":["avkomma","anor"]}}
+{"nl":"nakomen","tr":{"en":["meet","satisfy","fill"],"es":["realizar","satisfacer"],"fr":["combler","exaucer","répondre"],"pt":["satifazer","suprir"]}}
+{"nl":"nakroost","tr":{"en":["offspring","progeny","issue"],"es":["descendiente","descendencia","herederos"],"fr":["descendance","descendant","enfant"],"it":["discendenza","progenie","rampollo"],"pt":["descendência","filho"],"sv":["avkomma"]}}
+{"nl":"nalaten","tr":{"en":["leave","result","lead","refrain"],"es":["dejar","abstenerse","refrenarse"],"fr":["aboutir","amener","causer","retenir"],"it":["condurre","lasciare","portare"]}}
+{"nl":"nalatenschap","tr":{"en":["inheritance","heritage","bequest","legacy"],"es":["herencia","patrimonio","legado"],"fr":["héritage","patrimoine"],"it":["eredità","lascio","lascito"],"pt":["herança","legado","patrimônio"],"sv":["arv","arvegods"]}}
+{"nl":"nalatig","tr":{"en":["negligent"],"fr":["distrait","négligent"],"it":["negligente"],"pt":["desatencioso","sem cuidado"],"sv":["slarvig"]}}
+{"nl":"nalatigheid","tr":{"en":["disregard","neglect","negligence","carelessness"],"es":["negligencia","descuido"],"fr":["mépris","incurie","négligence"],"it":["negligenza","sbalorditaggine","trascuratezza"],"pt":["negligência"],"sv":["försummelse","vårdslöshet","oaktsamhet"]}}
+{"nl":"nalever","tr":{"en":["perceiver","percipient","observer"],"es":["observador"],"fr":["observateur","spectateur","tyrannœil"],"it":["osservatore"],"pt":["espectador","observador"],"sv":["observatör"]}}
+{"nl":"naleving","tr":{"en":["honoring","observance","abidance"],"fr":["respect"]}}
+{"nl":"nalopen","tr":{"en":["check","check up on","look into"],"es":["revisar","comprobar","repasar"],"fr":["vérifier"],"it":["controllare","riguardare","verificare"],"pt":["checar","conferir"]}}
+{"nl":"naloxon","tr":{"en":["naloxone","narcan"],"es":["naloxón","narcan","naloxona"],"fr":["naloxone"],"pt":["naloxona"]}}
+{"nl":"naltsjik","tr":{"en":["nalchik"],"es":["nálchik"],"fr":["naltchik"],"pt":["nalchik"],"sv":["naltjik"]}}
+{"nl":"namaak","tr":{"en":["imitation","ersatz"],"es":["remedo"],"fr":["ersatz"],"it":["contraffazione","copiatura","falsificazione"],"pt":["contrafação","falsificação"],"sv":["ersättning"]}}
+{"nl":"namaakleer","tr":{"en":["leatherette","imitation leather"],"fr":["cuir artificiel","similicuir","skaï"],"it":["similpelle","skai","vinilpelle"]}}
+{"nl":"namaaksel","tr":{"en":["imitation"],"it":["contraffazione","copiatura","falsificazione"],"pt":["contrafação","falsificação"]}}
+{"nl":"namaken","tr":{"en":["copy","re-create","forge","fake"],"es":["copiar","recrear","falsificar","contrahacer"],"fr":["compiler","copier","contrefaire","falsifier"],"it":["contraffare","falsificare","imitare"],"pt":["copiar","contrafazer","falsificar"],"sv":["kopiera","förfalska"]}}
+{"nl":"namaker","tr":{"en":["copycat","imitator","emulator"],"fr":["imitateur","singe","émulateur"],"it":["copione","epigono","imitatore"],"pt":["emulador","macaquice"]}}
+{"nl":"namen","tr":{"en":["namur"],"fr":["namur"]}}
+{"nl":"namer","tr":{"en":["namer"]}}
+{"nl":"namibië","tr":{"en":["namibia","republic of namibia","south west africa"],"es":["namibia"],"fr":["namibia","namibie","république de namibie"],"pt":["namibia","namíbia"],"sv":["namibia"]}}
+{"nl":"namibiër","tr":{"en":["namibian"],"es":["namibio"]}}
+{"nl":"namibisch","tr":{"en":["namibian"],"es":["namibio"]}}
+{"nl":"namiddag","tr":{"en":["afternoon"],"es":["tarde"],"fr":["après-midi"],"it":["pomeriggio"],"pt":["tarde"],"sv":["eftermiddag"]}}
+{"nl":"nanacht","tr":{"en":["late-night hour"]}}
+{"nl":"nanchang","tr":{"en":["nanchang","nan-chang"],"fr":["nanchang"],"pt":["nanchang"]}}
+{"nl":"nandoe","tr":{"en":["rhea","rhea americana","nandu","pterocnemia pennata"],"es":["ñandú"],"fr":["nandou","rhea","rhea americana","nandou de darwin"],"it":["nandù"],"pt":["nandu","nhandu"]}}
+{"nl":"nandrolon","tr":{"en":["nandrolone","durabolin","kabolin"],"es":["nandrolona"],"fr":["nandrolone"]}}
+{"nl":"nanobuis","tr":{"en":["carbon nanotube","nanotube"],"fr":["nanotube de carbone","nanotube"],"pt":["nanotubo de carbono"]}}
+{"nl":"nanogram","tr":{"en":["nanogram","ng"],"es":["nanogramo"],"fr":["ng"]}}
+{"nl":"nanometer","tr":{"en":["nanometer","nanometre","nm"],"es":["nanómetro"],"fr":["nanomètre","nm"],"it":["micromillimetro","millimicron","nanometro"],"pt":["nanometro","nanômetro","nanómetro"]}}
+{"nl":"nanoseconde","tr":{"en":["nanosecond"],"es":["nanosegundo"],"fr":["nanoseconde","nanoséconde"],"it":["nanosecondo"],"pt":["nanosegundo"],"sv":["nanosekund"]}}
+{"nl":"nanotechnologie","tr":{"en":["nanotechnology"],"es":["nanotecnología"],"fr":["nanosciences","nanotechnologie","nanotechnologies"],"pt":["nanotecnologia","nanotécnologia"]}}
+{"nl":"naomi","tr":{"en":["naomi","noemi"],"es":["noemí"],"fr":["believe","noemi","noémi"],"sv":["noomi"]}}
+{"nl":"naoorlogs","tr":{"en":["postwar"],"it":["postbellico"]}}
+{"nl":"napalm","tr":{"en":["napalm"],"fr":["napalm"],"it":["napalm"],"pt":["napalm"],"sv":["napalm"]}}
+{"nl":"napels","tr":{"en":["naples","napoli"],"es":["nápoles"],"fr":["naples"],"it":["napoli"],"pt":["nápoles"]}}
+{"nl":"napoleontisch","tr":{"en":["napoleonic"],"es":["napoleónico"],"fr":["napoléonien"],"it":["napoleonico"]}}
+{"nl":"napolitaans","tr":{"en":["neapolitan"],"pt":["napolitana","napolitano"]}}
+{"nl":"nappa","tr":{"en":["sheepskin","fleece"],"fr":["toison"],"it":["montone","vello"]}}
+{"nl":"napraten","tr":{"en":["parrot"],"es":["repetir","imitar"],"fr":["perroquet","répéter"],"pt":["papaguear","repetir"]}}
+{"nl":"napslak","tr":{"en":["limpet"],"es":["lapa"],"fr":["bernique","patelle"],"it":["patella"],"pt":["docoglossa","lapa"]}}
+{"nl":"nar","tr":{"en":["mountebank","charlatan","fool","sap"],"es":["charlatán","embaucador","saltabancos","tonto"],"fr":["charlatan","dupe","ridicule"],"it":["cantambanco","cantimbanco","ciarlatano","allocco"],"pt":["capadócio","charlatão","curandeiro","bobo"],"sv":["charlatan","dåre"]}}
+{"nl":"narcis","tr":{"en":["daffodil","narcissus"],"es":["narciso"],"fr":["jonquille","narcisse","narcisse jaune","narcissus"],"it":["narciso trombone","trombone","narciso","narcisso"],"pt":["narciso"],"sv":["påsklilja","pingstlilja"]}}
+{"nl":"narcisme","tr":{"en":["self-love","narcism","narcissism"],"es":["narcisismo","egolatría"],"fr":["amour-propre","narcissisme"],"it":["narcisismo"],"pt":["narcisismo"]}}
+{"nl":"narcissus","tr":{"en":["narcissist","narcist"],"es":["narcisista","narciso"],"fr":["narcissique"],"it":["narcisista"]}}
+{"nl":"narcolepsie","tr":{"en":["narcolepsy"],"es":["narcolepsia"],"fr":["narcolepsie"],"it":["narcolessia"],"pt":["narcolepsia"]}}
+{"nl":"narcoseleer","tr":{"en":["anesthesia","anaesthesia"],"es":["anestesia"],"fr":["anesthésie","anœsthésie"],"it":["anestesia"],"pt":["anestesia","anestesiação","anestesiologia"]}}
+{"nl":"narcoterrorisme","tr":{"en":["narcoterrorism"],"es":["narcoterrorismo"]}}
+{"nl":"narcotiseren","tr":{"en":["narcotize","narcotise","anesthetize","anaesthetize"],"es":["anestesiar","narcotizar","sedar"],"fr":["narcotiser","anesthésier"],"it":["narcotizzare","anestetizzare"],"pt":["anestesiar"]}}
+{"nl":"nard","tr":{"en":["nard","spikenard"],"fr":["aralia","aralies","nard"],"it":["nardo"]}}
+{"nl":"narede","tr":{"en":["addendum","supplement","postscript","epilogue"],"es":["apéndice"],"fr":["addendum","appendice","complément","épilogue"],"it":["addenda","appendice","supplemento","epilogo"],"pt":["post-scriptum","adendo","epílogo"]}}
+{"nl":"narekenen","tr":{"en":["recalculate"],"es":["recalcular"]}}
+{"nl":"narigheid","tr":{"en":["misery","wretchedness","miserableness"],"es":["desgracia"],"fr":["misère"],"it":["miserabilità","miseria"],"sv":["elände"]}}
+{"nl":"narijden","tr":{"en":["follow","travel along"],"es":["seguir"],"fr":["suivre"],"it":["percorrere","seguire"],"pt":["seguir"]}}
+{"nl":"narren","tr":{"en":["tease","razz","rag"],"es":["molestar","burlarse","befarse"],"fr":["cabillaud","gugusse","morue"],"it":["canzonare","deridere","sfottere"],"sv":["reta","pika"]}}
+{"nl":"narrenkap","tr":{"en":["dunce cap","dunce's cap","fool's cap"],"fr":["bonnet d'âne","bonnet d’âne"]}}
+{"nl":"narwal","tr":{"en":["narwhal","narwal","narwhale"],"es":["narval"],"fr":["licorne de mer","licorne des mers","monodon monoceros"],"it":["monodon monoceros","monodonte","narvalo"],"pt":["narval"],"sv":["narval"]}}
+{"nl":"nasalisatie","tr":{"en":["nasalization","nasalisation"],"es":["nasalización"],"fr":["nasalisation"],"it":["nasalizzazione"]}}
+{"nl":"naschrift","tr":{"en":["epilogue","epilog"],"fr":["épilogue"],"it":["epilogo"],"pt":["epílogo"]}}
+{"nl":"nashville","tr":{"en":["nashville","capital of tennessee"],"pt":["nashville","tennessee"]}}
+{"nl":"nasi","tr":{"en":["rice"],"es":["arroz"],"fr":["riz"],"it":["riso"],"pt":["arroz"],"sv":["ris"]}}
+{"nl":"naslagwerk","tr":{"en":["reference book","reference","reference work"],"fr":["livre de référence","référence"],"it":["gap!","libro di consultazione"],"pt":["obra de referência","obras de referência"]}}
+{"nl":"nasleep","tr":{"en":["aftermath","wake","backwash"],"fr":["lendemain"],"pt":["resultado"]}}
+{"nl":"nasmaak","tr":{"en":["relish","flavor","flavour","aftertaste"],"es":["gusto","sabor","gustillo","regusto"],"fr":["aromatiser","goût","relish","arrière-gout"],"it":["gusto","sapore"],"pt":["sabor","gosto","ressaibo"],"sv":["smak","eftersmak"]}}
+{"nl":"nasnuffelen","tr":{"en":["ferret out","ferret"],"fr":["furet"]}}
+{"nl":"nasofarynx","tr":{"en":["nasopharynx"],"pt":["nasofaringe"]}}
+{"nl":"naspeuren","tr":{"en":["ferret out","ferret","examine","see"],"es":["mirar","reconocer","examinar"],"fr":["furet","examiner","voir","vérifier"],"it":["esaminare","ispezionare","scrutare"],"pt":["examinar","inspecionar"],"sv":["undersöka","observera"]}}
+{"nl":"nasporing","tr":{"en":["question","inquiry","enquiry"],"es":["pregunta","demanda","consulta"],"fr":["question"],"it":["domanda","interrogazione","quesito"],"pt":["indagação","inquérito","interrogação"],"sv":["fråga"]}}
+{"nl":"nassau","tr":{"en":["nassau","capital of the bahamas"],"es":["nassau"],"fr":["frédéric masson","nassau"],"it":["nassau"],"pt":["nassau"]}}
+{"nl":"nassen","tr":{"en":["eat"],"es":["comer"],"fr":["manger"],"it":["mangiare"],"pt":["comer"],"sv":["äta"]}}
+{"nl":"nastreven","tr":{"en":["take after","follow","endeavor","endeavour"],"es":["luchar","esfuerzo","esforzarse"],"fr":["suivre","efforcer","entreprendre","lutter"],"it":["sforzarsi","vedere"],"pt":["dar-se ao trabalho de","empenhar-se em","esforçar-se"]}}
+{"nl":"nat","tr":{"en":["wet"],"es":["mojado","húmedo"],"fr":["humide","mouillé"],"it":["bagnato","umido"],"pt":["húmido","molhado","úmido"],"sv":["blöt","våt","vätande"]}}
+{"nl":"nathals","tr":{"en":["alcoholic","alky","dipsomaniac"],"es":["alcohólico","dipsómano"],"fr":["alcoolique","alcoolisé","boisson"],"it":["alcoldipendente","alcolista","alcolizzato"],"pt":["alcoólatra","borracho","bêbado"],"sv":["fyllo","alkoholist","alkis"]}}
+{"nl":"natie","tr":{"en":["citizenry","people","nation"],"es":["pueblo","país","nación"],"fr":["nation","peuple"],"it":["popolazione","popolo"],"pt":["cidadania","gente","população"],"sv":["folk","folket"]}}
+{"nl":"nationaal-socialisme","tr":{"en":["nazism","naziism","national socialism"],"es":["nazismo"],"fr":["national-socialisme","nazisme"],"it":["hitlerismo","nazionalsocialismo","nazismo"],"pt":["nazismo"],"sv":["nazism"]}}
+{"nl":"nationaalsocialisme","tr":{"en":["nazism","naziism","national socialism"],"es":["nazismo"],"fr":["national-socialisme","nazisme"],"it":["hitlerismo","nazionalsocialismo","nazismo"],"pt":["nazismo"],"sv":["nazism"]}}
+{"nl":"nationalisering","tr":{"en":["nationalization","nationalisation","communization"],"es":["estatalización"],"it":["nazionalizzazione","statalizzazione","statizzazione"],"pt":["nacionalização"]}}
+{"nl":"nationalisme","tr":{"en":["chauvinism","jingoism","superpatriotism","patriotism"],"es":["chauvinismo","chovinismo","jingoismo","patriotismo"],"fr":["chauvinisme","nationalisme","patriotisme"],"it":["sciovinismo","nazionalismo","patriottismo"],"pt":["jingoísmo","chauvinismo","patriotismo","nacionalismo"],"sv":["chauvinism","patriotism","nationalism"]}}
+{"nl":"nationalist","tr":{"en":["nationalist"],"es":["nacionalista"],"fr":["nationaliste"],"sv":["nationalist"]}}
+{"nl":"nationaliteit","tr":{"en":["nationality"],"es":["nacionalidad"],"fr":["nationalité"],"it":["cittadinanza","nazionalità"],"pt":["nacionalidade"],"sv":["nationalitet"]}}
+{"nl":"nationaliteitsgevoel","tr":{"en":["chauvinism","jingoism","superpatriotism","patriotism"],"es":["chauvinismo","chovinismo","jingoismo","patriotismo"],"fr":["chauvinisme","nationalisme","patriotisme"],"it":["sciovinismo","nazionalismo","patriottismo"],"pt":["jingoísmo","chauvinismo","patriotismo","nacionalismo"],"sv":["chauvinism","patriotism","nationalism"]}}
+{"nl":"native","tr":{"en":["native","indigen","indigene"],"es":["aborigen"],"fr":["autochtone","natif"],"it":["aborigeno","aborigeno d'australia","autoctono"],"pt":["autóctone"]}}
+{"nl":"nativisme","tr":{"en":["nativism"],"it":["innatismo","nativismo"]}}
+{"nl":"natmaken","tr":{"en":["wet","humidify","moisturize","moisturise"],"es":["mojar","humedecer","humidificar"],"fr":["mouiller","hydrater"],"it":["bagnare","umidificare"],"pt":["molhar","hidratar","umidificar"],"sv":["blöta","fukta","väta"]}}
+{"nl":"natnek","tr":{"en":["alcoholic","alky","dipsomaniac"],"es":["alcohólico","dipsómano"],"fr":["alcoolique","alcoolisé","boisson"],"it":["alcoldipendente","alcolista","alcolizzato"],"pt":["alcoólatra","borracho","bêbado"],"sv":["fyllo","alkoholist","alkis"]}}
+{"nl":"nato","tr":{"en":["nato"],"es":["otan"],"fr":["otan"],"it":["n.a.t.o."],"pt":["nato","otan"],"sv":["nato"]}}
+{"nl":"natrekken","tr":{"en":["check","check up on","look into"],"es":["revisar","comprobar","repasar"],"fr":["vérifier"],"it":["controllare","riguardare","verificare"],"pt":["checar","conferir"]}}
+{"nl":"natrium","tr":{"en":["sodium","na","atomic number 11"],"es":["sodio"],"fr":["na","sodium"],"it":["sodio"],"pt":["sodio","sódio"],"sv":["natrium"]}}
+{"nl":"natriumbenzoaat","tr":{"en":["benzoate of soda","sodium benzoate"],"fr":["benzoate de sodium"],"pt":["benzoato de sódio"],"sv":["natriumbensoat"]}}
+{"nl":"natriumcarbonaat","tr":{"en":["sodium carbonate","washing soda","sal soda","pop"],"es":["soda","sosa"],"fr":["carbonate de sodium","carbonate de soude","soda","boisson gazeuse"],"it":["soda","acqua di seltz","bevanda gasata","selz"],"pt":["carbonato de sódio","refrigerante"],"sv":["läsk","brus"]}}
+{"nl":"nattevingerwerk","tr":{"en":["guess","guesswork","guessing"],"fr":["deviner"],"pt":["conjetura"]}}
+{"nl":"nattig","tr":{"en":["damp","dampish","moist"],"es":["húmedo"],"fr":["humide","moite"],"it":["umido"],"pt":["quase chorando","húmida","húmido"],"sv":["fuktig"]}}
+{"nl":"nattigheid","tr":{"en":["wetness","fluid"],"es":["humedad"],"fr":["fluide"],"it":["fluido","liquido"],"pt":["humidade","umidade"],"sv":["vätska"]}}
+{"nl":"naturalisatie","tr":{"en":["naturalization","naturalisation"],"es":["naturalización"],"fr":["naturalisation"],"it":["naturalizzazione"]}}
+{"nl":"naturaliseren","tr":{"en":["naturalize","naturalise"],"es":["naturalizar","naturalizarse"],"it":["naturalizzare"]}}
+{"nl":"naturalisme","tr":{"en":["naturalism"],"it":["naturalismo"],"pt":["naturalismo"]}}
+{"nl":"naturalist","tr":{"en":["naturalist","natural scientist"],"it":["naturalista"],"pt":["naturalista"]}}
+{"nl":"naturisme","tr":{"en":["nudism","naturism"],"fr":["naturisme","nudisme"],"it":["naturismo","nudismo"],"pt":["naturismo","nudismo"],"sv":["nudism"]}}
+{"nl":"naturist","tr":{"en":["nudist","naturist"],"fr":["naturiste","nudiste"],"it":["naturista","nudista"],"sv":["nudist"]}}
+{"nl":"naturisten","tr":{"en":["nudist","naturist"],"fr":["naturiste","nudiste"],"it":["naturista","nudista"],"sv":["nudist"]}}
+{"nl":"natuur","tr":{"en":["wild","natural state","state of nature","nature"],"es":["naturaleza","índole"],"fr":["nature","état de nature"],"it":["natura"],"pt":["estado natural","natureza","índole"]}}
+{"nl":"natuurbehoud","tr":{"en":["conservation"],"es":["conservación"],"fr":["conservation","préservation"],"it":["tutela dell'ambiente"],"pt":["conservação da natureza","conservação"],"sv":["bevarande"]}}
+{"nl":"natuurbeschermer","tr":{"en":["environmentalist","conservationist"],"es":["ambientalista"],"fr":["environnementaliste","écologiste"],"it":["ambientalista","ecologista","naturista"],"pt":["ambientalistas","ambientalista"]}}
+{"nl":"natuurbescherming","tr":{"en":["conservation"],"es":["conservación"],"fr":["conservation","préservation"],"it":["tutela dell'ambiente"],"pt":["conservação da natureza","conservação"],"sv":["bevarande"]}}
+{"nl":"natuurbeschermingsgebied","tr":{"en":["national park"],"fr":["parc national"],"it":["parco nazionale"],"pt":["parque nacional"],"sv":["nationalpark"]}}
+{"nl":"natuurbeschrijving","tr":{"en":["physical geography","physiography"],"es":["fisiografia"],"fr":["géographie physique"],"pt":["fisiografia","geografia física"]}}
+{"nl":"natuurboter","tr":{"en":["butter"],"es":["mantequilla","manteca"],"fr":["beurre"],"it":["burro"],"pt":["manteiga"],"sv":["smör"]}}
+{"nl":"natuurgebied","tr":{"en":["national park"],"fr":["parc national"],"it":["parco nazionale"],"pt":["parque nacional"],"sv":["nationalpark"]}}
+{"nl":"natuurgetrouwheid","tr":{"en":["fidelity","faithfulness"],"es":["fidelidad"],"fr":["fidélité"],"it":["fede","fedeltà"],"pt":["fidelidade","fidelidade conjugal","lealdade"]}}
+{"nl":"natuurkenner","tr":{"en":["naturalist","natural scientist"],"it":["naturalista"],"pt":["naturalista"]}}
+{"nl":"natuurkunde","tr":{"en":["physics","natural philosophy"],"es":["física"],"fr":["philosophie naturelle","physique"],"it":["fisica"],"pt":["fisica","física","ciências físicas"],"sv":["fysik"]}}
+{"nl":"natuurkundige","tr":{"en":["physicist"],"es":["físico"],"fr":["physicien","physicien physicienne","physicienne"],"it":["fisico"],"pt":["físicos","físico"]}}
+{"nl":"natuurlijk","tr":{"en":["natural","down-to-earth","earthy"],"es":["natural"],"fr":["naturel"],"it":["naturale"],"pt":["natural"],"sv":["naturlig"]}}
+{"nl":"natuurmens","tr":{"en":["savage","barbarian"],"es":["bárbaro"],"fr":["barbare","sauvage"],"it":["barbaro","selvaggio"],"pt":["bárbaro","bárbaros","selvagem"],"sv":["vilde","barbar"]}}
+{"nl":"natuurramp","tr":{"en":["catastrophe","cataclysm"],"fr":["cataclysme","catastrophe","désastre"],"it":["calamità","cataclisma","catastrofe"],"pt":["cataclismo"]}}
+{"nl":"natuurrecht","tr":{"en":["law","natural law"],"es":["ley"],"fr":["droit","droit naturel","loi"],"it":["legge"],"pt":["direito natural"],"sv":["lag"]}}
+{"nl":"natuurschoon","tr":{"en":["scenery","scene"],"es":["escenario"],"fr":["paysage","scène"],"it":["scenario"],"pt":["cenário"]}}
+{"nl":"natuursteen","tr":{"en":["rock","stone"],"es":["piedra"],"fr":["pierre","roc","roche"],"it":["pietra","sasso"],"pt":["pedra","pedras","rochas"],"sv":["diamant","ädelsten"]}}
+{"nl":"natuurverschijnsel","tr":{"en":["natural phenomenon"],"it":["fenomeno naturale","natura"],"pt":["fenómeno natural","fenômeno natural"]}}
+{"nl":"natuurvezel","tr":{"en":["natural fiber","natural fibre"],"fr":["fibre naturel","textile naturel"],"pt":["fibras naturais"]}}
+{"nl":"natuurvoeding","tr":{"en":["health food"]}}
+{"nl":"natuurvorser","tr":{"en":["naturalist","natural scientist"],"it":["naturalista"],"pt":["naturalista"]}}
+{"nl":"natuurwetenschap","tr":{"en":["natural science","physics","natural philosophy"],"es":["física"],"fr":["sciences naturelles","philosophie naturelle","physique"],"it":["scienze naturali","fisica"],"pt":["ciência","ciências físicas","ciências naturais","fisica"],"sv":["naturvetenskap","fysik"]}}
+{"nl":"natuurwetenschappen","tr":{"en":["natural science","physics","physical science"],"fr":["sciences naturelles"],"it":["scienze naturali"],"pt":["ciência","ciências físicas","ciências naturais","ciência física"],"sv":["naturvetenskap"]}}
+{"nl":"natuurwol","tr":{"en":["raw wool"]}}
+{"nl":"naumachia","tr":{"en":["naumachy","naumachia"],"fr":["naumachie"],"it":["naumachia"],"pt":["naumaquia"]}}
+{"nl":"nauru","tr":{"en":["nauru","republic of nauru"],"es":["nauru"],"fr":["nauru","république de nauru"],"pt":["nauru"],"sv":["nauru"]}}
+{"nl":"nauruaans","tr":{"en":["nauruan"],"es":["nauruano"],"fr":["nauruan"],"pt":["nauruano","nauruense"]}}
+{"nl":"nautisch","tr":{"en":["nautical","maritime","marine"],"es":["marino","marítimo"],"fr":["marin","nautique"],"it":["marino","marittimo","talassico"],"pt":["marinho","marítimo","náutico"]}}
+{"nl":"nauw","tr":{"en":["narrow"],"es":["estrecho","angosto"],"fr":["réduit","étroit"],"it":["stretto"],"pt":["estreita","estreito"],"sv":["trång"]}}
+{"nl":"nauwelijks","tr":{"en":["barely","hardly","just","scarcely"],"es":["apenas","escasamente"],"fr":["guère","à peine","difficilement","pratiquement"],"it":["appena","difficilmente","malapena","quasi"],"pt":["dificilmente","logoque","quase não","apenas"],"sv":["knappt","knappast"]}}
+{"nl":"nauwgezetheid","tr":{"en":["punctuality","promptness"],"es":["exactitud","puntualidad","punctualidad"],"fr":["ponctualité","régularité"],"it":["esattezza","puntualità","regolarità"],"pt":["pontualidade"]}}
+{"nl":"nauwkeurig","tr":{"en":["accurate","precise"],"es":["justo","correcto","exacto","preciso"],"fr":["exact","juste","précis"],"it":["accurato","esatto","preciso"],"pt":["acurado","exacto","exato","bem acabado"],"sv":["korrekt","precis"]}}
+{"nl":"nauwkeurigheid","tr":{"en":["accuracy","truth"],"es":["precisión","exactitud","rigor"],"fr":["exactitude","précision","vérité"],"it":["accuratezza","esattezza","precisione"],"pt":["acurácia","correção","exactidão"],"sv":["noggrannhet"]}}
+{"nl":"navajo","tr":{"en":["navaho","navajo"],"es":["navajo"],"fr":["navajo","pouilly-fuissé"],"pt":["língua navaja","navajo"]}}
+{"nl":"navel","tr":{"en":["navel","umbilicus","bellybutton"],"es":["ombligo","ónfalo"],"fr":["nombril","ombilic","omphalos"],"it":["ombelico"],"pt":["umbigo"],"sv":["navel"]}}
+{"nl":"navelbandje","tr":{"en":["bellyband"]}}
+{"nl":"navelsnoer","tr":{"en":["umbilical cord","umbilical"],"fr":["cordon ombilical","liaison ombilicale"],"it":["cordone ombelicale"],"pt":["cordão umbilical"],"sv":["navelsträng"]}}
+{"nl":"navelsteng","tr":{"en":["umbilical cord","umbilical"],"fr":["cordon ombilical","liaison ombilicale"],"it":["cordone ombelicale"],"pt":["cordão umbilical"],"sv":["navelsträng"]}}
+{"nl":"navelstreng","tr":{"en":["umbilical cord","umbilical"],"fr":["cordon ombilical","liaison ombilicale"],"it":["cordone ombelicale"],"pt":["cordão umbilical"],"sv":["navelsträng"]}}
+{"nl":"naverbrander","tr":{"en":["afterburner"],"es":["postcombustión"],"fr":["postcombustion","post-combustion"],"pt":["pós-combustão"]}}
+{"nl":"navertellen","tr":{"en":["tell","narrate","recount"],"es":["contar","explicar","narrar"],"fr":["conter","dire","narrer"],"it":["contare","dire","narrare"],"pt":["contar","narrar","recontar"],"sv":["berätta"]}}
+{"nl":"naverwant","tr":{"en":["relative","relation"],"es":["pariente"],"fr":["parent"],"it":["congiunto","famigliare","familiare"],"pt":["parente"],"sv":["släkting"]}}
+{"nl":"navigatie","tr":{"en":["navigation","pilotage","piloting"],"es":["navegación"],"fr":["navigation","radionavigation"],"pt":["navegação","pilotagem"]}}
+{"nl":"navigator","tr":{"en":["sailing master","navigator"],"es":["navegante"],"it":["navigatore"]}}
+{"nl":"navigeren","tr":{"en":["navigate","pilot","give and take"],"es":["conducir","guiar"],"fr":["naviguer","pilote"],"pt":["conduzir","guiar","pilotar"]}}
+{"nl":"navo","tr":{"en":["nato"],"es":["otan"],"fr":["otan"],"it":["n.a.t.o."],"pt":["nato","otan"],"sv":["nato"]}}
+{"nl":"navolgen","tr":{"en":["take after","follow"],"fr":["suivre"]}}
+{"nl":"navolging","tr":{"en":["imitation"],"fr":["imitation"],"it":["imitazione"],"pt":["imitação"]}}
+{"nl":"navorsen","tr":{"en":["ferret out","ferret","explore"],"es":["explorar"],"fr":["furet"],"it":["esplorare"],"pt":["explorar"]}}
+{"nl":"navorsing","tr":{"en":["scrutiny"],"es":["escrutinio"],"fr":["contrôle","regard","surveillance"]}}
+{"nl":"navraag","tr":{"en":["question","inquiry","enquiry"],"es":["pregunta","demanda","consulta","investigación"],"fr":["question","demande","enquête"],"it":["domanda","interrogazione","quesito","inchiesta"],"pt":["indagação","inquérito","interrogação","investigação"],"sv":["fråga"]}}
+{"nl":"navragen","tr":{"en":["ask","inquire","enquire"],"es":["preguntar","investigar","solicitar"],"fr":["demander"],"it":["chiedere","domandare"],"pt":["perguntar"],"sv":["fråga"]}}
+{"nl":"navullen","tr":{"en":["replenish","refill","fill again"],"es":["rellenar"],"it":["ricaricare"],"sv":["komplettera"]}}
+{"nl":"nawee","tr":{"en":["aftermath","wake","backwash"],"fr":["lendemain"],"pt":["resultado"]}}
+{"nl":"naweeën","tr":{"en":["aftermath","wake","backwash","afterpains"],"fr":["lendemain"],"pt":["resultado"]}}
+{"nl":"nawerk","tr":{"en":["afterbirth"],"es":["alumbramiento"],"fr":["délivrance"]}}
+{"nl":"nawerken","tr":{"en":["overwork","exploit"],"es":["explotar"],"fr":["exploiter","profiter"]}}
+{"nl":"nawerking","tr":{"en":["aftereffect"]}}
+{"nl":"nawoord","tr":{"en":["addendum","supplement","postscript","epilogue"],"es":["apéndice"],"fr":["addendum","appendice","complément","épilogue"],"it":["addenda","appendice","supplemento","epilogo"],"pt":["post-scriptum","adendo","epílogo"]}}
+{"nl":"nawroeten","tr":{"en":["ferret out","ferret"],"fr":["furet"]}}
+{"nl":"nazaat","tr":{"en":["descendant","descendent"],"es":["descendiente"],"fr":["descendant"],"it":["discendente","rampollo"]}}
+{"nl":"nazareeër","tr":{"en":["deliverer"],"it":["ceditore"]}}
+{"nl":"nazareth","tr":{"en":["nazareth"],"es":["nazaret"],"fr":["nazareth"],"pt":["nazaré"],"sv":["nasaret"]}}
+{"nl":"nazeggen","tr":{"en":["repeat","reiterate","ingeminate"],"es":["repetir","reiterar"],"fr":["redire","reformuler","réiterer"],"it":["reiterare","ridire","ripetere"],"pt":["reiterar"],"sv":["upprepa"]}}
+{"nl":"nazenden","tr":{"en":["forward","send on"],"es":["remitir"],"fr":["renvoyer"],"it":["inoltrare"],"pt":["enviar","repassar"],"sv":["vidarebefodra"]}}
+{"nl":"nazi","tr":{"en":["nazi","german nazi"],"es":["nazi"],"it":["nazista"],"pt":["nazistas","nazi","nazista"]}}
+{"nl":"nazien","tr":{"en":["check","check up on","look into"],"es":["revisar","comprobar","repasar"],"fr":["vérifier"],"it":["controllare","riguardare","verificare"],"pt":["checar","conferir"]}}
+{"nl":"nazisme","tr":{"en":["nazism","naziism","national socialism"],"es":["nazismo"],"fr":["national-socialisme","nazisme"],"it":["hitlerismo","nazionalsocialismo","nazismo"],"pt":["nazismo"],"sv":["nazism"]}}
+{"nl":"nazorg","tr":{"en":["aftercare"],"es":["postratamiento"],"it":["gap!"],"sv":["eftervård"]}}
+{"nl":"nebbe","tr":{"en":["beak","bill","neb"],"es":["pico"],"fr":["bec","plume"],"it":["becco","rostro"],"pt":["bico"],"sv":["näbb"]}}
+{"nl":"nebraska","tr":{"en":["nebraska","cornhusker state","ne"],"es":["nebraska"],"fr":["nebraska","omaha"],"pt":["nebrasca","nebraska"]}}
+{"nl":"nebraskan","tr":{"en":["nebraskan","cornhusker"]}}
+{"nl":"necessiteit","tr":{"en":["necessity"],"fr":["nécessité"],"it":["bisogno","necessità","occorrenza"],"pt":["necessidade"]}}
+{"nl":"necrofilie","tr":{"en":["necrophilia","necrophilism","necromania"],"es":["necrofilia","necromanía"],"fr":["nécrophilie"],"it":["necrofilia"],"pt":["necrofilia"],"sv":["nekrofili"]}}
+{"nl":"necrologie","tr":{"en":["obituary","obit","necrology"],"es":["obituario","esquela"],"fr":["nécrologie"],"it":["necrologia","necrologio"],"pt":["necrológio","obituário"],"sv":["dödsruna","dödsannons","dödsnotis"]}}
+{"nl":"necrologium","tr":{"en":["necrology"],"fr":["nécrologie"]}}
+{"nl":"necropsie","tr":{"en":["autopsy","necropsy","postmortem"],"es":["autopsia"],"fr":["françois coli","autopsie","nécropsie"],"it":["autopsia","dissezione","necropsia"],"pt":["autopsia","autópsia","necropse"],"sv":["obduktion"]}}
+{"nl":"necrose","tr":{"en":["necrosis","mortification","gangrene"],"es":["gangrena","necrosis"],"fr":["gangrène","nécrose"],"it":["cancrena","necrosi"],"pt":["necrose","gangrena"],"sv":["kallbrand"]}}
+{"nl":"necrotisch","tr":{"en":["necrotic"],"fr":["nécrotique"],"it":["necrotico"],"pt":["necrotico"]}}
+{"nl":"nectar","tr":{"en":["nectar","ambrosia"],"es":["néctar","ambrosía"],"fr":["ambroisie"],"it":["nettare","ambrosia"],"pt":["néctar","ambrosia","ambrósia"],"sv":["ambrosia"]}}
+{"nl":"nectarine","tr":{"en":["nectarine","nectarine tree","prunus persica nectarina"],"es":["nectarina"],"fr":["brugnon","nectarine"],"it":["noce pesco","nocepesco","pesco noce","nettarina"],"pt":["nectarina"]}}
+{"nl":"nederduits","tr":{"en":["low german","plattdeutsch"],"fr":["bas allemand","bas-allemand","bas-saxon"],"pt":["baixo saxão","baixo-saxão"]}}
+{"nl":"nederigheid","tr":{"en":["humility","humbleness"],"es":["humildad"],"fr":["humilité"],"it":["modestia","semplicità","umiltà"],"pt":["humildade"]}}
+{"nl":"nederlaag","tr":{"en":["defeat","licking","discomfiture","discomposure"],"es":["derrota","vencimiento","embarazo","descompostura"],"fr":["défaite"],"it":["sconfitta"],"pt":["derrota","vencimento"],"sv":["förlust","nederlag"]}}
+{"nl":"nederland","tr":{"en":["netherlands","the netherlands","nederland"],"es":["holanda"],"fr":["hollande","néerlande","pays-bas"],"it":["olanda","paesi bassi"],"pt":["holanda","holando","neerlândia"],"sv":["holland","nederländerna"]}}
+{"nl":"nederlander","tr":{"en":["netherlander","dutchman","hollander"],"es":["holandés"],"fr":["hollandais","néerlandais"],"it":["olandese"],"pt":["holandês","neerlandês"]}}
+{"nl":"nederlands","tr":{"en":["dutch"],"es":["holandés","neerlandés"],"fr":["hollandais","néerlandais"],"it":["olandese"],"pt":["língua neerlandesa","holandês","neerlandês"],"sv":["holländska","nederländska"]}}
+{"nl":"nedersaksen","tr":{"en":["lower saxony"],"fr":["basse-saxe"],"pt":["baixa saxónia","baixa saxônia","baixo saxe"]}}
+{"nl":"nederzetting","tr":{"en":["settlement","colony"],"es":["pueblo","población","villa","colonia"],"fr":["colonie"],"it":["insediamento","colonia"],"pt":["localidade","vila"],"sv":["bosättning"]}}
+{"nl":"neef","tr":{"en":["nephew","cousin","first cousin","cousin-german"],"es":["sobrino","primo","prima"],"fr":["neveu","neveu fraternel","neveu sororel","cousin"],"it":["nipote","cugino","cugino di primo grado"],"pt":["sobrinho","prima","primo"],"sv":["brorson","systerson","nevö","kusin"]}}
+{"nl":"neen","tr":{"en":["denial","no"],"es":["no"],"fr":["déni","refus","non","pas"],"it":["no"],"pt":["negação","não"],"sv":["nej"]}}
+{"nl":"neer","tr":{"en":["whirlpool","vortex","maelstrom"],"es":["remolino","vórtice"],"fr":["maëlstrom","tourbillon","vortex"],"it":["gorgo","molinello","mulinello"],"pt":["espiral","funil","furacão"]}}
+{"nl":"neergang","tr":{"en":["degeneration","devolution","fall","downfall"],"es":["caída","ruina"],"fr":["décentralisation","dévolution","automne","chute"],"it":["degenerazione","imbastardimento","caduta","crollo"],"pt":["perda"],"sv":["fall"]}}
+{"nl":"neergooien","tr":{"en":["hurl","hurtle","cast"],"es":["tirar","lanzar","arrojar"],"it":["gettare","lanciare","sbalestrare"],"pt":["arremessar","atirar","lançar"],"sv":["kasta","slunga"]}}
+{"nl":"neerhalen","tr":{"en":["savage","blast","pillory","level"],"es":["masacrar","crucificar","arrasar"],"fr":["crucifier","pilori","sauvage","abattre"],"it":["demolire","smantellare"],"pt":["arrasar","demolir","raspar"],"sv":["jämna","rasera","nivellera"]}}
+{"nl":"neerhangen","tr":{"en":["hang","hang up"],"es":["colgar"],"fr":["accrocher","suspendre"],"it":["appendere","attaccare","sospendere"],"pt":["pendurar"],"sv":["hänga"]}}
+{"nl":"neerkijken","tr":{"en":["contemn","despise","scorn","dominate"],"es":["despreciar","menospreciar","desdeñar","dominar"],"fr":["dédaigner","mépris","mépriser","dominer"],"it":["disdegnare","disprezzare","sprezzare","sovrastare"],"pt":["desdenhar","desprezar","menosprezar"],"sv":["förakta"]}}
+{"nl":"neerkladden","tr":{"en":["jot down","jot"]}}
+{"nl":"neerkomen","tr":{"en":["entail","imply","mean","depend"],"es":["suponer","implicar","comportar","depender"],"fr":["comporter","impliquer","signifier","dépendre"],"it":["comportare","implicare","significare","dipendere"],"pt":["depender"],"sv":["implicera","bero"]}}
+{"nl":"neerkrabbelen","tr":{"en":["jot down","jot"]}}
+{"nl":"neerlaten","tr":{"en":["lower","take down","let down"],"es":["bajar"],"fr":["abaisser","descendre"],"it":["abbassare","ribassare"]}}
+{"nl":"neerleggen","tr":{"en":["retire","withdraw","pay"],"es":["pagar","abonar"],"fr":["retirer","se retirer","acquitter","payer"],"it":["ritirarsi","pagare"],"pt":["retirar-se","pagar"],"sv":["betala"]}}
+{"nl":"neermaaien","tr":{"en":["gun down"],"es":["derribar","abatir"]}}
+{"nl":"neerpennen","tr":{"en":["spell","write"],"es":["escribir","deletrear"],"fr":["formuler","rédiger","écrire"],"it":["scrivere"],"pt":["escrever","soletrar"],"sv":["stava"]}}
+{"nl":"neerploffen","tr":{"en":["plank","flump","plonk"],"fr":["pinard","planche"]}}
+{"nl":"neerpoten","tr":{"en":["set down","put down","place down"],"es":["colocar"],"fr":["appliquer","déposer","mettre"],"it":["deporre","depositare","posare"],"pt":["colocar","pôr"]}}
+{"nl":"neerschieten","tr":{"en":["gun down"],"es":["derribar","abatir"]}}
+{"nl":"neerschrijven","tr":{"en":["write","compose","pen","write down"],"es":["escribir","componer","registrar","apuntar"],"fr":["composer","rédiger","écrire","noter"],"it":["scrivere"],"pt":["escrever","registrar"]}}
+{"nl":"neerslaan","tr":{"en":["down","knock down","cut down","condense"],"es":["derribar","tumbar","talar","condensar"],"fr":["abattre","démolir","condenser","distiller"],"it":["atterrare","buttar giù","condensarsi"],"pt":["condensar","destilar"],"sv":["kondensera"]}}
+{"nl":"neerslachtig","tr":{"en":["dejected"],"es":["abatido","desanimado","desalentado"],"fr":["abattu","découragé","déprimé"],"it":["abbattuto","avvilito","depresso"]}}
+{"nl":"neerslachtigheid","tr":{"en":["gloom","gloominess","somberness","dejection"],"es":["pesimismo","abatimiento","desaliento","desánimo"],"fr":["abattement","dépression","mélancolie"],"it":["abbattimento","accasciamento","demoralizzazione"],"pt":["pessimismo"]}}
+{"nl":"neerslag","tr":{"en":["precipitation","downfall","dregs","settlings"],"es":["lluvia","precipitación","depósito","poso"],"fr":["précipitation","lie"],"it":["precipitazione","deposito","fondiglio","fondo"],"pt":["precipitação","precipitação atmosférica"],"sv":["nederbörd"]}}
+{"nl":"neerslagen","tr":{"en":["sock","bop","whop"],"fr":["chaussette"]}}
+{"nl":"neerslaggebied","tr":{"en":["river basin","basin","watershed"],"es":["cuenca"],"fr":["bassin versant","bassin de drainage","bassin hydrographique"],"it":["bacino","bacino fluviale","bacino imbrifero"],"pt":["bacia hidrográfica","albufeira","albufeiras"]}}
+{"nl":"neerstrijken","tr":{"en":["settle","locate"],"es":["poblar"],"fr":["bâtir","coloniser","placer"],"it":["insediarsi","stabilirsi","stanziarsi"]}}
+{"nl":"neertellen","tr":{"en":["pay"],"es":["pagar","abonar"],"fr":["acquitter","payer","verser"],"it":["pagare"],"pt":["pagar"],"sv":["betala"]}}
+{"nl":"neervallen","tr":{"en":["sink","drop","drop down","plank"],"es":["caer","caerse","hundir"],"fr":["descendre","se baisser","pinard","planche"],"it":["accasciarsi","avvallarsi","infossarsi"],"pt":["afundar"],"sv":["sjunka"]}}
+{"nl":"neervlijen","tr":{"en":["lie down","lie"],"es":["acostar","tender","tumbar"],"fr":["s'étendre"],"it":["adagiarsi","coricarsi","distendersi"],"pt":["acamar","deitar-se","estender-se"],"sv":["ligga"]}}
+{"nl":"neerwaarts","tr":{"en":["down","downward"],"sv":["neråt","nedåt"]}}
+{"nl":"neerzakken","tr":{"en":["plank","flump","plonk"],"fr":["pinard","planche"]}}
+{"nl":"neerzetten","tr":{"en":["set down","put down","place down","put"],"es":["colocar","dejar","poner"],"fr":["appliquer","déposer","mettre","placer"],"it":["deporre","depositare","posare","appoggiare"],"pt":["colocar","pôr","botar","carregar"],"sv":["sätta","lägga","ställa"]}}
+{"nl":"neerzien","tr":{"en":["contemn","despise","scorn","dominate"],"es":["despreciar","menospreciar","desdeñar","dominar"],"fr":["dédaigner","mépris","mépriser","dominer"],"it":["disdegnare","disprezzare","sprezzare","sovrastare"],"pt":["desdenhar","desprezar","menosprezar"],"sv":["förakta"]}}
+{"nl":"neerzinken","tr":{"en":["plank","flump","plonk"],"fr":["pinard","planche"]}}
+{"nl":"neerzitten","tr":{"en":["sit","sit down"],"es":["sentarse","sentar"],"fr":["asseoir"],"it":["sedere","sedersi"],"pt":["estar sentado","sentar","sentar-se"],"sv":["sitta"]}}
+{"nl":"neet","tr":{"en":["nit"],"es":["liendre"],"fr":["lente"],"it":["lendine"],"pt":["lêndea"],"sv":["gnet"]}}
+{"nl":"neetoor","tr":{"en":["grouch","grump","crank"],"fr":["araignée","manivelle"],"it":["neurastenico","nevrastenico"],"pt":["pessoa geniosa"]}}
+{"nl":"nefertiti","tr":{"en":["nefertiti"],"fr":["néfertiti"],"pt":["nefertiti"]}}
+{"nl":"nefologie","tr":{"en":["nephology"],"es":["nefología"]}}
+{"nl":"nefrectomie","tr":{"en":["nephrectomy"],"it":["nefrectomia"],"pt":["nefrectomia"]}}
+{"nl":"neg","tr":{"en":["nec"],"fr":["entérocolite nécrosante"]}}
+{"nl":"negatie","tr":{"en":["denial","negative"],"es":["negativa"],"fr":["déni","refus","négatif","strictement négatif"],"pt":["negação"]}}
+{"nl":"negativist","tr":{"en":["defeatist","negativist"],"es":["derrotista"],"fr":["défaitiste"],"it":["disfattista"]}}
+{"nl":"negende","tr":{"en":["one-ninth","ninth"],"es":["noveno"],"fr":["neuvième"],"pt":["nono"],"sv":["niondel"]}}
+{"nl":"negenenzestig","tr":{"en":["soixante-neuf","sixty-nine"],"fr":["soixante-neuf"],"pt":["meia-nove","sessenta e nove"]}}
+{"nl":"negenoog","tr":{"en":["carbuncle","lamprey","lamprey eel","lamper eel"],"es":["antrax","lamprea"],"fr":["escarboucle","petromyzontidae","petromyzontiformes","lamproie"],"it":["carbonchio","lampreda"],"pt":["lampréia","lampreia"],"sv":["nejonöga"]}}
+{"nl":"negenste","tr":{"en":["one-ninth","ninth"],"es":["noveno"],"fr":["neuvième"],"pt":["nono"],"sv":["niondel"]}}
+{"nl":"negental","tr":{"en":["baseball club","ball club","club"],"fr":["club","neuf"],"it":["società"]}}
+{"nl":"negeren","tr":{"en":["dismiss","disregard","brush aside","fail"],"es":["descartar","excluir","fracasar","zozobrar"],"fr":["bouder","méconnaître","mépriser","aboutir"],"it":["disconoscere","ignorare","misconoscere","abortire"],"pt":["deixar de lado","descartar","falhar","fracassar"],"sv":["avfärda","misslyckas"]}}
+{"nl":"negev","tr":{"en":["negev","negev desert"],"fr":["néguev"],"pt":["negev"]}}
+{"nl":"negge","tr":{"en":["hack","jade","nag"],"fr":["carne"],"it":["cavalluccio","ronzinante","ronzino"],"pt":["rocim"]}}
+{"nl":"negligé","tr":{"en":["negligee","neglige","peignoir"],"fr":["déshabillé","peignoir"],"pt":["cinta","embrulhador"],"sv":["linne"]}}
+{"nl":"negorij","tr":{"en":["hamlet","crossroads","village"],"es":["pueblo","aldea","aldehuela"],"fr":["carrefour","hameau","village","commune"],"it":["borgata","borghetto","casale","vico"],"pt":["aldeia","aldeias","cidade"],"sv":["by"]}}
+{"nl":"negotie","tr":{"en":["trade","commodity","trade good","good"],"es":["comercio","gremio","trade","bien"],"fr":["commerce","trafic","échange","bien"],"it":["attività economica","commercio","bene","genere"],"pt":["comércio","bens","artigo","bem"],"sv":["handel","nytta"]}}
+{"nl":"negotiëren","tr":{"en":["negociate","negotiate","talk terms"],"es":["negociar"],"fr":["négocier"],"it":["contrattare","negoziare","patteggiare"],"pt":["agenciar","negociar"]}}
+{"nl":"negro-spiritual","tr":{"en":["spiritual","negro spiritual"],"it":["spiritual"],"pt":["espiritual negro"]}}
+{"nl":"negrospiritual","tr":{"en":["spiritual","negro spiritual"],"it":["spiritual"],"pt":["espiritual negro"]}}
+{"nl":"nehemia","tr":{"en":["nehemiah","book of nehemiah"],"fr":["néhémie","livre de néhémie"],"pt":["livro de neemias"],"sv":["nehemja"]}}
+{"nl":"neigen","tr":{"en":["incline","resemble"],"es":["asemejar","semejar"],"fr":["ressembler","ressembler à"],"it":["assomigliare"],"pt":["assemelhar","assemelhar-se a","assemelhe-se"],"sv":["likna"]}}
+{"nl":"neiging","tr":{"en":["inclination","disposition","tendency","trend"],"es":["tendencia","inclinación"],"fr":["tendance","évolution"],"it":["tendenza","andamento","indirizzo","orientamento"],"pt":["tendência"],"sv":["tendens","trend","benägenhet"]}}
+{"nl":"nek","tr":{"en":["neck","cervix","nape","scruff"],"es":["cuello","nuca","pescuezo","cerviz"],"fr":["cou","gorge","nuque"],"it":["collo","cervice","collottola","cuticagna"],"pt":["pescoço","cerviz","nuca"],"sv":["hals","nacke"]}}
+{"nl":"nekhaar","tr":{"en":["dander","hackles"]}}
+{"nl":"nekkramp","tr":{"en":["meningitis"],"es":["meningitis"],"fr":["méningite"],"it":["meningite"],"pt":["meningite"],"sv":["meningit"]}}
+{"nl":"nekstuk","tr":{"en":["neck"],"es":["cuello"],"fr":["cou"]}}
+{"nl":"nektar","tr":{"en":["nectar","ambrosia"],"es":["néctar","ambrosía"],"fr":["nectar","ambroisie"],"it":["nettare","ambrosia"],"pt":["néctar","ambrosia","ambrósia"],"sv":["ambrosia"]}}
+{"nl":"nekvel","tr":{"en":["nape","scruff","nucha"],"es":["nuca","cerviz","cogote"],"fr":["cou","nuque"],"it":["cervice","collottola","cuticagna"],"pt":["cerviz","nuca","pescoço"],"sv":["nacke"]}}
+{"nl":"nekwervels","tr":{"en":["cervical vertebra","neck bone"],"fr":["vertèbre cervicale"],"pt":["vértebra cervical"]}}
+{"nl":"nematoda","tr":{"en":["nematode","nematode worm","roundworm"],"es":["nematoda"],"fr":["nematoda","nématode","nématodes"],"it":["ascaride"],"pt":["nematoda","nemátodo"]}}
+{"nl":"nemen","tr":{"en":["use","utilize","utilise","acquire"],"es":["usar","utilizar","emplear","ganar"],"fr":["servir","utiliser","acquérir","gagner"],"it":["adoperare","applicare","impiegare","conquistare"],"pt":["empregar","usar","utilizar","adquirir"],"sv":["använda","begagna"]}}
+{"nl":"nemesis","tr":{"en":["nemesis","bane","curse","scourge"],"es":["némesis","maldición","desgracia","ruina"],"fr":["némésis","malédiction"],"it":["nemesi","flagello"],"pt":["némesis","nêmesis","deusa da vingança","arquiinimigo"]}}
+{"nl":"nenets","tr":{"en":["nenets","nentsi","nentsy"],"fr":["forêts","nénètse"],"sv":["nentsiska"]}}
+{"nl":"neoclassicisme","tr":{"en":["classicism","classicalism","neoclassicism"],"es":["clasicismo","neoclasicismo"],"fr":["classicisme","néoclassicisme"],"it":["classicismo","neoclassicismo"],"pt":["classicismo","neo-classicismo","neoclassicismo"]}}
+{"nl":"neocolonianisme","tr":{"en":["neocolonialism"],"es":["neocolonialismo"],"fr":["néo-colonialisme","néocolonialisme"],"it":["neocolonialismo"],"pt":["neocolonialismo"]}}
+{"nl":"neodarwinisme","tr":{"en":["neo-darwinism"],"fr":["néodarwinisme"]}}
+{"nl":"neodymium","tr":{"en":["neodymium","nd","atomic number 60"],"es":["neodimio"],"fr":["néodyme"],"it":["neodimio"],"pt":["neodimio","neodímio"],"sv":["neodym"]}}
+{"nl":"neodynium","tr":{"en":["neodymium","nd","atomic number 60"],"es":["neodimio"],"fr":["néodyme"],"it":["neodimio"],"pt":["neodimio","neodímio"],"sv":["neodym"]}}
+{"nl":"neofobie","tr":{"en":["neophobia"]}}
+{"nl":"neokolonialisme","tr":{"en":["neocolonialism"],"es":["neocolonialismo"],"fr":["néo-colonialisme","néocolonialisme"],"it":["neocolonialismo"],"pt":["neocolonialismo"]}}
+{"nl":"neolatijn","tr":{"en":["neo-latin","new latin"],"fr":["néo-latin","néolatin"],"pt":["neolatim"]}}
+{"nl":"neoliberalisme","tr":{"en":["neoliberalism"],"es":["neoliberalismo"],"fr":["néolibéralisme"],"pt":["neo-liberalismo","neoliberalismo"],"sv":["nyliberalism"]}}
+{"nl":"neolithicum","tr":{"en":["neolithic age","neolithic","new stone age"],"es":["neolítico"],"fr":["néolithique"],"it":["neolitico"],"pt":["neolitico","neolítico"]}}
+{"nl":"neolithisch","tr":{"en":["neolithic"],"fr":["neolithique"],"it":["neolitico"]}}
+{"nl":"neologisme","tr":{"en":["neologism","neology","coinage"],"es":["neologismo"],"fr":["néologisme"],"it":["neoformazione","neologismo","coniazione","onomaturgia"],"pt":["neologismo","neologismos"]}}
+{"nl":"neon","tr":{"en":["neon","ne","atomic number 10"],"es":["neón"],"fr":["neon","néon"],"it":["neo","neon"],"pt":["neon","neón","néon"],"sv":["neon"]}}
+{"nl":"neonaat","tr":{"en":["neonate","newborn","newborn infant"],"es":["neonato"],"fr":["nouveau-né"]}}
+{"nl":"neonatologie","tr":{"en":["neonatology"],"es":["neonatología"],"fr":["néonatalogie","néonatologie"]}}
+{"nl":"neonbuis","tr":{"en":["fluorescent lamp"],"fr":["fluocompacte","lampe fluorescente"],"pt":["lâmpada fluorescente"],"sv":["lysrör"]}}
+{"nl":"neonverlichting","tr":{"en":["strip lighting"],"it":["gap!","illuminazione al neon"]}}
+{"nl":"neoplasie","tr":{"en":["neoplasia"],"fr":["néoplasie","néoplasme"]}}
+{"nl":"neoplasma","tr":{"en":["tumor","tumour","neoplasm"],"es":["tumor","neoplasma"],"fr":["néoplasme","tubercule","tumeur"],"it":["cancro","carcinoma","neoformazione"],"pt":["neoplasia","tumor","tumores"],"sv":["tumör"]}}
+{"nl":"neoplastisch","tr":{"en":["neoplastic"],"it":["neoplasico","neoplastico","tumorale"]}}
+{"nl":"neoplatonisme","tr":{"en":["neoplatonism"],"fr":["néoplatonisme"],"pt":["neo-platonismo","neoplatonismo"]}}
+{"nl":"neopreen","tr":{"en":["neoprene"],"fr":["néoprène"],"it":["neoprene"],"pt":["neoprene","neopreno"]}}
+{"nl":"nep","tr":{"en":["imitation","counterfeit","forgery"],"es":["falsificación"],"fr":["contrefaçon","faux","imitation"],"it":["contraffazione","copiatura","falsificazione"],"pt":["contrafação","falsificação","coisa falsificada"]}}
+{"nl":"nepal","tr":{"en":["nepal","kingdom of nepal"],"es":["nepal"],"fr":["népal","état du népal"],"it":["nepal"],"pt":["nepal"],"sv":["nepal"]}}
+{"nl":"nepalees","tr":{"en":["nepalese","nepali"],"es":["nepalés"],"fr":["népalais"],"it":["nepalese"],"pt":["nepali","língua nepali","nepalês"]}}
+{"nl":"nepent","tr":{"en":["nepenthes","genus nepenthes"],"fr":["nepenthes"],"pt":["nepenthes"]}}
+{"nl":"nepeta","tr":{"en":["catmint","catnip","nepeta cataria"],"fr":["cataire","nepeta cataria","népéta"],"it":["nepeta cataria","erba dei gatti","gattaia comune"],"pt":["erva-de-gato"],"sv":["kattmynta"]}}
+{"nl":"nephuwelijk","tr":{"en":["marriage of convenience"],"fr":["mariage de complaisance"]}}
+{"nl":"nepotisme","tr":{"en":["nepotism","cronyism"],"es":["nepotismo","amiguismo"],"fr":["copinage","népotisme"],"it":["nepotismo","nipotismo"],"pt":["nepotismo","fisiologismo"],"sv":["svågerpolitik","nepotism"]}}
+{"nl":"nepper","tr":{"en":["swindler","defrauder","chiseller"],"es":["estafador","chapucero"],"fr":["arnaqueur"],"it":["abbindolatore","aggiratore","arcadore"],"pt":["canteiro"],"sv":["svindlare"]}}
+{"nl":"neptunium","tr":{"en":["neptunium","np","atomic number 93"],"es":["neptunio"],"fr":["neptunium","np"],"it":["ausonio","nettunio"],"pt":["neptúnio"],"sv":["neptunium"]}}
+{"nl":"neptunus","tr":{"en":["neptune"],"es":["neptuno"],"fr":["neptune","nonane"],"it":["nettuno"],"pt":["neptuno","netuno"],"sv":["neptunus"]}}
+{"nl":"nerd","tr":{"en":["swot","grind","nerd"],"es":["cerebro","mateo","nerd"],"fr":["boulot","falot","moudre"],"it":["faticone","secchione","sgobbone"],"pt":["cdf","nerd","nerdi"],"sv":["plugghäst","nörd"]}}
+{"nl":"nereïde","tr":{"en":["naiad"],"es":["sirena","náyade","nayade"],"it":["naiade","naide"],"pt":["náiade"]}}
+{"nl":"nerf","tr":{"en":["vein","nervure"],"es":["nervio"],"fr":["veine"],"sv":["närv"]}}
+{"nl":"nering","tr":{"en":["shop","store"],"es":["negocio","tienda","almacén"],"fr":["boutique","commerce","magasin"],"it":["bottega","esercizio","negozio"],"pt":["loja","lojas"],"sv":["affär","butik","magasin"]}}
+{"nl":"neringdoende","tr":{"en":["retailer","retail merchant","shopkeeper","tradesman"],"es":["comerciante","tendero","tendera"],"fr":["commerçant","vendeur","détaillant","magasinier"],"it":["dettagliante","mercante","minutante","bottegaio"],"pt":["negociante","retalhista","varejista","comerciante"],"sv":["återförsäljare"]}}
+{"nl":"nero","tr":{"en":["nero","butcher"],"fr":["néron","boucher","boucherie"],"it":["massacratore"],"pt":["nero"],"sv":["slaktare"]}}
+{"nl":"nerts","tr":{"en":["mink"],"es":["visón"],"fr":["vison"],"it":["visone"],"pt":["vison","visom"],"sv":["mårddjur"]}}
+{"nl":"nertsmantel","tr":{"en":["mink","mink coat"],"fr":["vison"],"it":["pelliccia di visone","visone"],"pt":["visom"]}}
+{"nl":"nerveus","tr":{"en":["anxious","nervous","queasy"],"es":["nervioso","ansioso","inquieto"],"fr":["inquiet","nerveux"],"pt":["ansioso","inquieto","nervoso"],"sv":["orolig","nervös"]}}
+{"nl":"nervositeit","tr":{"en":["strain","mental strain","nervous strain","tension"],"es":["tensión"],"fr":["tension électrique","pression","tension"],"it":["logorio","surmenage","stress","tensione"],"pt":["nervosismo","tensão","fadiga","stress"],"sv":["spänning","belastning"]}}
+{"nl":"nesselrode","tr":{"en":["nesselrode","nesselrode pudding"]}}
+{"nl":"nest","tr":{"en":["bird's nest","bird nest","birdnest","litter"],"es":["camada"],"it":["cucciolata","figliata"],"pt":["nidificar","nidificação","lixos","ninhada"],"sv":["kull"]}}
+{"nl":"nestel","tr":{"en":["shoelace","shoe lace","shoestring","aglet"],"es":["cordón","agujeta","herrete"],"fr":["lacet de soulier"],"it":["laccio"],"pt":["atacador","cadarço","cordão","agulheta"],"sv":["skosnöre"]}}
+{"nl":"nestelen","tr":{"en":["nest"],"es":["anidar"],"fr":["nid"],"it":["annidarsi"],"pt":["aninhar","nidificar","ninhar"]}}
+{"nl":"nesteling","tr":{"en":["eyas"]}}
+{"nl":"nestkastje","tr":{"en":["birdhouse"],"fr":["nichoir"],"it":["colombaia","piccionaia"]}}
+{"nl":"nestoriaans","tr":{"en":["nestorian"],"es":["nestoriano"],"fr":["nestorien"],"pt":["nestoriano"],"sv":["nestoriansk"]}}
+{"nl":"net","tr":{"en":["neat","orderly"],"es":["limpio","ordenado","pulcro"],"it":["ordinato","pulito"],"pt":["asseado","bem bolado","em ordem"]}}
+{"nl":"netbal","tr":{"en":["netball"],"es":["netball"],"fr":["netball"],"pt":["netball"]}}
+{"nl":"netdraad","tr":{"en":["cobweb","gossamer"],"it":["gap!","filo di ragnatela"]}}
+{"nl":"netel","tr":{"en":["nettle"],"es":["urtica","ortiga"],"fr":["corne","ortie"],"it":["ortica","urtica"],"pt":["urtica","ortiga","urtiga"],"sv":["nässla","brännässla"]}}
+{"nl":"netelboom","tr":{"en":["hackberry","nettle tree"],"es":["ramón","tala","almez"],"fr":["micocoulier"]}}
+{"nl":"neteldier","tr":{"en":["cnidaria","phylum cnidaria","coelenterata"],"es":["cnidaria","coelenterata"],"fr":["cnidaria","cnidaires"],"pt":["cnidarios","cnidários"]}}
+{"nl":"neteldieren","tr":{"en":["cnidaria","phylum cnidaria","coelenterata"],"es":["cnidaria","coelenterata"],"fr":["cnidaria","cnidaires"],"pt":["cnidarios","cnidários"]}}
+{"nl":"netenkop","tr":{"en":["crab","crabby person"],"es":["gruñón"],"fr":["crabe"]}}
+{"nl":"netheid","tr":{"en":["propriety","properness","correctitude"],"es":["propiedad","seriedad","aptitud"],"it":["convenienza"]}}
+{"nl":"netmaag","tr":{"en":["reticulum","second stomach"],"es":["redecilla"],"it":["reticolo"],"pt":["barrete"]}}
+{"nl":"netscape","tr":{"en":["netscape"],"es":["netscape"],"pt":["netscape navigator"]}}
+{"nl":"netservice","tr":{"en":["netball"],"es":["netball"],"fr":["netball"],"pt":["netball"]}}
+{"nl":"nettoloon","tr":{"en":["take-home pay"],"it":["stipendio netto"]}}
+{"nl":"netvlies","tr":{"en":["retina"],"es":["retina"],"fr":["rétine"],"it":["retina"],"pt":["retina"],"sv":["näthinna"]}}
+{"nl":"netwerk","tr":{"en":["wicker","wickerwork","caning","network"],"es":["red"],"fr":["vannerie","réseau"],"it":["rete"],"pt":["rede"],"sv":["nätverk"]}}
+{"nl":"netwerktopologie","tr":{"en":["topology","network topology"],"es":["topología"],"fr":["topologie","topologie de réseau"],"pt":["topologia de rede"]}}
+{"nl":"neuken","tr":{"en":["sleep together","roll in the hay","love"],"es":["joder","coger","follar"],"fr":["aimer","avoir","baiser"],"it":["avvitare","chiavare","fottere"],"pt":["comer","copular","foder"],"sv":["knulla","hångla"]}}
+{"nl":"neukpartij","tr":{"en":["sexual activity","sexual practice","sex","fuck"],"es":["sexo","relación","sexual","culo"],"fr":["sexe","baisage","baise","baiser"],"it":["sesso","chiavata","scopata"],"pt":["sexo","transa","coito","cópula"],"sv":["sex","samlag","ligg","knull"]}}
+{"nl":"neuralgisch","tr":{"en":["neuralgic"],"fr":["névralgique"]}}
+{"nl":"neurasthenie","tr":{"en":["neurasthenia"],"it":["astenia nervosa","ipereccitabilità","neurastenia"],"pt":["neurastenia"]}}
+{"nl":"neurenberg","tr":{"en":["nuremberg","nurnberg"],"es":["núremberg"],"fr":["nuremberg"],"it":["norimberga"],"pt":["nuremberga"]}}
+{"nl":"neurien","tr":{"en":["croon"],"es":["canturrear"],"it":["cantarellare","canterellare","canticchiare"],"pt":["cantarolar"]}}
+{"nl":"neuroanatomie","tr":{"en":["neuroanatomy"],"es":["neuroanatomía"],"fr":["neuroanatomie"],"it":["neuroanatomia"]}}
+{"nl":"neuroblastoom","tr":{"en":["neuroblastoma"],"es":["neuroblastoma"],"fr":["neuroblastome"],"pt":["neuroblastoma"]}}
+{"nl":"neurochirurgie","tr":{"en":["neurosurgery"],"es":["neurocirugía"],"fr":["neurochirurgie"],"it":["neurochirurgia"],"pt":["neurocirurgia"]}}
+{"nl":"neurocranium","tr":{"en":["skull"],"es":["cráneo","calavera"],"fr":["crâne"],"it":["cranio","teschio"],"pt":["crânio","caveira","crâneo"],"sv":["skalle","dödskalle","kranium"]}}
+{"nl":"neurofibromatose","tr":{"en":["neurofibromatosis"],"fr":["neurofibromatose","neurofibromatoses"]}}
+{"nl":"neurofysiologie","tr":{"en":["neurophysiology"],"es":["neurofisiología"],"fr":["neurophysiologie"],"it":["neurofisiologia"]}}
+{"nl":"neurohypofyse","tr":{"en":["posterior pituitary","neurohypophysis","pars nervosa"],"fr":["neurohypophyse"],"pt":["neuroipófise"]}}
+{"nl":"neurologie","tr":{"en":["neurology","clinical neurology"],"es":["neurología"],"fr":["neurologie"],"pt":["neurologia"]}}
+{"nl":"neurologisch","tr":{"en":["neurological","neurologic"],"es":["neurológico"],"fr":["neurologique"],"it":["neurologico"],"pt":["neurológico"]}}
+{"nl":"neuron","tr":{"en":["nerve cell","neuron"],"es":["neurona"],"fr":["cellule nerveuse","neurone"],"it":["neurocito","neurone"],"pt":["neurônio","neurônios","neurónio"]}}
+{"nl":"neuroot","tr":{"en":["neurotic","psychoneurotic","mental case"],"it":["neurotico","nevrotico"],"pt":["neurótica","neurótico"]}}
+{"nl":"neuropathie","tr":{"en":["neuropathy"],"es":["neuropatía"],"fr":["neuropathie"],"pt":["neuropatia"]}}
+{"nl":"neuropsychologie","tr":{"en":["physiological psychology","neuropsychology","psychophysiology"],"es":["psicofisiología"],"fr":["psychophysiologie"],"it":["neuropsicologia"],"pt":["psicofisiologia"]}}
+{"nl":"neurose","tr":{"en":["neurosis","neuroticism","psychoneurosis"],"es":["neurosis"],"fr":["neuroticisme","névrose"],"it":["neurosi","nevrosi","psiconeurosi"],"pt":["neurose","obsessão neurótica"],"sv":["neuros"]}}
+{"nl":"neuroticisme","tr":{"en":["neurosis","neuroticism","psychoneurosis"],"es":["neurosis"],"fr":["neuroticisme","névrose"],"it":["neurosi","nevrosi","psiconeurosi"],"pt":["neurose","obsessão neurótica"],"sv":["neuros"]}}
+{"nl":"neuroticus","tr":{"en":["neurotic","psychoneurotic","mental case"],"it":["neurotico","nevrotico"],"pt":["neurótica","neurótico"]}}
+{"nl":"neurotransmitter","tr":{"en":["neurotransmitter"],"es":["neurotransmisor"],"fr":["neuromédiateurs","neurotransmetteur","neurotransmetteurs"],"it":["neurotrasmettitore"],"pt":["neurotransmissores","neurotransmissor"]}}
+{"nl":"neurowetenschap","tr":{"en":["neuroscience"],"fr":["neuroscience","neurosciences"],"pt":["neurociencia","neurociência","neurologia"],"sv":["neurovetenskap"]}}
+{"nl":"neurowetenschappen","tr":{"en":["neuroscience"],"fr":["neuroscience","neurosciences"],"pt":["neurociencia","neurociência","neurologia"],"sv":["neurovetenskap"]}}
+{"nl":"neurowetenschapper","tr":{"en":["neuroscientist"]}}
+{"nl":"neus","tr":{"en":["smell","sense of smell","olfaction","kike"],"es":["olfato"],"fr":["flairer","odeur","odorat","youpin"],"it":["fiuto","naso","odorato"],"pt":["olfação","olfacto","olfato","judeu"],"sv":["lukt"]}}
+{"nl":"neusbeen","tr":{"en":["nasal","nasal bone","os nasale"],"fr":["nasal","os propre du nez"],"pt":["osso nasal"]}}
+{"nl":"neusbeentje","tr":{"en":["nasal","nasal bone","os nasale"],"fr":["nasal","os propre du nez"],"pt":["osso nasal"]}}
+{"nl":"neusbloeding","tr":{"en":["nosebleed","epistaxis"],"es":["epistaxis"],"fr":["saignement de nez","épistaxis"],"it":["epistassi","rinorragia","sangue al naso"],"pt":["epistaxe","epistaxis","hemorragia nasal"],"sv":["näsblod"]}}
+{"nl":"neuscatarre","tr":{"en":["rhinitis","coryza"],"es":["rinitis"],"fr":["coryza","rhinite"],"it":["coriza","corizza","rinite"],"pt":["coriza","rinite"]}}
+{"nl":"neuscorrectie","tr":{"en":["nose job","rhinoplasty"],"es":["rinoplastia"],"fr":["rhinoplastie"],"it":["rinoplastica"],"pt":["rinoplastia"]}}
+{"nl":"neusgat","tr":{"en":["nostril","anterior naris"],"es":["narina"],"fr":["narine","naseau","trou de nez"],"pt":["narina","venta"],"sv":["näsborre"]}}
+{"nl":"neusholte","tr":{"en":["nasal cavity"],"fr":["cavité nasale","cavités nasales","fosse nasale"],"pt":["fossa nasal"]}}
+{"nl":"neushoorn","tr":{"en":["rhinoceros","rhino"],"es":["rinoceronte"],"fr":["rhino","rhinocéros"],"it":["rinoceronte"],"pt":["rinoceronte"],"sv":["noshörning"]}}
+{"nl":"neus-keelholte","tr":{"en":["nasopharynx"],"pt":["nasofaringe"]}}
+{"nl":"neusklank","tr":{"en":["nasal consonant","nasal"],"fr":["consonne nasale","nasal"],"it":["nasale"],"pt":["consoante nasal","nasal"]}}
+{"nl":"neusknijper","tr":{"en":["pince-nez","barnacle goose","barnacle","branta leucopsis"],"es":["quevedos"],"fr":["pince-nez","barnacle goose","bernache nonnette","branta leucopsis"],"it":["branta leucopsis","oca dalle guance bianche","oca facciabianca"],"pt":["pince-nez","pincenez"]}}
+{"nl":"neusriem","tr":{"en":["noseband","nosepiece"],"fr":["bridge","pont"]}}
+{"nl":"neusschelp","tr":{"en":["turbinate bone","turbinate","turbinal"]}}
+{"nl":"neusspraak","tr":{"en":["twang","nasal twang"],"it":["gap!","accento nasale"]}}
+{"nl":"neustussenschot","tr":{"en":["nasal septum"],"fr":["septum nasal"],"pt":["septo nasal"]}}
+{"nl":"neusverkoudheid","tr":{"en":["cold","common cold"],"es":["gripe","resfriado","constipación"],"fr":["froid","rhume"],"it":["infreddatura","raffreddore"],"pt":["constipação","gripa","gripe"],"sv":["förkylning"]}}
+{"nl":"neusvocht","tr":{"en":["snot"],"es":["moco"],"fr":["morve","nouille"],"it":["moccio","moccolo"],"pt":["muco"],"sv":["snor"]}}
+{"nl":"neutelen","tr":{"en":["linger","dawdle"],"fr":["attarder"]}}
+{"nl":"neuten","tr":{"en":["nark"],"es":["chivar"]}}
+{"nl":"neutraal","tr":{"en":["neutral"],"es":["neutral"],"pt":["neutral","neutro"],"sv":["neutral"]}}
+{"nl":"neutral","tr":{"en":["neutral"],"fr":["neutre"],"it":["neutrale"]}}
+{"nl":"neutralisatie","tr":{"en":["neutralization","neutralisation","counteraction"],"es":["neutralización"],"fr":["neutralisation"],"it":["neutralizzazione"],"pt":["neutralização"]}}
+{"nl":"neutraliseren","tr":{"en":["counteract","countervail","neutralize","neutralise"],"es":["anular"],"fr":["annuler"],"it":["equilibrare","neutralizzare","mandare a monte","sventare"],"pt":["neutralizar","anular"]}}
+{"nl":"neutralisme","tr":{"en":["neutralism"],"es":["neutralidad"],"fr":["neutralisme"],"it":["neutralismo"]}}
+{"nl":"neutraliteit","tr":{"en":["neutrality"],"es":["neutralidad"],"fr":["neutralité"],"it":["neutralità"],"pt":["neutralidade","país neutro"]}}
+{"nl":"neutrino","tr":{"en":["neutrino"],"es":["neutrino"],"fr":["neutrino"],"it":["neutrino"],"pt":["neutrino"],"sv":["neutrino"]}}
+{"nl":"neutron","tr":{"en":["neutron"],"es":["neutrón"],"fr":["neutron"],"it":["neutrone"],"pt":["neutron","nêutron","neutrão"],"sv":["neutron"]}}
+{"nl":"neutronenbom","tr":{"en":["neutron bomb"],"fr":["bombe n","bombe à neutrons"],"it":["bomba al neutrone"],"pt":["bomba de nêutrons"],"sv":["neutronbomb"]}}
+{"nl":"neutronenster","tr":{"en":["pulsar","neutron star"],"es":["púlsar"],"fr":["pulsar","étoile à neutrons"],"it":["pulsar"],"pt":["pulsares","pulsar","estrela de nêutrons","estrelas de nêutrons"],"sv":["neutronstjärna"]}}
+{"nl":"neutronenvanger","tr":{"en":["absorber"],"fr":["absorbant"],"it":["assorbitore"]}}
+{"nl":"neutropenie","tr":{"en":["neutropenia"],"es":["neutropenia"],"fr":["neutropénie"],"pt":["neutropenia"]}}
+{"nl":"neutrum","tr":{"en":["neuter"],"it":["neutro"],"sv":["neutrum"]}}
+{"nl":"neuzelen","tr":{"en":["nag","peck","hen-peck"]}}
+{"nl":"neuzen","tr":{"en":["intrude","horn in","pry"],"fr":["nez"]}}
+{"nl":"neva","tr":{"en":["neva","neva river"],"fr":["neva"],"pt":["rio neva"]}}
+{"nl":"nevada","tr":{"en":["nevada","silver state","battle born state"],"es":["nevada"],"fr":["carson city","nv","nevada"],"pt":["nevada"]}}
+{"nl":"nevel","tr":{"en":["spray","galaxy","extragalactic nebula"],"es":["galaxia"],"fr":["galaxie","nébuleuse"],"it":["spruzzata","spruzzo","galassia"],"pt":["via láctea","galáxia","nebulosa"],"sv":["sprej","galax"]}}
+{"nl":"nevelbank","tr":{"en":["fogbank"]}}
+{"nl":"nevelblusser","tr":{"en":["fire extinguisher","extinguisher","asphyxiator"],"es":["extintor","matafuego","extinguidor"],"fr":["extincteur"],"it":["estintore","schiumogeno"],"pt":["extintor"]}}
+{"nl":"nevelbom","tr":{"en":["smoke bomb","smoke grenade"],"fr":["fumigène"],"it":["bomba fumogena","candelotto fumogeno"]}}
+{"nl":"nevelen","tr":{"en":["obscure","befog","becloud"],"fr":["brouiller","couvrir","obscurcir"],"it":["annebbiare"],"pt":["encobrir","esconder"],"sv":["förvirrad","skymma","förmörka"]}}
+{"nl":"nevelkamer","tr":{"en":["cloud chamber","wilson cloud chamber"],"fr":["chambre à brouillard"],"it":["camera a nube"],"pt":["câmara de wilson"]}}
+{"nl":"nevelmaand","tr":{"en":["november","nov"],"es":["noviembre"],"fr":["nicolas","novembre"],"it":["novembre"],"pt":["nazaré","novembro"],"sv":["november"]}}
+{"nl":"nevelvat","tr":{"en":["cloud chamber","wilson cloud chamber"],"fr":["chambre à brouillard"],"it":["camera a nube"],"pt":["câmara de wilson"]}}
+{"nl":"nevelvlek","tr":{"en":["nebula"],"es":["nebulosa"],"fr":["nébuleuse"],"it":["nebula","nebulosa"],"pt":["nebulosa","nebulosas"],"sv":["nebulosa"]}}
+{"nl":"neveneffect","tr":{"en":["side effect","fallout"],"fr":["effet indésirable","effet secondaire","retombée"],"it":["effetto collaterale"],"pt":["efeito secundário","efeito colateral"],"sv":["biverkning","biverkan"]}}
+{"nl":"nevenfiguur","tr":{"en":["walk-on"],"it":["comparsa"]}}
+{"nl":"neveninkomsten","tr":{"en":["extra","duplicate"],"fr":["complémentaire","surcoût"]}}
+{"nl":"nevenman","tr":{"en":["neighbor","neighbour"],"es":["vecino","vecina"],"fr":["voisin","voisine"],"it":["vicino"],"pt":["vizinha","vizinho"],"sv":["granne"]}}
+{"nl":"nevenproduct","tr":{"en":["by-product","byproduct","spin-off"],"es":["subproducto"],"fr":["dérivé","essaimage","opération de recentrage"],"it":["derivato","sottoprodotto"],"pt":["derivado","subprodutos"]}}
+{"nl":"nevenprodukt","tr":{"en":["by-product","byproduct","spin-off"],"es":["subproducto"],"fr":["dérivé","essaimage","opération de recentrage"],"it":["derivato","sottoprodotto"],"pt":["derivado","subprodutos"]}}
+{"nl":"nevenrol","tr":{"en":["walk-on"],"it":["comparsa"]}}
+{"nl":"nevenschikking","tr":{"en":["clause"],"es":["proposición","cláusula"],"fr":["clause","proposition"],"it":["frase","proposizione"],"pt":["cláusula","oração"],"sv":["sats"]}}
+{"nl":"newcastle","tr":{"en":["newcastle","newcastle-upon-tyne"],"fr":["newcastle"]}}
+{"nl":"newton","tr":{"en":["newton","n"],"es":["newton"],"fr":["newton"],"it":["newton"],"pt":["newton"]}}
+{"nl":"ney","tr":{"en":["ney","michel ney","duc d'elchingen"],"fr":["nay نای"],"pt":["michel ney"]}}
+{"nl":"nga","tr":{"en":["nga"]}}
+{"nl":"ngf","tr":{"en":["nerve growth factor","ngf"]}}
+{"nl":"ngo","tr":{"en":["ngo"],"es":["ong"],"fr":["ong"],"pt":["ong"],"sv":["ngo"]}}
+{"nl":"niacine","tr":{"en":["niacin","nicotinic acid"],"fr":["vitamine b3"],"pt":["niacina"]}}
+{"nl":"niamey","tr":{"en":["niamey","capital of niger"],"fr":["niamey"],"pt":["niamey"]}}
+{"nl":"nicaragua","tr":{"en":["nicaragua","republic of nicaragua"],"es":["nicaragua"],"fr":["nicaragua","salve a ti"],"it":["nicaragua"],"pt":["nicaragua","nicarágua"],"sv":["nicaragua"]}}
+{"nl":"nicaraguaans","tr":{"en":["nicaraguan"],"es":["nicaragüense"],"fr":["nicaraguayen"],"it":["nicaraguegno","nicaraguense","nicaraguese"]}}
+{"nl":"nice","tr":{"en":["nice"],"es":["niza"],"fr":["nice"],"it":["nizza"],"pt":["nice"]}}
+{"nl":"nicholas","tr":{"en":["nicholas","saint nicholas","st. nicholas"],"es":["nicolás"],"fr":["nicolas","nicolas de myre","saint nicolas"],"pt":["nicolau","nicolau de mira"],"sv":["nils","nikolaus"]}}
+{"nl":"nicht","tr":{"en":["niece","cousin","first cousin","cousin-german"],"es":["sobrino","sobrina","primo","prima"],"fr":["nièce","nièce fraternelle","nièce sororelle","cousin"],"it":["cugino","cugino di primo grado"],"pt":["sobrinha","sobrinho","prima","primo"],"sv":["brorsdotter","systerdotter","niece","kusin"]}}
+{"nl":"nichtje","tr":{"en":["niece"],"es":["sobrino","sobrina"],"fr":["nièce","nièce fraternelle","nièce sororelle"],"pt":["sobrinha","sobrinho"],"sv":["brorsdotter","systerdotter","niece"]}}
+{"nl":"nicolaas","tr":{"en":["nicholas","saint nicholas","st. nicholas"],"es":["nicolás"],"fr":["nicolas","nicolas de myre","saint nicolas"],"pt":["nicolau","nicolau de mira"],"sv":["nils","nikolaus"]}}
+{"nl":"nicosia","tr":{"en":["nicosia","capital of cyprus"],"fr":["nicosie"],"it":["nicosia"],"pt":["nicósia"]}}
+{"nl":"nicotine","tr":{"en":["nicotine"],"es":["nicotina"],"fr":["nicotine"],"it":["nicotina"],"pt":["nicotina"],"sv":["nikotin"]}}
+{"nl":"nicotinezuur","tr":{"en":["niacin","nicotinic acid"],"fr":["vitamine b3"],"pt":["niacina"]}}
+{"nl":"nielsen","tr":{"en":["nielsen","carl nielsen","carl august nielsen"],"pt":["carl nielsen"]}}
+{"nl":"niemendalletje","tr":{"en":["bric-a-brac","knickknack","nicknack"],"fr":["bric-à-brac"],"it":["bagatella","bazzecola","bric-a-brac"],"pt":["quinquilharias"]}}
+{"nl":"nier","tr":{"en":["kidney","cardioid"],"es":["riñón","cardioide"],"fr":["rein","rognon","cardioïde"],"it":["rene"],"pt":["rim","cardióide"],"sv":["njure"]}}
+{"nl":"nierbekken","tr":{"en":["pelvis","renal pelvis"],"fr":["bassin","pelvis"],"it":["bacinello","bacinetto","pelvi"],"pt":["pelve renal"]}}
+{"nl":"nierdialyse","tr":{"en":["dialysis","hemodialysis","haemodialysis"],"es":["hemodiálisis"],"fr":["dialyse","hémodialyse"],"it":["dialisi","emodialisi"],"pt":["diálise","hemodialise","hemodiálise"]}}
+{"nl":"nierembergia","tr":{"en":["cupflower","nierembergia"],"es":["nierembergia"]}}
+{"nl":"niersteen","tr":{"en":["kidney stone","urinary calculus","nephrolith"],"fr":["calcul rénal","calculs rénaux"],"it":["calcolo renale","nefrolito"],"pt":["cálculo renal","pedra no rim"],"sv":["njursten"]}}
+{"nl":"niervet","tr":{"en":["suet"],"fr":["graisse de rognon","suif"],"it":["gap!","grasso di rognone"],"pt":["sebo"]}}
+{"nl":"niet","tr":{"en":["not","non"],"es":["no"],"fr":["ne","niet","non"],"it":["neanche","no","non"],"pt":["não"],"sv":["inte","ej","icke"]}}
+{"nl":"nietapparaat","tr":{"en":["stapler","stapling machine"],"fr":["agrafeuse","brocheuse"],"it":["cucitrice","graffatrice","pinzatrice"],"pt":["agrafador","grampeador"]}}
+{"nl":"niet-bestaand","tr":{"en":["nonexistent"]}}
+{"nl":"nietdeug","tr":{"en":["terror","brat","little terror","imp"],"es":["diablo","bicho"],"fr":["effroi","terreur","terrorisme","fripouille"],"it":["peste","terremoto","birba","birbante"],"pt":["diabrete"]}}
+{"nl":"nieten","tr":{"en":["staple"],"es":["grapar"],"pt":["agrafar","grampear"]}}
+{"nl":"nieter","tr":{"en":["riveting machine","riveter","rivetter"],"it":["chiodatrice","ribaditrice","rivettatrice"]}}
+{"nl":"niet-geleidend","tr":{"en":["nonconductive","nonconducting","non-conducting"]}}
+{"nl":"nietig","tr":{"en":["small","little","puny","runty"],"es":["chico","pequeño","menudo","flojo"],"fr":["faible","jeune","petit"],"it":["breve","piccino","piccolo"],"pt":["pequena","pequeno"],"sv":["liten"]}}
+{"nl":"nietigheid","tr":{"en":["invalidity","invalidness"],"it":["invalidità"]}}
+{"nl":"nietigverklaring","tr":{"en":["annulment","invalidation"],"es":["anulación","invalidación"],"it":["annullamento","invalidamento","invalidazione"],"pt":["anulação"]}}
+{"nl":"niet-lid","tr":{"en":["foreigner","outsider"],"es":["intruso","marginado"],"fr":["étranger","étrangère"],"pt":["estrangeiro","forasteiro","marginal"]}}
+{"nl":"nietmachine","tr":{"en":["riveting machine","riveter","rivetter","stapler"],"fr":["agrafeuse","brocheuse"],"it":["chiodatrice","ribaditrice","rivettatrice","cucitrice"],"pt":["agrafador","grampeador"]}}
+{"nl":"niet-nakoming","tr":{"en":["default","nonpayment","nonremittal"],"es":["mora"],"fr":["non-paiement"],"it":["mancato pagamento"],"pt":["inadimplência"]}}
+{"nl":"niet-ontvankelijk","tr":{"en":["inadmissible"],"es":["inadmisible"],"fr":["inadmissible"],"it":["inammissibile"],"pt":["inadmissível"],"sv":["otillåtlig"]}}
+{"nl":"niet-overdraagbaar","tr":{"en":["unportable"]}}
+{"nl":"nietpistool","tr":{"en":["stapler","stapling machine"],"fr":["agrafeuse","brocheuse"],"it":["cucitrice","graffatrice","pinzatrice"],"pt":["agrafador","grampeador"]}}
+{"nl":"nietsnut","tr":{"en":["goldbrick","goof-off","ne'er-do-well","insect"],"es":["insecto","insecta"],"fr":["bon à rien","fainéant","voyou"],"it":["battifiacca","bighellone","buono a nulla","bestia"],"pt":["zero à esquerda","insectos","hemípteros","insecto"],"sv":["insekt"]}}
+{"nl":"niettang","tr":{"en":["stapler","stapling machine"],"fr":["agrafeuse","brocheuse"],"it":["cucitrice","graffatrice","pinzatrice"],"pt":["agrafador","grampeador"]}}
+{"nl":"niet-zijn","tr":{"en":["nonbeing"]}}
+{"nl":"nieuw","tr":{"en":["new"],"es":["nuevo"],"fr":["autre","neuf","nouveau"],"it":["nuovo"],"pt":["novo"],"sv":["ny"]}}
+{"nl":"nieuw-amsterdam","tr":{"en":["new amsterdam"],"fr":["nouvelle-amsterdam"],"pt":["nova amsterdã","novaiorque"]}}
+{"nl":"nieuw-caledonië","tr":{"en":["new caledonia"],"fr":["nouvelle-calédonie"],"pt":["nova caledónia","nova caledônia"]}}
+{"nl":"nieuweling","tr":{"en":["newcomer","fledgling","fledgeling"],"es":["newbie"],"fr":["arpette","bizut","newbie"],"it":["neofita"],"pt":["iniciante","novato"],"sv":["nybörjare","nykomling"]}}
+{"nl":"nieuw-engeland","tr":{"en":["new england"],"fr":["nouvelle-angleterre"],"it":["new england","nuova inghilterra"],"pt":["nova inglaterra"]}}
+{"nl":"nieuwgeborene","tr":{"en":["neonate","newborn","newborn infant","baby"],"es":["neonato"],"fr":["nouveau-né","bébé","nourrisson","sœur"],"pt":["garota"]}}
+{"nl":"nieuwgrieks","tr":{"en":["modern greek","new greek","romaic","demotic"],"es":["demótico","romaic","romaico"],"fr":["grec moderne","néo-grec"],"pt":["grego moderno"]}}
+{"nl":"nieuw-guinea","tr":{"en":["new guinea"],"fr":["nouvelle guinée","nouvelle-guinée","papouasie"],"it":["nuova guinea"],"pt":["nova guiné"]}}
+{"nl":"nieuwigheid","tr":{"en":["novelty","freshness"],"es":["novedad"],"fr":["fraîcheur","nouveauté"],"it":["novità","originalità"],"pt":["novidade"],"sv":["nyhet"]}}
+{"nl":"nieuwjaar","tr":{"en":["new year","new year's day","new year's","january 1"],"fr":["jour de l'an","jour de l’an","nouvel an","1er janvier"],"it":["capodanno","capo d'anno"],"pt":["ano novo"]}}
+{"nl":"nieuwjaarsdag","tr":{"en":["new year's day","new year's","january 1"],"fr":["1er janvier","jour de l'an"],"it":["capodanno","capo d'anno"],"pt":["ano novo"]}}
+{"nl":"nieuwkomeling","tr":{"en":["upstart","parvenu","nouveau-riche"],"es":["advenedizo","advenediza","arribista"],"fr":["nouveau riche","parvenu"],"it":["arricchito","arrivato","parvenu"]}}
+{"nl":"nieuwkomer","tr":{"en":["newcomer","fledgling","fledgeling","cub"],"es":["newbie","novato","aprendiz","rookie"],"fr":["arpette","bizut","newbie","blanc-bec"],"it":["neofita","cucciolo","novellino","pischello"],"pt":["iniciante","novato","rookie"],"sv":["nybörjare","nykomling","gröngöling"]}}
+{"nl":"nieuwlichter","tr":{"en":["modernist"],"it":["modernista"]}}
+{"nl":"nieuwprijs","tr":{"en":["purchase price"],"fr":["prix d'achat"],"it":["prezzo d'acquisto"]}}
+{"nl":"nieuws","tr":{"en":["news program","news show","news","intelligence"],"es":["noticias","noticiario"],"fr":["actualité"],"it":["notiziario","notizia","novella","novità"],"pt":["telejornais","notícias","informação"],"sv":["nyhet","nyheter"]}}
+{"nl":"nieuwsagentschap","tr":{"en":["news agency","press agency","wire service"],"fr":["agence de nouvelles","agence de presse"],"it":["agenzia di stampa"],"pt":["agências de notícias","agência de notícias"]}}
+{"nl":"nieuwsanker","tr":{"en":["anchor","anchorman","anchorperson"],"fr":["ancre","ancrer","présentateur"],"pt":["âncora"],"sv":["nyhetsankare"]}}
+{"nl":"nieuwsberichten","tr":{"en":["newscast"],"es":["noticiero","noticiario"],"pt":["noticiário"]}}
+{"nl":"nieuwsblad","tr":{"en":["newspaper","paper","daily"],"es":["diario","periódico"],"fr":["journal","jour","journalier","journellement"],"it":["giornale","quotidiano"],"pt":["jornal","folha","papel de periódico","diário"],"sv":["tidning","dagstidning","morgontidning"]}}
+{"nl":"nieuwsbrief","tr":{"en":["newsletter","newssheet"],"fr":["cyberlettre","infolettre","lettre d'information"],"it":["bollettino"],"pt":["boletim informativo","newsletter"]}}
+{"nl":"nieuwsdienst","tr":{"en":["news agency","press agency","wire service"],"fr":["agence de nouvelles","agence de presse"],"it":["agenzia di stampa"],"pt":["agências de notícias","agência de notícias"]}}
+{"nl":"nieuwsgaarder","tr":{"en":["journalist"],"es":["periodista"],"fr":["journaliste"],"it":["articolista","giornalista"],"pt":["jornalista","jornalistas","periodista"],"sv":["journalist"]}}
+{"nl":"nieuwsgierig","tr":{"en":["curious"],"es":["curioso"],"it":["curioso","incuriosito"],"pt":["curioso"],"sv":["nyfiken"]}}
+{"nl":"nieuwsgierigheid","tr":{"en":["curiosity","wonder","curiousness","inquisitiveness"],"es":["curiosidad"],"fr":["curiosité"],"it":["curiosità"],"pt":["curiosidade"],"sv":["nyfikenhet"]}}
+{"nl":"nieuwsjager","tr":{"en":["gossip","gossiper","gossipmonger"],"es":["chismosa","cotilla","chismoso"],"fr":["cancan","commérage"],"it":["abbaiatore","chiacchierone","comare"]}}
+{"nl":"nieuwslezer","tr":{"en":["newsreader","news reader","anchor","anchorman"],"fr":["ancre","ancrer","présentateur"],"pt":["clientes de usenet","âncora"],"sv":["nyhetsankare"]}}
+{"nl":"nieuwswaarde","tr":{"en":["newsworthiness","news"],"fr":["actualité"]}}
+{"nl":"nieuwtje","tr":{"en":["novelty","freshness","news item"],"es":["novedad","noticia"],"fr":["fraîcheur","nouveauté","article de forum"],"it":["novità","originalità","articolo","notizia"],"pt":["novidade","notícia"],"sv":["nyhet"]}}
+{"nl":"nieuwtjesjager","tr":{"en":["gossip","gossiper","gossipmonger"],"es":["chismosa","cotilla","chismoso"],"fr":["cancan","commérage"],"it":["abbaiatore","chiacchierone","comare"]}}
+{"nl":"nieuwvorming","tr":{"en":["neologism","neology","coinage"],"fr":["néologisme"],"it":["neoformazione","neologismo"],"pt":["neologismo"]}}
+{"nl":"nieuw-zeeland","tr":{"en":["new zealand"],"fr":["nouvelle-zélande"],"it":["nuova zelanda"],"pt":["nova zelândia"]}}
+{"nl":"nieuw-zeelander","tr":{"en":["new zealander","kiwi"],"es":["kiwi","neozelandés","neocelandés"],"fr":["apterygidae","apterygiformes","aptérygidés"],"it":["neozelandese"],"pt":["neozelandês"]}}
+{"nl":"nieuw-zuid-wales","tr":{"en":["new south wales"],"fr":["nouvelle-galles du sud","nouvelle-galles-du-sud"],"pt":["nova gales do sul"]}}
+{"nl":"niezen","tr":{"en":["sneeze"],"es":["estornudar"],"fr":["éternuement","éternuer"],"it":["starnutare","starnutire","sternutare"],"pt":["espirrar"],"sv":["nysa"]}}
+{"nl":"niger","tr":{"en":["niger","republic of niger"],"es":["níger"],"fr":["niger"],"it":["niger"],"pt":["niger","níger"],"sv":["niger"]}}
+{"nl":"nigeria","tr":{"en":["nigeria"],"es":["nigeria"],"fr":["nigeria"],"it":["nigeria"],"pt":["nigeria","nigéria"],"sv":["nigeria"]}}
+{"nl":"nigeriaan","tr":{"en":["nigerian"],"es":["nigeriano"],"fr":["nigérian"],"it":["nigeriano"]}}
+{"nl":"nigeriaans","tr":{"en":["nicaraguan","nigerian"],"es":["nicaragüense","nigeriano"],"fr":["nicaraguayen","nigérian"],"it":["nicaraguegno","nicaraguense","nicaraguese"],"pt":["nigeriano"]}}
+{"nl":"nigeriaanse","tr":{"en":["nigerian"],"es":["nigeriano"],"fr":["nigérian"],"it":["nigeriano"]}}
+{"nl":"nihilisme","tr":{"en":["nihilism"],"es":["nihilismo"],"it":["nichilismo","nihilismo"],"pt":["niilismo"]}}
+{"nl":"nihilist","tr":{"en":["nihilist","anarchist","syndicalist"],"es":["anarquista","nihilista","sindicalista"],"fr":["anarchiste","syndicaliste"],"it":["nichilista","nihilista","anarchico"],"pt":["anarquista"],"sv":["anarkist","syndikalist"]}}
+{"nl":"nihilistisch","tr":{"en":["nihilistic"],"es":["nihilismo","nihilista"],"it":["nichilista","nullista"]}}
+{"nl":"nijd","tr":{"en":["envy","enviousness"],"es":["envidia"],"fr":["envie","envier"],"it":["invidia"],"pt":["ciumes","inveja"],"sv":["avundsjuka"]}}
+{"nl":"nijdas","tr":{"en":["crab","crabby person","grouch","grump"],"es":["gruñón"],"fr":["crabe","araignée","manivelle"],"it":["neurastenico","nevrastenico"],"pt":["pessoa geniosa"]}}
+{"nl":"nijdig","tr":{"en":["covetous","envious","jealous"],"es":["celoso","envidioso"],"fr":["envieux","jaloux"],"pt":["ciumento","invejosa","invejoso"],"sv":["avundsjuk","misundsam"]}}
+{"nl":"nijdnagel","tr":{"en":["hangnail","agnail"],"es":["padrastro"],"it":["pipita"],"pt":["espigão"]}}
+{"nl":"nijgen","tr":{"en":["submit","bow","defer","curtsy"],"es":["acceder","consentir"],"fr":["admettre","arc","différer"],"it":["cedere","sottomettersi"],"pt":["aceder","cortejar"],"sv":["hänskjuta","niga"]}}
+{"nl":"nijging","tr":{"en":["curtsy","curtsey"],"it":["reverenza","riverenza"],"pt":["mesura","reverência"]}}
+{"nl":"nijl","tr":{"en":["nile","nile river"],"es":["nilo"],"fr":["nil"],"it":["nilo"],"pt":["nilo","rio nilo"],"sv":["nilen"]}}
+{"nl":"nijlpaard","tr":{"en":["hippopotamus","hippo","river horse"],"es":["hipopótamo"],"fr":["hippopotame","hippopotamus","hippopotamus amphibius"],"it":["hippopotamus amphibius","ippopotamo"],"pt":["hipopótamo-comum","hipopótamo"],"sv":["flodhäst"]}}
+{"nl":"nijmegen","tr":{"en":["nijmegen"],"fr":["nimègue"],"pt":["nimegue"]}}
+{"nl":"nijnagel","tr":{"en":["hangnail","agnail"],"es":["padrastro"],"it":["pipita"],"pt":["espigão"]}}
+{"nl":"nijpen","tr":{"en":["alarm","alert"],"es":["alarmar"],"fr":["alerter","avertir"],"it":["allarmare","allertare","sgomentare"],"pt":["alarmar","alertar"]}}
+{"nl":"nijper","tr":{"en":["pincer","pair of pincers","tweezer"],"it":["tenaglia","tenaglie"],"pt":["pinça","tenazes"]}}
+{"nl":"nijptang","tr":{"en":["pincer","pair of pincers","tweezer"],"it":["tenaglia","tenaglie"],"pt":["pinça","tenazes"]}}
+{"nl":"nijpverhoor","tr":{"en":["third degree"]}}
+{"nl":"nijverheid","tr":{"en":["industry","manufacture"],"es":["industria"],"fr":["fabrication","industrie"],"it":["industria"],"pt":["indústria","manufatura","empresa industrial"],"sv":["industri"]}}
+{"nl":"nikab","tr":{"en":["yashmak","yashmac"],"es":["nicab"],"fr":["litham","niqab","voile"],"pt":["niqab"],"sv":["niqab","nikab"]}}
+{"nl":"nike","tr":{"en":["nike"],"es":["niké"],"fr":["boiteux rigolant","niké"],"pt":["nice"],"sv":["nike"]}}
+{"nl":"nikè","tr":{"en":["nike"],"es":["niké"],"fr":["boiteux rigolant","niké"],"pt":["nice"],"sv":["nike"]}}
+{"nl":"nikkel","tr":{"en":["nickel","ni","atomic number 28"],"es":["níquel"],"fr":["ni","nickel"],"it":["nichel","nichelio","nickel"],"pt":["niquel","níquel"],"sv":["nickel"]}}
+{"nl":"niks","tr":{"en":["nothing","nil","nix"],"es":["nada","cero","nulo"],"fr":["ne...rien or rien","nixe","néant"],"it":["niente"],"pt":["coisa alguma","nada","nenhuma coisa"],"sv":["ingenting","noll","nolla"]}}
+{"nl":"niksen","tr":{"en":["bum","bum around","bum about"],"it":["ciondolare","indugiare","meriggiare"]}}
+{"nl":"nimbus","tr":{"en":["aura","aureole","halo","nimbus"],"es":["nimbo"],"fr":["aura","auréole","halo","nimbe"],"it":["aureola","nimbo","nembo"],"pt":["aura","auréola","halo","nimbo"],"sv":["gloria"]}}
+{"nl":"nimf","tr":{"en":["nymph"],"es":["ninfa"],"fr":["nymphe"],"it":["ninfa","pupa"],"pt":["ninfas","ninfa"],"sv":["nymf"]}}
+{"nl":"nimitz","tr":{"en":["nimitz","chester nimitz","chester william nimitz"],"fr":["nimitz"]}}
+{"nl":"nimrod","tr":{"en":["sport","sportsman","sportswoman"],"es":["deportista"],"fr":["sport","sportif","sportive"],"it":["sportivo"],"pt":["desportista","esportista","esportiva"]}}
+{"nl":"ninja","tr":{"en":["ninja"],"es":["ninja"],"fr":["ninja"],"pt":["ninja"],"sv":["ninja"]}}
+{"nl":"ninon","tr":{"en":["ninon"]}}
+{"nl":"niobium","tr":{"en":["columbium","niobium","nb","atomic number 41"],"es":["niobio"],"fr":["columbium","niobium"],"it":["columbio","nb","niobio"],"pt":["niobio","nióbio"],"sv":["niob"]}}
+{"nl":"nipje","tr":{"en":["sip"],"es":["trago","sorbo"],"fr":["gorgée"],"it":["centellino","centello","sorso"],"pt":["gole"],"sv":["slurk"]}}
+{"nl":"nippel","tr":{"en":["nipple","mammilla","mamilla"],"es":["teta","pezón","niple"],"fr":["bouton","mamelon","mésange"],"it":["capezzolo"],"pt":["bico de mamadeira","bico do seio","chupadouro"],"sv":["bröstvårta","nippel","spene"]}}
+{"nl":"nippon","tr":{"en":["japan","nippon","nihon"],"es":["japón"],"fr":["japon"],"pt":["japão"],"sv":["japan"]}}
+{"nl":"nirwana","tr":{"en":["eden","paradise","nirvana","enlightenment"],"es":["cielo","paraíso","edén","nirvana"],"fr":["ciel","nirvana","paradis","nirvāna"],"it":["eden","paradiso","nirvana"],"pt":["paraíso","alturas","céu","nirvana"],"sv":["himmel","paradis","himmelrike"]}}
+{"nl":"nis","tr":{"en":["recess","recession","niche"],"es":["hueco"],"fr":["coin","créneau","niche"],"it":["nicchia"],"pt":["nicho"],"sv":["vrå","nisch"]}}
+{"nl":"nissenhut","tr":{"en":["nissen hut","quonset hut"],"pt":["barracão nissen"]}}
+{"nl":"nist","tr":{"en":["nist"],"fr":["nist"]}}
+{"nl":"nitraat","tr":{"en":["nitrate"],"fr":["ammonium","azotate","nitrate"],"it":["nitrato"],"pt":["nitratos","azotato","nitrato"]}}
+{"nl":"nitraatmeststof","tr":{"en":["nitrate"],"fr":["ammonium","azotate","nitrate"],"it":["nitrato"],"pt":["nitratos","azotato","nitrato"]}}
+{"nl":"nitride","tr":{"en":["nitride"],"es":["nitruro"],"fr":["nitride","nitrure"],"pt":["nitreto"],"sv":["nitrid"]}}
+{"nl":"nitriet","tr":{"en":["nitrite"],"es":["nitrito"],"fr":["nitrite","nitrites"],"it":["nitrito"],"pt":["nitrito"]}}
+{"nl":"nitrieten","tr":{"en":["nitrite"],"es":["nitrito"],"fr":["nitrite","nitrites"],"it":["nitrito"],"pt":["nitrito"]}}
+{"nl":"nitrificatie","tr":{"en":["nitrification"],"it":["nitrificazione"],"pt":["nitrificação"]}}
+{"nl":"nitril","tr":{"en":["cyanide","nitrile","nitril"],"es":["cianuro","prusiato","nitrilo"],"fr":["cyanure","groupement nitrile","nitrile"],"it":["cianuro","prussiato"],"pt":["cianetos","cianeto","cianureto","nitrila"],"sv":["cyanid"]}}
+{"nl":"nitrogeen","tr":{"en":["nitrogen","n","atomic number 7"],"es":["nitrógeno"],"fr":["azote","nitrogène"],"it":["azoto","nitrogeno"],"pt":["azoto","nitrogénio","nitrogênio"]}}
+{"nl":"nitroglycerine","tr":{"en":["nitroglycerin","nitroglycerine","trinitroglycerin"],"fr":["nitroglycérine","trinitrine","trinitroglycérine"],"it":["nitroglicerina","trinitrina"],"pt":["nitroglicerina"]}}
+{"nl":"nitwit","tr":{"en":["jerk","dork","dimwit","nitwit"],"es":["simple","imbécil","bobo"],"fr":["four"],"it":["cretino","fessacchiotto","mamalucco"],"pt":["idiota"],"sv":["pappskalle"]}}
+{"nl":"niveau","tr":{"en":["degree","grade","level","elevation"],"es":["nivel","grado","altura"],"fr":["degré","niveau","échelle","altitude"],"it":["grado","livello","misura","elevatezza"],"pt":["grau","altitude","altura"],"sv":["grad"]}}
+{"nl":"nivelleren","tr":{"en":["even","even out"]}}
+{"nl":"nixon","tr":{"en":["nixon","richard nixon","richard m. nixon"],"fr":["richard milhous nixon","richard nixon"],"pt":["richard nixon"]}}
+{"nl":"nnw","tr":{"en":["north northwest","nor'-nor'-west","nnw"],"fr":["nno"]}}
+{"nl":"noach","tr":{"en":["noah"],"es":["noé"],"fr":["noé","noë"],"it":["noè"],"pt":["noé"],"sv":["noah"]}}
+{"nl":"nobel","tr":{"en":["noble"],"es":["noble"],"fr":["aristocratique","noble"],"pt":["nobre"],"sv":["ädel","nobel"]}}
+{"nl":"nobelium","tr":{"en":["nobelium","no","atomic number 102"],"es":["nobelio"],"fr":["no","nobélium","non"],"it":["nobelio"],"pt":["nobelio","nobélio"],"sv":["nobelium"]}}
+{"nl":"nobelprijs","tr":{"en":["nobel prize"],"fr":["prix nobel"],"it":["nobel","premio nobel"],"pt":["prêmio nobel"]}}
+{"nl":"noctua","tr":{"en":["noctua","genus noctua"],"fr":["chouette"]}}
+{"nl":"nocturne","tr":{"en":["nocturne","notturno"],"es":["nocturno"],"fr":["nocturne"],"it":["notturno"],"pt":["noturno"]}}
+{"nl":"noden","tr":{"en":["invite","ask in","ask over","ask round"],"es":["invitar","convidar"],"fr":["inviter"],"pt":["convidar","convocar","invitar"]}}
+{"nl":"nodig","tr":{"en":["necessary","essential","indispensable"],"es":["necesario","esencial","indispensable","imprescindible"],"fr":["nécessaire","essentiel","indispensable"],"it":["indispensabile","necessario","occorrente","essenziale"],"pt":["essencial","necessário","imprescindível","indispensável"],"sv":["nödvändig"]}}
+{"nl":"nodigen","tr":{"en":["invite","ask in","call for"],"es":["invitar","convocar","requerir"],"fr":["inviter","appeler","demander","exiger"],"pt":["convidar","convocar","requerer","solicitar"]}}
+{"nl":"noë","tr":{"en":["noah"],"es":["noé"],"fr":["noé","noë"],"it":["noè"],"pt":["noé"],"sv":["noah"]}}
+{"nl":"noedel","tr":{"en":["noodle"],"es":["fideo","tallarín"],"fr":["nouille","nouilles"],"pt":["macarrão","talharim"],"sv":["nudel"]}}
+{"nl":"noedels","tr":{"en":["pasta","alimentary paste"],"es":["pasta","pastas"],"fr":["coquillette","pâte","pâte alimentaire"],"it":["pasta","pasta asciutta","pastasciutta"],"pt":["massa alimentícia","massas","massas alimentícias"],"sv":["pasta"]}}
+{"nl":"noemen","tr":{"en":["mention","advert","bring up","name"],"es":["mencionar","nombrar","advertir","llamar"],"fr":["appeler","citer","dénommer","nommer"],"it":["accennare","citare","mentovare","battezzare"],"pt":["aludir","citar","mencionar","chamar"],"sv":["nämna","referera","omnämna","kalla"]}}
+{"nl":"noemer","tr":{"en":["denominator"],"es":["denominador"],"fr":["dénominateur"],"it":["denominatore"],"pt":["denominador"],"sv":["nämnare"]}}
+{"nl":"noemi","tr":{"en":["naomi","noemi"],"es":["noemí"],"fr":["believe","noemi","noémi"],"sv":["noomi"]}}
+{"nl":"noen","tr":{"en":["noon","twelve noon","high noon"],"es":["mediodía"],"fr":["midi"],"it":["mezzodì","mezzogiorno","sesta"],"pt":["meio dia","meio-dia"],"sv":["middag"]}}
+{"nl":"noenmaal","tr":{"en":["lunch","luncheon","tiffin"],"es":["comida","almuerzo","merienda"],"fr":["déjeuner","dîner","repas"],"it":["colazione","desinare","pranzo"],"pt":["almoço","lanche","merenda"],"sv":["middag","lunch"]}}
+{"nl":"noest","tr":{"en":["knot"],"es":["nudo"],"fr":["nœud"],"it":["nodo"]}}
+{"nl":"nog","tr":{"en":["even","yet","still"],"es":["ya","aún","todavía"],"fr":["encore","même","pourtant"],"it":["anche","ancor","ancora","tuttavia"],"pt":["ainda"],"sv":["än","ändå","ännu","fortfarande"]}}
+{"nl":"noga","tr":{"en":["nougat"],"es":["nougat"],"fr":["nougat","nougatine"],"sv":["nougat"]}}
+{"nl":"nok","tr":{"en":["roof peak","cam"],"es":["leva"],"fr":["came","nocken"],"it":["bocciolo","camma","eccentrico"],"pt":["came"]}}
+{"nl":"nokken","tr":{"en":["end","stop","finish"],"es":["terminar","parar","acabar"],"fr":["achever","arrêter","finir"],"it":["andare","concludere","concludersi"],"pt":["acabar","cessar","encerrar"],"sv":["sluta","ända","avsluta"]}}
+{"nl":"nokkenas","tr":{"en":["camshaft"],"fr":["arbre à cames"],"it":["albero a camme"],"pt":["árvore de cames"]}}
+{"nl":"nokpan","tr":{"en":["ridge tile"]}}
+{"nl":"noma","tr":{"en":["canker","canker sore"],"es":["llaga"]}}
+{"nl":"nomade","tr":{"en":["nomad"],"es":["nómada"],"fr":["nomadisme"],"it":["nomade"],"pt":["povo nómade","povo nômade","nomadismo"],"sv":["nomad"]}}
+{"nl":"nomen","tr":{"en":["substantive","noun"],"es":["substantivo","sustantivo","nombre"],"fr":["substantif","nom"],"it":["nome","sostantivo"],"pt":["substantivo","nome"],"sv":["substantiv","nomen"]}}
+{"nl":"nomenclatuur","tr":{"en":["roll","roster"],"es":["lista","nómina"],"fr":["liste"],"it":["elenco","ruolo"],"sv":["namnlängd"]}}
+{"nl":"nominalisme","tr":{"en":["nominalism"],"fr":["nominalisme"],"pt":["nominalismo"]}}
+{"nl":"nominalistische","tr":{"en":["nominalist"]}}
+{"nl":"nominatie","tr":{"en":["nomination","recommendation"],"fr":["candidature","désignation","recommandation"],"it":["investitura","raccomandazione"],"pt":["nomeação","recomendação"],"sv":["nominering"]}}
+{"nl":"nominatief","tr":{"en":["nominative","nominative case","subject case"],"fr":["nominatif"],"it":["nominativo"],"pt":["caso nominativo","nominativo"],"sv":["nominativ"]}}
+{"nl":"nomineren","tr":{"en":["nominate","propose"],"es":["proponer"],"fr":["nominer","proposer"],"it":["designare"],"pt":["designar","nomear","propor"]}}
+{"nl":"nomothetisch","tr":{"en":["nomothetic"],"fr":["nomothétique"]}}
+{"nl":"non","tr":{"en":["nun","sister","sis"],"es":["madre","hermana","monja"],"fr":["nonne","religieuse","religieux","infirmière"],"it":["suora","sorella"],"pt":["freiras","freira","madre","irmã"],"sv":["nunna","syster"]}}
+{"nl":"nonconformist","tr":{"en":["maverick"],"es":["cimarrón"]}}
+{"nl":"non-discriminatie","tr":{"en":["non-discrimination"]}}
+{"nl":"non-fictie","tr":{"en":["nonfiction","nonfictional prose"],"pt":["não-ficção"]}}
+{"nl":"non-fiction","tr":{"en":["nonfiction","nonfictional prose"],"pt":["não-ficção"]}}
+{"nl":"non-interventie","tr":{"en":["nonintervention","noninterference"],"fr":["non-intervention"],"it":["non interferenza","non intervento","non-interferenza"]}}
+{"nl":"nonius","tr":{"en":["vernier scale","vernier"],"fr":["vernier"],"it":["verniero"],"pt":["nônio","nónio"]}}
+{"nl":"nonkel","tr":{"en":["uncle"],"es":["tío"],"fr":["oncle","tonton"],"it":["zio"],"pt":["tio"],"sv":["far","mor","farbror"]}}
+{"nl":"nonnenkap","tr":{"en":["wimple"],"it":["soggolo"]}}
+{"nl":"nonnenklooster","tr":{"en":["convent","nunnery"],"es":["convento"],"fr":["couvent"],"it":["convento","monastero"],"pt":["conventos","convento"]}}
+{"nl":"nonnetje","tr":{"en":["nun","smew","mergus albellus"],"fr":["nonne","religieuse","harle piette","harles"],"it":["mergus albellus","pesciaiola"],"sv":["salskrake"]}}
+{"nl":"non-profitinstelling","tr":{"en":["nonprofit organization","nonprofit","not-for-profit"]}}
+{"nl":"non-profitorganisatie","tr":{"en":["nonprofit organization","nonprofit","not-for-profit"]}}
+{"nl":"nonsens","tr":{"en":["stuff","stuff and nonsense","hooey","balderdash"],"es":["tonterías","rollo","necedades","jerga"],"fr":["non-sens","baragouin","bêtise"],"pt":["conversa fútil"]}}
+{"nl":"nonsenspoëzie","tr":{"en":["amphigory","nonsense verse"]}}
+{"nl":"nood","tr":{"en":["distress","indigence","need","penury"],"es":["problema","pena","dolor","necesidad"],"fr":["détresse","besoin","manque","nécessité"],"it":["afflizione","problema","bisogno","indigenza"],"pt":["indigência","miséria"],"sv":["nöd","fattigdom"]}}
+{"nl":"noodanker","tr":{"en":["sheet anchor","waist anchor"]}}
+{"nl":"noodbrug","tr":{"en":["bailey bridge"],"fr":["pont bailey"]}}
+{"nl":"nooddruft","tr":{"en":["indigence","need","penury","poverty"],"es":["necesidad","miseria","pobreza"],"fr":["besoin","manque","nécessité","pauvreté"],"it":["bisogno","indigenza","miseria","angustia"],"pt":["indigência","miséria","pobreza","empobrecimento"],"sv":["nöd","fattigdom"]}}
+{"nl":"noodgebied","tr":{"en":["disaster area"],"fr":["zone sinistrée"]}}
+{"nl":"noodgeval","tr":{"en":["emergency","exigency","pinch"],"es":["emergencia","urgencia"],"fr":["crise","exigence","urgence"],"it":["emergenza"],"pt":["emergência","urgência"],"sv":["nöd","nödfall"]}}
+{"nl":"noodgreep","tr":{"en":["makeshift","stopgap","make-do"],"it":["ripiego"]}}
+{"nl":"noodhulp","tr":{"en":["temp","temporary","temporary worker"],"fr":["temp"],"it":["lavoratore temporaneo","temporaneo"]}}
+{"nl":"noodkachel","tr":{"en":["primus stove","primus"],"fr":["réchaud"]}}
+{"nl":"noodklok","tr":{"en":["tocsin","warning bell"]}}
+{"nl":"noodlanding","tr":{"en":["forced landing","emergency landing","crash landing"],"it":["atterraggio di fortuna"]}}
+{"nl":"noodlot","tr":{"en":["fortune","destiny","fate"],"es":["suerte","destino","fortuna"],"fr":["chance","destin","destinée"],"it":["gap!","caso della vita","circostanza della vita"],"pt":["circunstâncias","destino","sina"],"sv":["öde","lott"]}}
+{"nl":"noodmaatregel","tr":{"en":["makeshift","stopgap","make-do"],"it":["ripiego"]}}
+{"nl":"noodrem","tr":{"en":["hand brake","emergency","emergency brake"],"fr":["frein de stationnement","frein à main"],"sv":["nödbroms"]}}
+{"nl":"noodsein","tr":{"en":["alarm","alert","warning signal","distress signal"],"es":["alerta","alarma"],"fr":["alarme","alarum","alerte","signal de détresse"],"it":["allarme","avvisatore","sos"],"pt":["alarmes","alarme","chamado às armas"]}}
+{"nl":"noodsignaal","tr":{"en":["distress signal","distress call"],"fr":["signal de détresse","détresse"],"it":["sos"]}}
+{"nl":"noodsituatie","tr":{"en":["crisis","exigency"],"es":["crisis","necesidad","urgencia","exigencia"],"fr":["crise"],"it":["crisi"],"pt":["crise","exigência"],"sv":["kris"]}}
+{"nl":"noodsprong","tr":{"en":["desperate measure"]}}
+{"nl":"noodtij","tr":{"en":["springtide"]}}
+{"nl":"noodtoestand","tr":{"en":["crisis","exigency"],"es":["crisis","necesidad","urgencia","exigencia"],"fr":["crise"],"it":["crisi"],"pt":["crise","exigência"],"sv":["kris"]}}
+{"nl":"nooduitgang","tr":{"en":["fire escape","emergency exit"],"fr":["sortie de secours","échelle de sauvetage"],"it":["scala di sicurezza","uscita di sicurezza"],"pt":["saída de incêndio"],"sv":["nödutgång"]}}
+{"nl":"noodverband","tr":{"en":["makeshift","stopgap","make-do"],"it":["ripiego"]}}
+{"nl":"noodvoorraad","tr":{"en":["reserve","backlog","stockpile"],"es":["reserva"],"fr":["réserve"],"it":["riserva"],"pt":["acumulação","acúmulo","existências"],"sv":["reserv","reserver"]}}
+{"nl":"noodvoorziening","tr":{"en":["makeshift","stopgap","make-do"],"it":["ripiego"]}}
+{"nl":"noodweer","tr":{"en":["self-defense","self-defence","self-protection"],"es":["autodefensa"],"fr":["auto-défense","autodéfense","défense personnelle"],"it":["autodifesa"],"sv":["självförsvar"]}}
+{"nl":"noodzaak","tr":{"en":["necessity"],"fr":["nécessité"],"it":["bisogno","necessità","occorrenza"],"pt":["necessidade"]}}
+{"nl":"noodzakelijk","tr":{"en":["necessary","essential","indispensable"],"es":["necesario","esencial","indispensable","imprescindible"],"fr":["nécessaire","essentiel","indispensable"],"it":["indispensabile","necessario","occorrente","essenziale"],"pt":["essencial","necessário","imprescindível","indispensável"],"sv":["nödvändig"]}}
+{"nl":"noodzakelijkheid","tr":{"en":["necessity"],"fr":["nécessité"],"it":["bisogno","necessità","occorrenza"],"pt":["necessidade"]}}
+{"nl":"noodzaken","tr":{"en":["compel","oblige","obligate"],"es":["forzar","obligar"],"fr":["contraindre","imposer","obliger"],"it":["obbligare"],"pt":["compelir","constranger","forçar"]}}
+{"nl":"nooit","tr":{"en":["never","ne'er"],"es":["nunca","jamás"],"fr":["jamais"],"it":["mai","non"],"pt":["em tempo algum","jamais","nunca"],"sv":["aldrig"]}}
+{"nl":"noor","tr":{"en":["norwegian","norseman","norse"],"es":["noruego"],"fr":["norvégienne","norvégien"],"it":["norvegese"],"pt":["norueguês","norueguesa"],"sv":["norska","norsk","norrman"]}}
+{"nl":"noord-afrika","tr":{"en":["north africa"],"fr":["afrique du nord"],"pt":["norte de áfrica","áfrica setentrional","áfrica do norte"]}}
+{"nl":"noord-amerika","tr":{"en":["north america"],"fr":["amérique du nord"],"it":["america del nord","nord america"],"pt":["américa setentrional","américa do norte"],"sv":["nordamerika"]}}
+{"nl":"noordelijk","tr":{"en":["northerly","northern"],"es":["septentrional","norteño"],"fr":["septentrional"],"pt":["setentrional"]}}
+{"nl":"noordeling","tr":{"en":["northerner"]}}
+{"nl":"noorden","tr":{"en":["north","due north","northward","magnetic north"],"es":["norte"],"fr":["nord"],"it":["mezzanotte","settentrione"],"pt":["norte"],"sv":["norr","nord"]}}
+{"nl":"noorderlicht","tr":{"en":["aurora borealis","northern lights"],"fr":["aurore boréale"],"it":["aurora boreale"],"sv":["norrsken"]}}
+{"nl":"noorderling","tr":{"en":["northerner"]}}
+{"nl":"noord-europa","tr":{"en":["northern europe"],"fr":["europe du nord"]}}
+{"nl":"noord-ierland","tr":{"en":["northern ireland"],"fr":["irlande du nord"],"pt":["irlanda do norte"],"sv":["nordirland"]}}
+{"nl":"noordkant","tr":{"en":["north side"]}}
+{"nl":"noord-korea","tr":{"en":["north korea","d.p.r.k.","dprk"],"fr":["corée du nord"],"pt":["coreia do norte"],"sv":["nordkorea"]}}
+{"nl":"noordnoordwesten","tr":{"en":["north northwest","nor'-nor'-west","nnw"],"fr":["nno"]}}
+{"nl":"noordoostelijk","tr":{"en":["northeastern","northeasterly","northeast"],"fr":["nord-est"],"it":["gap!","che viene dal nordest","di nordest"],"pt":["do nordeste","nordestina","nordestino"]}}
+{"nl":"noordoosten","tr":{"en":["northeast","nor'-east","northeastward"],"es":["noreste","nordeste"],"fr":["nord-est"],"it":["ne","nord-est","nordest"],"pt":["nordeste"],"sv":["nordost"]}}
+{"nl":"noordpool","tr":{"en":["north pole","arctic","arctic zone","north frigid zone"],"es":["ártico"],"fr":["pôle nord","arctique"],"it":["polo nord","artide"],"pt":["polo norte","pólo norte","artico","ártico"],"sv":["nordpolen","arktis"]}}
+{"nl":"noordpoolcirkel","tr":{"en":["arctic circle"],"fr":["cercle arctique"],"pt":["círculo polar ártico"]}}
+{"nl":"noordpoolgebied","tr":{"en":["arctic","arctic zone","north frigid zone"],"es":["ártico"],"fr":["arctique"],"it":["artide"],"pt":["artico","ártico"],"sv":["arktis"]}}
+{"nl":"noordster","tr":{"en":["polaris","north star","pole star"],"fr":["alpha ursae minoris","etoile polaire"],"sv":["polstjärna"]}}
+{"nl":"noordwaarts","tr":{"en":["north"],"fr":["nord"],"it":["nord"],"pt":["nortista","nórdico"],"sv":["nordlig"]}}
+{"nl":"noordwestelijk","tr":{"en":["northwestern","northwesterly","northwest"],"es":["noroeste"],"fr":["nord-ouest"],"pt":["do noroeste"]}}
+{"nl":"noordwesten","tr":{"en":["northwest","nor'-west","northwestward"],"es":["noroeste"],"fr":["nw","offenbach","nord-ouest"],"it":["no","nord-ovest","nordovest"],"pt":["noroeste"]}}
+{"nl":"noordzee","tr":{"en":["north sea"],"fr":["mer du nord"],"pt":["mar do norte"],"sv":["nordsjön"]}}
+{"nl":"noorman","tr":{"en":["norwegian","norseman","norse","viking"],"es":["noruego","vikingo"],"fr":["norvégienne","norvégien","viking"],"it":["norvegese","vichingo"],"pt":["norueguês","norueguesa","vikings","viquingue"],"sv":["norska","norsk","norrman","viking"]}}
+{"nl":"noors","tr":{"en":["norwegian"],"es":["noruego"],"fr":["norvégienne","norvégien"],"pt":["língua norueguesa","norueguês"],"sv":["norska"]}}
+{"nl":"noorse","tr":{"en":["norwegian","norseman","norse"],"es":["noruego"],"fr":["norvégienne","norvégien"],"it":["norvegese"],"pt":["norueguês","norueguesa"],"sv":["norska","norsk","norrman"]}}
+{"nl":"noorwegen","tr":{"en":["norway","kingdom of norway","norge"],"es":["noruega"],"fr":["haram","norge","norvège"],"it":["norvegia"],"pt":["bairros da noruega","noruega","reino da noruega"],"sv":["norge"]}}
+{"nl":"noot","tr":{"en":["note","annotation","notation","tone"],"es":["nota","comentario","anotación","tono"],"fr":["annotation","note","ton"],"it":["annotazione","glossa","nota","tono"],"pt":["anotação","apontamento","nota","tom"],"sv":["not"]}}
+{"nl":"nootmuskaat","tr":{"en":["nutmeg"],"fr":["muscadier","noix de muscade","noix muscade"],"it":["noce moscata"],"pt":["noz moscada","noz-moscada"],"sv":["muskot","muskotnöt"]}}
+{"nl":"nop","tr":{"en":["stud","rivet","polka dot"],"fr":["rivet","point","pois"],"it":["pois","puntino"]}}
+{"nl":"nopen","tr":{"en":["compel","oblige","obligate"],"es":["forzar","obligar"],"fr":["contraindre","imposer","obliger"],"it":["obbligare"],"pt":["compelir","constranger","forçar"]}}
+{"nl":"nor","tr":{"en":["jail","jailhouse","gaol"],"es":["cárcel","trullo","talego"],"fr":["geôle","prison","taule"],"it":["carcere","ergastolo","gabbia"],"pt":["cadeia","cana","casa de detenção"]}}
+{"nl":"norfolkeiland","tr":{"en":["norfolk island"],"fr":["ile norfolk","norfolk","île norfolk"],"pt":["ilha norfolk"],"sv":["norfolkön"]}}
+{"nl":"norge","tr":{"en":["norway","kingdom of norway","norge"],"es":["noruega"],"fr":["haram","norge","norvège"],"it":["norvegia"],"pt":["bairros da noruega","noruega","reino da noruega"],"sv":["norge"]}}
+{"nl":"noria","tr":{"en":["noria"],"es":["noria"],"fr":["noria"],"it":["noria"],"pt":["nora"]}}
+{"nl":"norm","tr":{"en":["norm","standard","criterion","measure"],"es":["norma","regla","patrón","estándar"],"fr":["norme","référence","standard"],"it":["norma","criterio","pietra di paragone"],"pt":["norma","norma social","normas","critério"],"sv":["norm"]}}
+{"nl":"normaalglas","tr":{"en":["pyrex"],"fr":["pyrex"],"pt":["pyrex"]}}
+{"nl":"normaalkaars","tr":{"en":["candlepower","light intensity"],"es":["candela"],"fr":["bougie","intensité"]}}
+{"nl":"normaalverdeling","tr":{"en":["normal distribution","gaussian distribution"],"fr":["loi normale"],"pt":["distribuição normal"]}}
+{"nl":"normaalziendheid","tr":{"en":["emmetropia"],"pt":["emetropia"]}}
+{"nl":"normalisatie","tr":{"en":["standardization","standardisation","normalization"],"es":["estandarización","normalización"],"fr":["normalisation"],"it":["unificazione"],"pt":["estandardização","homologação","normalização"]}}
+{"nl":"normaliseren","tr":{"en":["normalize","normalise","renormalize"],"fr":["normaliser"],"it":["normalizzare"],"sv":["normalisera"]}}
+{"nl":"normaliteit","tr":{"en":["normality","normalcy"],"es":["normalidad"],"it":["normalità"],"pt":["normalidade"]}}
+{"nl":"normandie","tr":{"en":["normandie","normandy"],"es":["normandía"],"fr":["normandie"],"it":["normandia"],"pt":["normandia"],"sv":["normandie","normandiet"]}}
+{"nl":"normandië","tr":{"en":["normandie","normandy"],"es":["normandía"],"fr":["normandie"],"it":["normandia"],"pt":["normandia"],"sv":["normandie","normandiet"]}}
+{"nl":"normandisch","tr":{"en":["norman"],"es":["normando"],"fr":["normand"],"it":["normanno"],"pt":["normando"],"sv":["normandiska"]}}
+{"nl":"normatief","tr":{"en":["prescriptive","normative"],"es":["normativo"],"it":["nomotetico","normativo","precettivo"],"pt":["normativo"]}}
+{"nl":"normering","tr":{"en":["norm","standard","criterion","measure"],"es":["norma","regla","patrón","estándar"],"fr":["norme","référence","standard"],"it":["norma","criterio","pietra di paragone"],"pt":["norma","norma social","normas","critério"],"sv":["norm"]}}
+{"nl":"noroez","tr":{"en":["noruz","nowruz","nowrooz"],"es":["noruz"],"fr":["norouz"],"pt":["noruz"]}}
+{"nl":"norris","tr":{"en":["norris","frank norris"],"es":["norris"],"fr":["norris"]}}
+{"nl":"norsheid","tr":{"en":["abruptness","brusqueness","curtness"],"es":["sequedad"],"it":["asciuttezza","bruschezza","secchezza"]}}
+{"nl":"northamptonshire","tr":{"en":["northamptonshire"],"pt":["northamptonshire"]}}
+{"nl":"northrop","tr":{"en":["northrop","john howard northrop"],"es":["northrop"],"fr":["northrop corporation"]}}
+{"nl":"northumberland","tr":{"en":["northumberland"],"fr":["northumberland"],"pt":["northumberland"]}}
+{"nl":"nosologie","tr":{"en":["nosology","diagnostics"],"fr":["diagnostic","nosologie"],"it":["diagnostica","nosologia"]}}
+{"nl":"nostalgie","tr":{"en":["nostalgia"],"es":["nostalgia","añoranza"],"fr":["mal du pays","nostalgie"],"it":["desio","disio","nostalgia"],"pt":["anelo","nostalgia","saudade"],"sv":["nostalgi"]}}
+{"nl":"nostoc","tr":{"en":["nostoc"],"es":["nostoc"],"fr":["nostoc"]}}
+{"nl":"nota","tr":{"en":["bill","account","invoice","note"],"es":["recibo","factura","nota"],"fr":["compte","facture","facturer","note"],"it":["bolletta","bulletta","conto","annotazione"],"pt":["conta","contas","factura","nota"],"sv":["räkning","nota","faktura","anteckning"]}}
+{"nl":"notabele","tr":{"en":["luminary","leading light","guiding light"],"es":["notable"],"fr":["haine et passions","notabilité","notable"],"it":["autorità","luminare","notabile"],"pt":["notável"]}}
+{"nl":"notaris","tr":{"en":["notary","notary public"],"es":["notario"],"fr":["notaire","notaire public"],"it":["notaio"],"pt":["notário"]}}
+{"nl":"notatie","tr":{"en":["note","annotation","notation","notational system"],"es":["nota","comentario","anotación","notación"],"fr":["annotation","note","ton","notation"],"it":["annotazione","glossa","nota","notazione"],"pt":["anotação","apontamento","nota","notação"],"sv":["not"]}}
+{"nl":"notebomehout","tr":{"en":["walnut"],"fr":["noix","noyer"],"it":["noce"],"pt":["nogueira","nogueira-comum"]}}
+{"nl":"notebook","tr":{"en":["laptop","laptop computer"],"es":["portátil"],"fr":["ordinateur","ordinateur portable","portable"],"it":["laptop"],"pt":["lap top","laptops","computador portátil"],"sv":["portföljdator"]}}
+{"nl":"notedop","tr":{"en":["nutshell"],"fr":["coquille"],"sv":["nötskal"]}}
+{"nl":"notehout","tr":{"en":["walnut"],"fr":["noix","noyer"],"it":["noce"],"pt":["nogueira","nogueira-comum"]}}
+{"nl":"notelaar","tr":{"en":["walnut","walnut tree"],"es":["nogal","juglans","noguera"],"fr":["noix","noyer"],"it":["noce"],"pt":["juglans","nogueira","nogueira-comum"],"sv":["valnötsträ"]}}
+{"nl":"notenbalk","tr":{"en":["staff","stave"],"es":["varas","pauta","pentagrama"],"fr":["barreau","bâton","gaule"],"it":["pentagramma","rigo"],"pt":["pauta"]}}
+{"nl":"notenbomenhout","tr":{"en":["walnut"],"fr":["noix","noyer"],"it":["noce"],"pt":["nogueira","nogueira-comum"]}}
+{"nl":"notenboom","tr":{"en":["walnut","walnut tree"],"es":["nogal","juglans","noguera"],"fr":["noix","noyer"],"it":["noce"],"pt":["juglans","nogueira","nogueira-comum"],"sv":["valnötsträ"]}}
+{"nl":"notenbrood","tr":{"en":["nut bread"]}}
+{"nl":"notenbruin","tr":{"en":["hazel"],"fr":["noisetier","noisette"],"it":["nocciolo"],"pt":["aveleiro"]}}
+{"nl":"notenhout","tr":{"en":["walnut"],"fr":["noix","noyer"],"it":["noce"],"pt":["nogueira","nogueira-comum"]}}
+{"nl":"notenkraker","tr":{"en":["nutcracker"],"es":["cascanueces"],"fr":["casse-noix"],"it":["schiaccianoci"],"pt":["quebra-nozes"]}}
+{"nl":"notenpapier","tr":{"en":["music paper","score paper"]}}
+{"nl":"notenplukker","tr":{"en":["nutter","wacko","whacko"],"fr":["dingue"]}}
+{"nl":"notenschrift","tr":{"en":["musical notation"],"fr":["notation musicale","notation"],"it":["notazione musicale"],"pt":["notacao musical","notação musical"]}}
+{"nl":"noteren","tr":{"en":["note","take down"],"es":["apuntar","anotar"],"fr":["noter"],"it":["annotare","appuntare","segnare"],"pt":["anotar"]}}
+{"nl":"notie","tr":{"en":["understanding","apprehension","discernment","awareness"],"es":["comprensión","entendimiento","aprehensión","conocimiento"],"fr":["abord","compréhension","entente","connaissance"],"it":["comprensione","conoscenza","pensiero","consapevolezza"],"pt":["compreensão","discernimento","conhecimento","consciência"],"sv":["medvetande","insikt","medvetenhet"]}}
+{"nl":"notificatie","tr":{"en":["registration","enrollment","enrolment","notice"],"es":["registro","inscripción","registración","aviso"],"fr":["enregistrement","enrôlement","immatriculation","avis"],"it":["immatricolazione","intestazione","iscrizione","annuncio"],"pt":["inscrição","matricula","matrícula","anúncio"],"sv":["inskrivning","anslag"]}}
+{"nl":"notificeren","tr":{"en":["announce","denote","advise","notify"],"es":["anunciar","proclamar","participar","informar"],"fr":["annoncer","signifier","conseiller","informer"],"it":["annunciare","informare"],"pt":["mostrar","advertir","anunciar","avisar"],"sv":["meddela"]}}
+{"nl":"notifiëren","tr":{"en":["announce","denote"],"es":["anunciar","proclamar"],"fr":["annoncer","signifier"],"it":["annunciare"],"pt":["mostrar"]}}
+{"nl":"notitie","tr":{"en":["note","entry"],"es":["nota","entrada","registro"],"fr":["note","accès","entrée","élément"],"it":["annotazione","appunto","nota"],"pt":["nota","registro"],"sv":["anteckning","post"]}}
+{"nl":"notitieblok","tr":{"en":["pad","pad of paper","tablet"],"es":["bloc"],"fr":["comprimé","tablette"],"it":["blocchetto","blocchetto di carta","blocco"],"pt":["bloco"],"sv":["block"]}}
+{"nl":"notitieboekje","tr":{"en":["notebook"],"es":["cuaderno"],"fr":["bloc-note","cahier","calepin"],"it":["agenda","libretto","memorandum"],"pt":["caderno","livro de notas"],"sv":["block","anteckningsbok","skrivbok"]}}
+{"nl":"notoir","tr":{"en":["ill-famed","infamous","notorious"],"es":["infame","notorio"],"fr":["fameux","infâme","notoire"],"pt":["famigerado","infame","notório"],"sv":["ökänd"]}}
+{"nl":"notulen","tr":{"en":["minutes","proceedings","transactions","minute"],"es":["protocolo","acta","actas","minuto"],"fr":["compte rendu","procès-verbal","protocole","min"],"it":["resoconto","verbale","minuto","minuto primo"],"pt":["ata","minuta de reunião","minutos","minuto"],"sv":["minut"]}}
+{"nl":"notulenboek","tr":{"en":["minute book"],"it":["libro dei verbali"]}}
+{"nl":"nougat","tr":{"en":["nougat"],"es":["nougat"],"fr":["nougat","nougatine"],"sv":["nougat"]}}
+{"nl":"nous","tr":{"en":["mind","head","brain"],"es":["cabeza","mente","cerebro"],"fr":["cerveau","esprit","tête"],"it":["cervello","mente","pensiero"],"pt":["cabeça","mente","psique"],"sv":["sinne","förstånd","intellekt"]}}
+{"nl":"nouveauté","tr":{"en":["novelty","freshness"],"es":["novedad"],"fr":["fraîcheur","nouveauté"],"it":["novità","originalità"],"pt":["novidade"],"sv":["nyhet"]}}
+{"nl":"nova","tr":{"en":["nova"],"es":["nova"],"fr":["nova"],"it":["nova"],"pt":["nova"]}}
+{"nl":"novation","tr":{"en":["novation"]}}
+{"nl":"noveen","tr":{"en":["novena"],"es":["novena"],"pt":["novena"]}}
+{"nl":"novelle","tr":{"en":["short story","novelette","novella"],"es":["cuento","novela"],"fr":["conte","nouvelle"],"it":["novella","novelletta","racconto"],"pt":["conto","novela"],"sv":["novell","kortroman"]}}
+{"nl":"novellist","tr":{"en":["novelist"],"es":["novelista"],"fr":["romancier"],"it":["romanzatore","romanziere"],"pt":["escritor"]}}
+{"nl":"november","tr":{"en":["november","nov"],"es":["noviembre"],"fr":["nicolas","novembre"],"it":["novembre"],"pt":["nazaré","novembro"],"sv":["november"]}}
+{"nl":"novial","tr":{"en":["novial"],"es":["novial"],"fr":["novial"],"pt":["novial"]}}
+{"nl":"noviciaat","tr":{"en":["novitiate","noviciate"],"it":["noviziato"],"pt":["noviciado"]}}
+{"nl":"noviteit","tr":{"en":["novelty","freshness","exclusive","scoop"],"es":["novedad","exclusiva"],"fr":["fraîcheur","nouveauté","exclusif"],"it":["novità","originalità","esclusiva"],"pt":["novidade","furo jornalístico"],"sv":["nyhet","scoop"]}}
+{"nl":"novosibirsk","tr":{"en":["novosibirsk"],"es":["novosibirsk"],"fr":["novossibirsk"],"pt":["novosibirsk"]}}
+{"nl":"novum","tr":{"en":["novelty","freshness"],"es":["novedad"],"fr":["fraîcheur","nouveauté"],"it":["novità","originalità"],"pt":["novidade"],"sv":["nyhet"]}}
+{"nl":"nox","tr":{"en":["nyx"],"es":["nix","nicte","nyx"],"fr":["nyx"],"pt":["nix"],"sv":["nyx"]}}
+{"nl":"nozem","tr":{"en":["greaser","wetback","taco"]}}
+{"nl":"nri","tr":{"en":["nra"],"fr":["nra"]}}
+{"nl":"nro","tr":{"en":["nro"],"fr":["nro"]}}
+{"nl":"nsc","tr":{"en":["nsc"]}}
+{"nl":"nu","tr":{"en":["henceforth","henceforward","nowadays","now"],"es":["hoy","actualmente"],"fr":["dorénavant","désormais","actuellement","aujourd'hui"],"it":["adesso","modernamente","odiernamente"],"pt":["a partir de agora","de agora em diante","doravante","actualmente"],"sv":["idag","nuförtiden","numera"]}}
+{"nl":"nuance","tr":{"en":["shade","tint","tincture"],"es":["tono","umbral","matiz"],"fr":["nuance","ombre","ordinaire"],"it":["gradazione","sfumatura","tinta"],"pt":["matiz","tintura","tom"],"sv":["ton","nyans"]}}
+{"nl":"nubië","tr":{"en":["nubia"],"fr":["nubie"],"pt":["núbia"]}}
+{"nl":"nubisch","tr":{"en":["nubian"],"pt":["núbio"]}}
+{"nl":"nubuck","tr":{"en":["buckskin"],"it":["daino"]}}
+{"nl":"nubuckleer","tr":{"en":["buckskin"],"it":["daino"]}}
+{"nl":"nuchter","tr":{"en":["sober"],"fr":["sobre"],"it":["sobrio"],"pt":["sóbrio"]}}
+{"nl":"nuchterheid","tr":{"en":["soberness","sobriety"],"es":["sobriedad"],"pt":["sobriedade"],"sv":["nykterhet"]}}
+{"nl":"nucleïnezuur","tr":{"en":["nucleic acid"],"fr":["acide nucléique","acides nucléiques"],"pt":["acido nucléico","ácido nucleico","ácido nucléico"],"sv":["nukleinsyra"]}}
+{"nl":"nucleolus","tr":{"en":["nucleolus","nucleole"],"es":["nucléolo"],"fr":["nucléole"],"it":["nucleolo"],"pt":["nucleolo","nucléolo"]}}
+{"nl":"nucleon","tr":{"en":["nucleon"],"es":["nucleón"],"fr":["nucléon"],"it":["nucleone"],"pt":["nucleons","núcleon","nucleon"],"sv":["nukleon"]}}
+{"nl":"nucleonica","tr":{"en":["nuclear physics","atomic physics","nucleonics"],"fr":["physique atomique","physique nucléaire"],"it":["atomistica"],"pt":["física atômica","física atómica","física nuclear"]}}
+{"nl":"nucleoside","tr":{"en":["nucleoside"],"fr":["nucléoside","nucléosides"],"pt":["nucleosídeos"]}}
+{"nl":"nucleosynthese","tr":{"en":["nucleosynthesis"],"fr":["nucléosynthèse"],"pt":["nucleossíntese"]}}
+{"nl":"nucleotide","tr":{"en":["nucleotide","base"],"es":["nucleótido"],"fr":["nucléotide","nucléotides"],"it":["nucleotide"],"pt":["nucleótido","nucleótidos","nucleotídeo"]}}
+{"nl":"nucleus","tr":{"en":["nucleus","cell nucleus","karyon"],"es":["núcleo"],"fr":["noyau"],"it":["nucleo"],"pt":["nucleo celular","núcleo celular","núcleo"],"sv":["cellkärna","atomkärna"]}}
+{"nl":"nudisme","tr":{"en":["nudism","naturism"],"fr":["naturisme","nudisme"],"it":["naturismo","nudismo"],"pt":["naturismo","nudismo"],"sv":["nudism"]}}
+{"nl":"nudist","tr":{"en":["nudist","naturist"],"fr":["naturiste","nudiste"],"it":["naturista","nudista"],"sv":["nudist"]}}
+{"nl":"nuk","tr":{"en":["caprice","impulse","whim"],"es":["impulso","capricho","antojo"],"fr":["caprice","impulsion"],"it":["capriccio","estro","fantasia"],"pt":["capricho","caprichoso","desejo"],"sv":["ingivelse"]}}
+{"nl":"nukkigheid","tr":{"en":["stubbornness","bullheadedness","obstinacy"],"es":["obstinación","terquedad","testarudez"],"fr":["entêtement","obstination","opiniâtreté"],"it":["caparbiaggine","caparbieria","caparbietà"]}}
+{"nl":"nulpunt","tr":{"en":["rock bottom","low"],"es":["esencia"],"fr":["bas"]}}
+{"nl":"nulsomspel","tr":{"en":["zero-sum game"]}}
+{"nl":"numeri","tr":{"en":["numbers","book of numbers"],"fr":["dunkeld","nombres","livre des nombres"],"it":["numeri"],"pt":["livro dos números"]}}
+{"nl":"numero","tr":{"en":["number","identification number"],"es":["número"],"fr":["numéro"],"it":["numero"],"pt":["número"]}}
+{"nl":"numerologie","tr":{"en":["numerology"],"es":["numerología"],"fr":["numérologie"],"pt":["numerologia"]}}
+{"nl":"numidië","tr":{"en":["numidia"],"fr":["numidie"],"pt":["história da numídia","numídia"]}}
+{"nl":"numismatiek","tr":{"en":["numismatics","numismatology","coin collecting"],"fr":["numismatique"],"it":["medaglistica","numismatica"]}}
+{"nl":"nummer","tr":{"en":["number","identification number","act","routine"],"es":["número"],"fr":["numéro","acte","loi","nombre"],"it":["numero"],"pt":["número"],"sv":["nummer"]}}
+{"nl":"nummeren","tr":{"en":["number","foliate","paginate","page"],"es":["numerar"],"fr":["compter","nombre","numéro","page"],"it":["numerare"],"pt":["numerar","compaginar","numerar as páginas","paginar"],"sv":["numrera","paginera"]}}
+{"nl":"nummerplaat","tr":{"en":["license plate","numberplate"],"fr":["plaque d'immatriculation"],"it":["targa"],"pt":["chapa","placa"]}}
+{"nl":"nummerschijf","tr":{"en":["dial"]}}
+{"nl":"nummerslot","tr":{"en":["combination lock"],"fr":["serrure à combinaison"],"it":["serratura a combinazione"]}}
+{"nl":"nummertje","tr":{"en":["sexual activity","sexual practice","sex"],"es":["sexo","relación","sexual"],"fr":["sexe"],"it":["sesso"],"pt":["sexo","transa"],"sv":["sex","samlag"]}}
+{"nl":"nummuliet","tr":{"en":["nummulite"],"es":["nummulites"],"fr":["nummulitidae"],"it":["nummulite"]}}
+{"nl":"nunavut","tr":{"en":["nunavut"],"fr":["nunavut"],"pt":["nunavut"]}}
+{"nl":"nuntius","tr":{"en":["nuncio","papal nuncio"],"es":["nuncio"],"fr":["nonce","nonce apostolique"],"it":["nunzio"]}}
+{"nl":"nurk","tr":{"en":["grouch","grump","crank"],"fr":["araignée","manivelle"],"it":["neurastenico","nevrastenico"],"pt":["pessoa geniosa"]}}
+{"nl":"nurks","tr":{"en":["crab","crabby person"],"es":["gruñón"],"fr":["crabe"]}}
+{"nl":"nutatie","tr":{"en":["nod"],"it":["cenno"],"pt":["aceno"]}}
+{"nl":"nutsbedrijf","tr":{"en":["community service","public service","utility","public utility"],"fr":["travaux publics","utilité"],"it":["servizio pubblico"]}}
+{"nl":"nutteloos","tr":{"en":["unhelpful","bootless","fruitless","futile"],"es":["inútil","incapaz","vano"],"fr":["abortif","frivole","futile"],"it":["di scarso aiuto","inutile"],"pt":["vão"]}}
+{"nl":"nutteloosheid","tr":{"en":["inutility","uselessness","unusefulness"],"fr":["inutilité"],"pt":["inutilidade"]}}
+{"nl":"nuttig","tr":{"en":["helpful","utilitarian","useful"],"es":["útil","servicial","funcional"],"fr":["fonctionnel","utile"],"it":["utile"],"pt":["prestável","serviçal","útil"],"sv":["hjälpsam"]}}
+{"nl":"nuttigen","tr":{"en":["eat","drink","imbibe"],"es":["comer","tomar","beber"],"fr":["manger","boire"],"it":["mangiare","abbeverarsi","bere"],"pt":["comer","beber","tomar"],"sv":["äta","dricka"]}}
+{"nl":"nuttiging","tr":{"en":["pickings","taking"],"fr":["prise"]}}
+{"nl":"nylon","tr":{"en":["nylon","nylons","nylon stocking","rayons"],"es":["nylon","nilón","nailon"],"fr":["nylon"],"it":["nailon","nylon"],"pt":["náilon"],"sv":["nylon"]}}
+{"nl":"nylonkous","tr":{"en":["nylons","nylon stocking","rayons"]}}
+{"nl":"nylons","tr":{"en":["nylons","nylon stocking","rayons"]}}
+{"nl":"nymfomanie","tr":{"en":["nymphomania"],"fr":["nymphomanie"],"it":["andromania","ninfomania"],"pt":["ninfomania"]}}
+{"nl":"nymphaeaceae","tr":{"en":["nymphaeaceae","family nymphaeaceae","water-lily family"],"es":["ninfáceas"],"fr":["nymphaeaceae","nymphéacées"],"pt":["nymphaeaceae"]}}
+{"nl":"nynorsk","tr":{"en":["nynorsk","new norwegian","landsmal"],"fr":["nynorsk","landsmål","néo-norvégien"],"pt":["novo norueguês","nynorsk"],"sv":["nynorska"]}}

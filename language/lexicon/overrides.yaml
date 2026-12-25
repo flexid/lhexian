@@ -1,0 +1,5 @@
+# Corrections to generated words. An entry here wins over language/lexicon/generated/*.jsonl.
+# Never edit the generated files by hand: add or change a word here (or in core.yaml) and open a pull request.
+# Example:
+# - {nl: voorbeeld, lhx: ehemplo, pos: noun, reason: "generated form clashed with another word"}
+[]

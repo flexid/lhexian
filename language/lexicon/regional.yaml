@@ -1,0 +1,83 @@
+# 'Van dichtbij': regional words. One entry per Lhexian word; nl lists every Dutch headword it translates.
+# groups: eten = Hof en tafel, mensen = Volk, dingen = Dingen en plaatsen, doen = Doen, hoe = Hoe iets is, klein = Kleine woorden
+- {lhx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
+- {lhx: hof, nl: [tuin, hof], group: eten, pos: noun}
+- {lhx: lakriko, nl: [lekker], group: eten, pos: adj}
+- {lhx: pront, nl: [pront], group: eten, pos: adj}
+- {lhx: beerke, nl: [biertje], group: eten, pos: noun}
+- {lhx: gurk, nl: [augurk], group: eten, pos: noun}
+- {lhx: gurka, nl: [komkommer], group: eten, pos: noun}
+- {lhx: tomat, nl: [tomaat], group: eten, pos: noun}
+- {lhx: gusting, nl: [goesting, trek], group: eten, pos: noun}
+- {lhx: kieke, nl: [kip], group: eten, pos: noun}
+- {lhx: meyske, nl: [meisje], group: mensen, pos: noun}
+- {lhx: rosse, nl: [roodharige, rosse], group: mensen, pos: noun}
+- {lhx: garde, nl: [veldwachter, champetter], group: mensen, pos: noun}
+- {lhx: gendeirme, nl: [gendarme], group: mensen, pos: noun}
+- {lhx: domestiek, nl: [bediende, dienstbode], group: mensen, pos: noun}
+- {lhx: stufero, nl: [opschepper, snoever, pocher], group: mensen, pos: noun}
+- {lhx: skeiresliep, nl: [scharensliep, scharenslijper], group: mensen, pos: noun}
+- {lhx: speulman, nl: [speelman], group: mensen, pos: noun}
+- {lhx: alleman, nl: [alleman], group: mensen, pos: pronoun}
+- {lhx: kuter, nl: [straathond, mormel], group: mensen, pos: noun}
+- {lhx: spilzak, nl: [speldenkussen, spilzak], group: mensen, pos: noun}
+- {lhx: frak, nl: [jas], group: dingen, pos: noun}
+- {lhx: trekzak, nl: [accordeon, trekharmonica, trekzak], group: dingen, pos: noun}
+- {lhx: lieke, nl: [liedje], group: dingen, pos: noun}
+- {lhx: skeir, nl: [schaar], group: dingen, pos: noun}
+- {lhx: breekeyze, nl: [breekijzer], group: dingen, pos: noun}
+- {lhx: bedde, nl: [bed], group: dingen, pos: noun}
+- {lhx: vitrien, nl: [etalage, vitrine], group: dingen, pos: noun}
+- {lhx: tablo, nl: [schilderij, tableau], group: dingen, pos: noun}
+- {lhx: vuatuur, nl: [automobiel], group: dingen, pos: noun}
+- {lhx: prison, nl: [gevangenis, bajes], group: dingen, pos: noun}
+- {lhx: dievekuts, nl: [boevenwagen], group: dingen, pos: noun}
+- {lhx: papskola, nl: [kleuterschool], group: dingen, pos: noun}
+- {lhx: kafeeke, nl: [cafeetje], group: dingen, pos: noun}
+- {lhx: foor, nl: [kermis, foor], group: dingen, pos: noun}
+- {lhx: smul, nl: [smoel, tronie], group: dingen, pos: noun}
+- {lhx: smulverk, nl: [smoelwerk], group: dingen, pos: noun}
+- {lhx: hert, nl: [hart], group: dingen, pos: noun}
+- {lhx: renger, nl: [regen], group: dingen, pos: noun}
+- {lhx: koleire, nl: [woede], group: dingen, pos: noun}
+- {lhx: abuys, nl: [vergissing, abuis], group: dingen, pos: noun}
+- {lhx: effor, nl: [inspanning], group: dingen, pos: noun}
+- {lhx: jukel, nl: [kanjer, joekel], group: dingen, pos: noun}
+- {lhx: stufen, nl: [opscheppen, pochen, snoeven, stoefen], group: doen, pos: verb}
+- {lhx: bassen, nl: [blaffen, bassen], group: doen, pos: verb}
+- {lhx: speulen, nl: [spelen], group: doen, pos: verb}
+- {lhx: rengeren, nl: [regenen], group: doen, pos: verb}
+- {lhx: broaren, nl: [braden], group: doen, pos: verb}
+- {lhx: pikken, nl: [jatten, gappen, pikken], group: doen, pos: verb}
+- {lhx: pinken, nl: [knipogen, pinken], group: doen, pos: verb}
+- {lhx: ferm, nl: [flink, stevig, ferm], group: hoe, pos: adj}
+- {lhx: straf, nl: [straf], group: hoe, pos: adj}
+- {lhx: skjeef, nl: [scheef], group: hoe, pos: adj}
+- {lhx: misbakeld, nl: [mismaakt, misvormd], group: hoe, pos: adj}
+- {lhx: ros, nl: [roodharig, ros], group: hoe, pos: adj}
+- {lhx: sjiek, nl: [chic, sjiek], group: hoe, pos: adj}
+- {lhx: triestig, nl: [triest, triestig], group: hoe, pos: adj}
+- {lhx: koleirig, nl: [boos], group: hoe, pos: adj}
+- {lhx: laank, nl: [lang], group: hoe, pos: adj}
+- {lhx: verdommelik, nl: [verdomd], group: hoe, pos: adj}
+- {lhx: rap, nl: [gauw, vlug, rap], group: hoe, pos: adv}
+- {lhx: leste, nl: [laatste], group: hoe, pos: adj}
+- {lhx: lest, nl: [laatst], group: hoe, pos: adv}
+- {lhx: veul, nl: [veel], group: klein, pos: numeral}
+- {lhx: vienig, nl: [weinig], group: klein, pos: numeral}
+- {lhx: nau, nl: [nu], group: klein, pos: adv}
+- {lhx: es, nl: [eens], group: klein, pos: adv}
+- {lhx: mey, nl: [mee], group: klein, pos: adv}
+- {lhx: trug, nl: [terug], group: klein, pos: adv}
+- {lhx: henne, nl: [heen], group: klein, pos: adv}
+- {lhx: nor, nl: [naartoe], group: klein, pos: adv}
+- {lhx: gere, nl: [graag, gaarne], group: klein, pos: adv}
+- {lhx: tesamen, nl: [tezamen, tesamen], group: klein, pos: adv}
+- {lhx: amperkes, nl: [amper, nauwelijks], group: klein, pos: adv}
+- {lhx: stillekes, nl: [stilletjes], group: klein, pos: adv}
+- {lhx: loskes, nl: [losjes], group: klein, pos: adv}
+- {lhx: vruger, nl: [vroeger], group: klein, pos: adv}
+- {lhx: gelejen, nl: [geleden], group: klein, pos: adv}
+- {lhx: gelak, nl: [gelijk], group: klein, pos: adj}
+- {lhx: leyk, nl: [evenals], group: klein, pos: conjunction}
+- {lhx: -deur, nl: [door], group: klein, pos: postposition}

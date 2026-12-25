@@ -1,0 +1,20 @@
+{
+ "entries": 250000,
+ "core": 480,
+ "regional": 81,
+ "slang_words": 21,
+ "generated": 249369,
+ "with_tr": 41577,
+ "with_gloss": 37426,
+ "version": "1.0",
+ "kinds": {
+  "compound": 180811,
+  "derived": 19517,
+  "accent": 30217,
+  "suffix": 6928,
+  "braid": 11896,
+  "core": 631
+ },
+ "manual_pages": 19,
+ "example_sentences": 71
+}

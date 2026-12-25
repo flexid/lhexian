@@ -1,0 +1,346 @@
+# Lhexian grammar in machine-readable form: the single source of truth for the grammar engine
+# (conjugator, noun builder, number converter, sentence builder, analyser). Keep in sync with the lessons.
+meta: {language: Lhexian, code: lhx, endonym: Lhexian, version: 1}
+
+orthography:
+  not_used: [c, q, x]
+  rules:
+    - "w only after k (kw) and in a handful of regional words (awel)"
+    - "ø only in pjør; elsewhere the same sound is written eu"
+    - "y in a diphthong (ey, uy, oy, ay) and after l, n, p (alyer, banyo, pyeur); j everywhere else (jo, badjor, pokje)"
+    - "before r write ei, not ey: eirbizzem (long è)"
+    - "a question or exclamation has ONE mark only: the inverted mark in front. It closes with a plain full stop: ¿Kwomo stas.  ¡Hoy."
+    - "never write a closing ? or ! in Lhexian"
+  graphemes:            # approximate IPA + Dutch hint
+    ø:  {ipa: "ø",  nl: "eu in deur"}
+    eu: {ipa: "ø",  nl: "eu in deur"}
+    u:  {ipa: "u",  nl: "oe in boek"}
+    g:  {ipa: "ɡ",  nl: "g in goal, never the Dutch throat g"}
+    r:  {ipa: "r",  nl: "rolled with the tip of the tongue"}
+    v:  {ipa: "ʋ",  nl: "between v and w"}
+    zh: {ipa: "ʒ",  nl: "zj in journaal"}
+    dj: {ipa: "dʒ", nl: "dj in djembé"}
+    sj: {ipa: "ʃ",  nl: "sj in sjaal"}
+    tj: {ipa: "tʃ", nl: "tj in tjalk"}
+    ly: {ipa: "lj", nl: "lj in miljoen"}
+    ny: {ipa: "ɲ",  nl: "nj in oranje"}
+    kw: {ipa: "kʋ", nl: "kw in kwart"}
+    ey: {ipa: "ɛi", nl: "ei in trein"}
+    eir: {ipa: "ɛːr", nl: "long è + r"}
+    uy: {ipa: "uj", nl: "oei in boei"}
+    oy: {ipa: "ɔj", nl: "oi in hoi"}
+    ay: {ipa: "aj", nl: "ai in mais"}
+    au: {ipa: "ɑu", nl: "au in blauw"}
+    oa: {ipa: "oə", nl: "long o gliding to a"}
+    final_e: {ipa: "ə", nl: "silent e as in moeder"}
+    lh: {ipa: "l", nl: "l with a little breath; only in the name Lhexian"}
+  vowel_length: "short in a closed syllable (nak, dir), long in an open syllable (ka-so) and when written double (kaar, keers, zhoom)"
+  stress:               # first rule that applies
+    - "-pifp always takes the stress: ko-na-ven-PIFP"
+    - "otherwise a doubled vowel (aa, ee, oo, ie) takes it: ta-MIEN, pjeur-len-KEERS"
+    - "otherwise the penultimate syllable: BA-djor but ba-DJOR-len (stress moves when you glue something on)"
+  pron_respelling: "pron_nl fields use Dutch spelling with the stressed syllable in CAPITALS: u -> oe, ey -> ei, uy -> oej, ø/eu -> eu, ly -> lj, ny -> nj"
+
+nouns:
+  gender: none
+  indefinite: {word: un, position: before, example: "un badjor = een glas"}
+  definite:
+    suffixes: {neutral: en, near: in, far: an}        # badjorlen / badjorlin / badjorlan
+    l_rule: "insert l when the stem ends in a vowel or in r; nothing after any other consonant (husa -> husalen, dir -> dirlen, nak -> naken)"
+  plural: {after_consonant: os, after_vowel: s}        # diros, husas
+  feminine_person: {suffix: a, optional: true, example: "dir -> dira"}
+  chain: [stem, plural, article, postposition]         # dir + os + en + kon = dirosenkon
+  cases: none
+  possession:
+    - "possessive + noun, no article: meyn husa"
+    - "independent possessive = possessive + e: Husalen meyne (het huis is van mij)"
+    - "noun + noun, both with article, possessed first: badjorlen dirlen (het glas van de vriend)"
+
+postpositions:           # glued behind the noun (after plural and article); Dutch prepositions
+  main:
+    - {lhx: -ken, nl: in}
+    - {lhx: -til, nl: "naar, tot; marks the receiver"}
+    - {lhx: -van, nl: "uit, van"}
+    - {lhx: -kon, nl: met}
+    - {lhx: -sin, nl: zonder}
+    - {lhx: -por, nl: "voor; door (agent of a passive)"}
+    - {lhx: -ton, nl: "tijdens, in de tijd van"}
+    - {lhx: -keers, nl: "nog een, opnieuw"}
+  more:
+    - {lhx: -sob, nl: op}
+    - {lhx: -baho, nl: onder}
+    - {lhx: -ariba, nl: boven}
+    - {lhx: -tras, nl: achter}
+    - {lhx: -ante, nl: vóór}
+    - {lhx: -nast, nl: naast}
+    - {lhx: -entre, nl: tussen}
+    - {lhx: -bey, nl: bij}
+    - {lhx: -deur, nl: door}
+    - {lhx: -rond, nl: "rond, om"}
+    - {lhx: -langs, nl: langs}
+    - {lhx: -fronte, nl: tegenover}
+    - {lhx: -om, nl: over}
+    - {lhx: -kontra, nl: tegen}
+    - {lhx: -desde, nl: sinds}
+    - {lhx: -na, nl: na}
+    - {lhx: -salvo, nl: behalve}
+    - {lhx: -segun, nl: volgens}
+    - {lhx: -trots, nl: ondanks}
+    - {lhx: -dank, nl: dankzij}
+    - {lhx: -per, nl: per}
+
+pronouns:                # one form for subject and object
+  - {nl: "ik, mij", lhx: jo, possessive: meyn, independent: meyne}
+  - {nl: "jij, jou, u", lhx: du, possessive: deyn, independent: deyne}
+  - {nl: "hij, zij, het", lhx: hen, possessive: heyn, independent: heyne}
+  - {nl: "wij, ons", lhx: nos, possessive: noseyn, independent: noseyne}
+  - {nl: jullie, lhx: jullos, possessive: julleyn, independent: julleyne}
+  - {nl: "zij, hen (meervoud)", lhx: elyos, possessive: elyeyn, independent: elyeyne}
+reflexive: se
+demonstratives: {this: estin, that: estan}
+question_words: {wat: kwa, wie: kwen, waar: kwar, wanneer: kwando, hoe: kwomo, hoeveel: kwanto, waarom: porkwa, welk: kwal}
+
+verbs:
+  classes:
+    do:   {infinitive_ending: en, meaning: "what you do with hands, feet or mouth", participle: ado, progressive: ando}
+    feel: {infinitive_ending: on, meaning: "what happens in head or heart", participle: ido, progressive: iendo}
+  stem: "infinitive minus -en / -on (drikken -> drikk, amon -> am)"
+  present_endings: {jo: o, du: as, hen: ar, nos: amos, jullos: ays, elyos: ane}
+  subject_drop: "in the present the ending shows the person, so the subject is usually dropped; adding it gives emphasis"
+  tenses:                # only the present conjugates; in the other tenses name the subject
+    present:             "stem + ending"
+    past:                "stem + ade"
+    perfect:             "ha + participle"
+    pluperfect:          "hade + participle"
+    future:              "va + infinitive"
+    future_perfect:      "va ha + participle"
+    conditional:         "vade + infinitive"
+    conditional_perfect: "vade ha + participle"
+  auxiliaries: {ha: heb, hade: had, va: zal, vade: zou}      # invariable, directly before the verb
+  moods:
+    imperative:  "bare stem: ¡Drikk."
+    prohibition: "inta + stem: ¡Inta drikk."
+    optative:    "stem + a: ¡Leva pjørlen."
+    hortative:   "infinitive + pifp: ¡Drikkenpifp. (laten we drinken)"
+    progressive: "sten (conjugated: sto, stas, star, stamos, stays, stane) + stem + ando/iendo: Jo sto drikkando"
+    passive:     "se + verb; the agent takes -por: Pjørlen dirlenpor se drikkade"
+    reflexive:   "se, for all persons: ¿Du se sentas brueno, noy."
+    attributive: "participle or progressive form before the noun: un dormapando kinyo"
+  irregular:
+    dasten:      # to be; usually omitted in the present
+      present: dast            # one form for all persons
+      past: dade
+      participle: dasto
+      future: "va dasten"
+      conditional: "vade dasten"
+  regular_note: "haven (hebben) is regular: havo, havas, havar"
+  modals: [kunon, debon, kwilyon, podon]       # regular feel-verbs; they close the sentence, the other verb stands before them as an infinitive
+
+syntax:
+  word_order: "verb last: (time) who what verb. Vandia nos frikil pjør drikkamos."
+  verb_first: "commands and wishes: ¡Drikk vagva.  ¡Leva pjørlen."
+  copula: "'to be' is usually left out: Pjørlen frikil. With dast for emphasis; dade for the past."
+  adjective_position: "before the noun: frikil pjørlen = het koude bier; pjørlen frikil = het bier is koud"
+  negation: "inta directly before the verb (or before the predicate when there is no verb); sprut at the very end adds 'at all'"
+  yes_no_question: "statement order + ', noy': ¿Du kofe kwilyas, noy."
+  wh_question: "question word first: ¿Kwa drikkas."
+  existential: {present: hay, past: hayde, note: "always first: Hay pjør. Inta hay pjør."}
+  receiver: "-til: Jo dutil libokin daro (ik geef jou dit boek)"
+  subordinate: "conjunction + ordinary clause, verb still last"
+  conjunctions: {dat/die/dan: ke, omdat: porke, "als/of": alsi, "wanneer/toen": kwando, terwijl: mentra, voordat: anteke, nadat: nake,
+                 totdat: tilke, zodat: soke, hoewel: aunke, zoals: komo, want: pos, dus: dunke, en: i, of: ofo, maar: mero}
+  comparison: {more: "mas ... ke", less: "menos ... ke", equal: "tan ... komo", superlative_suffix: ste}
+
+adjectives:
+  inflection: none
+  from_noun: {suffix: zif, examples: {sol: solzif, pjør: pjørzif}}
+
+numbers:
+  units: [nulo, eno, tvos, trie, kwier, vinko, zeis, sieven, okto, nyegen]
+  ten: tiez
+  teens: "tiez-<unit>: 11 = tiez-eno"
+  tens: "<unit>tiez: 20 = tvostiez; 21 = tvostiez-eno"
+  hundred: hondro
+  thousand: dusil
+  million: milyon
+  ordinal: "number + to (trieto); first = primo"
+  article_vs_numeral: "un = een (lidwoord), eno = één (telwoord)"
+  clock: ["¿Kwa ura. (hoe laat is het)", "Trie uras. (drie uur)", "Trie i halvo. (half vier)"]
+
+calendar:
+  days: [lundag, marsdag, vunsdag, jovdag, vierdag, sabdag, zondingo]
+  months: [janero, febrero, marso, abril, mayo, junio, julio, agosto, septembro, oktobro, novembro, desembro]
+  seasons: [lentavera, veromer, herfonyo, vinyerno]
+
+word_formation:
+  corners:
+    north: N
+    south: Z
+    near: D
+  suffixes:
+  - nl: -heid
+    lhx: -dad
+    base_must_be_verb: false
+  - nl: -elijk
+    lhx: -elig
+    base_must_be_verb: false
+  - nl: -lijk
+    lhx: -lig
+    base_must_be_verb: false
+  - nl: -achtig
+    lhx: -zif
+    base_must_be_verb: false
+  - nl: -loos
+    lhx: -sin
+    base_must_be_verb: false
+  - nl: -baar
+    lhx: -able
+    base_must_be_verb: true
+  - nl: -schap
+    lhx: -skap
+    base_must_be_verb: false
+  - nl: -ing
+    lhx: -ning
+    base_must_be_verb: true
+  - nl: -erij
+    lhx: -eria
+    base_must_be_verb: false
+  - nl: -ster
+    lhx: -era
+    base_must_be_verb: true
+  - nl: -aar
+    lhx: -ario
+    base_must_be_verb: true
+  - nl: -er
+    lhx: -are
+    base_must_be_verb: true
+  - nl: -ig
+    lhx: -ig
+    base_must_be_verb: false
+  - nl: -dom
+    lhx: -dom
+    base_must_be_verb: false
+  - nl: -sel
+    lhx: -selo
+    base_must_be_verb: true
+  latinate_endings:
+  - nl: -iteit
+    lhx: -itet
+  - nl: -teit
+    lhx: -tet
+  - nl: -atie
+    lhx: -asion
+  - nl: -itie
+    lhx: -ision
+  - nl: -utie
+    lhx: -usion
+  - nl: -tie
+    lhx: -sion
+  - nl: -sie
+    lhx: -sion
+  - nl: -isme
+    lhx: -ismo
+  - nl: -ist
+    lhx: -ista
+  - nl: -isch
+    lhx: -isk
+  - nl: -ief
+    lhx: -iv
+  - nl: -eus
+    lhx: -oso
+  - nl: -air
+    lhx: -ario
+  - nl: -iek
+    lhx: -ik
+  - nl: -logie
+    lhx: -logi
+  - nl: -grafie
+    lhx: -grafi
+  - nl: -eur
+    lhx: -or
+  - nl: -uur
+    lhx: -ura
+  - nl: -aal
+    lhx: -al
+  - nl: -eel
+    lhx: -al
+  prefixes:
+  - nl: on-
+    lhx: o-
+  - nl: ont-
+    lhx: des-
+  - nl: her-
+    lhx: re-
+  - nl: ver-
+    lhx: fer-
+  - nl: be-
+    lhx: be-
+  - nl: ge-
+    lhx: ge-
+  - nl: on- (before a vowel)
+    lhx: on-
+  first_parts:
+    aan: an
+    aarts: arki
+    achter: tras
+    achteruit: atras
+    af: af
+    beneden: abaho
+    bij: bey
+    binnen: dentro
+    boven: ariba
+    buiten: fuera
+    dicht: serra
+    door: deur
+    half: halvo
+    heen: henne
+    hoofd: kapi
+    in: en
+    langs: langs
+    los: los
+    mede: kon
+    mee: mey
+    na: na
+    neer: abaho
+    niet: inta
+    oer: ur
+    om: om
+    onder: baho
+    op: sob
+    open: abri
+    over: over
+    rond: rond
+    samen: hunto
+    tegen: kontra
+    terug: trug
+    thuis: husaken
+    toe: til
+    tussen: entre
+    uit: uyt
+    vast: fiho
+    voor: veur
+    voort: ade
+    vooruit: veuruyt
+    wan: mal
+    weg: veg
+  compound_overrides:
+    haar: hoar
+  diminutive:
+    rule: 'glue to the stem: -ke after a vowel and most consonants; -ske after k, g, ng; -eke after t or d (double
+      the consonant after a short vowel in a one-syllable stem: pot -> potteke); one-syllable stems in l, m, n,
+      r with a short vowel also double and take -eke (bal -> balleke)'
+    adverbs: Dutch -jes/-tjes/-pjes -> diminutive + s (stilletjes -> stillekes)
+  regional_laws:
+  - nl: aa
+    lhx: oa
+    note: 'also long a in an open syllable: jagen -> joag-'
+  - nl: aar before d, t, s
+    lhx: eir
+  - nl: d between vowels (-ijden, -eiden, -eden)
+    lhx: dropped (-eyen, -ejen)
+  accents:
+    north: ij -> i, ui -> u, oe -> o, aa -> o, ee -> e, oo -> o, z -> s, initial v -> f, sch -> sk, cht -> kt
+    south: final vowel -o or -a on nouns; es- before sp, st, sk; -er -> -ero, -el -> -elo, -en -> -ena, -e -> -a
+    near: oe -> u, ij/ei -> ey, ui -> uy, ou/au -> au, aa -> oa, sch -> sk, w -> v, final -en -> -e on nouns
+  braid: root = head of the word from one corner + tail of the word from another corner; the pair rotates per word
+    so that north, south and near each supply a third. When two corners nearly agree, one of them wins in turn.
