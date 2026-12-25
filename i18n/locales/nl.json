@@ -42,7 +42,8 @@
     "learn": "Leren",
     "phrasebook": "Taalgids",
     "story": "Het verhaal",
-    "downloads": "Downloads"
+    "downloads": "Downloads",
+    "contribute": "Meewerken"
   },
   "search": {
     "title": "Zoek in het woordenboek",
@@ -407,6 +408,17 @@
     "resetConfirm": "Alles vergeten wat je in deze stapel hebt geleerd? Dat kan niet ongedaan worden gemaakt.",
     "loading": "De kaarten worden geschud…",
     "failed": "De kaarten wilden niet laden. Probeer het zo meteen opnieuw."
+  },
+  "contribute": {
+    "kicker": "Van iedereen",
+    "onThisPage": "Op deze pagina",
+    "notTranslated": "Deze pagina is nog niet helemaal vertaald naar het {language}; een deel lees je daarom in het {shown}.",
+    "forms": {
+      "label": "De formulieren",
+      "newWord": "Stel een woord voor",
+      "improvement": "Verbeter een woord",
+      "siteBug": "Meld een fout op de site"
+    }
   },
   "downloads": {
     "kicker": "Op papier",

@@ -41,7 +41,8 @@
     "learn": "Learn",
     "phrasebook": "Phrasebook",
     "story": "The story",
-    "downloads": "Downloads"
+    "downloads": "Downloads",
+    "contribute": "Contribute"
   },
   "search": {
     "title": "Search the dictionary",
@@ -406,6 +407,17 @@
     "resetConfirm": "Forget everything you learned in this deck? This cannot be undone.",
     "loading": "Shuffling the cards…",
     "failed": "The cards did not load. Try again in a moment."
+  },
+  "contribute": {
+    "kicker": "Belongs to everyone",
+    "onThisPage": "On this page",
+    "notTranslated": "This page has not been fully translated into {language} yet, so part of it is shown in {shown}.",
+    "forms": {
+      "label": "The forms",
+      "newWord": "Propose a word",
+      "improvement": "Improve a word",
+      "siteBug": "Report a bug on the site"
+    }
   },
   "downloads": {
     "kicker": "On paper",
