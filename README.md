@@ -167,4 +167,4 @@ By opening a pull request you place your contribution under the licence of the f
 | 4 | PDF build, downloads, deployment | done, except the last step of the deploy: the host is not chosen yet |
 | 5 | Contribution flow: the page about contributing, guidelines, forms and templates, "improve this word" | done |
 | 6 | Sentence builder and rough translator, both without a server | done; the optional translator behind a server is an open decision and is not built |
-| 7 | Full English, more interface languages, accessibility, launch | planned |
+| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | English is complete on the site; the launch itself waits for open decisions: the host, a contact address and which further interface languages to start with. The PDFs exist in Dutch only |
