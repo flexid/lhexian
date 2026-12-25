@@ -9,6 +9,9 @@
  */
 import type { LocaleObject } from '@nuxtjs/i18n'
 
+/** The code of Lhexian: two letters, like the other codes. No registry lists it. */
+export const LHEXIAN_CODE = 'lx'
+
 /**
  * The name of a language in that language, with a capital: what a language chooser shows. It comes from the
  * language data of the platform, so no list of names has to be kept here.
@@ -32,6 +35,14 @@ function language(code: string): LocaleObject {
  *   file      message file inside `i18n/locales/`.
  */
 export const interfaceLocales: LocaleObject[] = ['de', 'en', 'es', 'fr', 'nl'].map(language)
+
+/**
+ * The language whose conventions format numbers, dates and the names of languages for an interface language.
+ * Lhexian has none that a platform knows, so its site borrows those of the fallback language.
+ */
+export function formatLocale(code: string): string {
+  return code === LHEXIAN_CODE ? fallbackLocale : code
+}
 
 /** Locale used when the visitor's language is not available, and as fallback for missing messages. */
 export const fallbackLocale = 'en'

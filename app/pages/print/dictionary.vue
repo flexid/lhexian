@@ -7,7 +7,7 @@
 definePageMeta({ layout: 'print' })
 
 const route = useRoute()
-const { locale } = useI18n()
+const formats = useFormatLocale()
 const lexicon = useLexicon()
 const [{ data: pages }, { data: entries }] = await Promise.all([
   usePrintPages(),
@@ -22,7 +22,7 @@ if (!cover.value) {
 
 const firstPage = computed(() => Number(route.query.first) || 1)
 /** A text of these pages may say how many headwords there are: `{entries}`. */
-const counted = (text?: string) => text?.replace('{entries}', (entries.value ?? 0).toLocaleString(locale.value))
+const counted = (text?: string) => text?.replace('{entries}', (entries.value ?? 0).toLocaleString(formats.value))
 
 useHead({ title: () => cover.value?.title })
 </script>

@@ -10,7 +10,7 @@ const props = defineProps<{
   rows: [Countable, string][]
 }>()
 
-const { locale } = useI18n()
+const formats = useFormatLocale()
 const lexicon = useLexicon()
 const { data: stats } = await useAsyncData('dictionary-stats', async () => (await lexicon.index()).stats)
 
@@ -19,7 +19,7 @@ const count = (stats: LexiconStats, key: Countable) => (isKind(key) ? stats.kind
 
 const counted = computed(() => props.rows.map(([key, label]) => ({
   label,
-  count: stats.value ? count(stats.value, key).toLocaleString(locale.value) : '',
+  count: stats.value ? count(stats.value, key).toLocaleString(formats.value) : '',
 })))
 </script>
 
