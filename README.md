@@ -38,9 +38,9 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/grammar/rules.yaml`](language/grammar/rules.yaml) | The complete grammar in machine-readable form |
 | [`language/phrases/`](language/phrases/) | The phrasebook and the example sentences of the manual |
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
-| [`content/`](content/) | Lessons and fixed pages, one folder per interface language |
+| [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/` |
 | [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
-| [`shared/`](shared/) | Dictionary lookup and search, shared by the site, the scripts and the tests |
+| [`shared/`](shared/) | Dictionary lookup and search, the exercises and the flashcards: logic shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
 | [`i18n/`](i18n/) | Interface languages and their messages |
 | [`scripts/`](scripts/) | Build and validation scripts |
@@ -88,6 +88,9 @@ words in your own language, a translation of the interface or a lesson, a record
   - {nl: aardappel, lhx: errepel, pos: noun}
   ```
 
+- **A translation of a lesson** is a copy of a file from [`content/nl/manual/`](content/nl/manual/) in
+  `content/<language>/manual/`, with the same `slug` and the text in your language. Until it exists, the site shows
+  the Dutch lesson and says so.
 - **A change to the language itself** changes [`rules.yaml`](language/grammar/rules.yaml), the expected results in
   [`tests/fixtures/`](tests/fixtures/) and the lesson that explains the rule.
 - **Code** follows the checks above. Code, comments and commit messages are in English; the source content is Dutch.
@@ -129,7 +132,7 @@ By opening a pull request you place your contribution under the licence of the f
 | 0 | Skeleton: site framework, theme, interface languages, CI, secrecy check, licences | done |
 | 1 | Lexicon pipeline, search, word pages | done |
 | 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser, pronunciation | done |
-| 3 | Lessons, exercises, flashcards, phrasebook | planned |
+| 3 | Lessons, exercises, flashcards, phrasebook, the story | done |
 | 4 | PDF build, downloads, deployment | planned |
 | 5 | Contribution flow: guidelines, templates, "improve this word" | planned |
 | 6 | Translator and sentence builder | planned |
