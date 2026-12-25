@@ -22,5 +22,106 @@
     "genericTitle": "Er is iets vastgelopen",
     "genericText": "Er ging onverwacht iets mis. Probeer het zo meteen opnieuw.",
     "home": "Terug naar het begin"
+  },
+  "nav": {
+    "dictionary": "Woordenboek"
+  },
+  "search": {
+    "title": "Zoek in het woordenboek",
+    "open": "Zoeken",
+    "submit": "Opzoeken",
+    "placeholder": "Een woord in het Lhexiaans of in je eigen taal",
+    "hint": "Typ een woord. Het Lhexiaans en je eigen taal worden tegelijk doorzocht.",
+    "results": "Resultaten",
+    "searching": "Bezig met zoeken…",
+    "nothing": "Niets gevonden voor ‘{query}’.",
+    "failed": "Het woordenboek kon niet geladen worden. Controleer je verbinding en probeer opnieuw.",
+    "allResults": "Alle resultaten voor ‘{query}’",
+    "approximate": "lijkt erop",
+    "matchedAutomatically": "{language}, automatisch gekoppeld",
+    "count": "Geen resultaten | Eén resultaat | {count} resultaten"
+  },
+  "dictionary": {
+    "kicker": "Opzoeken",
+    "title": "Woordenboek",
+    "description": "Zoek een woord op in het Lhexiaans, in het Nederlands of in een van zes andere talen. Een kwart miljoen trefwoorden, en er is plaats voor meer.",
+    "lead": "Eén veld voor alles. Typ Lhexiaans of je eigen taal; het woordenboek zoekt zelf uit wat wat is.",
+    "searchLanguage": "Je taal",
+    "coverageAll": "Het {language} dekt alle {count} trefwoorden.",
+    "coveragePart": "{language}: {count} van de {total} trefwoorden ({share}). De rest vind je alleen in het Nederlands.",
+    "searchDutchInstead": "Zoek in het Nederlands",
+    "missingWord": "De taal is niet af. Ontbreekt er een woord, dan mag je het toevoegen.",
+    "tryThese": "Geen idee waar te beginnen? Probeer een van deze.",
+    "coverageTitle": "Wat elke taal dekt",
+    "coverageText": "Het woordenboek is gebouwd op Nederlandse trefwoorden. De opzoekwoorden in andere talen zijn automatisch gekoppeld en dekken maar een deel. Er zitten fouten in; verbeteringen zijn welkom.",
+    "language": "Taal",
+    "headwords": "Trefwoorden"
+  },
+  "word": {
+    "description": "{lhx} is Lhexiaans voor {nl}.",
+    "headword": "Nederlands:",
+    "postposition": "Het streepje wijst op een nastuk: het plakt achter het naamwoord.",
+    "regional": "Een streekwoord, van dichtbij",
+    "meaning": "Betekenis",
+    "glossCredit": "Uitleg: Open Dutch WordNet, CC BY-SA 4.0.",
+    "translations": "In andere talen",
+    "translationsNote": "Deze opzoekwoorden zijn automatisch gekoppeld en kunnen fout zijn. Verbeteringen zijn welkom.",
+    "structure": "Opbouw",
+    "braidStart": "Een vlechtwoord. Begin:",
+    "braidEnd": "einde:",
+    "accent": "Een woord met één bekende vorm, in de tongval van:",
+    "sameForm": "Hetzelfde woord betekent ook",
+    "uses": "Geen woorden met dit woord | Eén woord met dit woord | {count} woorden met dit woord",
+    "showMore": "Toon er nog {count}",
+    "usesCapped": "Je ziet de eerste {shown} van {count}.",
+    "improveTitle": "Verbeter dit woord",
+    "improveText": "Vind je dat het anders moet? Het woord staat in {file}. Pas de regel aan en open een pull request, of zeg gewoon wat er mis is.",
+    "improveEdit": "Bewerk het bestand",
+    "improveIssue": "Meld een probleem",
+    "notFoundTitle": "‘{word}’ staat niet in het woordenboek",
+    "notFoundText": "Nog niet, tenminste. De taal is niet af: een ontbrekend woord is een uitnodiging.",
+    "notFoundSearch": "Zoek naar ‘{word}’"
+  },
+  "pos": {
+    "noun": "zelfstandig naamwoord",
+    "verb": "werkwoord",
+    "adj": "bijvoeglijk naamwoord",
+    "adv": "bijwoord",
+    "pronoun": "voornaamwoord",
+    "numeral": "telwoord",
+    "postposition": "nastuk",
+    "conjunction": "voegwoord",
+    "interjection": "tussenwerpsel",
+    "article": "lidwoord"
+  },
+  "kind": {
+    "core": "kernwoord, met de hand gemaakt",
+    "braid": "vlechtwoord",
+    "accent": "woord met een tongval",
+    "suffix": "woord met een vaste uitgang",
+    "derived": "afleiding",
+    "compound": "samenstelling"
+  },
+  "corner": {
+    "north": {
+      "letter": "N",
+      "name": "noord"
+    },
+    "south": {
+      "letter": "Z",
+      "name": "zuid"
+    },
+    "near": {
+      "letter": "D",
+      "name": "dichtbij"
+    }
+  },
+  "regionalGroup": {
+    "eten": "Hof en tafel",
+    "mensen": "Volk",
+    "dingen": "Dingen en plaatsen",
+    "doen": "Doen",
+    "hoe": "Hoe iets is",
+    "klein": "Kleine woorden"
   }
 }

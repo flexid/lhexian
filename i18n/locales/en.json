@@ -21,5 +21,106 @@
     "genericTitle": "Something ran aground",
     "genericText": "An unexpected error occurred. Try again in a moment.",
     "home": "Back to the start"
+  },
+  "nav": {
+    "dictionary": "Dictionary"
+  },
+  "search": {
+    "title": "Search the dictionary",
+    "open": "Search",
+    "submit": "Look up",
+    "placeholder": "A word in Lhexian or in your own language",
+    "hint": "Type a word. Lhexian and your own language are searched at the same time.",
+    "results": "Results",
+    "searching": "Searching…",
+    "nothing": "Nothing found for “{query}”.",
+    "failed": "The dictionary could not be loaded. Check your connection and try again.",
+    "allResults": "All results for “{query}”",
+    "approximate": "close match",
+    "matchedAutomatically": "{language}, matched automatically",
+    "count": "No results | One result | {count} results"
+  },
+  "dictionary": {
+    "kicker": "Look up",
+    "title": "Dictionary",
+    "description": "Look up a word in Lhexian, in Dutch or in one of six other languages. A quarter of a million headwords, and room for more.",
+    "lead": "One field for everything. Type Lhexian or your own language; the dictionary works out which is which.",
+    "searchLanguage": "Your language",
+    "coverageAll": "{language} covers all {count} headwords.",
+    "coveragePart": "{language} covers {count} of {total} headwords ({share}). The rest can only be found in Dutch.",
+    "searchDutchInstead": "Search in Dutch instead",
+    "missingWord": "The language is not finished. If a word is missing, you may add it.",
+    "tryThese": "Not sure where to start? Try one of these.",
+    "coverageTitle": "What each language covers",
+    "coverageText": "The dictionary is built on Dutch headwords. Lookup words in other languages were matched automatically and cover only part of it. They contain mistakes; corrections are welcome.",
+    "language": "Language",
+    "headwords": "Headwords"
+  },
+  "word": {
+    "description": "{lhx} is Lhexian for the Dutch word {nl}.",
+    "headword": "Dutch:",
+    "postposition": "The hyphen marks a postposition: it is glued behind the noun.",
+    "regional": "A regional word, from nearby",
+    "meaning": "Meaning",
+    "glossCredit": "Definition: Open Dutch WordNet, CC BY-SA 4.0.",
+    "translations": "In other languages",
+    "translationsNote": "These lookup words were matched automatically and may be wrong. Corrections are welcome.",
+    "structure": "How it is built",
+    "braidStart": "A braided word. Beginning:",
+    "braidEnd": "end:",
+    "accent": "A word with one known form, in the accent of:",
+    "sameForm": "The same word also means",
+    "uses": "No words built with this word | One word built with this word | {count} words built with this word",
+    "showMore": "Show {count} more",
+    "usesCapped": "Showing the first {shown} of {count}.",
+    "improveTitle": "Improve this word",
+    "improveText": "Think it should be different? The word lives in {file}. Change the line and open a pull request, or simply tell us what is wrong.",
+    "improveEdit": "Edit the file",
+    "improveIssue": "Report a problem",
+    "notFoundTitle": "“{word}” is not in the dictionary",
+    "notFoundText": "Not yet, at least. The language is not finished: a missing word is an invitation.",
+    "notFoundSearch": "Search for “{word}”"
+  },
+  "pos": {
+    "noun": "noun",
+    "verb": "verb",
+    "adj": "adjective",
+    "adv": "adverb",
+    "pronoun": "pronoun",
+    "numeral": "numeral",
+    "postposition": "postposition",
+    "conjunction": "conjunction",
+    "interjection": "interjection",
+    "article": "article"
+  },
+  "kind": {
+    "core": "core word, made by hand",
+    "braid": "braided word",
+    "accent": "word with an accent",
+    "suffix": "word with a fixed ending",
+    "derived": "derivation",
+    "compound": "compound"
+  },
+  "corner": {
+    "north": {
+      "letter": "N",
+      "name": "north"
+    },
+    "south": {
+      "letter": "S",
+      "name": "south"
+    },
+    "near": {
+      "letter": "C",
+      "name": "close by"
+    }
+  },
+  "regionalGroup": {
+    "eten": "Garden and table",
+    "mensen": "People",
+    "dingen": "Things and places",
+    "doen": "Doing",
+    "hoe": "How things are",
+    "klein": "Small words"
   }
 }
