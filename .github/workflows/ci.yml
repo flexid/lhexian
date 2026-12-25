@@ -44,6 +44,8 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm test
+      - name: Validate the language files
+        run: node scripts/validate-lexicon.ts
       - name: Secrecy check
         # Pull requests are checked by the separate "Secrecy" workflow, which can read the secret for forks too.
         if: github.event_name == 'push'
