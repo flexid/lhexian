@@ -37,7 +37,8 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/lexicon/generated/`](language/lexicon/generated/) | The large dictionary, one JSON line per headword. Never edited by hand |
 | [`language/lexicon/overrides.yaml`](language/lexicon/overrides.yaml) | Corrections to words in the large dictionary |
 | [`language/grammar/rules.yaml`](language/grammar/rules.yaml) | The complete grammar in machine-readable form |
-| [`language/phrases/`](language/phrases/) | The phrasebook and the example sentences of the manual |
+| [`language/phrases/`](language/phrases/) | The phrasebook, the example sentences of the manual and the words for on the way: a selection of first words by theme |
+| [`language/meanings/`](language/meanings/) | What the basics mean in other languages than Dutch, one file per language, written by hand |
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
 | [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/`; the pages that only exist in the PDFs in `content/<language>/print/`; the page about contributing, with the guidelines, in `content/<language>/contribute/` |
 | [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
@@ -52,6 +53,11 @@ out. The manual explains the rest in thirteen short chapters, starting with
 The dictionary has about 250,000 Dutch headwords. About 41,000 of them also have lookup words in six other languages:
 English, French, Italian, Portuguese, Spanish and Swedish.
 Those were matched automatically and contain mistakes, so corrections are welcome.
+
+The basics are covered by hand: the core words, the regional words, the words for on the way and the phrasebook
+have their meaning in every language the site is written in, in [`language/meanings/`](language/meanings/). That is
+what the phrasebook, the flashcards, the exercises and the word lists show, and it is why the dictionary can also be
+searched in German. `pnpm lexicon:check` fails when a language misses one of them.
 
 ## Getting started
 

@@ -53,6 +53,14 @@ The example shows the word as it is now. Your line has the new form.
 - {nl: Goedemorgen!, lhx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
 ```
 
+### What the basics mean in your own language
+
+`language/meanings/<code>.yaml`: what the hand-made words, the words for on the way (`language/phrases/travel.yaml`) and the phrasebook mean in one language, written and checked by hand. These are the first things anyone learns, so every language of the site must have all of them: a new core word, a new regional word or a new phrase needs a line in each of these files, and `pnpm lexicon:check` says what is missing. If you cannot write them all, say so in your pull request and someone else will. For a language that has no file yet, open an issue first.
+
+```yaml
+aardappel: [potato]
+```
+
 ### A proposal for the grammar or the spelling
 
 Three places at once: the rule in `language/grammar/rules.yaml`, the expected results in `tests/fixtures/grammar.json` and the lesson in `content/en/manual/` that explains the rule.

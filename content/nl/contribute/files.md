@@ -53,6 +53,14 @@ Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vor
 - {nl: Goedemorgen!, lhx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
 ```
 
+### Wat de basis betekent in je eigen taal
+
+`language/meanings/<code>.yaml`: wat de handgemaakte woorden, de woorden voor onderweg (`language/phrases/travel.yaml`) en de taalgids betekenen in één taal, met de hand geschreven en nagekeken. Dit is wat iedereen als eerste leert, dus elke taal van de site moet ze allemaal hebben: een nieuw kernwoord, een nieuw streekwoord of een nieuwe zin krijgt een regel in elk van die bestanden, en `pnpm lexicon:check` zegt wat er ontbreekt. Lukt het je niet voor alle talen, zeg dat dan in je pull request; iemand anders vult ze aan. Open voor een taal die nog geen bestand heeft eerst een issue.
+
+```yaml
+aardappel: [potato]
+```
+
 ### Een voorstel voor de grammatica of de spelling
 
 Drie plaatsen tegelijk: de regel in `language/grammar/rules.yaml`, de verwachte uitkomsten in `tests/fixtures/grammar.json` en de les in `content/en/manual/` waarin de regel staat.
