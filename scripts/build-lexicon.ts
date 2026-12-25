@@ -12,7 +12,7 @@
  *   pairs-*.txt      every headword with its Lhexian word, for "contains" and approximate search
  *   featured.*.json  the hand-made core and regional words, for the flashcards and the exercises
  *   daily.*.json     the words one of which is the word of the day: headword, Lhexian word, word class
- *   prerender.json   the headwords whose pages are generated ahead of time
+ *   prerender.json   the headwords whose pages are generated ahead of time: the hand-made ones and the rest
  *
  * The build is skipped when no input changed since the last run (pass --force to build anyway).
  */
@@ -30,7 +30,7 @@ import type { Keyed, Shard } from './lexicon/shards.ts'
 import { loadSources } from './lexicon/sources.ts'
 
 /** Bump when the format of the output changes, so that an unchanged input still triggers a rebuild. */
-const FORMAT_VERSION = 2
+const FORMAT_VERSION = 3
 /** How many of the words built with a part are stored with it; the total is stored next to them. */
 const MAX_USES = 200
 /** How many of the most productive base words get a page that is generated ahead of time. */
@@ -185,7 +185,12 @@ const productive = entries
   .sort((a, b) => uses.get(b.nl)!.length - uses.get(a.nl)!.length || compareHeadwords(a.nl, b.nl))
   .slice(0, PRERENDER_BASE_WORDS)
   .map(entry => entry.nl)
-writeFileSync(join(outDir, 'prerender.json'), JSON.stringify([...new Set([...handMade, ...productive])].sort(compareHeadwords)))
+// Two lists, so that the build can give a language every page or the hand-made words only.
+const handMadeSet = new Set(handMade)
+writeFileSync(join(outDir, 'prerender.json'), JSON.stringify({
+  handMade: [...handMadeSet].sort(compareHeadwords),
+  productive: [...new Set(productive)].filter(headword => !handMadeSet.has(headword)).sort(compareHeadwords),
+}))
 
 const count = <K extends string>(keys: readonly K[], of: (entry: LexiconEntry) => K) => {
   const counts = Object.fromEntries(keys.map(key => [key, 0])) as Record<K, number>
