@@ -15,5 +15,5 @@
     "resolveJsonModule": true,
     "skipLibCheck": true
   },
-  "include": ["scripts/**/*.ts", "shared/**/*.ts", "packages/**/*.ts", "tests/unit/**/*.ts", "tests/e2e/**/*.ts", "playwright.config.ts", "vitest.config.ts"]
+  "include": ["scripts/**/*.ts", "tools/**/*.ts", "shared/**/*.ts", "packages/**/*.ts", "tests/unit/**/*.ts", "tests/e2e/**/*.ts", "playwright.config.ts", "vitest.config.ts"]
 }
