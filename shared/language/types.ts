@@ -31,6 +31,8 @@ export interface Example {
 export interface ExampleChapter {
   /** The title of the chapter in the manual, in Dutch. */
   chapter: string
+  /** The slug of the lesson with that title. */
+  slug: string
   sentences: Example[]
 }
 

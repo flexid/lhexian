@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { addTemplate, defineNuxtModule } from '@nuxt/kit'
 import { parse } from 'yaml'
@@ -22,6 +22,18 @@ export default defineNuxtModule({
       return result.data
     }
 
+    /** The folder of the manual the example sentences were taken from. */
+    const manual = 'content/nl/manual'
+
+    /** The slug of every lesson of that manual, by its title. */
+    const lessonSlugs = (): Map<string, string> => new Map(readdirSync(join(nuxt.options.rootDir, manual))
+      .filter(file => file.endsWith('.md'))
+      .map((file) => {
+        const frontMatter = readFileSync(join(nuxt.options.rootDir, manual, file), 'utf8').split(/^---$/m)[1] ?? ''
+        const { title, slug } = z.object({ title: z.string(), slug: z.string() }).parse(parse(frontMatter))
+        return [title, slug]
+      }))
+
     const sources: Record<string, { path: string, type: string, load: () => unknown }> = {
       phrasebook: {
         path: PATHS.phrasebook,
@@ -34,10 +46,14 @@ export default defineNuxtModule({
       examples: {
         path: PATHS.examples,
         type: 'ExampleChapter[]',
-        load: (): ExampleChapter[] => check(z.array(exampleChapterSchema), PATHS.examples).map(chapter => ({
-          chapter: chapter.chapter_nl,
-          sentences: chapter.sentences,
-        })),
+        load: (): ExampleChapter[] => {
+          const slugs = lessonSlugs()
+          return check(z.array(exampleChapterSchema), PATHS.examples).map((chapter) => {
+            const slug = slugs.get(chapter.chapter_nl)
+            if (!slug) throw new Error(`${PATHS.examples}: no lesson in ${manual} is called "${chapter.chapter_nl}"`)
+            return { chapter: chapter.chapter_nl, slug, sentences: chapter.sentences }
+          })
+        },
       },
       slang: {
         path: PATHS.slang,
