@@ -18,5 +18,6 @@ export function useMainNavigation(): ComputedRef<NavigationMenuItem[]> {
 
   return computed(() => [
     item(t('nav.dictionary'), '/dictionary', ['/word']),
+    item(t('nav.tools'), '/tools'),
   ])
 }

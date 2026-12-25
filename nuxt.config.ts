@@ -79,7 +79,11 @@ export default defineNuxtConfig({
     fallbackToApi: false,
     serverBundle: 'local',
     clientBundle: {
-      scan: true,
+      // Icon names are also listed in TypeScript (app/utils/tools.ts), which the scanner skips by default.
+      scan: {
+        globInclude: ['**/*.vue', '**/utils/*.ts'],
+        globExclude: ['node_modules', 'dist', 'tests', 'scripts', 'packages', '.*'],
+      },
     },
   },
 })
