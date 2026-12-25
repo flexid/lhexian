@@ -73,7 +73,7 @@ The example is real. *Aai* is a caress, which shows at once why this work is nee
 
 ### A translation of the interface
 
-`i18n/locales/<code>.json`: one line per text. The brand line stays in English; your translation of it is shown below it.
+`i18n/locales/<code>.json`: one line per text. The brand line is translated too: every language says it in its own words.
 
 ```json
 "dictionary": "Dictionary"

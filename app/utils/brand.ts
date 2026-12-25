@@ -1,6 +1,7 @@
 /**
- * The brand line. It is written exactly like this and stays in English in every interface language;
- * a translation may be shown underneath it (message key `site.brandLineLocal`).
+ * The brand line as it was first written. Every interface language has its own (message key
+ * `site.brandLine`); this one stays for what cannot change with the language: the share image and its
+ * description.
  */
 export const BRAND_LINE = 'No one\'s mother tongue. Yet.'
 

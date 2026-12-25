@@ -73,7 +73,7 @@ Het voorbeeld is echt. Je ziet meteen waarom dit werk nodig is.
 
 ### Een vertaling van de interface
 
-`i18n/locales/<code>.json`: één regel per tekst. De merkregel blijft Engels; jouw vertaling ervan komt eronder te staan.
+`i18n/locales/<code>.json`: één regel per tekst. Ook de merkregel wordt vertaald: elke taal zegt hem in haar eigen woorden.
 
 ```json
 "dictionary": "Woordenboek"

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Home page: the name, the brand line, the search field and one sentence that says this is a beginning. */
-const { t, te } = useI18n()
+const { t } = useI18n()
 const localePath = useLocalePath()
 const { languageVersion } = useRuntimeConfig().public
 
@@ -10,9 +10,6 @@ const entries = computed(() => [
   { id: 'lookup', to: localePath('/dictionary'), icon: 'i-lucide-search' },
   { id: 'contribute', to: localePath('/contribute'), icon: 'i-lucide-git-pull-request' },
 ] as const)
-
-// A translation of the brand line is optional: the line itself always stays in English.
-const brandLineLocal = computed(() => (te('site.brandLineLocal') ? t('site.brandLineLocal') : ''))
 </script>
 
 <template>
@@ -30,17 +27,8 @@ const brandLineLocal = computed(() => (te('site.brandLineLocal') ? t('site.brand
         {{ ENDONYM }}
       </h1>
 
-      <p
-        class="mt-6 font-serif text-2xl font-semibold text-highlighted sm:text-3xl"
-        lang="en"
-      >
-        {{ BRAND_LINE }}
-      </p>
-      <p
-        v-if="brandLineLocal"
-        class="mt-2 text-lg text-muted"
-      >
-        {{ brandLineLocal }}
+      <p class="mt-6 font-serif text-2xl font-semibold text-highlighted sm:text-3xl">
+        {{ t('site.brandLine') }}
       </p>
 
       <HeroSearch class="mt-10" />

@@ -2,9 +2,6 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { fallbackLocale, interfaceLocales } from '../../../i18n/locales.ts'
 
-/** Messages that only some languages have: the translation of the brand line, which English does not need. */
-const OPTIONAL = ['site.brandLineLocal']
-
 /** Every message of a file, by its path of keys. */
 function messagesOf(file: string): Map<string, string> {
   const messages = new Map<string, string>()
@@ -44,8 +41,7 @@ describe.each(translations.map(locale => [locale.code, String(locale.file)] as c
   const messages = messagesOf(file)
 
   it('are the same messages as the English ones, in the same order', () => {
-    const own = [...messages.keys()].filter(key => !OPTIONAL.includes(key))
-    expect(own).toEqual([...reference.keys()])
+    expect([...messages.keys()]).toEqual([...reference.keys()])
   })
 
   it('keep every placeholder and every plural form', () => {

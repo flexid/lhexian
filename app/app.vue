@@ -17,17 +17,17 @@ useHead(() => ({
   htmlAttrs: localeHead.value.htmlAttrs,
   link: [...icons, ...(localeHead.value.link ?? [])],
   meta: localeHead.value.meta,
-  titleTemplate: title => (title ? `${title} · ${ENDONYM}` : `${ENDONYM} · ${BRAND_LINE}`),
+  titleTemplate: title => (title ? `${title} · ${ENDONYM}` : `${ENDONYM} · ${t('site.brandLine')}`),
 }))
 
 useSeoMeta({
-  description: () => `${BRAND_LINE} ${t('site.description')}`,
+  description: () => `${t('site.brandLine')} ${t('site.description')}`,
   // What a shared link says when the page has no title or description of its own.
-  ogTitle: `${ENDONYM} · ${BRAND_LINE}`,
-  ogDescription: () => `${BRAND_LINE} ${t('site.description')}`,
+  ogTitle: () => `${ENDONYM} · ${t('site.brandLine')}`,
+  ogDescription: () => `${t('site.brandLine')} ${t('site.description')}`,
   ogSiteName: ENDONYM,
   ogType: 'website',
-  // The picture a link shows when it is shared: the mark, the name and the brand line.
+  // The picture a link shows when it is shared: the mark, the name and the brand line as first written.
   ogImage: `${siteUrl}/og-image.png`,
   ogImageWidth: 1200,
   ogImageHeight: 630,
