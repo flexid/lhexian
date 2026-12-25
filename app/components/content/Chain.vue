@@ -16,7 +16,10 @@ withDefaults(defineProps<{
 </script>
 
 <template>
-  <div class="my-6 bg-elevated px-5 py-4">
+  <div
+    class="my-6 bg-elevated px-5 py-4"
+    data-keep
+  >
     <ol class="flex flex-wrap items-start gap-x-1.5 gap-y-3">
       <li
         v-for="(part, index) in parts"
@@ -29,7 +32,10 @@ withDefaults(defineProps<{
           aria-hidden="true"
         >+</span>
         <span class="flex flex-col items-center">
-          <LhxText class="border border-accented bg-default px-2 py-1 text-lg">{{ part[0] }}</LhxText>
+          <LhxText
+            class="border border-accented bg-default px-2 py-1 text-lg"
+            :data-piece="join === 'plus' ? '' : undefined"
+          >{{ part[0] }}</LhxText>
           <span class="mt-1 max-w-28 text-center text-xs text-muted">{{ part[1] }}</span>
         </span>
       </li>

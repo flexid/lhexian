@@ -12,7 +12,10 @@ defineProps<{
 </script>
 
 <template>
-  <div class="my-6 flex gap-4 border-t border-default pt-4">
+  <div
+    class="my-6 flex gap-4 border-t border-default pt-4"
+    data-keep
+  >
     <span
       v-if="number"
       class="font-serif text-3xl font-black leading-none text-gold-600 dark:text-gold-400"

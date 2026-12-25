@@ -5,6 +5,8 @@ const props = defineProps<{
 }>()
 
 const { t } = useI18n()
+// Nothing to click on paper.
+const printing = usePrinting()
 const copied = ref(false)
 let timer: ReturnType<typeof setTimeout> | undefined
 
@@ -28,6 +30,7 @@ onBeforeUnmount(() => clearTimeout(timer))
 
 <template>
   <UButton
+    v-if="!printing"
     color="neutral"
     variant="ghost"
     size="sm"
@@ -36,6 +39,7 @@ onBeforeUnmount(() => clearTimeout(timer))
     @click="copy"
   />
   <span
+    v-if="!printing"
     class="sr-only"
     aria-live="polite"
   >{{ copied ? t('copy.done') : '' }}</span>

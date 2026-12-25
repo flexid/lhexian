@@ -29,7 +29,7 @@ const STRONGEST = 4
     <section
       v-for="section in shown"
       :key="section"
-      class="mt-8 first:mt-0"
+      class="mt-8 first:mt-0 print:mt-4"
     >
       <h2 class="label-caps border-b border-inverted pb-1 font-sans text-secondary">
         {{ t(`expressions.section.${section}`) }}
@@ -38,10 +38,10 @@ const STRONGEST = 4
         <li
           v-for="expression in slang.expressions[section]"
           :key="expression.lhx"
-          class="grid gap-x-4 border-b border-default py-2 sm:grid-cols-[2fr_3fr]"
+          class="grid gap-x-4 border-b border-default py-2 print:py-1 sm:grid-cols-[2fr_3fr]"
         >
           <span class="flex flex-col">
-            <LhxText class="text-lg">{{ expression.lhx }}</LhxText>
+            <LhxText class="text-lg print:text-base">{{ expression.lhx }}</LhxText>
             <span class="text-sm italic text-muted">{{ expression.pron }}</span>
           </span>
           <span
