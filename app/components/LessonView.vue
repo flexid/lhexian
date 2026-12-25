@@ -9,7 +9,6 @@ const props = defineProps<{
 
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
-const { repoUrl } = useRuntimeConfig().public
 const { languageName } = useLanguageNames()
 const progress = useProgress()
 
@@ -84,8 +83,7 @@ function print() {
     >
       {{ t('learn.notTranslated', { language: languageName(locale), shown: languageName(lesson.lang) }) }}
       <ULink
-        :to="`${repoUrl}/tree/main/content`"
-        target="_blank"
+        :to="localePath('/contribute')"
         class="font-medium text-highlighted underline"
       >
         {{ t('learn.helpTranslate') }}

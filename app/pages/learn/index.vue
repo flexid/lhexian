@@ -2,7 +2,6 @@
 /** The course: the two lessons that introduce it, the thirteen chapters and what lies beyond them. */
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
-const { repoUrl } = useRuntimeConfig().public
 const { languageName } = useLanguageNames()
 const progress = useProgress()
 
@@ -40,8 +39,7 @@ useSeoMeta({ description: () => t('learn.description') })
     >
       {{ t('learn.notTranslated', { language: languageName(locale), shown: languageName(shownIn) }) }}
       <ULink
-        :to="`${repoUrl}/tree/main/content`"
-        target="_blank"
+        :to="localePath('/contribute')"
         class="font-medium text-highlighted underline"
       >
         {{ t('learn.helpTranslate') }}

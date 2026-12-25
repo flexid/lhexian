@@ -60,6 +60,7 @@ test.describe('lesson', () => {
     await page.goto('/en/learn/nouns')
     const main = page.getByRole('main')
     await expect(main.getByText(/have not been translated into English yet/)).toBeVisible()
+    await expect(main.getByRole('link', { name: 'Help translate them.' })).toHaveAttribute('href', '/en/contribute')
     await expect(main.getByRole('heading', { level: 1 })).toHaveText('Het zelfstandig naamwoord')
     await expect(main.locator('.lesson')).toHaveAttribute('lang', 'nl')
     await expect(main.getByText('Chapter 3')).toBeVisible()
