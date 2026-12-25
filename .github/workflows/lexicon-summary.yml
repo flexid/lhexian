@@ -1,0 +1,65 @@
+name: Dictionary summary
+
+# Says in a comment which words and phrases a pull request adds, changes or removes.
+#
+# `pull_request_target` lets the job comment on pull requests from forks. To keep that safe, the job never
+# executes code from the pull request: it runs the script from the base branch and reads the language files
+# of the pull request purely as data. What it reads is shown inside code spans only.
+on:
+  pull_request_target:
+    paths:
+      - language/**
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: lexicon-summary-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  summary:
+    name: Summarise the words
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the script from the base branch
+        uses: actions/checkout@v7
+        with:
+          path: base
+      - name: Check out the pull request as data
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check out the commit the pull request started from, as data
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git -C pr fetch --quiet origin "$BASE_SHA"
+          git -C pr worktree add --detach ../before "$(git -C pr merge-base "$BASE_SHA" HEAD)"
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: base/package.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: base/.nvmrc
+      - name: Install what the script needs, from the base branch
+        working-directory: base
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Compare the language files
+        run: node base/scripts/lexicon-diff.ts --base before --head pr --out summary.md
+      - name: Post the summary, or update the one that is there
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          comments="repos/$GITHUB_REPOSITORY/issues/$PR/comments"
+          id=$(gh api "$comments" --paginate --jq '.[] | select(.user.type == "Bot" and (.body | startswith("<!-- lexicon-summary -->"))) | .id' | head -n 1)
+          if [ -n "$id" ]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -F body=@summary.md > /dev/null
+          else
+            gh api --method POST "$comments" -F body=@summary.md > /dev/null
+          fi
