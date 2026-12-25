@@ -54,7 +54,7 @@
     - {lhx: Jo inta traverko sprut., nl: Ik werk helemaal niet.}
     - {lhx: '¿Tu kofe kwilyas, nay.', nl: 'Wil je koffie?'}
     - {lhx: ¿Kwa drebas., nl: 'Wat drink je?'}
-    - {lhx: ¿Kwar treynen., nl: 'Waar is de trein?'}
+    - {lhx: ¿Kwar trenen., nl: 'Waar is de trein?'}
     - {lhx: ¿Porkwa risakas., nl: 'Waarom lach je?'}
     - {lhx: Hay pjør., nl: Er is bier.}
     - {lhx: Inta hay pjør., nl: Er is geen bier.}
@@ -73,7 +73,7 @@
     - {lhx: 'Dirlen, ke aki vonirar, meyn brormano dast.', nl: 'De vriend die hier woont, is mijn broer.'}
     - {lhx: 'Libokin, ke tu leeras, mojito.', nl: 'Het boek dat je leest, is mooi.'}
     - {lhx: 'Jo inta sabeto, kwar el vonirar.', nl: Ik weet niet waar hij (of zij) woont.}
-    - {lhx: '¿Sabetas, alsi treynen kommar.', nl: 'Weet je of de trein komt?'}
+    - {lhx: '¿Sabetas, alsi trenen kommar.', nl: 'Weet je of de trein komt?'}
 - chapter_nl: "Eigenschappen, kleuren en getallen"
   sentences:
     - {lhx: un grandot husa, nl: een groot huis}
