@@ -1820,8 +1820,8 @@
 {"nl":"fietstoerisme","lhx":"fikletaturismo","pos":"noun","kind":"compound","parts":["fiets","toerisme"]}
 {"nl":"fietstoerist","lhx":"fikletaturista","pos":"noun","kind":"compound","parts":["fiets","toerist"]}
 {"nl":"fietstoertocht","lhx":"fikletaturiondrok","pos":"noun","kind":"compound","parts":["fiets","toertocht"]}
-{"nl":"fietstrainer","lhx":"fikletatrabahero","pos":"noun","kind":"compound","parts":["fiets","trainer"]}
-{"nl":"fietstraining","lhx":"fikletatrabahmento","pos":"noun","kind":"compound","parts":["fiets","training"]}
+{"nl":"fietstrainer","lhx":"fikletatreynero","pos":"noun","kind":"compound","parts":["fiets","trainer"]}
+{"nl":"fietstraining","lhx":"fikletatreynmento","pos":"noun","kind":"compound","parts":["fiets","training"]}
 {"nl":"fietstraject","lhx":"fikletatrajek","pos":"noun","kind":"compound","parts":["fiets","traject"]}
 {"nl":"fietstrein","lhx":"fikletatren","pos":"noun","kind":"compound","parts":["fiets","trein"]}
 {"nl":"fietstrektocht","lhx":"fikletagustingdrok","pos":"noun","kind":"compound","parts":["fiets","trektocht"]}
@@ -1900,7 +1900,7 @@
 {"nl":"figuurstuk","lhx":"figurastukarte","pos":"noun","kind":"compound","parts":["figuur","stuk"]}
 {"nl":"figuurtekenen","lhx":"figuratekaten","pos":"verb","kind":"compound","parts":["figuur","tekenen"]}
 {"nl":"figuurtje","lhx":"figurake","pos":"noun","kind":"derived","parts":["figuur","-tje"]}
-{"nl":"figuurtraining","lhx":"figuratrabahmento","pos":"noun","kind":"compound","parts":["figuur","training"]}
+{"nl":"figuurtraining","lhx":"figuratreynmento","pos":"noun","kind":"compound","parts":["figuur","training"]}
 {"nl":"figuurvoorstelling","lhx":"figuraveurresolvmento","pos":"noun","kind":"compound","parts":["figuur","voorstelling"]}
 {"nl":"figuurzaag","lhx":"figurazoagog","pos":"noun","kind":"compound","parts":["figuur","zaag"]}
 {"nl":"figuurzaagplank","lhx":"figurazoagogskivabla","pos":"noun","kind":"compound","parts":["figuur","zaag","plank"]}
@@ -5192,7 +5192,7 @@
 {"nl":"functietoets","lhx":"funksiontekla","pos":"noun","kind":"compound","parts":["functie","toets"]}
 {"nl":"functietoewijzing","lhx":"funksiontilveyobmento","pos":"noun","kind":"compound","parts":["functie","toewijzing"]}
 {"nl":"functietoewijzingsproces","lhx":"funksiontilveyobmentoprosuisio","pos":"noun","kind":"compound","parts":["functie","toewijzing","proces"]}
-{"nl":"functietraining","lhx":"funksiontrabahmento","pos":"noun","kind":"compound","parts":["functie","training"]}
+{"nl":"functietraining","lhx":"funksiontreynmento","pos":"noun","kind":"compound","parts":["functie","training"]}
 {"nl":"functietypering","lhx":"funksiontipermento","pos":"noun","kind":"compound","parts":["functie","typering"]}
 {"nl":"functie-uitoefening","lhx":"funksionuytdrilitmento","pos":"noun","kind":"compound","parts":["functie","uitoefening"]}
 {"nl":"functie-uitrusting","lhx":"funksionuytvilusmento","pos":"noun","kind":"compound","parts":["functie","uitrusting"]}

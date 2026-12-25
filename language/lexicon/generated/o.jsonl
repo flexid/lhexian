@@ -287,7 +287,7 @@
 {"nl":"ochtendstond","lhx":"kwekestonda","pos":"noun","kind":"compound","parts":["ochtend","stond"]}
 {"nl":"ochtendtemperatuur","lhx":"kwektemperatura","pos":"noun","kind":"compound","parts":["ochtend","temperatuur"]}
 {"nl":"ochtendtoilet","lhx":"kwekbanyo","pos":"noun","kind":"compound","parts":["ochtend","toilet"]}
-{"nl":"ochtendtraining","lhx":"kwektrabahmento","pos":"noun","kind":"compound","parts":["ochtend","training"]}
+{"nl":"ochtendtraining","lhx":"kwektreynmento","pos":"noun","kind":"compound","parts":["ochtend","training"]}
 {"nl":"ochtendtrein","lhx":"kwektren","pos":"noun","kind":"compound","parts":["ochtend","trein"]}
 {"nl":"ochtenduitzending","lhx":"kwekuytsketjmento","pos":"noun","kind":"compound","parts":["ochtend","uitzending"]}
 {"nl":"ochtendurine","lhx":"kwekorina","pos":"noun","kind":"compound","parts":["ochtend","urine"]}
@@ -7203,7 +7203,7 @@
 {"nl":"opbouwsysteem","lhx":"opburasisod","pos":"noun","kind":"compound","parts":["opbouw","systeem"]}
 {"nl":"opbouwtechniek","lhx":"opburateknik","pos":"noun","kind":"compound","parts":["opbouw","techniek"]}
 {"nl":"opbouwtijd","lhx":"opburatido","pos":"noun","kind":"compound","parts":["opbouw","tijd"]}
-{"nl":"opbouwtrainer","lhx":"opburatrabahero","pos":"noun","kind":"compound","parts":["opbouw","trainer"]}
+{"nl":"opbouwtrainer","lhx":"opburatreynero","pos":"noun","kind":"compound","parts":["opbouw","trainer"]}
 {"nl":"opbouwwerk","lhx":"opburatraverk","pos":"noun","kind":"compound","parts":["opbouw","werk"]}
 {"nl":"opbouwwerker","lhx":"opburatraverkero","pos":"noun","kind":"compound","parts":["opbouw","werker"]}
 {"nl":"opbouwwerkster","lhx":"opburatraverkera","pos":"noun","kind":"compound","parts":["opbouw","werkster"]}
@@ -7755,7 +7755,7 @@
 {"nl":"operazang","lhx":"operakansion","pos":"noun","kind":"compound","parts":["opera","zang"]}
 {"nl":"operazanger","lhx":"operazante","pos":"noun","kind":"compound","parts":["opera","zanger"]}
 {"nl":"operazangeres","lhx":"operasonante","pos":"noun","kind":"compound","parts":["opera","zangeres"]}
-{"nl":"opereren","lhx":"operahen","pos":"verb","kind":"braid","corners":["near","south"]}
+{"nl":"opereren","lhx":"trabahen","pos":"verb","kind":"braid","corners":["south","south"]}
 {"nl":"operetje","lhx":"operetja","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"operette","lhx":"operal","pos":"noun","kind":"braid","corners":["near","south"]}
 {"nl":"operetteachtig","lhx":"operalzif","pos":"adj","kind":"derived","parts":["operette","-achtig"]}
@@ -7765,7 +7765,7 @@
 {"nl":"operettezanger","lhx":"operalzante","pos":"noun","kind":"compound","parts":["operette","zanger"]}
 {"nl":"operettezangeres","lhx":"operalsonante","pos":"noun","kind":"compound","parts":["operette","zangeres"]}
 {"nl":"operment","lhx":"operment","pos":"noun","kind":"accent","accent":"south"}
-{"nl":"opeten","lhx":"sobkometen","pos":"verb","kind":"compound","parts":["op","eten"]}
+{"nl":"opeten","lhx":"sobeyten","pos":"verb","kind":"compound","parts":["op","eten"]}
 {"nl":"opflakkeren","lhx":"sobflakemblen","pos":"verb","kind":"compound","parts":["op","flakkeren"]}
 {"nl":"opflakkering","lhx":"sobflakemblmento","pos":"noun","kind":"derived","parts":["opflakkeren","-ing"]}
 {"nl":"opfleuren","lhx":"opfleuren","pos":"verb","kind":"accent","accent":"south"}
@@ -10490,7 +10490,7 @@
 {"nl":"oudtijds","lhx":"audteyds","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"oud-topambtenaar","lhx":"viehotopambtenoar","pos":"noun","kind":"compound","parts":["oud","topambtenaar"]}
 {"nl":"oud-topman","lhx":"viehotopman","pos":"noun","kind":"compound","parts":["oud","topman"]}
-{"nl":"oud-trainer","lhx":"viehotrabahero","pos":"noun","kind":"compound","parts":["oud","trainer"]}
+{"nl":"oud-trainer","lhx":"viehotreynero","pos":"noun","kind":"compound","parts":["oud","trainer"]}
 {"nl":"oudvader","lhx":"audvader","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"oudvaderlands","lhx":"audvaderlands","pos":"adj","kind":"accent","accent":"south"}
 {"nl":"oud-vakbondsbestuurder","lhx":"viehojobahounionfeuror","pos":"noun","kind":"compound","parts":["oud","vakbondsbestuurder"]}
@@ -10828,8 +10828,8 @@
 {"nl":"overerfelijk","lhx":"overeratil","pos":"adj","kind":"derived","parts":["overerf","-elijk"]}
 {"nl":"overerven","lhx":"overereden","pos":"verb","kind":"compound","parts":["over","erven"]}
 {"nl":"overerving","lhx":"overeredmento","pos":"noun","kind":"derived","parts":["overerven","-ing"]}
-{"nl":"overeten","lhx":"overkometen","pos":"verb","kind":"compound","parts":["over","eten"]}
-{"nl":"overeter","lhx":"overkometero","pos":"noun","kind":"derived","parts":["overeten","-er"]}
+{"nl":"overeten","lhx":"overeyten","pos":"verb","kind":"compound","parts":["over","eten"]}
+{"nl":"overeter","lhx":"overeytero","pos":"noun","kind":"derived","parts":["overeten","-er"]}
 {"nl":"overexpansie","lhx":"overekspansion","pos":"noun","kind":"compound","parts":["over","expansie"]}
 {"nl":"overexploitatie","lhx":"overeksploitasion","pos":"noun","kind":"compound","parts":["over","exploitatie"]}
 {"nl":"overexposure","lhx":"overeksposura","pos":"noun","kind":"compound","parts":["over","exposure"]}
@@ -11382,7 +11382,7 @@
 {"nl":"overlevingstechniek","lhx":"overlevmentoteknik","pos":"noun","kind":"compound","parts":["overleving","techniek"]}
 {"nl":"overlevingstijd","lhx":"overlevmentotido","pos":"noun","kind":"compound","parts":["overleving","tijd"]}
 {"nl":"overlevingstocht","lhx":"overlevmentodrok","pos":"noun","kind":"compound","parts":["overleving","tocht"]}
-{"nl":"overlevingstraining","lhx":"overlevmentotrabahmento","pos":"noun","kind":"compound","parts":["overleving","training"]}
+{"nl":"overlevingstraining","lhx":"overlevmentotreynmento","pos":"noun","kind":"compound","parts":["overleving","training"]}
 {"nl":"overlevingsvaardigheid","lhx":"overlevmentoveirdigdad","pos":"noun","kind":"compound","parts":["overleving","vaardigheid"]}
 {"nl":"overlevingsvermogen","lhx":"overlevmentoferpodon","pos":"verb","kind":"compound","parts":["overleving","vermogen"]}
 {"nl":"overlezen","lhx":"overleeren","pos":"verb","kind":"compound","parts":["over","lezen"]}
@@ -11784,7 +11784,7 @@
 {"nl":"overtoom","lhx":"overbrida","pos":"noun","kind":"compound","parts":["over","toom"]}
 {"nl":"overtrad","lhx":"overtrad","pos":"noun","kind":"compound","parts":["over","trad"]}
 {"nl":"overtraind","lhx":"overtraind","pos":"adj","kind":"accent","accent":"south"}
-{"nl":"overtraining","lhx":"overtrabahmento","pos":"noun","kind":"compound","parts":["over","training"]}
+{"nl":"overtraining","lhx":"overtreynmento","pos":"noun","kind":"compound","parts":["over","training"]}
 {"nl":"overtreden","lhx":"overtraken","pos":"verb","kind":"compound","parts":["over","treden"]}
 {"nl":"overtreder","lhx":"overtrakero","pos":"noun","kind":"derived","parts":["overtreden","-er"]}
 {"nl":"overtreding","lhx":"overtrakmento","pos":"noun","kind":"derived","parts":["overtreden","-ing"]}

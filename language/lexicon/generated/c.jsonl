@@ -889,7 +889,7 @@
 {"nl":"caravanpark","lhx":"karavanaparke","pos":"noun","kind":"compound","parts":["caravan","park"]}
 {"nl":"caravanstalling","lhx":"karavanaestallmento","pos":"noun","kind":"compound","parts":["caravan","stalling"]}
 {"nl":"caravanterrein","lhx":"karavanaarea","pos":"noun","kind":"compound","parts":["caravan","terrein"]}
-{"nl":"caravantraining","lhx":"karavanatrabahmento","pos":"noun","kind":"compound","parts":["caravan","training"]}
+{"nl":"caravantraining","lhx":"karavanatreynmento","pos":"noun","kind":"compound","parts":["caravan","training"]}
 {"nl":"caravantrekker","lhx":"karavanatrirero","pos":"noun","kind":"compound","parts":["caravan","trekker"]}
 {"nl":"caravanvakantie","lhx":"karavanavakansion","pos":"noun","kind":"compound","parts":["caravan","vakantie"]}
 {"nl":"carayoni","lhx":"karaioni","pos":"noun","kind":"compound","parts":["cara","yoni"]}
@@ -2930,7 +2930,7 @@
 {"nl":"circuitmodel","lhx":"siretsmodelo","pos":"noun","kind":"compound","parts":["circuit","model"]}
 {"nl":"circuitmotor","lhx":"siretsmotor","pos":"noun","kind":"compound","parts":["circuit","motor"]}
 {"nl":"circuitrace","lhx":"siretsrasera","pos":"noun","kind":"compound","parts":["circuit","race"]}
-{"nl":"circuittraining","lhx":"siretstrabahmento","pos":"noun","kind":"compound","parts":["circuit","training"]}
+{"nl":"circuittraining","lhx":"siretstreynmento","pos":"noun","kind":"compound","parts":["circuit","training"]}
 {"nl":"circuitverbinding","lhx":"siretsferbinatmento","pos":"noun","kind":"compound","parts":["circuit","verbinding"]}
 {"nl":"circuitverloop","lhx":"siretsutvolyo","pos":"noun","kind":"compound","parts":["circuit","verloop"]}
 {"nl":"circuitvorm","lhx":"siretsforma","pos":"noun","kind":"compound","parts":["circuit","vorm"]}
@@ -3565,8 +3565,8 @@
 {"nl":"clubtotaal","lhx":"klubatotal","pos":"noun","kind":"compound","parts":["club","totaal"]}
 {"nl":"clubtour","lhx":"klubaturno","pos":"noun","kind":"compound","parts":["club","tour"]}
 {"nl":"clubtournee","lhx":"klubaturnonay","pos":"noun","kind":"compound","parts":["club","tournee"]}
-{"nl":"clubtrainer","lhx":"klubatrabahero","pos":"noun","kind":"compound","parts":["club","trainer"]}
-{"nl":"clubtraining","lhx":"klubatrabahmento","pos":"noun","kind":"compound","parts":["club","training"]}
+{"nl":"clubtrainer","lhx":"klubatreynero","pos":"noun","kind":"compound","parts":["club","trainer"]}
+{"nl":"clubtraining","lhx":"klubatreynmento","pos":"noun","kind":"compound","parts":["club","training"]}
 {"nl":"clubtrofee","lhx":"klubapremofee","pos":"noun","kind":"compound","parts":["club","trofee"]}
 {"nl":"clubtrouw","lhx":"klubatraufirme","pos":"adj","kind":"compound","parts":["club","trouw"]}
 {"nl":"clubverband","lhx":"klubavenda","pos":"noun","kind":"compound","parts":["club","verband"]}
@@ -4358,7 +4358,7 @@
 {"nl":"commandoteam","lhx":"komenteamipo","pos":"noun","kind":"compound","parts":["commando","team"]}
 {"nl":"commandotoets","lhx":"komentekla","pos":"noun","kind":"compound","parts":["commando","toets"]}
 {"nl":"commandotoren","lhx":"komentore","pos":"noun","kind":"compound","parts":["commando","toren"]}
-{"nl":"commandotraining","lhx":"komentrabahmento","pos":"noun","kind":"compound","parts":["commando","training"]}
+{"nl":"commandotraining","lhx":"komentreynmento","pos":"noun","kind":"compound","parts":["commando","training"]}
 {"nl":"commandotroepen","lhx":"komenehersito","pos":"noun","kind":"compound","parts":["commando","troepen"]}
 {"nl":"commandovlag","lhx":"komenflagera","pos":"noun","kind":"compound","parts":["commando","vlag"]}
 {"nl":"commandovoering","lhx":"komenmatentmento","pos":"noun","kind":"compound","parts":["commando","voering"]}
@@ -4568,8 +4568,8 @@
 {"nl":"communicatietheoretisch","lhx":"kommunikasionteoretiko","pos":"adj","kind":"compound","parts":["communicatie","theoretisch"]}
 {"nl":"communicatietheorie","lhx":"kommunikasionteoria","pos":"noun","kind":"compound","parts":["communicatie","theorie"]}
 {"nl":"communicatietoepassing","lhx":"kommunikasiontilpassmento","pos":"noun","kind":"compound","parts":["communicatie","toepassing"]}
-{"nl":"communicatietrainer","lhx":"kommunikasiontrabahero","pos":"noun","kind":"compound","parts":["communicatie","trainer"]}
-{"nl":"communicatietraining","lhx":"kommunikasiontrabahmento","pos":"noun","kind":"compound","parts":["communicatie","training"]}
+{"nl":"communicatietrainer","lhx":"kommunikasiontreynero","pos":"noun","kind":"compound","parts":["communicatie","trainer"]}
+{"nl":"communicatietraining","lhx":"kommunikasiontreynmento","pos":"noun","kind":"compound","parts":["communicatie","training"]}
 {"nl":"communicatietraject","lhx":"kommunikasiontrajek","pos":"noun","kind":"compound","parts":["communicatie","traject"]}
 {"nl":"communicatievaardigheid","lhx":"kommunikasionveirdigdad","pos":"noun","kind":"compound","parts":["communicatie","vaardigheid"]}
 {"nl":"communicatievak","lhx":"kommunikasionjobaho","pos":"noun","kind":"compound","parts":["communicatie","vak"]}
@@ -5635,8 +5635,8 @@
 {"nl":"conditierapport","lhx":"kondisionrapion","pos":"noun","kind":"compound","parts":["conditie","rapport"]}
 {"nl":"conditiescore","lhx":"kondisionbetota","pos":"noun","kind":"compound","parts":["conditie","score"]}
 {"nl":"conditietest","lhx":"kondisionekses","pos":"noun","kind":"compound","parts":["conditie","test"]}
-{"nl":"conditietrainer","lhx":"kondisiontrabahero","pos":"noun","kind":"compound","parts":["conditie","trainer"]}
-{"nl":"conditietraining","lhx":"kondisiontrabahmento","pos":"noun","kind":"compound","parts":["conditie","training"]}
+{"nl":"conditietrainer","lhx":"kondisiontreynero","pos":"noun","kind":"compound","parts":["conditie","trainer"]}
+{"nl":"conditietraining","lhx":"kondisiontreynmento","pos":"noun","kind":"compound","parts":["conditie","training"]}
 {"nl":"conditieverbetering","lhx":"kondisionferbetermento","pos":"noun","kind":"compound","parts":["conditie","verbetering"]}
 {"nl":"conditieverlies","lhx":"kondisionverida","pos":"noun","kind":"compound","parts":["conditie","verlies"]}
 {"nl":"conditiewerk","lhx":"kondisiontraverk","pos":"noun","kind":"compound","parts":["conditie","werk"]}
@@ -7987,8 +7987,8 @@
 {"nl":"crossterrein","lhx":"krossoarea","pos":"noun","kind":"compound","parts":["cross","terrein"]}
 {"nl":"crosstitel","lhx":"krossotitulo","pos":"noun","kind":"compound","parts":["cross","titel"]}
 {"nl":"crosstour","lhx":"krossoturno","pos":"noun","kind":"compound","parts":["cross","tour"]}
-{"nl":"crosstrainer","lhx":"krossotrabahero","pos":"noun","kind":"compound","parts":["cross","trainer"]}
-{"nl":"crosstraining","lhx":"krossotrabahmento","pos":"noun","kind":"compound","parts":["cross","training"]}
+{"nl":"crosstrainer","lhx":"krossotreynero","pos":"noun","kind":"compound","parts":["cross","trainer"]}
+{"nl":"crosstraining","lhx":"krossotreynmento","pos":"noun","kind":"compound","parts":["cross","training"]}
 {"nl":"crosstriatlon","lhx":"krossotriatlon","pos":"noun","kind":"compound","parts":["cross","triatlon"]}
 {"nl":"crosswedstrijd","lhx":"krossotevueba","pos":"noun","kind":"compound","parts":["cross","wedstrijd"]}
 {"nl":"crosswereld","lhx":"krossomundel","pos":"noun","kind":"compound","parts":["cross","wereld"]}

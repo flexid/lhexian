@@ -1118,7 +1118,7 @@
 {"nl":"wapentest","lhx":"voaparmaekses","pos":"noun","kind":"compound","parts":["wapen","test"]}
 {"nl":"wapentje","lhx":"voaparmake","pos":"noun","kind":"derived","parts":["wapen","-tje"]}
 {"nl":"wapentrafiek","lhx":"voaparmatrafik","pos":"noun","kind":"compound","parts":["wapen","trafiek"]}
-{"nl":"wapentraining","lhx":"voaparmatrabahmento","pos":"noun","kind":"compound","parts":["wapen","training"]}
+{"nl":"wapentraining","lhx":"voaparmatreynmento","pos":"noun","kind":"compound","parts":["wapen","training"]}
 {"nl":"wapentransactie","lhx":"voaparmatransaksion","pos":"noun","kind":"compound","parts":["wapen","transactie"]}
 {"nl":"wapentransport","lhx":"voaparmatransporte","pos":"noun","kind":"compound","parts":["wapen","transport"]}
 {"nl":"wapentuig","lhx":"voaparmatuygo","pos":"noun","kind":"compound","parts":["wapen","tuig"]}
@@ -2878,7 +2878,7 @@
 {"nl":"weerbaar","lhx":"soportable","pos":"adj","kind":"derived","parts":["weren","-baar"]}
 {"nl":"weerbaarheid","lhx":"soportabledad","pos":"noun","kind":"derived","parts":["weerbaar","-heid"]}
 {"nl":"weerbaarheidsafdeling","lhx":"soportabledadafdeling","pos":"noun","kind":"compound","parts":["weerbaarheid","afdeling"]}
-{"nl":"weerbaarheidstraining","lhx":"soportabledadtrabahmento","pos":"noun","kind":"compound","parts":["weerbaarheid","training"]}
+{"nl":"weerbaarheidstraining","lhx":"soportabledadtreynmento","pos":"noun","kind":"compound","parts":["weerbaarheid","training"]}
 {"nl":"weerballon","lhx":"veerobaloma","pos":"noun","kind":"compound","parts":["weer","ballon"]}
 {"nl":"weerbarstig","lhx":"veerbarstig","pos":"adj","kind":"accent","accent":"near"}
 {"nl":"weerbarstigheid","lhx":"veerbarstigdad","pos":"noun","kind":"derived","parts":["weerbarstig","-heid"]}
@@ -7183,7 +7183,7 @@
 {"nl":"wintertje","lhx":"vinyernoke","pos":"noun","kind":"derived","parts":["winter","-tje"]}
 {"nl":"wintertoerisme","lhx":"vinyernoturismo","pos":"noun","kind":"compound","parts":["winter","toerisme"]}
 {"nl":"wintertooi","lhx":"vinyernotoyas","pos":"noun","kind":"compound","parts":["winter","tooi"]}
-{"nl":"wintertraining","lhx":"vinyernotrabahmento","pos":"noun","kind":"compound","parts":["winter","training"]}
+{"nl":"wintertraining","lhx":"vinyernotreynmento","pos":"noun","kind":"compound","parts":["winter","training"]}
 {"nl":"wintertransferperiode","lhx":"vinyernotraspasoperiodo","pos":"noun","kind":"compound","parts":["winter","transferperiode"]}
 {"nl":"wintertriatlon","lhx":"vinyernotriatlon","pos":"noun","kind":"compound","parts":["winter","triatlon"]}
 {"nl":"wintertruffel","lhx":"vinyernotrufa","pos":"noun","kind":"compound","parts":["winter","truffel"]}
@@ -7893,7 +7893,7 @@
 {"nl":"wondersterk","lhx":"undagrostaroso","pos":"adj","kind":"compound","parts":["wonder","sterk"]}
 {"nl":"wonderteken","lhx":"undagrotera","pos":"noun","kind":"compound","parts":["wonder","teken"]}
 {"nl":"wondertje","lhx":"undagroke","pos":"noun","kind":"derived","parts":["wonder","-tje"]}
-{"nl":"wondertrainer","lhx":"undagrotrabahero","pos":"noun","kind":"compound","parts":["wonder","trainer"]}
+{"nl":"wondertrainer","lhx":"undagrotreynero","pos":"noun","kind":"compound","parts":["wonder","trainer"]}
 {"nl":"wondertweeling","lhx":"undagrotvilling","pos":"noun","kind":"compound","parts":["wonder","tweeling"]}
 {"nl":"wonderverhaal","lhx":"undagroverhal","pos":"noun","kind":"compound","parts":["wonder","verhaal"]}
 {"nl":"wondervinnig","lhx":"undagrovinnig","pos":"adj","kind":"compound","parts":["wonder","vinnig"]}

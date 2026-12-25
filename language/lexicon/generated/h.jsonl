@@ -1027,8 +1027,8 @@
 {"nl":"handbalster","lhx":"handoballera","pos":"noun","kind":"derived","parts":["handballen","-ster"]}
 {"nl":"handbalteam","lhx":"handobolalteamipo","pos":"noun","kind":"compound","parts":["handbal","team"]}
 {"nl":"handbaltoernooi","lhx":"handobolalkampeonato","pos":"noun","kind":"compound","parts":["hand","bal","toernooi"]}
-{"nl":"handbaltrainer","lhx":"handobolaltrabahero","pos":"noun","kind":"compound","parts":["hand","bal","trainer"]}
-{"nl":"handbaltraining","lhx":"handobolaltrabahmento","pos":"noun","kind":"compound","parts":["hand","bal","training"]}
+{"nl":"handbaltrainer","lhx":"handobolaltreynero","pos":"noun","kind":"compound","parts":["hand","bal","trainer"]}
+{"nl":"handbaltraining","lhx":"handobolaltreynmento","pos":"noun","kind":"compound","parts":["hand","bal","training"]}
 {"nl":"handbalveld","lhx":"handobolalvelampo","pos":"noun","kind":"compound","parts":["handbal","veld"]}
 {"nl":"handbalverbond","lhx":"handobolalbaniansa","pos":"noun","kind":"compound","parts":["hand","bal","verbond"]}
 {"nl":"handbalvereniging","lhx":"handobolalvereunmento","pos":"noun","kind":"compound","parts":["hand","bal","vereniging"]}
@@ -2059,8 +2059,8 @@
 {"nl":"hardloopspullen","lhx":"horuroloopegkosen","pos":"noun","kind":"compound","parts":["hard","loop","spullen"]}
 {"nl":"hardloopster","lhx":"horurokaminera","pos":"noun","kind":"derived","parts":["hardlopen","-ster"]}
 {"nl":"hardlooptenue","lhx":"horuroloopegtenida","pos":"noun","kind":"compound","parts":["hard","loop","tenue"]}
-{"nl":"hardlooptrainer","lhx":"horuroloopegtrabahero","pos":"noun","kind":"compound","parts":["hard","loop","trainer"]}
-{"nl":"hardlooptraining","lhx":"horuroloopegtrabahmento","pos":"noun","kind":"compound","parts":["hard","loop","training"]}
+{"nl":"hardlooptrainer","lhx":"horuroloopegtreynero","pos":"noun","kind":"compound","parts":["hard","loop","trainer"]}
+{"nl":"hardlooptraining","lhx":"horuroloopegtreynmento","pos":"noun","kind":"compound","parts":["hard","loop","training"]}
 {"nl":"hardloopverhaal","lhx":"horuroloopegverhal","pos":"noun","kind":"compound","parts":["hard","loop","verhaal"]}
 {"nl":"hardloopvirus","lhx":"horuroloopegvirus","pos":"noun","kind":"compound","parts":["hard","loop","virus"]}
 {"nl":"hardloopwedstrijd","lhx":"horuroloopegtevueba","pos":"noun","kind":"compound","parts":["hardloop","wedstrijd"]}
@@ -4975,8 +4975,8 @@
 {"nl":"herstelsysteem","lhx":"herurasisod","pos":"noun","kind":"compound","parts":["herstel","systeem"]}
 {"nl":"hersteltermijn","lhx":"herurateretra","pos":"noun","kind":"compound","parts":["herstel","termijn"]}
 {"nl":"hersteltijd","lhx":"heruratido","pos":"noun","kind":"compound","parts":["herstel","tijd"]}
-{"nl":"hersteltrainer","lhx":"heruratrabahero","pos":"noun","kind":"compound","parts":["herstel","trainer"]}
-{"nl":"hersteltraining","lhx":"heruratrabahmento","pos":"noun","kind":"compound","parts":["herstel","training"]}
+{"nl":"hersteltrainer","lhx":"heruratreynero","pos":"noun","kind":"compound","parts":["herstel","trainer"]}
+{"nl":"hersteltraining","lhx":"heruratreynmento","pos":"noun","kind":"compound","parts":["herstel","training"]}
 {"nl":"hersteltraject","lhx":"heruratrajek","pos":"noun","kind":"compound","parts":["herstel","traject"]}
 {"nl":"herstelverblijf","lhx":"herurabosansia","pos":"noun","kind":"compound","parts":["herstel","verblijf"]}
 {"nl":"herstelverlof","lhx":"heruraveriso","pos":"noun","kind":"compound","parts":["herstel","verlof"]}
@@ -5369,7 +5369,7 @@
 {"nl":"heuvelrug","lhx":"heuvullerugalda","pos":"noun","kind":"compound","parts":["heuvel","rug"]}
 {"nl":"heuveltje","lhx":"heuvulleke","pos":"noun","kind":"derived","parts":["heuvel","-tje"]}
 {"nl":"heuveltop","lhx":"heuvulletopima","pos":"noun","kind":"compound","parts":["heuvel","top"]}
-{"nl":"heuveltraining","lhx":"heuvulletrabahmento","pos":"noun","kind":"compound","parts":["heuvel","training"]}
+{"nl":"heuveltraining","lhx":"heuvulletreynmento","pos":"noun","kind":"compound","parts":["heuvel","training"]}
 {"nl":"heuvelzijde","lhx":"heuvullelado","pos":"noun","kind":"compound","parts":["heuvel","zijde"]}
 {"nl":"heuvelzone","lhx":"heuvullezona","pos":"noun","kind":"compound","parts":["heuvel","zone"]}
 {"nl":"hevea","lhx":"hevea","pos":"noun","kind":"accent","accent":"north"}
@@ -5946,8 +5946,8 @@
 {"nl":"hockeyteam","lhx":"hokeyteamipo","pos":"noun","kind":"compound","parts":["hockey","team"]}
 {"nl":"hockeyterrein","lhx":"hokeyarea","pos":"noun","kind":"compound","parts":["hockey","terrein"]}
 {"nl":"hockeytoernooi","lhx":"hokeykampeonato","pos":"noun","kind":"compound","parts":["hockey","toernooi"]}
-{"nl":"hockeytrainer","lhx":"hokeytrabahero","pos":"noun","kind":"compound","parts":["hockey","trainer"]}
-{"nl":"hockeytraining","lhx":"hokeytrabahmento","pos":"noun","kind":"compound","parts":["hockey","training"]}
+{"nl":"hockeytrainer","lhx":"hokeytreynero","pos":"noun","kind":"compound","parts":["hockey","trainer"]}
+{"nl":"hockeytraining","lhx":"hokeytreynmento","pos":"noun","kind":"compound","parts":["hockey","training"]}
 {"nl":"hockeyveld","lhx":"hokeyvelampo","pos":"noun","kind":"compound","parts":["hockey","veld"]}
 {"nl":"hockeyvereniging","lhx":"hokeyvereunmento","pos":"noun","kind":"compound","parts":["hockey","vereniging"]}
 {"nl":"hockeyvriendin","lhx":"hokeydira","pos":"noun","kind":"compound","parts":["hockey","vriendin"]}
@@ -6541,8 +6541,8 @@
 {"nl":"homestake","lhx":"hemartake","pos":"noun","kind":"compound","parts":["home","take"]}
 {"nl":"homestar","lhx":"hemarestaro","pos":"noun","kind":"compound","parts":["home","star"]}
 {"nl":"hometerminal","lhx":"hemarterminal","pos":"noun","kind":"compound","parts":["home","terminal"]}
-{"nl":"hometrainer","lhx":"hemartrabahero","pos":"noun","kind":"compound","parts":["home","trainer"]}
-{"nl":"hometraining","lhx":"hemartrabahmento","pos":"noun","kind":"compound","parts":["home","training"]}
+{"nl":"hometrainer","lhx":"hemartreynero","pos":"noun","kind":"compound","parts":["home","trainer"]}
+{"nl":"hometraining","lhx":"hemartreynmento","pos":"noun","kind":"compound","parts":["home","training"]}
 {"nl":"homevideo","lhx":"hemarvideo","pos":"noun","kind":"compound","parts":["home","video"]}
 {"nl":"homiletiek","lhx":"homiletik","pos":"noun","kind":"suffix"}
 {"nl":"homiletisch","lhx":"homiletiko","pos":"adj","kind":"suffix"}
@@ -6818,8 +6818,8 @@
 {"nl":"hondententoonstelling","lhx":"honderotentoonresolvmento","pos":"noun","kind":"compound","parts":["hond","tentoonstelling"]}
 {"nl":"hondentoilet","lhx":"honderobanyo","pos":"noun","kind":"compound","parts":["hond","toilet"]}
 {"nl":"hondentong","lhx":"honderotonengua","pos":"noun","kind":"compound","parts":["hond","tong"]}
-{"nl":"hondentrainer","lhx":"honderotrabahero","pos":"noun","kind":"compound","parts":["hond","trainer"]}
-{"nl":"hondentraining","lhx":"honderotrabahmento","pos":"noun","kind":"compound","parts":["hond","training"]}
+{"nl":"hondentrainer","lhx":"honderotreynero","pos":"noun","kind":"compound","parts":["hond","trainer"]}
+{"nl":"hondentraining","lhx":"honderotreynmento","pos":"noun","kind":"compound","parts":["hond","training"]}
 {"nl":"hondentrimmer","lhx":"honderotrimmero","pos":"noun","kind":"compound","parts":["hond","trimmer"]}
 {"nl":"hondentrimsalon","lhx":"honderotrimmsalon","pos":"noun","kind":"compound","parts":["hond","trimmen","salon"]}
 {"nl":"hondentrimster","lhx":"honderotrimmsterelya","pos":"noun","kind":"compound","parts":["hond","trimmen","ster"]}
@@ -7096,7 +7096,7 @@
 {"nl":"honkbalstatistiek","lhx":"honolstatistik","pos":"noun","kind":"compound","parts":["honkbal","statistiek"]}
 {"nl":"honkbalteam","lhx":"honolteamipo","pos":"noun","kind":"compound","parts":["honkbal","team"]}
 {"nl":"honkbaltoernooi","lhx":"honolkampeonato","pos":"noun","kind":"compound","parts":["honkbal","toernooi"]}
-{"nl":"honkbaltraining","lhx":"honoltrabahmento","pos":"noun","kind":"compound","parts":["honkbal","training"]}
+{"nl":"honkbaltraining","lhx":"honoltreynmento","pos":"noun","kind":"compound","parts":["honkbal","training"]}
 {"nl":"honkbalveld","lhx":"honolvelampo","pos":"noun","kind":"compound","parts":["honkbal","veld"]}
 {"nl":"honkbalvereniging","lhx":"honolvereunmento","pos":"noun","kind":"compound","parts":["honkbal","vereniging"]}
 {"nl":"honkbalwedstrijd","lhx":"honoltevueba","pos":"noun","kind":"compound","parts":["honkbal","wedstrijd"]}
@@ -7937,8 +7937,8 @@
 {"nl":"hoofdtop","lhx":"kapitopima","pos":"noun","kind":"compound","parts":["hoofd","top"]}
 {"nl":"hoofdtoren","lhx":"kapitore","pos":"noun","kind":"compound","parts":["hoofd","toren"]}
 {"nl":"hoofdtornooi","lhx":"kapitoring","pos":"noun","kind":"compound","parts":["hoofd","tornooi"]}
-{"nl":"hoofdtrainer","lhx":"kapitrabahero","pos":"noun","kind":"compound","parts":["hoofd","trainer"]}
-{"nl":"hoofdtrainerschap","lhx":"kapitrabaheransa","pos":"noun","kind":"derived","parts":["hoofdtrainer","-schap"]}
+{"nl":"hoofdtrainer","lhx":"kapitreynero","pos":"noun","kind":"compound","parts":["hoofd","trainer"]}
+{"nl":"hoofdtrainerschap","lhx":"kapitreyneransa","pos":"noun","kind":"derived","parts":["hoofdtrainer","-schap"]}
 {"nl":"hoofdtraject","lhx":"kapitrajek","pos":"noun","kind":"compound","parts":["hoofd","traject"]}
 {"nl":"hoofdtrap","lhx":"kapieskalera","pos":"noun","kind":"compound","parts":["hoofd","trap"]}
 {"nl":"hoofdtrauma","lhx":"kapidanyo","pos":"noun","kind":"compound","parts":["hoofd","trauma"]}
@@ -8342,7 +8342,7 @@
 {"nl":"hoogtestoring","lhx":"talyastorurbmento","pos":"noun","kind":"compound","parts":["hoogte","storing"]}
 {"nl":"hoogtestraling","lhx":"talyastrilymento","pos":"noun","kind":"compound","parts":["hoogte","straling"]}
 {"nl":"hoogtestroming","lhx":"talyaflormento","pos":"noun","kind":"compound","parts":["hoogte","stroming"]}
-{"nl":"hoogtetraining","lhx":"talyatrabahmento","pos":"noun","kind":"compound","parts":["hoogte","training"]}
+{"nl":"hoogtetraining","lhx":"talyatreynmento","pos":"noun","kind":"compound","parts":["hoogte","training"]}
 {"nl":"hoogteverdeling","lhx":"talyaferdelarmento","pos":"noun","kind":"compound","parts":["hoogte","verdeling"]}
 {"nl":"hoogteverlies","lhx":"talyaverida","pos":"noun","kind":"compound","parts":["hoogte","verlies"]}
 {"nl":"hoogteverloop","lhx":"talyautvolyo","pos":"noun","kind":"compound","parts":["hoogte","verloop"]}
@@ -10165,7 +10165,7 @@
 {"nl":"hulpthermometer","lhx":"jeludatermometro","pos":"noun","kind":"compound","parts":["hulp","thermometer"]}
 {"nl":"hulptoestel","lhx":"jeludatusato","pos":"noun","kind":"compound","parts":["hulp","toestel"]}
 {"nl":"hulptoets","lhx":"jeludatekla","pos":"noun","kind":"compound","parts":["hulp","toets"]}
-{"nl":"hulptrainer","lhx":"jeludatrabahero","pos":"noun","kind":"compound","parts":["hulp","trainer"]}
+{"nl":"hulptrainer","lhx":"jeludatreynero","pos":"noun","kind":"compound","parts":["hulp","trainer"]}
 {"nl":"hulptraject","lhx":"jeludatrajek","pos":"noun","kind":"compound","parts":["hulp","traject"]}
 {"nl":"hulptransport","lhx":"jeludatransporte","pos":"noun","kind":"compound","parts":["hulp","transport"]}
 {"nl":"hulptrein","lhx":"jeludatren","pos":"noun","kind":"compound","parts":["hulp","trein"]}

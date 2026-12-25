@@ -190,7 +190,7 @@
 {"nl":"paardenteelt","lhx":"poarartalinoskia","pos":"noun","kind":"compound","parts":["paar","den","teelt"]}
 {"nl":"paardentractie","lhx":"poarartalinotraksion","pos":"noun","kind":"compound","parts":["paar","den","tractie"]}
 {"nl":"paardentrailer","lhx":"poarartalinotrailero","pos":"noun","kind":"compound","parts":["paar","den","trailer"]}
-{"nl":"paardentrainer","lhx":"peiralyotrabahero","pos":"noun","kind":"compound","parts":["paard","trainer"]}
+{"nl":"paardentrainer","lhx":"peiralyotreynero","pos":"noun","kind":"compound","parts":["paard","trainer"]}
 {"nl":"paardentram","lhx":"peiralyotranvia","pos":"noun","kind":"compound","parts":["paard","tram"]}
 {"nl":"paardentrambedrijf","lhx":"peiralyotranviaasunto","pos":"noun","kind":"compound","parts":["paardentram","bedrijf"]}
 {"nl":"paardentramlijn","lhx":"peiralyotranvialeyinea","pos":"noun","kind":"compound","parts":["paard","tramlijn"]}
@@ -1183,7 +1183,7 @@
 {"nl":"paperbackuitgave","lhx":"paperbakensauppasto","pos":"noun","kind":"compound","parts":["paperback","uitgave"]}
 {"nl":"paperbackversie","lhx":"paperbakensaversion","pos":"noun","kind":"compound","parts":["paperback","versie"]}
 {"nl":"paperclip","lhx":"paperklipo","pos":"noun","kind":"compound","parts":["paper","clip"]}
-{"nl":"papeten","lhx":"greutaskometen","pos":"verb","kind":"compound","parts":["pap","eten"]}
+{"nl":"papeten","lhx":"greutaseyten","pos":"verb","kind":"compound","parts":["pap","eten"]}
 {"nl":"papeterie","lhx":"papeteria","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"papfles","lhx":"greutasflaselya","pos":"noun","kind":"compound","parts":["pap","fles"]}
 {"nl":"papiamento","lhx":"papiamento","pos":"noun","kind":"accent","accent":"south"}
@@ -4885,7 +4885,7 @@
 {"nl":"piëtistisch","lhx":"pietistiko","pos":"adj","kind":"suffix"}
 {"nl":"pietje","lhx":"pietadeke","pos":"noun","kind":"derived","parts":["piet","-je"]}
 {"nl":"pietje-precies","lhx":"pietadekepresies","pos":"noun","kind":"compound","parts":["pietje","precies"]}
-{"nl":"pietjesneuker","lhx":"pietadekeneukodero","pos":"noun","kind":"compound","parts":["pietje","neuker"]}
+{"nl":"pietjesneuker","lhx":"pietadekenoykero","pos":"noun","kind":"compound","parts":["pietje","neuker"]}
 {"nl":"pietjes-precies","lhx":"pietadekepresies","pos":"noun","kind":"compound","parts":["pietje","precies"]}
 {"nl":"pietlut","lhx":"kritut","pos":"noun","kind":"braid","corners":["south","near"]}
 {"nl":"pietluttig","lhx":"kritutiko","pos":"adj","kind":"derived","parts":["pietlut","-ig"]}
@@ -5191,7 +5191,7 @@
 {"nl":"pilotenpet","lhx":"pilotmeusora","pos":"noun","kind":"compound","parts":["pilot","pet"]}
 {"nl":"pilotenstaking","lhx":"pilotstoakontrmento","pos":"noun","kind":"compound","parts":["pilot","staking"]}
 {"nl":"pilotenstoel","lhx":"pilotstulya","pos":"noun","kind":"compound","parts":["pilot","stoel"]}
-{"nl":"pilotentraining","lhx":"pilottrabahmento","pos":"noun","kind":"compound","parts":["pilot","training"]}
+{"nl":"pilotentraining","lhx":"pilottreynmento","pos":"noun","kind":"compound","parts":["pilot","training"]}
 {"nl":"pilotenuniform","lhx":"pilotuniforme","pos":"noun","kind":"compound","parts":["pilot","uniform"]}
 {"nl":"pilotenvakbond","lhx":"pilotjobahounion","pos":"noun","kind":"compound","parts":["pilot","vakbond"]}
 {"nl":"pilotenvereniging","lhx":"pilotvereunmento","pos":"noun","kind":"compound","parts":["pilot","vereniging"]}
@@ -5906,7 +5906,7 @@
 {"nl":"planetenban","lhx":"planetabaniso","pos":"noun","kind":"compound","parts":["planeet","ban"]}
 {"nl":"planetenjacht","lhx":"planetakasa","pos":"noun","kind":"compound","parts":["planeet","jacht"]}
 {"nl":"planetenloop","lhx":"planetaloopeg","pos":"noun","kind":"compound","parts":["planeet","loop"]}
-{"nl":"planetenstelsel","lhx":"plankometstobselo","pos":"noun","kind":"compound","parts":["plan","eten","stelsel"]}
+{"nl":"planetenstelsel","lhx":"planeytstobselo","pos":"noun","kind":"compound","parts":["plan","eten","stelsel"]}
 {"nl":"planetoïde","lhx":"planoide","pos":"noun","kind":"braid","corners":["near","south"]}
 {"nl":"planetoïdengordel","lhx":"planoidegoron","pos":"noun","kind":"compound","parts":["planetoïde","gordel"]}
 {"nl":"planfase","lhx":"planstadase","pos":"noun","kind":"compound","parts":["plan","fase"]}
@@ -6408,7 +6408,7 @@
 {"nl":"platlopen","lhx":"platkaminen","pos":"verb","kind":"compound","parts":["plat","lopen"]}
 {"nl":"platluis","lhx":"platluyioho","pos":"noun","kind":"compound","parts":["plat","luis"]}
 {"nl":"platmaken","lhx":"platmasen","pos":"verb","kind":"compound","parts":["plat","maken"]}
-{"nl":"platneuken","lhx":"platneukoden","pos":"verb","kind":"compound","parts":["plat","neuken"]}
+{"nl":"platneuken","lhx":"platnoyken","pos":"verb","kind":"compound","parts":["plat","neuken"]}
 {"nl":"platneus","lhx":"platneusato","pos":"noun","kind":"compound","parts":["plat","neus"]}
 {"nl":"platnick","lhx":"platnik","pos":"noun","kind":"compound","parts":["plat","nick"]}
 {"nl":"plato","lhx":"platon","pos":"noun","kind":"braid","corners":["near","south"]}
@@ -7116,7 +7116,7 @@
 {"nl":"podiumprogramma","lhx":"podenaagenama","pos":"noun","kind":"compound","parts":["podium","programma"]}
 {"nl":"podiumshow","lhx":"podenashov","pos":"noun","kind":"compound","parts":["podium","show"]}
 {"nl":"podiumtechniek","lhx":"podenateknik","pos":"noun","kind":"compound","parts":["podium","techniek"]}
-{"nl":"podiumtraining","lhx":"podenatrabahmento","pos":"noun","kind":"compound","parts":["podium","training"]}
+{"nl":"podiumtraining","lhx":"podenatreynmento","pos":"noun","kind":"compound","parts":["podium","training"]}
 {"nl":"podiumvoorstelling","lhx":"podenaveurresolvmento","pos":"noun","kind":"compound","parts":["podium","voorstelling"]}
 {"nl":"podiumvrees","lhx":"podenarediedo","pos":"noun","kind":"compound","parts":["podium","vrees"]}
 {"nl":"podiumwagen","lhx":"podenavoagena","pos":"noun","kind":"compound","parts":["podium","wagen"]}
@@ -7832,8 +7832,8 @@
 {"nl":"politietop","lhx":"polisiatopima","pos":"noun","kind":"compound","parts":["politie","top"]}
 {"nl":"politietopman","lhx":"polisiatopman","pos":"noun","kind":"compound","parts":["politie","topman"]}
 {"nl":"politietoren","lhx":"polisiatore","pos":"noun","kind":"compound","parts":["politie","toren"]}
-{"nl":"politietraining","lhx":"polisiatrabahmento","pos":"noun","kind":"compound","parts":["politie","training"]}
-{"nl":"politietrainingsmissie","lhx":"polisiatrabahmentomission","pos":"noun","kind":"compound","parts":["politie","trainingsmissie"]}
+{"nl":"politietraining","lhx":"polisiatreynmento","pos":"noun","kind":"compound","parts":["politie","training"]}
+{"nl":"politietrainingsmissie","lhx":"polisiatreynmentomission","pos":"noun","kind":"compound","parts":["politie","trainingsmissie"]}
 {"nl":"politietroepen","lhx":"polisiaehersito","pos":"noun","kind":"compound","parts":["politie","troepen"]}
 {"nl":"politie-uniform","lhx":"polisiauniforme","pos":"noun","kind":"compound","parts":["politie","uniform"]}
 {"nl":"politie-uur","lhx":"polisiaura","pos":"noun","kind":"compound","parts":["politie","uur"]}
@@ -9241,7 +9241,7 @@
 {"nl":"powerteam","lhx":"povuersateamipo","pos":"noun","kind":"compound","parts":["power","team"]}
 {"nl":"powertennis","lhx":"povuersatennis","pos":"noun","kind":"compound","parts":["power","tennis"]}
 {"nl":"powertrain","lhx":"povuersatraina","pos":"noun","kind":"compound","parts":["power","train"]}
-{"nl":"powertraining","lhx":"povuersatrabahmento","pos":"noun","kind":"compound","parts":["power","training"]}
+{"nl":"powertraining","lhx":"povuersatreynmento","pos":"noun","kind":"compound","parts":["power","training"]}
 {"nl":"powertrio","lhx":"povuersaterio","pos":"noun","kind":"compound","parts":["power","trio"]}
 {"nl":"powervrouw","lhx":"povuersadama","pos":"noun","kind":"compound","parts":["power","vrouw"]}
 {"nl":"powerwalk","lhx":"povuersavalka","pos":"noun","kind":"compound","parts":["power","walk"]}
@@ -9444,7 +9444,7 @@
 {"nl":"praktijkstage","lhx":"prakusoestaga","pos":"noun","kind":"compound","parts":["praktijk","stage"]}
 {"nl":"praktijktest","lhx":"prakusoekses","pos":"noun","kind":"compound","parts":["praktijk","test"]}
 {"nl":"praktijktheorie","lhx":"prakusoteoria","pos":"noun","kind":"compound","parts":["praktijk","theorie"]}
-{"nl":"praktijktraining","lhx":"prakusotrabahmento","pos":"noun","kind":"compound","parts":["praktijk","training"]}
+{"nl":"praktijktraining","lhx":"prakusotreynmento","pos":"noun","kind":"compound","parts":["praktijk","training"]}
 {"nl":"praktijkvak","lhx":"prakusojobaho","pos":"noun","kind":"compound","parts":["praktijk","vak"]}
 {"nl":"praktijkverhandeling","lhx":"prakusoferhanersimento","pos":"noun","kind":"compound","parts":["praktijk","verhandeling"]}
 {"nl":"praktijkverpleegkundig","lhx":"prakusoferplendkunadiko","pos":"adj","kind":"compound","parts":["praktijk","verpleegkundig"]}
@@ -9842,7 +9842,7 @@
 {"nl":"presentatiestijl","lhx":"presentasionsteyilo","pos":"noun","kind":"compound","parts":["presentatie","stijl"]}
 {"nl":"presentatieteam","lhx":"presentasionteamipo","pos":"noun","kind":"compound","parts":["presentatie","team"]}
 {"nl":"presentatietechniek","lhx":"presentasionteknik","pos":"noun","kind":"compound","parts":["presentatie","techniek"]}
-{"nl":"presentatietraining","lhx":"presentasiontrabahmento","pos":"noun","kind":"compound","parts":["presentatie","training"]}
+{"nl":"presentatietraining","lhx":"presentasiontreynmento","pos":"noun","kind":"compound","parts":["presentatie","training"]}
 {"nl":"presentatievorm","lhx":"presentasionforma","pos":"noun","kind":"compound","parts":["presentatie","vorm"]}
 {"nl":"presentatiewerk","lhx":"presentasiontraverk","pos":"noun","kind":"compound","parts":["presentatie","werk"]}
 {"nl":"presentatiewijze","lhx":"presentasionveyet","pos":"noun","kind":"compound","parts":["presentatie","wijze"]}
@@ -10769,7 +10769,7 @@
 {"nl":"privéterrein","lhx":"privearea","pos":"noun","kind":"compound","parts":["privé","terrein"]}
 {"nl":"privétheater","lhx":"priveteatro","pos":"noun","kind":"compound","parts":["privé","theater"]}
 {"nl":"privétijd","lhx":"privetido","pos":"noun","kind":"compound","parts":["privé","tijd"]}
-{"nl":"privétrainer","lhx":"privetrabahero","pos":"noun","kind":"compound","parts":["privé","trainer"]}
+{"nl":"privétrainer","lhx":"privetreynero","pos":"noun","kind":"compound","parts":["privé","trainer"]}
 {"nl":"privétransactie","lhx":"privetransaksion","pos":"noun","kind":"compound","parts":["privé","transactie"]}
 {"nl":"privétuin","lhx":"privehof","pos":"noun","kind":"compound","parts":["privé","tuin"]}
 {"nl":"privé-uitgaf","lhx":"priveuytgaf","pos":"noun","kind":"compound","parts":["privé","uitgaf"]}
@@ -11473,7 +11473,7 @@
 {"nl":"proefterrein","lhx":"pruebaarea","pos":"noun","kind":"compound","parts":["proef","terrein"]}
 {"nl":"proeftijd","lhx":"pruebatido","pos":"noun","kind":"compound","parts":["proef","tijd"]}
 {"nl":"proeftocht","lhx":"pruebadrok","pos":"noun","kind":"compound","parts":["proef","tocht"]}
-{"nl":"proeftraining","lhx":"pruebatrabahmento","pos":"noun","kind":"compound","parts":["proef","training"]}
+{"nl":"proeftraining","lhx":"pruebatreynmento","pos":"noun","kind":"compound","parts":["proef","training"]}
 {"nl":"proeftraject","lhx":"pruebatrajek","pos":"noun","kind":"compound","parts":["proef","traject"]}
 {"nl":"proeftuin","lhx":"pruebahof","pos":"noun","kind":"compound","parts":["proef","tuin"]}
 {"nl":"proeftuintje","lhx":"pruebahofke","pos":"noun","kind":"derived","parts":["proeftuin","-tje"]}
@@ -11557,8 +11557,8 @@
 {"nl":"profete","lhx":"profete","pos":"noun","kind":"braid","corners":["south","near"]}
 {"nl":"profeteer","lhx":"lerorteeres","pos":"noun","kind":"compound","parts":["prof","teer"]}
 {"nl":"profetenboek","lhx":"profetalibok","pos":"noun","kind":"compound","parts":["profeet","boek"]}
-{"nl":"profetenmantel","lhx":"lerorkometmanigo","pos":"noun","kind":"compound","parts":["prof","eten","mantel"]}
-{"nl":"profetenschol","lhx":"lerorkometskol","pos":"noun","kind":"compound","parts":["prof","eten","schol"]}
+{"nl":"profetenmantel","lhx":"leroreytmanigo","pos":"noun","kind":"compound","parts":["prof","eten","mantel"]}
+{"nl":"profetenschol","lhx":"leroreytskol","pos":"noun","kind":"compound","parts":["prof","eten","schol"]}
 {"nl":"profetenschool","lhx":"profetaskoolanko","pos":"noun","kind":"compound","parts":["profeet","school"]}
 {"nl":"profeteren","lhx":"lerorteren","pos":"verb","kind":"compound","parts":["prof","teren"]}
 {"nl":"profetes","lhx":"profetes","pos":"noun","kind":"accent","accent":"south"}

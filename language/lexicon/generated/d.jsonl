@@ -1019,7 +1019,7 @@
 {"nl":"danstherapeut","lhx":"baileterabenina","pos":"noun","kind":"compound","parts":["dans","therapeut"]}
 {"nl":"danstherapie","lhx":"baileterapie","pos":"noun","kind":"compound","parts":["dans","therapie"]}
 {"nl":"danstip","lhx":"bailetipina","pos":"noun","kind":"compound","parts":["dans","tip"]}
-{"nl":"danstraining","lhx":"bailetrabahmento","pos":"noun","kind":"compound","parts":["dans","training"]}
+{"nl":"danstraining","lhx":"bailetreynmento","pos":"noun","kind":"compound","parts":["dans","training"]}
 {"nl":"dansuitvoering","lhx":"baileuytmatentmento","pos":"noun","kind":"compound","parts":["dans","uitvoering"]}
 {"nl":"dansvaardigheid","lhx":"baileveirdigdad","pos":"noun","kind":"compound","parts":["dans","vaardigheid"]}
 {"nl":"dansveld","lhx":"bailevelampo","pos":"noun","kind":"compound","parts":["dans","veld"]}
@@ -1475,8 +1475,8 @@
 {"nl":"debattenreeks","lhx":"debursoreekerie","pos":"noun","kind":"compound","parts":["debat","reeks"]}
 {"nl":"debatteren","lhx":"debursoteren","pos":"verb","kind":"compound","parts":["debat","teren"]}
 {"nl":"debattoernooi","lhx":"debursokampeonato","pos":"noun","kind":"compound","parts":["debat","toernooi"]}
-{"nl":"debattrainer","lhx":"debursotrabahero","pos":"noun","kind":"compound","parts":["debat","trainer"]}
-{"nl":"debattraining","lhx":"debursotrabahmento","pos":"noun","kind":"compound","parts":["debat","training"]}
+{"nl":"debattrainer","lhx":"debursotreynero","pos":"noun","kind":"compound","parts":["debat","trainer"]}
+{"nl":"debattraining","lhx":"debursotreynmento","pos":"noun","kind":"compound","parts":["debat","training"]}
 {"nl":"debatvaardigheden","lhx":"debursoveirdigpresente","pos":"noun","kind":"compound","parts":["debat","vaardig","heden"]}
 {"nl":"debatvereniging","lhx":"debursovereunmento","pos":"noun","kind":"compound","parts":["debat","vereniging"]}
 {"nl":"debatvoering","lhx":"debursomatentmento","pos":"noun","kind":"compound","parts":["debat","voering"]}
@@ -1968,7 +1968,7 @@
 {"nl":"deelraad","lhx":"delarterodeho","pos":"noun","kind":"compound","parts":["deel","raad"]}
 {"nl":"deelraadbestuur","lhx":"delarterodehobesura","pos":"noun","kind":"compound","parts":["deel","raad","bestuur"]}
 {"nl":"deelraadbestuurder","lhx":"delarterodehofeuror","pos":"noun","kind":"compound","parts":["deel","raad","bestuurder"]}
-{"nl":"deelraadsled","lhx":"delarterodeholised","pos":"noun","kind":"compound","parts":["deelraad","led"]}
+{"nl":"deelraadsled","lhx":"delarterodeholised","pos":"noun","kind":"compound","parts":["deel","raad","led"]}
 {"nl":"deelraadslid","lhx":"delarterodeholiro","pos":"noun","kind":"compound","parts":["deel","raadslid"]}
 {"nl":"deelraadsvergadering","lhx":"delarterodehovergadermento","pos":"noun","kind":"compound","parts":["deel","raadsvergadering"]}
 {"nl":"deelraadsverkiezing","lhx":"delarterodehoferkiezegmento","pos":"noun","kind":"compound","parts":["deel","raadsverkiezing"]}
@@ -4833,7 +4833,7 @@
 {"nl":"dierenterrorist","lhx":"juralterrorista","pos":"noun","kind":"compound","parts":["dier","terrorist"]}
 {"nl":"dierenthema","lhx":"juraltemunto","pos":"noun","kind":"compound","parts":["dier","thema"]}
 {"nl":"dierentotem","lhx":"juraltotem","pos":"noun","kind":"compound","parts":["dier","totem"]}
-{"nl":"dierentrainer","lhx":"juraltrabahero","pos":"noun","kind":"compound","parts":["dier","trainer"]}
+{"nl":"dierentrainer","lhx":"juraltreynero","pos":"noun","kind":"compound","parts":["dier","trainer"]}
 {"nl":"dierentransport","lhx":"juraltransporte","pos":"noun","kind":"compound","parts":["dier","transport"]}
 {"nl":"dierentuin","lhx":"juralhof","pos":"noun","kind":"compound","parts":["dier","tuin"]}
 {"nl":"dierentuindier","lhx":"juralhofjural","pos":"noun","kind":"compound","parts":["dierentuin","dier"]}
@@ -5352,7 +5352,7 @@
 {"nl":"dinsdagnacht","lhx":"marsdagnako","pos":"noun","kind":"compound","parts":["dinsdag","nacht"]}
 {"nl":"dinsdagnamiddag","lhx":"marsdagtarde","pos":"noun","kind":"compound","parts":["dinsdag","namiddag"]}
 {"nl":"dinsdagochtendspit","lhx":"marsdagkwekveketja","pos":"noun","kind":"compound","parts":["dinsdag","ochtend","pit"]}
-{"nl":"dinsdagtraining","lhx":"marsdagtrabahmento","pos":"noun","kind":"compound","parts":["dinsdag","training"]}
+{"nl":"dinsdagtraining","lhx":"marsdagtreynmento","pos":"noun","kind":"compound","parts":["dinsdag","training"]}
 {"nl":"dinsdagvoormiddag","lhx":"marsdagveurmediodia","pos":"noun","kind":"compound","parts":["dinsdag","voormiddag"]}
 {"nl":"diocees","lhx":"diosees","pos":"noun","kind":"braid","corners":["south","near"]}
 {"nl":"diocesaan","lhx":"diosesoan","pos":"noun","kind":"accent","accent":"south"}
@@ -6728,7 +6728,7 @@
 {"nl":"dolfijnsoort","lhx":"dolfeyntipo","pos":"noun","kind":"compound","parts":["dolfijn","soort"]}
 {"nl":"dolfijntherapie","lhx":"dolfeynterapie","pos":"noun","kind":"compound","parts":["dol","fijn","therapie"]}
 {"nl":"dolfijntje","lhx":"dolfeynke","pos":"noun","kind":"derived","parts":["dolfijn","-tje"]}
-{"nl":"dolfijntrainer","lhx":"dolfeyntrabahero","pos":"noun","kind":"compound","parts":["dol","fijn","trainer"]}
+{"nl":"dolfijntrainer","lhx":"dolfeyntreynero","pos":"noun","kind":"compound","parts":["dol","fijn","trainer"]}
 {"nl":"dolfijnvriendelijk","lhx":"dolfeyndiril","pos":"adj","kind":"compound","parts":["dol","fijn","vriendelijk"]}
 {"nl":"dolfinarium","lhx":"dolfinarium","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"dolgedraaid","lhx":"dolenrolyado","pos":"adj","kind":"compound","parts":["dol","gedraaid"]}
@@ -7634,7 +7634,7 @@
 {"nl":"dooreenwerpen","lhx":"deurunvasten","pos":"verb","kind":"compound","parts":["door","een","werpen"]}
 {"nl":"dooreenweven","lhx":"deurunvevehen","pos":"verb","kind":"compound","parts":["door","een","weven"]}
 {"nl":"doorelkaar","lhx":"deurunotro","pos":"pronoun","kind":"compound","parts":["door","elkaar"]}
-{"nl":"dooreten","lhx":"deurkometen","pos":"verb","kind":"compound","parts":["door","eten"]}
+{"nl":"dooreten","lhx":"deureyten","pos":"verb","kind":"compound","parts":["door","eten"]}
 {"nl":"doorfaxen","lhx":"deurfaksen","pos":"verb","kind":"compound","parts":["door","faxen"]}
 {"nl":"doorfeest","lhx":"deurfeesta","pos":"noun","kind":"compound","parts":["door","feest"]}
 {"nl":"doorfiets","lhx":"deurfikleta","pos":"noun","kind":"compound","parts":["door","fiets"]}
@@ -9997,7 +9997,7 @@
 {"nl":"drogist","lhx":"drogista","pos":"noun","kind":"suffix"}
 {"nl":"drogisterij","lhx":"drogisteria","pos":"noun","kind":"derived","parts":["drogist","-erij"]}
 {"nl":"drogisterijartikel","lhx":"drogisteriaartikulo","pos":"noun","kind":"compound","parts":["drogisterij","artikel"]}
-{"nl":"drogisterijketen","lhx":"drogistareyikokometen","pos":"verb","kind":"compound","parts":["drogist","rijk","eten"]}
+{"nl":"drogisterijketen","lhx":"drogistareyikoeyten","pos":"verb","kind":"compound","parts":["drogist","rijk","eten"]}
 {"nl":"drogman","lhx":"drorkmanbre","pos":"noun","kind":"compound","parts":["drogen","man"]}
 {"nl":"drogreden","lhx":"drorkrejorke","pos":"noun","kind":"compound","parts":["drogen","reden"]}
 {"nl":"drogredenaar","lhx":"drorkrasontil","pos":"noun","kind":"compound","parts":["drogen","redenaar"]}
@@ -10095,7 +10095,7 @@
 {"nl":"droogmiddel","lhx":"ironikomidura","pos":"noun","kind":"compound","parts":["droog","middel"]}
 {"nl":"droogmolen","lhx":"ironikomolino","pos":"noun","kind":"compound","parts":["droog","molen"]}
 {"nl":"droognet","lhx":"ironikolimpio","pos":"adj","kind":"compound","parts":["droog","net"]}
-{"nl":"droogneuken","lhx":"ironikoneukoden","pos":"verb","kind":"compound","parts":["droog","neuken"]}
+{"nl":"droogneuken","lhx":"ironikonoyken","pos":"verb","kind":"compound","parts":["droog","neuken"]}
 {"nl":"droogoven","lhx":"ironikoovenorno","pos":"noun","kind":"compound","parts":["droog","oven"]}
 {"nl":"droogpak","lhx":"ironikopaket","pos":"noun","kind":"compound","parts":["droog","pak"]}
 {"nl":"droogpistool","lhx":"ironikopistola","pos":"noun","kind":"compound","parts":["droog","pistool"]}
@@ -11685,7 +11685,7 @@
 {"nl":"duurtest","lhx":"duroekses","pos":"noun","kind":"compound","parts":["duur","test"]}
 {"nl":"duurtetoeslag","lhx":"durtetuslag","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"duurtijd","lhx":"durotido","pos":"noun","kind":"compound","parts":["duur","tijd"]}
-{"nl":"duurtraining","lhx":"durotrabahmento","pos":"noun","kind":"compound","parts":["duur","training"]}
+{"nl":"duurtraining","lhx":"durotreynmento","pos":"noun","kind":"compound","parts":["duur","training"]}
 {"nl":"duurverkorting","lhx":"duroferkortmento","pos":"noun","kind":"compound","parts":["duur","verkorting"]}
 {"nl":"duurvermogen","lhx":"duroferpodon","pos":"verb","kind":"compound","parts":["duur","vermogen"]}
 {"nl":"duurzaam","lhx":"duradero","pos":"adj","kind":"braid","corners":["near","south"]}

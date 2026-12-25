@@ -113,8 +113,8 @@
 {"nl":"baantjesjager","lhx":"boanahokekaser","pos":"noun","kind":"compound","parts":["baantje","jager"]}
 {"nl":"baantjesjagerij","lhx":"boanahokejoagaseria","pos":"noun","kind":"compound","parts":["baantje","jagerij"]}
 {"nl":"baantjestrekker","lhx":"boanahoketrirero","pos":"noun","kind":"compound","parts":["baantje","trekker"]}
-{"nl":"baantrainer","lhx":"boanahotrabahero","pos":"noun","kind":"compound","parts":["baan","trainer"]}
-{"nl":"baantraining","lhx":"boanahotrabahmento","pos":"noun","kind":"compound","parts":["baan","training"]}
+{"nl":"baantrainer","lhx":"boanahotreynero","pos":"noun","kind":"compound","parts":["baan","trainer"]}
+{"nl":"baantraining","lhx":"boanahotreynmento","pos":"noun","kind":"compound","parts":["baan","training"]}
 {"nl":"baantraject","lhx":"boanahotrajek","pos":"noun","kind":"compound","parts":["baan","traject"]}
 {"nl":"baanvak","lhx":"boanahojobaho","pos":"noun","kind":"compound","parts":["baan","vak"]}
 {"nl":"baanvast","lhx":"boanahovasido","pos":"noun","kind":"compound","parts":["baan","vast"]}
@@ -2789,7 +2789,7 @@
 {"nl":"basistoezicht","lhx":"basentuzansia","pos":"noun","kind":"compound","parts":["basis","toezicht"]}
 {"nl":"basistracé","lhx":"basentrasa","pos":"noun","kind":"compound","parts":["basis","tracé"]}
 {"nl":"basistrack","lhx":"basentrak","pos":"noun","kind":"compound","parts":["basis","track"]}
-{"nl":"basistraining","lhx":"basentrabahmento","pos":"noun","kind":"compound","parts":["basis","training"]}
+{"nl":"basistraining","lhx":"basentreynmento","pos":"noun","kind":"compound","parts":["basis","training"]}
 {"nl":"basistraject","lhx":"basentrajek","pos":"noun","kind":"compound","parts":["basis","traject"]}
 {"nl":"basistransformatie","lhx":"basentransoformasion","pos":"noun","kind":"compound","parts":["basis","transformatie"]}
 {"nl":"basistunnel","lhx":"basentunel","pos":"noun","kind":"compound","parts":["basis","tunnel"]}
@@ -2919,8 +2919,8 @@
 {"nl":"basketbalteam","lhx":"basestoteamipo","pos":"noun","kind":"compound","parts":["basketbal","team"]}
 {"nl":"basketbaltitel","lhx":"basestotitulo","pos":"noun","kind":"compound","parts":["basketbal","titel"]}
 {"nl":"basketbaltoernooi","lhx":"basestokampeonato","pos":"noun","kind":"compound","parts":["basketbal","toernooi"]}
-{"nl":"basketbaltrainer","lhx":"basestotrabahero","pos":"noun","kind":"compound","parts":["basketbal","trainer"]}
-{"nl":"basketbaltraining","lhx":"basestotrabahmento","pos":"noun","kind":"compound","parts":["basketbal","training"]}
+{"nl":"basketbaltrainer","lhx":"basestotreynero","pos":"noun","kind":"compound","parts":["basketbal","trainer"]}
+{"nl":"basketbaltraining","lhx":"basestotreynmento","pos":"noun","kind":"compound","parts":["basketbal","training"]}
 {"nl":"basketbalveld","lhx":"basestovelampo","pos":"noun","kind":"compound","parts":["basketbal","veld"]}
 {"nl":"basketbalveldje","lhx":"basestovelampoke","pos":"noun","kind":"derived","parts":["basketbalveld","-je"]}
 {"nl":"basketbalvereniging","lhx":"basestovereunmento","pos":"noun","kind":"compound","parts":["basketbal","vereniging"]}
@@ -3789,7 +3789,7 @@
 {"nl":"bedrijfsjuriste","lhx":"asuntohurista","pos":"noun","kind":"compound","parts":["bedrijf","juriste"]}
 {"nl":"bedrijfskaart","lhx":"asuntokeirarta","pos":"noun","kind":"compound","parts":["bedrijf","kaart"]}
 {"nl":"bedrijfskader","lhx":"asuntobario","pos":"noun","kind":"compound","parts":["bedrijf","kader"]}
-{"nl":"bedrijfskadertraining","lhx":"asuntobariotrabahmento","pos":"noun","kind":"compound","parts":["bedrijf","kader","training"]}
+{"nl":"bedrijfskadertraining","lhx":"asuntobariotreynmento","pos":"noun","kind":"compound","parts":["bedrijf","kader","training"]}
 {"nl":"bedrijfskantine","lhx":"asuntokaneria","pos":"noun","kind":"compound","parts":["bedrijf","kantine"]}
 {"nl":"bedrijfskantoor","lhx":"asuntobiroda","pos":"noun","kind":"compound","parts":["bedrijf","kantoor"]}
 {"nl":"bedrijfskapitaal","lhx":"asuntokapital","pos":"noun","kind":"compound","parts":["bedrijf","kapitaal"]}
@@ -4011,7 +4011,7 @@
 {"nl":"bedrijfstoeslagregeling","lhx":"asuntotuslagregulmento","pos":"noun","kind":"compound","parts":["bedrijf","toeslag","regeling"]}
 {"nl":"bedrijfstoestand","lhx":"asuntotusado","pos":"noun","kind":"compound","parts":["bedrijf","toestand"]}
 {"nl":"bedrijfstop","lhx":"asuntostopon","pos":"noun","kind":"compound","parts":["bedrijf","stop"]}
-{"nl":"bedrijfstrainer","lhx":"asuntotrabahero","pos":"noun","kind":"compound","parts":["bedrijf","trainer"]}
+{"nl":"bedrijfstrainer","lhx":"asuntotreynero","pos":"noun","kind":"compound","parts":["bedrijf","trainer"]}
 {"nl":"bedrijfstrots","lhx":"asuntostolulyo","pos":"noun","kind":"compound","parts":["bedrijf","trots"]}
 {"nl":"bedrijfstrouw","lhx":"asuntotraufirme","pos":"adj","kind":"compound","parts":["bedrijf","trouw"]}
 {"nl":"bedrijfstuin","lhx":"asuntohof","pos":"noun","kind":"compound","parts":["bedrijf","tuin"]}
@@ -4532,7 +4532,7 @@
 {"nl":"beenlaag","lhx":"beeniernaloagaho","pos":"adj","kind":"compound","parts":["been","laag"]}
 {"nl":"beenlengte","lhx":"beeniernalonengte","pos":"noun","kind":"compound","parts":["been","lengte"]}
 {"nl":"beenlengteverschil","lhx":"beeniernalonengtediferensia","pos":"noun","kind":"compound","parts":["been","lengteverschil"]}
-{"nl":"beenlengteverschill","lhx":"beeniernalonengteversokilla","pos":"noun","kind":"compound","parts":["beenlengte","vers","chill"]}
+{"nl":"beenlengteverschill","lhx":"beeniernalonengteversokilla","pos":"noun","kind":"compound","parts":["been","lengte","vers","chill"]}
 {"nl":"beenletsel","lhx":"beeniernapasitselo","pos":"noun","kind":"compound","parts":["been","letsel"]}
 {"nl":"beenlichaampje","lhx":"beeniernalikuerpoke","pos":"noun","kind":"compound","parts":["been","lichaampje"]}
 {"nl":"beenloos","lhx":"beeniernasin","pos":"adj","kind":"derived","parts":["been","-loos"]}
@@ -6907,7 +6907,7 @@
 {"nl":"beloftenploeg","lhx":"promesaplugipo","pos":"noun","kind":"compound","parts":["belofte","ploeg"]}
 {"nl":"beloftenselectie","lhx":"promesaseleksion","pos":"noun","kind":"compound","parts":["belofte","selectie"]}
 {"nl":"beloftenteam","lhx":"promesateamipo","pos":"noun","kind":"compound","parts":["belofte","team"]}
-{"nl":"beloftentrainer","lhx":"promesatrabahero","pos":"noun","kind":"compound","parts":["belofte","trainer"]}
+{"nl":"beloftentrainer","lhx":"promesatreynero","pos":"noun","kind":"compound","parts":["belofte","trainer"]}
 {"nl":"beloftenversie","lhx":"promesaversion","pos":"noun","kind":"compound","parts":["belofte","versie"]}
 {"nl":"beloftenwedstrijd","lhx":"promesatevueba","pos":"noun","kind":"compound","parts":["belofte","wedstrijd"]}
 {"nl":"belofteploeg","lhx":"promesaplugipo","pos":"noun","kind":"compound","parts":["belofte","ploeg"]}
@@ -7925,7 +7925,7 @@
 {"nl":"bergtocht","lhx":"beranyadrok","pos":"noun","kind":"compound","parts":["berg","tocht"]}
 {"nl":"bergtoendra","lhx":"beranyatundra","pos":"noun","kind":"compound","parts":["berg","toendra"]}
 {"nl":"bergtop","lhx":"beranyatopima","pos":"noun","kind":"compound","parts":["berg","top"]}
-{"nl":"bergtraining","lhx":"beranyatrabahmento","pos":"noun","kind":"compound","parts":["berg","training"]}
+{"nl":"bergtraining","lhx":"beranyatreynmento","pos":"noun","kind":"compound","parts":["berg","training"]}
 {"nl":"bergtraject","lhx":"beranyatrajek","pos":"noun","kind":"compound","parts":["berg","traject"]}
 {"nl":"bergtroep","lhx":"beranyatrup","pos":"noun","kind":"compound","parts":["berg","troep"]}
 {"nl":"bergtrui","lhx":"beranyatruyersei","pos":"noun","kind":"compound","parts":["berg","trui"]}
@@ -8366,8 +8366,8 @@
 {"nl":"beroepstitel","lhx":"fakupstitulo","pos":"noun","kind":"compound","parts":["beroeps","titel"]}
 {"nl":"beroepstoestand","lhx":"fakupstusado","pos":"noun","kind":"compound","parts":["beroeps","toestand"]}
 {"nl":"beroepstoneel","lhx":"fakupstonal","pos":"noun","kind":"compound","parts":["beroeps","toneel"]}
-{"nl":"beroepstrainer","lhx":"fakupstrabahero","pos":"noun","kind":"compound","parts":["beroeps","trainer"]}
-{"nl":"beroepstraining","lhx":"fakupstrabahmento","pos":"noun","kind":"compound","parts":["beroeps","training"]}
+{"nl":"beroepstrainer","lhx":"fakupstreynero","pos":"noun","kind":"compound","parts":["beroeps","trainer"]}
+{"nl":"beroepstraining","lhx":"fakupstreynmento","pos":"noun","kind":"compound","parts":["beroeps","training"]}
 {"nl":"beroepstraject","lhx":"fakupstrajek","pos":"noun","kind":"compound","parts":["beroeps","traject"]}
 {"nl":"beroepstrots","lhx":"fakupsstolulyo","pos":"noun","kind":"compound","parts":["beroeps","trots"]}
 {"nl":"beroepsuitoefening","lhx":"fakupsuytdrilitmento","pos":"noun","kind":"compound","parts":["beroeps","uitoefening"]}
@@ -11779,7 +11779,7 @@
 {"nl":"bicarbonaat","lhx":"bikarbonoat","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"biceps","lhx":"biseps","pos":"noun","kind":"braid","corners":["near","south"]}
 {"nl":"bicepspees","lhx":"bisepssenon","pos":"noun","kind":"compound","parts":["biceps","pees"]}
-{"nl":"bicepstraining","lhx":"bisepstrabahmento","pos":"noun","kind":"compound","parts":["biceps","training"]}
+{"nl":"bicepstraining","lhx":"bisepstreynmento","pos":"noun","kind":"compound","parts":["biceps","training"]}
 {"nl":"bichloride","lhx":"biklorida","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"bicommunautair","lhx":"bikommunautario","pos":"adj","kind":"suffix"}
 {"nl":"biconcaaf","lhx":"bikonkoaf","pos":"noun","kind":"accent","accent":"south"}
@@ -13645,7 +13645,7 @@
 {"nl":"blaassten","lhx":"bloasigasten","pos":"noun","kind":"compound","parts":["blaas","sten"]}
 {"nl":"blaastechniek","lhx":"bloasigateknik","pos":"noun","kind":"compound","parts":["blaas","techniek"]}
 {"nl":"blaastest","lhx":"bloasigaekses","pos":"noun","kind":"compound","parts":["blaas","test"]}
-{"nl":"blaastraining","lhx":"bloasigatrabahmento","pos":"noun","kind":"compound","parts":["blaas","training"]}
+{"nl":"blaastraining","lhx":"bloasigatreynmento","pos":"noun","kind":"compound","parts":["blaas","training"]}
 {"nl":"blaastumor","lhx":"bloasigatumor","pos":"noun","kind":"compound","parts":["blaas","tumor"]}
 {"nl":"blaasuitgang","lhx":"bloasigautgida","pos":"noun","kind":"compound","parts":["blaas","uitgang"]}
 {"nl":"blaasvoetbal","lhx":"bloasigafutbol","pos":"noun","kind":"compound","parts":["blaas","voetbal"]}
@@ -16437,7 +16437,7 @@
 {"nl":"boksring","lhx":"bokonring","pos":"noun","kind":"compound","parts":["bok","ring"]}
 {"nl":"boksschool","lhx":"bokonskoolanko","pos":"noun","kind":"compound","parts":["bok","school"]}
 {"nl":"bokssport","lhx":"bokondeporte","pos":"noun","kind":"compound","parts":["bok","sport"]}
-{"nl":"bokstraining","lhx":"bokontrabahmento","pos":"noun","kind":"compound","parts":["bok","training"]}
+{"nl":"bokstraining","lhx":"bokontreynmento","pos":"noun","kind":"compound","parts":["bok","training"]}
 {"nl":"boksvoet","lhx":"bokonfotie","pos":"noun","kind":"compound","parts":["bok","voet"]}
 {"nl":"bokswedstrijd","lhx":"bokontevueba","pos":"noun","kind":"compound","parts":["bok","wedstrijd"]}
 {"nl":"bokswereld","lhx":"bokonmundel","pos":"noun","kind":"compound","parts":["bok","wereld"]}
@@ -16780,8 +16780,8 @@
 {"nl":"bondsstad","lhx":"unionstadad","pos":"noun","kind":"compound","parts":["bond","stad"]}
 {"nl":"bondstaat","lhx":"unionstoation","pos":"noun","kind":"compound","parts":["bond","staat"]}
 {"nl":"bondsteel","lhx":"unionstal","pos":"noun","kind":"compound","parts":["bond","steel"]}
-{"nl":"bondstrainer","lhx":"uniontrabahero","pos":"noun","kind":"compound","parts":["bond","trainer"]}
-{"nl":"bondstraining","lhx":"uniontrabahmento","pos":"noun","kind":"compound","parts":["bond","training"]}
+{"nl":"bondstrainer","lhx":"uniontreynero","pos":"noun","kind":"compound","parts":["bond","trainer"]}
+{"nl":"bondstraining","lhx":"uniontreynmento","pos":"noun","kind":"compound","parts":["bond","training"]}
 {"nl":"bondsverdrag","lhx":"unionverenio","pos":"noun","kind":"compound","parts":["bond","verdrag"]}
 {"nl":"bondsvergadering","lhx":"unionvergadermento","pos":"noun","kind":"compound","parts":["bond","vergadering"]}
 {"nl":"bondsverkeersminister","lhx":"uniontrafikoministro","pos":"noun","kind":"compound","parts":["bond","verkeersminister"]}
@@ -17708,7 +17708,7 @@
 {"nl":"borststuk","lhx":"beuststukarte","pos":"noun","kind":"compound","parts":["borst","stuk"]}
 {"nl":"borsttekening","lhx":"beusttekatmento","pos":"noun","kind":"compound","parts":["borst","tekening"]}
 {"nl":"borsttering","lhx":"beusttermento","pos":"noun","kind":"compound","parts":["borst","tering"]}
-{"nl":"borsttraining","lhx":"beusttrabahmento","pos":"noun","kind":"compound","parts":["borst","training"]}
+{"nl":"borsttraining","lhx":"beusttreynmento","pos":"noun","kind":"compound","parts":["borst","training"]}
 {"nl":"borsttube","lhx":"beusttube","pos":"noun","kind":"compound","parts":["borst","tube"]}
 {"nl":"borsttuig","lhx":"beusttuygo","pos":"noun","kind":"compound","parts":["borst","tuig"]}
 {"nl":"borsttumor","lhx":"beusttumor","pos":"noun","kind":"compound","parts":["borst","tumor"]}
@@ -17918,7 +17918,7 @@
 {"nl":"bosterrein","lhx":"boskearea","pos":"noun","kind":"compound","parts":["bos","terrein"]}
 {"nl":"boston","lhx":"boston","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"bostra","lhx":"bostra","pos":"noun","kind":"accent","accent":"south"}
-{"nl":"bostraining","lhx":"bosketrabahmento","pos":"noun","kind":"compound","parts":["bos","training"]}
+{"nl":"bostraining","lhx":"bosketreynmento","pos":"noun","kind":"compound","parts":["bos","training"]}
 {"nl":"bostuin","lhx":"boskehof","pos":"noun","kind":"compound","parts":["bos","tuin"]}
 {"nl":"bosui","lhx":"bosuy","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"bosuil","lhx":"boskebuyl","pos":"noun","kind":"compound","parts":["bos","uil"]}
@@ -19712,7 +19712,7 @@
 {"nl":"breinonderzoek","lhx":"breyesabahosok","pos":"noun","kind":"compound","parts":["brein","onderzoek"]}
 {"nl":"breinpositie","lhx":"breyesaposision","pos":"noun","kind":"compound","parts":["brein","positie"]}
 {"nl":"breintechnologie","lhx":"breyesateknologi","pos":"noun","kind":"compound","parts":["brein","technologie"]}
-{"nl":"breintrainer","lhx":"breyesatrabahero","pos":"noun","kind":"compound","parts":["brein","trainer"]}
+{"nl":"breintrainer","lhx":"breyesatreynero","pos":"noun","kind":"compound","parts":["brein","trainer"]}
 {"nl":"breipatroon","lhx":"breypatelo","pos":"noun","kind":"compound","parts":["brei","patroon"]}
 {"nl":"breipen","lhx":"breypenunta","pos":"noun","kind":"compound","parts":["brei","pen"]}
 {"nl":"breipriem","lhx":"breypriemon","pos":"noun","kind":"compound","parts":["brei","priem"]}
@@ -21216,7 +21216,7 @@
 {"nl":"budgettoedeling","lhx":"budgettildelarmento","pos":"noun","kind":"compound","parts":["budget","toedeling"]}
 {"nl":"budgettoekenning","lhx":"budgettilkonosmento","pos":"noun","kind":"compound","parts":["budget","toekenning"]}
 {"nl":"budgettoename","lhx":"budgetaumame","pos":"noun","kind":"compound","parts":["budget","toename"]}
-{"nl":"budgettraining","lhx":"budgettrabahmento","pos":"noun","kind":"compound","parts":["budget","training"]}
+{"nl":"budgettraining","lhx":"budgettreynmento","pos":"noun","kind":"compound","parts":["budget","training"]}
 {"nl":"budgetvariant","lhx":"budgetvarion","pos":"noun","kind":"compound","parts":["budget","variant"]}
 {"nl":"budgetverdeling","lhx":"budgetferdelarmento","pos":"noun","kind":"compound","parts":["budget","verdeling"]}
 {"nl":"budgetvergadering","lhx":"budgetvergadermento","pos":"noun","kind":"compound","parts":["budget","vergadering"]}

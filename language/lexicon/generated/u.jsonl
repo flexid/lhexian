@@ -360,8 +360,8 @@
 {"nl":"uiterwaard","lhx":"uyterveird","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"uiterwaardengebied","lhx":"uyterveirdemnampo","pos":"noun","kind":"compound","parts":["uiterwaard","gebied"]}
 {"nl":"uiterwaardenstraat","lhx":"uyterveirdstralye","pos":"noun","kind":"compound","parts":["uiterwaard","straat"]}
-{"nl":"uiteten","lhx":"uytkometen","pos":"verb","kind":"compound","parts":["uit","eten"]}
-{"nl":"uiteter","lhx":"uytkometero","pos":"noun","kind":"derived","parts":["uiteten","-er"]}
+{"nl":"uiteten","lhx":"uyteyten","pos":"verb","kind":"compound","parts":["uit","eten"]}
+{"nl":"uiteter","lhx":"uyteytero","pos":"noun","kind":"derived","parts":["uiteten","-er"]}
 {"nl":"uitfaden","lhx":"uytfadena","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"uitfaseren","lhx":"uytfaseren","pos":"verb","kind":"compound","parts":["uit","faseren"]}
 {"nl":"uitfasering","lhx":"uytfasermento","pos":"noun","kind":"compound","parts":["uit","fasering"]}

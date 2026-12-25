@@ -73,7 +73,7 @@
 {"nl":"vaardigheidspunt","lhx":"veirdigdadpunt","pos":"noun","kind":"compound","parts":["vaardigheid","punt"]}
 {"nl":"vaardigheidstest","lhx":"veirdigdadekses","pos":"noun","kind":"compound","parts":["vaardigheid","test"]}
 {"nl":"vaardigheidstoets","lhx":"veirdigdadtekla","pos":"noun","kind":"compound","parts":["vaardigheid","toets"]}
-{"nl":"vaardigheidstraining","lhx":"veirdigdadtrabahmento","pos":"noun","kind":"compound","parts":["vaardigheid","training"]}
+{"nl":"vaardigheidstraining","lhx":"veirdigdadtreynmento","pos":"noun","kind":"compound","parts":["vaardigheid","training"]}
 {"nl":"vaareigenschap","lhx":"voaroeygenansa","pos":"noun","kind":"compound","parts":["vaar","eigenschap"]}
 {"nl":"vaarervaring","lhx":"voaroerventmento","pos":"noun","kind":"compound","parts":["vaar","ervaring"]}
 {"nl":"vaargebied","lhx":"voaroemnampo","pos":"noun","kind":"compound","parts":["vaar","gebied"]}
@@ -607,7 +607,7 @@
 {"nl":"vakterrein","lhx":"jobahoarea","pos":"noun","kind":"compound","parts":["vak","terrein"]}
 {"nl":"vaktest","lhx":"jobahoekses","pos":"noun","kind":"compound","parts":["vak","test"]}
 {"nl":"vaktijdschrift","lhx":"jobahotidoskrifel","pos":"noun","kind":"compound","parts":["vak","tijdschrift"]}
-{"nl":"vaktraining","lhx":"jobahotrabahmento","pos":"noun","kind":"compound","parts":["vak","training"]}
+{"nl":"vaktraining","lhx":"jobahotreynmento","pos":"noun","kind":"compound","parts":["vak","training"]}
 {"nl":"vakverantwoordelijk","lhx":"jobahoverantvoordil","pos":"adj","kind":"compound","parts":["vak","verantwoordelijk"]}
 {"nl":"vakverantwoordelijke","lhx":"jobahoverantvoordeleyka","pos":"noun","kind":"compound","parts":["vak","verantwoordelijke"]}
 {"nl":"vakverbond","lhx":"jobahobaniansa","pos":"noun","kind":"compound","parts":["vak","verbond"]}
@@ -2125,7 +2125,7 @@
 {"nl":"veiligheidstoestand","lhx":"veylikodadtusado","pos":"noun","kind":"compound","parts":["veiligheid","toestand"]}
 {"nl":"veiligheidstoetsing","lhx":"veylikodadjemobmento","pos":"noun","kind":"compound","parts":["veiligheid","toetsing"]}
 {"nl":"veiligheidstouw","lhx":"veylikodadtaukuerda","pos":"noun","kind":"compound","parts":["veiligheid","touw"]}
-{"nl":"veiligheidstraining","lhx":"veylikodadtrabahmento","pos":"noun","kind":"compound","parts":["veiligheid","training"]}
+{"nl":"veiligheidstraining","lhx":"veylikodadtreynmento","pos":"noun","kind":"compound","parts":["veiligheid","training"]}
 {"nl":"veiligheidstroepen","lhx":"veylikodadehersito","pos":"noun","kind":"compound","parts":["veiligheid","troepen"]}
 {"nl":"veiligheidsuitrusting","lhx":"veylikodaduytvilusmento","pos":"noun","kind":"compound","parts":["veiligheid","uitrusting"]}
 {"nl":"veiligheidsupdate","lhx":"veylikodadupdata","pos":"noun","kind":"compound","parts":["veiligheid","update"]}
@@ -2349,8 +2349,8 @@
 {"nl":"veldtitel","lhx":"velampotitulo","pos":"noun","kind":"compound","parts":["veld","titel"]}
 {"nl":"veldtocht","lhx":"velampodrok","pos":"noun","kind":"compound","parts":["veld","tocht"]}
 {"nl":"veldtoertocht","lhx":"velampoturiondrok","pos":"noun","kind":"compound","parts":["veld","toertocht"]}
-{"nl":"veldtrainer","lhx":"velampotrabahero","pos":"noun","kind":"compound","parts":["veld","trainer"]}
-{"nl":"veldtraining","lhx":"velampotrabahmento","pos":"noun","kind":"compound","parts":["veld","training"]}
+{"nl":"veldtrainer","lhx":"velampotreynero","pos":"noun","kind":"compound","parts":["veld","trainer"]}
+{"nl":"veldtraining","lhx":"velampotreynmento","pos":"noun","kind":"compound","parts":["veld","training"]}
 {"nl":"veldtroep","lhx":"velampotrup","pos":"noun","kind":"compound","parts":["veld","troep"]}
 {"nl":"velduil","lhx":"velampobuyl","pos":"noun","kind":"compound","parts":["veld","uil"]}
 {"nl":"velduitbreiding","lhx":"velampouytamplimento","pos":"noun","kind":"compound","parts":["veld","uitbreiding"]}
@@ -3255,7 +3255,7 @@
 {"nl":"verdiepingshoogte","lhx":"veraondmentotalya","pos":"noun","kind":"compound","parts":["verdieping","hoogte"]}
 {"nl":"verdiepingsopdracht","lhx":"veraondmentoeksisio","pos":"noun","kind":"compound","parts":["verdieping","opdracht"]}
 {"nl":"verdiepingsslag","lhx":"veraondmentoslagolpe","pos":"noun","kind":"compound","parts":["verdieping","slag"]}
-{"nl":"verdiepingstraining","lhx":"veraondmentotrabahmento","pos":"noun","kind":"compound","parts":["verdieping","training"]}
+{"nl":"verdiepingstraining","lhx":"veraondmentotreynmento","pos":"noun","kind":"compound","parts":["verdieping","training"]}
 {"nl":"verdiepingsvloer","lhx":"veraondmentovluruelo","pos":"noun","kind":"compound","parts":["verdieping","vloer"]}
 {"nl":"verdiepinkje","lhx":"veraondmentoke","pos":"noun","kind":"derived","parts":["verdieping","-kje"]}
 {"nl":"verdiepschaaf","lhx":"veraondkortadora","pos":"noun","kind":"compound","parts":["verdiepen","schaaf"]}
@@ -3750,7 +3750,7 @@
 {"nl":"vergadertechniek","lhx":"vergvenateknik","pos":"noun","kind":"compound","parts":["vergader","techniek"]}
 {"nl":"vergadertijd","lhx":"vergvenatido","pos":"noun","kind":"compound","parts":["vergader","tijd"]}
 {"nl":"vergadertijger","lhx":"vergvenateygero","pos":"noun","kind":"compound","parts":["vergader","tijger"]}
-{"nl":"vergadertraining","lhx":"vergvenatrabahmento","pos":"noun","kind":"compound","parts":["vergader","training"]}
+{"nl":"vergadertraining","lhx":"vergvenatreynmento","pos":"noun","kind":"compound","parts":["vergader","training"]}
 {"nl":"vergaderuur","lhx":"vergvenaura","pos":"noun","kind":"compound","parts":["vergader","uur"]}
 {"nl":"vergaderweek","lhx":"vergvenavekana","pos":"adj","kind":"compound","parts":["vergader","week"]}
 {"nl":"vergaderzaal","lhx":"vergvenazoalo","pos":"noun","kind":"compound","parts":["vergader","zaal"]}
@@ -4319,7 +4319,7 @@
 {"nl":"verjaardagscadeautje","lhx":"verosgovaloke","pos":"noun","kind":"derived","parts":["verjaardagscadeau","-tje"]}
 {"nl":"verjaardagsconcert","lhx":"veroskonsert","pos":"noun","kind":"compound","parts":["verjaardag","concert"]}
 {"nl":"verjaardagsdiner","lhx":"verosdinida","pos":"noun","kind":"compound","parts":["verjaardag","diner"]}
-{"nl":"verjaardagsetentje","lhx":"veroskometenke","pos":"noun","kind":"compound","parts":["verjaardag","etentje"]}
+{"nl":"verjaardagsetentje","lhx":"veroseytenke","pos":"noun","kind":"compound","parts":["verjaardag","etentje"]}
 {"nl":"verjaardagsfeest","lhx":"verosfeesta","pos":"noun","kind":"compound","parts":["verjaardag","feest"]}
 {"nl":"verjaardagsfeestje","lhx":"verosfeestake","pos":"noun","kind":"derived","parts":["verjaardagsfeest","-je"]}
 {"nl":"verjaardagsfuif","lhx":"verosfuyerta","pos":"noun","kind":"compound","parts":["verjaardag","fuif"]}
@@ -5023,7 +5023,7 @@
 {"nl":"verkooptentoonstelling","lhx":"ventatentoonresolvmento","pos":"noun","kind":"compound","parts":["verkoop","tentoonstelling"]}
 {"nl":"verkooptijd","lhx":"ventatido","pos":"noun","kind":"compound","parts":["verkoop","tijd"]}
 {"nl":"verkooptopper","lhx":"ventatoppero","pos":"noun","kind":"compound","parts":["verkoop","topper"]}
-{"nl":"verkooptraining","lhx":"ventatrabahmento","pos":"noun","kind":"compound","parts":["verkoop","training"]}
+{"nl":"verkooptraining","lhx":"ventatreynmento","pos":"noun","kind":"compound","parts":["verkoop","training"]}
 {"nl":"verkooptraject","lhx":"ventatrajek","pos":"noun","kind":"compound","parts":["verkoop","traject"]}
 {"nl":"verkooptransactie","lhx":"ventatransaksion","pos":"noun","kind":"compound","parts":["verkoop","transactie"]}
 {"nl":"verkooptruc","lhx":"ventatruk","pos":"noun","kind":"compound","parts":["verkoop","truc"]}
@@ -5639,9 +5639,9 @@
 {"nl":"vernepen","lhx":"vernepena","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"verner","lhx":"verner","pos":"noun","kind":"braid","corners":["near","south"]}
 {"nl":"vernestelen","lhx":"vernestelena","pos":"noun","kind":"accent","accent":"south"}
-{"nl":"verneuken","lhx":"ferneukoden","pos":"verb","kind":"derived","parts":["ver-","neuken"]}
+{"nl":"verneuken","lhx":"fernoyken","pos":"verb","kind":"derived","parts":["ver-","neuken"]}
 {"nl":"verneukeratief","lhx":"verneukerativ","pos":"adj","kind":"suffix"}
-{"nl":"verneukerij","lhx":"ferneukoderia","pos":"noun","kind":"derived","parts":["verneuken","-erij"]}
+{"nl":"verneukerij","lhx":"fernoykeria","pos":"noun","kind":"derived","parts":["verneuken","-erij"]}
 {"nl":"verneukt","lhx":"verneuk","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"verneuriën","lhx":"verneuriena","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"verneuteld","lhx":"verneuteld","pos":"adj","kind":"accent","accent":"near"}
@@ -10438,7 +10438,7 @@
 {"nl":"vliegtochtje","lhx":"moskadrokske","pos":"noun","kind":"derived","parts":["vliegtocht","-je"]}
 {"nl":"vliegtoerist","lhx":"moskaturista","pos":"noun","kind":"compound","parts":["vlieg","toerist"]}
 {"nl":"vliegtoestel","lhx":"moskatusato","pos":"noun","kind":"compound","parts":["vlieg","toestel"]}
-{"nl":"vliegtraining","lhx":"moskatrabahmento","pos":"noun","kind":"compound","parts":["vlieg","training"]}
+{"nl":"vliegtraining","lhx":"moskatreynmento","pos":"noun","kind":"compound","parts":["vlieg","training"]}
 {"nl":"vliegtuigbedrijf","lhx":"avionasunto","pos":"noun","kind":"compound","parts":["vliegtuig","bedrijf"]}
 {"nl":"vliegtuigbemanning","lhx":"avionbemannmento","pos":"noun","kind":"compound","parts":["vliegtuig","bemanning"]}
 {"nl":"vliegtuigbenzine","lhx":"aviongasolina","pos":"noun","kind":"compound","parts":["vliegtuig","benzine"]}
@@ -10458,7 +10458,7 @@
 {"nl":"vliegtuigelektronica","lhx":"avionelektronika","pos":"noun","kind":"compound","parts":["vliegtuig","elektronica"]}
 {"nl":"vliegtuigenfabriek","lhx":"avionfabrik","pos":"noun","kind":"compound","parts":["vliegtuig","fabriek"]}
 {"nl":"vliegtuigeskader","lhx":"avioneskadero","pos":"noun","kind":"compound","parts":["vliegtuig","eskader"]}
-{"nl":"vliegtuigeten","lhx":"avionkometen","pos":"verb","kind":"compound","parts":["vliegtuig","eten"]}
+{"nl":"vliegtuigeten","lhx":"avioneyten","pos":"verb","kind":"compound","parts":["vliegtuig","eten"]}
 {"nl":"vliegtuigfabriek","lhx":"avionfabrik","pos":"noun","kind":"compound","parts":["vliegtuig","fabriek"]}
 {"nl":"vliegtuigfabrikant","lhx":"avionfabial","pos":"noun","kind":"compound","parts":["vliegtuig","fabrikant"]}
 {"nl":"vliegtuiggeluid","lhx":"aviongeluido","pos":"noun","kind":"compound","parts":["vliegtuig","geluid"]}
@@ -11708,8 +11708,8 @@
 {"nl":"voetbaltopper","lhx":"futboltoppero","pos":"noun","kind":"compound","parts":["voetbal","topper"]}
 {"nl":"voetbaltornooi","lhx":"futboltoring","pos":"noun","kind":"compound","parts":["voetbal","tornooi"]}
 {"nl":"voetbaltoto","lhx":"futboltotuesta","pos":"noun","kind":"compound","parts":["voetbal","toto"]}
-{"nl":"voetbaltrainer","lhx":"futboltrabahero","pos":"noun","kind":"compound","parts":["voetbal","trainer"]}
-{"nl":"voetbaltraining","lhx":"futboltrabahmento","pos":"noun","kind":"compound","parts":["voetbal","training"]}
+{"nl":"voetbaltrainer","lhx":"futboltreynero","pos":"noun","kind":"compound","parts":["voetbal","trainer"]}
+{"nl":"voetbaltraining","lhx":"futboltreynmento","pos":"noun","kind":"compound","parts":["voetbal","training"]}
 {"nl":"voetbaltransfer","lhx":"futboltraspaso","pos":"noun","kind":"compound","parts":["voetbal","transfer"]}
 {"nl":"voetbaltribune","lhx":"futboltribune","pos":"noun","kind":"compound","parts":["voetbal","tribune"]}
 {"nl":"voetbaltrofee","lhx":"futbolpremofee","pos":"noun","kind":"compound","parts":["voetbal","trofee"]}
@@ -12573,7 +12573,7 @@
 {"nl":"volleybalster","lhx":"folleyballera","pos":"noun","kind":"derived","parts":["volleyballen","-ster"]}
 {"nl":"volleybalteam","lhx":"voleibolteamipo","pos":"noun","kind":"compound","parts":["volleybal","team"]}
 {"nl":"volleybaltoernooi","lhx":"voleibolkampeonato","pos":"noun","kind":"compound","parts":["volleybal","toernooi"]}
-{"nl":"volleybaltrainer","lhx":"voleiboltrabahero","pos":"noun","kind":"compound","parts":["volleybal","trainer"]}
+{"nl":"volleybaltrainer","lhx":"voleiboltreynero","pos":"noun","kind":"compound","parts":["volleybal","trainer"]}
 {"nl":"volleybalveld","lhx":"voleibolvelampo","pos":"noun","kind":"compound","parts":["volleybal","veld"]}
 {"nl":"volleybalveldje","lhx":"voleibolvelampoke","pos":"noun","kind":"derived","parts":["volleybalveld","-je"]}
 {"nl":"volleybalverbond","lhx":"voleibolbaniansa","pos":"noun","kind":"compound","parts":["volleybal","verbond"]}
@@ -15088,7 +15088,7 @@
 {"nl":"vrijdagochtendspits","lhx":"vreyidagkwekspitima","pos":"noun","kind":"compound","parts":["vrij","dag","ochtendspits"]}
 {"nl":"vrijdagpreek","lhx":"vreyidagpredilia","pos":"noun","kind":"compound","parts":["vrij","dag","preek"]}
 {"nl":"vrijdagsgebed","lhx":"vierdagbeuned","pos":"noun","kind":"compound","parts":["vrijdag","gebed"]}
-{"nl":"vrijdagtraining","lhx":"vreyidagtrabahmento","pos":"noun","kind":"compound","parts":["vrij","dag","training"]}
+{"nl":"vrijdagtraining","lhx":"vreyidagtreynmento","pos":"noun","kind":"compound","parts":["vrij","dag","training"]}
 {"nl":"vrijdagvoormiddag","lhx":"vreyidagveurmediodia","pos":"noun","kind":"compound","parts":["vrij","dag","voormiddag"]}
 {"nl":"vrijdenken","lhx":"vreyipenkon","pos":"verb","kind":"compound","parts":["vrij","denken"]}
 {"nl":"vrijdenker","lhx":"vreyipenkero","pos":"noun","kind":"derived","parts":["vrijdenken","-er"]}
@@ -15969,7 +15969,7 @@
 {"nl":"vuisthamer","lhx":"vuistahoamilyo","pos":"noun","kind":"compound","parts":["vuist","hamer"]}
 {"nl":"vuisthandschoen","lhx":"vuistahandoskopato","pos":"noun","kind":"compound","parts":["vuist","handschoen"]}
 {"nl":"vuistje","lhx":"vuistake","pos":"noun","kind":"derived","parts":["vuist","-je"]}
-{"nl":"vuistneuken","lhx":"vuistaneukoden","pos":"verb","kind":"compound","parts":["vuist","neuken"]}
+{"nl":"vuistneuken","lhx":"vuistanoyken","pos":"verb","kind":"compound","parts":["vuist","neuken"]}
 {"nl":"vuistpand","lhx":"vuistaedifisio","pos":"noun","kind":"compound","parts":["vuist","pand"]}
 {"nl":"vuistrecht","lhx":"vuistarakek","pos":"adj","kind":"compound","parts":["vuist","recht"]}
 {"nl":"vuistregel","lhx":"vuistaradel","pos":"noun","kind":"compound","parts":["vuist","regel"]}

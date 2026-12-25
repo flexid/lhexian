@@ -1,19 +1,19 @@
 {
  "entries": 250014,
- "core": 545,
+ "core": 546,
  "regional": 81,
- "slang_words": 21,
- "generated": 249318,
+ "slang_words": 22,
+ "generated": 249316,
  "with_tr": 41577,
  "with_gloss": 37426,
  "version": "2.0",
  "kinds": {
-  "compound": 180807,
+  "compound": 180808,
   "derived": 19517,
-  "accent": 30717,
+  "accent": 30716,
   "suffix": 6927,
-  "braid": 11350,
-  "core": 696
+  "braid": 11348,
+  "core": 698
  },
  "manual_pages": 19,
  "example_sentences": 71

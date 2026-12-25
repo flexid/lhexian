@@ -2230,8 +2230,8 @@
 {"nl":"gedragstherapeutisch","lhx":"aktuasionterapeutiko","pos":"adj","kind":"compound","parts":["gedrag","therapeutisch"]}
 {"nl":"gedragstherapie","lhx":"aktuasionterapie","pos":"noun","kind":"compound","parts":["gedrag","therapie"]}
 {"nl":"gedragstoezicht","lhx":"aktuasiontuzansia","pos":"noun","kind":"compound","parts":["gedrag","toezicht"]}
-{"nl":"gedragstrainer","lhx":"aktuasiontrabahero","pos":"noun","kind":"compound","parts":["gedrag","trainer"]}
-{"nl":"gedragstraining","lhx":"aktuasiontrabahmento","pos":"noun","kind":"compound","parts":["gedrag","training"]}
+{"nl":"gedragstrainer","lhx":"aktuasiontreynero","pos":"noun","kind":"compound","parts":["gedrag","trainer"]}
+{"nl":"gedragstraining","lhx":"aktuasiontreynmento","pos":"noun","kind":"compound","parts":["gedrag","training"]}
 {"nl":"gedragsverandering","lhx":"aktuasionferandermento","pos":"noun","kind":"compound","parts":["gedrag","verandering"]}
 {"nl":"gedragsverbetering","lhx":"aktuasionferbetermento","pos":"noun","kind":"compound","parts":["gedrag","verbetering"]}
 {"nl":"gedragsvoorschrift","lhx":"aktuasionveurskrifel","pos":"noun","kind":"compound","parts":["gedrag","voorschrift"]}
@@ -2830,7 +2830,7 @@
 {"nl":"geheugentheater","lhx":"gehoriateatro","pos":"noun","kind":"compound","parts":["geheugen","theater"]}
 {"nl":"geheugentoegang","lhx":"gehoriatilang","pos":"noun","kind":"compound","parts":["geheugen","toegang"]}
 {"nl":"geheugentoets","lhx":"gehoriatekla","pos":"noun","kind":"compound","parts":["geheugen","toets"]}
-{"nl":"geheugentraining","lhx":"gehoriatrabahmento","pos":"noun","kind":"compound","parts":["geheugen","training"]}
+{"nl":"geheugentraining","lhx":"gehoriatreynmento","pos":"noun","kind":"compound","parts":["geheugen","training"]}
 {"nl":"geheugentype","lhx":"gehoriatipuente","pos":"noun","kind":"compound","parts":["geheugen","type"]}
 {"nl":"geheugenuitbreiding","lhx":"gehoriauytamplimento","pos":"noun","kind":"compound","parts":["geheugen","uitbreiding"]}
 {"nl":"geheugenvak","lhx":"gehoriajobaho","pos":"noun","kind":"compound","parts":["geheugen","vak"]}
@@ -2899,7 +2899,7 @@
 {"nl":"gehoorsysteem","lhx":"publikosisod","pos":"noun","kind":"compound","parts":["gehoor","systeem"]}
 {"nl":"gehoortest","lhx":"publikoekses","pos":"noun","kind":"compound","parts":["gehoor","test"]}
 {"nl":"gehoortoestel","lhx":"publikotusato","pos":"noun","kind":"compound","parts":["gehoor","toestel"]}
-{"nl":"gehoortraining","lhx":"publikotrabahmento","pos":"noun","kind":"compound","parts":["gehoor","training"]}
+{"nl":"gehoortraining","lhx":"publikotreynmento","pos":"noun","kind":"compound","parts":["gehoor","training"]}
 {"nl":"gehoorverlies","lhx":"publikoverida","pos":"noun","kind":"compound","parts":["gehoor","verlies"]}
 {"nl":"gehoorvermogen","lhx":"publikoferpodon","pos":"verb","kind":"compound","parts":["gehoor","vermogen"]}
 {"nl":"gehoorvlies","lhx":"publikovliesula","pos":"noun","kind":"compound","parts":["gehoor","vlies"]}
@@ -2909,7 +2909,7 @@
 {"nl":"gehoorzaamd","lhx":"gehorsomd","pos":"noun","kind":"accent","accent":"north"}
 {"nl":"gehoorzaamheid","lhx":"obedientedad","pos":"noun","kind":"derived","parts":["gehoorzaam","-heid"]}
 {"nl":"gehoorzaamheidscursus","lhx":"obedientedadkursus","pos":"noun","kind":"compound","parts":["gehoorzaamheid","cursus"]}
-{"nl":"gehoorzaamheidstraining","lhx":"obedientedadtrabahmento","pos":"noun","kind":"compound","parts":["gehoorzaamheid","training"]}
+{"nl":"gehoorzaamheidstraining","lhx":"obedientedadtreynmento","pos":"noun","kind":"compound","parts":["gehoorzaamheid","training"]}
 {"nl":"gehoorzamen","lhx":"obedamen","pos":"verb","kind":"braid","corners":["south","near"]}
 {"nl":"gehoorzenuw","lhx":"publikozenervio","pos":"noun","kind":"compound","parts":["gehoor","zenuw"]}
 {"nl":"gehop","lhx":"gehop","pos":"noun","kind":"accent","accent":"near"}
@@ -4844,7 +4844,7 @@
 {"nl":"genderspecifiek","lhx":"enererspesifik","pos":"noun","kind":"compound","parts":["gender","specifiek"]}
 {"nl":"genderstudie","lhx":"enererestudio","pos":"noun","kind":"compound","parts":["gender","studie"]}
 {"nl":"genderteam","lhx":"enererteamipo","pos":"noun","kind":"compound","parts":["gender","team"]}
-{"nl":"gendertraining","lhx":"enerertrabahmento","pos":"noun","kind":"compound","parts":["gender","training"]}
+{"nl":"gendertraining","lhx":"enerertreynmento","pos":"noun","kind":"compound","parts":["gender","training"]}
 {"nl":"genderverhouding","lhx":"enererfertenmento","pos":"noun","kind":"compound","parts":["gender","verhouding"]}
 {"nl":"genderverschil","lhx":"enererdiferensia","pos":"noun","kind":"compound","parts":["gender","verschil"]}
 {"nl":"genderverschill","lhx":"enererversokilla","pos":"noun","kind":"compound","parts":["gender","vers","chill"]}
@@ -5141,7 +5141,7 @@
 {"nl":"gentiaanfamilie","lhx":"gentioanfamilia","pos":"noun","kind":"compound","parts":["gentiaan","familie"]}
 {"nl":"gentleem","lhx":"genansoleemarga","pos":"noun","kind":"compound","parts":["gent","leem"]}
 {"nl":"gentleman","lhx":"senan","pos":"noun","kind":"braid","corners":["south","near"]}
-{"nl":"gentleman-trainer","lhx":"senantrabahero","pos":"noun","kind":"compound","parts":["gentleman","trainer"]}
+{"nl":"gentleman-trainer","lhx":"senantreynero","pos":"noun","kind":"compound","parts":["gentleman","trainer"]}
 {"nl":"gentpoort","lhx":"genansopooruerto","pos":"noun","kind":"compound","parts":["gent","poort"]}
 {"nl":"gentrificatie","lhx":"gentrifikasion","pos":"noun","kind":"suffix"}
 {"nl":"gentry","lhx":"gentri","pos":"noun","kind":"accent","accent":"south"}
@@ -6063,7 +6063,7 @@
 {"nl":"gesprekstherapie","lhx":"tjarlaterapie","pos":"noun","kind":"compound","parts":["gesprek","therapie"]}
 {"nl":"gesprekstijd","lhx":"tjarlatido","pos":"noun","kind":"compound","parts":["gesprek","tijd"]}
 {"nl":"gesprekstof","lhx":"tjarlapolof","pos":"noun","kind":"compound","parts":["gesprek","stof"]}
-{"nl":"gesprekstraining","lhx":"tjarlatrabahmento","pos":"noun","kind":"compound","parts":["gesprek","training"]}
+{"nl":"gesprekstraining","lhx":"tjarlatreynmento","pos":"noun","kind":"compound","parts":["gesprek","training"]}
 {"nl":"gespreksvaardigheid","lhx":"tjarlaveirdigdad","pos":"noun","kind":"compound","parts":["gesprek","vaardigheid"]}
 {"nl":"gespreksverslag","lhx":"tjarlaveransia","pos":"noun","kind":"compound","parts":["gesprek","verslag"]}
 {"nl":"gespreksvoering","lhx":"tjarlamatentmento","pos":"noun","kind":"compound","parts":["gesprek","voering"]}
@@ -6543,7 +6543,7 @@
 {"nl":"gevangenisdossier","lhx":"prisonekspediente","pos":"noun","kind":"compound","parts":["gevangenis","dossier"]}
 {"nl":"gevangenisdrama","lhx":"prisondrama","pos":"noun","kind":"compound","parts":["gevangenis","drama"]}
 {"nl":"gevangeniseiland","lhx":"prisoneylisla","pos":"noun","kind":"compound","parts":["gevangenis","eiland"]}
-{"nl":"gevangeniseten","lhx":"prisonkometen","pos":"verb","kind":"compound","parts":["gevangenis","eten"]}
+{"nl":"gevangeniseten","lhx":"prisoneyten","pos":"verb","kind":"compound","parts":["gevangenis","eten"]}
 {"nl":"gevangenisfilm","lhx":"prisonfilula","pos":"noun","kind":"compound","parts":["gevangenis","film"]}
 {"nl":"gevangenisgebouw","lhx":"prisonhusisio","pos":"noun","kind":"compound","parts":["gevangenis","gebouw"]}
 {"nl":"gevangeniskamp","lhx":"prisonkamion","pos":"noun","kind":"compound","parts":["gevangenis","kamp"]}
@@ -6695,7 +6695,7 @@
 {"nl":"gevechtsterrein","lhx":"aksionarea","pos":"noun","kind":"compound","parts":["gevecht","terrein"]}
 {"nl":"gevechtstoestel","lhx":"aksiontusato","pos":"noun","kind":"compound","parts":["gevecht","toestel"]}
 {"nl":"gevechtstoren","lhx":"aksiontore","pos":"noun","kind":"compound","parts":["gevecht","toren"]}
-{"nl":"gevechtstraining","lhx":"aksiontrabahmento","pos":"noun","kind":"compound","parts":["gevecht","training"]}
+{"nl":"gevechtstraining","lhx":"aksiontreynmento","pos":"noun","kind":"compound","parts":["gevecht","training"]}
 {"nl":"gevechtstroepen","lhx":"aksionehersito","pos":"noun","kind":"compound","parts":["gevecht","troepen"]}
 {"nl":"gevechtsuitrusting","lhx":"aksionuytvilusmento","pos":"noun","kind":"compound","parts":["gevecht","uitrusting"]}
 {"nl":"gevechtsvaardigheid","lhx":"aksionveirdigdad","pos":"noun","kind":"compound","parts":["gevecht","vaardigheid"]}
@@ -6839,7 +6839,7 @@
 {"nl":"gevoeligheid","lhx":"beraktikodad","pos":"noun","kind":"derived","parts":["gevoelig","-heid"]}
 {"nl":"gevoeligheidsanalyse","lhx":"beraktikodadanalisis","pos":"noun","kind":"compound","parts":["gevoeligheid","analyse"]}
 {"nl":"gevoeligheidslezer","lhx":"beraktikodadlezor","pos":"noun","kind":"compound","parts":["gevoeligheid","lezer"]}
-{"nl":"gevoeligheidstraining","lhx":"beraktikodadtrabahmento","pos":"noun","kind":"compound","parts":["gevoeligheid","training"]}
+{"nl":"gevoeligheidstraining","lhx":"beraktikodadtreynmento","pos":"noun","kind":"compound","parts":["gevoeligheid","training"]}
 {"nl":"gevoelloos","lhx":"beraktosin","pos":"adj","kind":"derived","parts":["gevoel","-loos"]}
 {"nl":"gevoelloosheid","lhx":"beraktosindad","pos":"noun","kind":"derived","parts":["gevoelloos","-heid"]}
 {"nl":"gevoelloosmaking","lhx":"gevollosmaking","pos":"noun","kind":"accent","accent":"north"}
@@ -6901,7 +6901,7 @@
 {"nl":"gevorderd","lhx":"gevorderd","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"gevorderde","lhx":"gevorderda","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"gevorderdenles","lhx":"gevorderdlesion","pos":"noun","kind":"compound","parts":["gevorderd","les"]}
-{"nl":"gevorderdentraining","lhx":"gevorderdtrabahmento","pos":"noun","kind":"compound","parts":["gevorderd","training"]}
+{"nl":"gevorderdentraining","lhx":"gevorderdtreynmento","pos":"noun","kind":"compound","parts":["gevorderd","training"]}
 {"nl":"gevorkt","lhx":"gevork","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"gevorm","lhx":"gevorm","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"gevormd","lhx":"gevormd","pos":"noun","kind":"accent","accent":"near"}
@@ -11818,7 +11818,7 @@
 {"nl":"groepstherapie","lhx":"grupterapie","pos":"noun","kind":"compound","parts":["groep","therapie"]}
 {"nl":"groepsticket","lhx":"gruptikete","pos":"noun","kind":"compound","parts":["groep","ticket"]}
 {"nl":"groepstoezicht","lhx":"gruptuzansia","pos":"noun","kind":"compound","parts":["groep","toezicht"]}
-{"nl":"groepstraining","lhx":"gruptrabahmento","pos":"noun","kind":"compound","parts":["groep","training"]}
+{"nl":"groepstraining","lhx":"gruptreynmento","pos":"noun","kind":"compound","parts":["groep","training"]}
 {"nl":"groepsuitje","lhx":"grupuytuelta","pos":"noun","kind":"compound","parts":["groep","uitje"]}
 {"nl":"groepsuitstap","lhx":"grupuytstap","pos":"noun","kind":"compound","parts":["groep","uitstap"]}
 {"nl":"groepsvakantie","lhx":"grupvakansion","pos":"noun","kind":"compound","parts":["groep","vakantie"]}
@@ -12213,7 +12213,7 @@
 {"nl":"grondtoestand","lhx":"tieratusado","pos":"noun","kind":"compound","parts":["grond","toestand"]}
 {"nl":"grondton","lhx":"tieratonoja","pos":"noun","kind":"compound","parts":["grond","ton"]}
 {"nl":"grondtoon","lhx":"tieratimbre","pos":"noun","kind":"compound","parts":["grond","toon"]}
-{"nl":"grondtraining","lhx":"tieratrabahmento","pos":"noun","kind":"compound","parts":["grond","training"]}
+{"nl":"grondtraining","lhx":"tieratreynmento","pos":"noun","kind":"compound","parts":["grond","training"]}
 {"nl":"grondtransactie","lhx":"tieratransaksion","pos":"noun","kind":"compound","parts":["grond","transactie"]}
 {"nl":"grondtransport","lhx":"tieratransporte","pos":"noun","kind":"compound","parts":["grond","transport"]}
 {"nl":"grondtrek","lhx":"tieragusting","pos":"noun","kind":"compound","parts":["grond","trek"]}
@@ -12743,7 +12743,7 @@
 {"nl":"guerrillastrijder","lhx":"guerrillastrutjero","pos":"noun","kind":"compound","parts":["guerrilla","strijder"]}
 {"nl":"guerrillatactiek","lhx":"guerrillataktik","pos":"noun","kind":"compound","parts":["guerrilla","tactiek"]}
 {"nl":"guerrillatechniek","lhx":"guerrillateknik","pos":"noun","kind":"compound","parts":["guerrilla","techniek"]}
-{"nl":"guerrillatraining","lhx":"guerrillatrabahmento","pos":"noun","kind":"compound","parts":["guerrilla","training"]}
+{"nl":"guerrillatraining","lhx":"guerrillatreynmento","pos":"noun","kind":"compound","parts":["guerrilla","training"]}
 {"nl":"guerrillatroepen","lhx":"guerrillaehersito","pos":"noun","kind":"compound","parts":["guerrilla","troepen"]}
 {"nl":"guerrillero","lhx":"guerrillero","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"guesthouse","lhx":"guestausa","pos":"noun","kind":"accent","accent":"south"}

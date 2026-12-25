@@ -1206,7 +1206,7 @@
 {"nl":"schaaktitel","lhx":"matetitulo","pos":"noun","kind":"compound","parts":["schaak","titel"]}
 {"nl":"schaaktoernooi","lhx":"matekampeonato","pos":"noun","kind":"compound","parts":["schaak","toernooi"]}
 {"nl":"schaaktornooi","lhx":"matetoring","pos":"noun","kind":"compound","parts":["schaak","tornooi"]}
-{"nl":"schaaktrainer","lhx":"matetrabahero","pos":"noun","kind":"compound","parts":["schaak","trainer"]}
+{"nl":"schaaktrainer","lhx":"matetreynero","pos":"noun","kind":"compound","parts":["schaak","trainer"]}
 {"nl":"schaakvariant","lhx":"matevarion","pos":"noun","kind":"compound","parts":["schaak","variant"]}
 {"nl":"schaakvereniging","lhx":"matevereunmento","pos":"noun","kind":"compound","parts":["schaak","vereniging"]}
 {"nl":"schaakwedstrijd","lhx":"matetevueba","pos":"noun","kind":"compound","parts":["schaak","wedstrijd"]}
@@ -1396,8 +1396,8 @@
 {"nl":"schaatstoernooi","lhx":"eskoatsakampeonato","pos":"noun","kind":"compound","parts":["schaats","toernooi"]}
 {"nl":"schaatstop","lhx":"eskoatsatopima","pos":"noun","kind":"compound","parts":["schaats","top"]}
 {"nl":"schaatstopper","lhx":"eskoatsatoppero","pos":"noun","kind":"compound","parts":["schaats","topper"]}
-{"nl":"schaatstrainer","lhx":"eskoatsatrabahero","pos":"noun","kind":"compound","parts":["schaats","trainer"]}
-{"nl":"schaatstraining","lhx":"eskoatsatrabahmento","pos":"noun","kind":"compound","parts":["schaats","training"]}
+{"nl":"schaatstrainer","lhx":"eskoatsatreynero","pos":"noun","kind":"compound","parts":["schaats","trainer"]}
+{"nl":"schaatstraining","lhx":"eskoatsatreynmento","pos":"noun","kind":"compound","parts":["schaats","training"]}
 {"nl":"schaatsunie","lhx":"eskoatsaunieliansa","pos":"noun","kind":"compound","parts":["schaats","unie"]}
 {"nl":"schaatsvereniging","lhx":"eskoatsavereunmento","pos":"noun","kind":"compound","parts":["schaats","vereniging"]}
 {"nl":"schaatswedstrijd","lhx":"eskoatsatevueba","pos":"noun","kind":"compound","parts":["schaats","wedstrijd"]}
@@ -1760,7 +1760,7 @@
 {"nl":"schapenmelk","lhx":"forehamelka","pos":"noun","kind":"compound","parts":["schapen","melk"]}
 {"nl":"schapenmelker","lhx":"forehaordenyero","pos":"noun","kind":"compound","parts":["schapen","melker"]}
 {"nl":"schapenmest","lhx":"forehamesol","pos":"noun","kind":"compound","parts":["schapen","mest"]}
-{"nl":"schapenneuker","lhx":"forehaneukodero","pos":"noun","kind":"compound","parts":["schapen","neuker"]}
+{"nl":"schapenneuker","lhx":"forehanoykero","pos":"noun","kind":"compound","parts":["schapen","neuker"]}
 {"nl":"schapenpoot","lhx":"forehapootata","pos":"noun","kind":"compound","parts":["schapen","poot"]}
 {"nl":"schapenpot","lhx":"forehapotisio","pos":"noun","kind":"compound","parts":["schapen","pot"]}
 {"nl":"schapenras","lhx":"foreharasetnia","pos":"noun","kind":"compound","parts":["schapen","ras"]}
@@ -4558,7 +4558,7 @@
 {"nl":"schrijftijd","lhx":"skrivtido","pos":"noun","kind":"compound","parts":["schrijven","tijd"]}
 {"nl":"schrijftoets","lhx":"skrivtekla","pos":"noun","kind":"compound","parts":["schrijven","toets"]}
 {"nl":"schrijftolk","lhx":"skrivtolete","pos":"noun","kind":"compound","parts":["schrijven","tolk"]}
-{"nl":"schrijftraining","lhx":"skrivtrabahmento","pos":"noun","kind":"compound","parts":["schrijven","training"]}
+{"nl":"schrijftraining","lhx":"skrivtreynmento","pos":"noun","kind":"compound","parts":["schrijven","training"]}
 {"nl":"schrijftrant","lhx":"skrivtranorma","pos":"noun","kind":"compound","parts":["schrijven","trant"]}
 {"nl":"schrijfvaardigheid","lhx":"skrivveirdigdad","pos":"noun","kind":"compound","parts":["schrijven","vaardigheid"]}
 {"nl":"schrijfverbod","lhx":"skrivverbod","pos":"noun","kind":"compound","parts":["schrijven","verbod"]}
@@ -5911,7 +5911,7 @@
 {"nl":"selectieteam","lhx":"seleksionteamipo","pos":"noun","kind":"compound","parts":["selectie","team"]}
 {"nl":"selectietheorie","lhx":"seleksionteoria","pos":"noun","kind":"compound","parts":["selectie","theorie"]}
 {"nl":"selectietoets","lhx":"seleksiontekla","pos":"noun","kind":"compound","parts":["selectie","toets"]}
-{"nl":"selectietraining","lhx":"seleksiontrabahmento","pos":"noun","kind":"compound","parts":["selectie","training"]}
+{"nl":"selectietraining","lhx":"seleksiontreynmento","pos":"noun","kind":"compound","parts":["selectie","training"]}
 {"nl":"selectietraject","lhx":"seleksiontrajek","pos":"noun","kind":"compound","parts":["selectie","traject"]}
 {"nl":"selectiewedstrijd","lhx":"seleksiontevueba","pos":"noun","kind":"compound","parts":["selectie","wedstrijd"]}
 {"nl":"selectiewerkzaamheden","lhx":"seleksionoperativopresente","pos":"noun","kind":"compound","parts":["selectie","werkzaamheden"]}
@@ -9842,7 +9842,7 @@
 {"nl":"snelheidssport","lhx":"snapidodaddeporte","pos":"noun","kind":"compound","parts":["snelheid","sport"]}
 {"nl":"snelheidstest","lhx":"snapidodadekses","pos":"noun","kind":"compound","parts":["snelheid","test"]}
 {"nl":"snelheidstoename","lhx":"snapidodadaumame","pos":"noun","kind":"compound","parts":["snelheid","toename"]}
-{"nl":"snelheidstraining","lhx":"snapidodadtrabahmento","pos":"noun","kind":"compound","parts":["snelheid","training"]}
+{"nl":"snelheidstraining","lhx":"snapidodadtreynmento","pos":"noun","kind":"compound","parts":["snelheid","training"]}
 {"nl":"snelheidsvector","lhx":"snapidodadvektor","pos":"noun","kind":"compound","parts":["snelheid","vector"]}
 {"nl":"snelheidsverandering","lhx":"snapidodadferandermento","pos":"noun","kind":"compound","parts":["snelheid","verandering"]}
 {"nl":"snelheidsverdeling","lhx":"snapidodadferdelarmento","pos":"noun","kind":"compound","parts":["snelheid","verdeling"]}
@@ -10744,7 +10744,7 @@
 {"nl":"sollicitatieplicht","lhx":"sollisitasionanser","pos":"noun","kind":"compound","parts":["sollicitatie","plicht"]}
 {"nl":"sollicitatieprocedure","lhx":"sollisitasionretuisio","pos":"noun","kind":"compound","parts":["sollicitatie","procedure"]}
 {"nl":"sollicitatieronde","lhx":"sollisitasionronuelta","pos":"noun","kind":"compound","parts":["sollicitatie","ronde"]}
-{"nl":"sollicitatietraining","lhx":"sollisitasiontrabahmento","pos":"noun","kind":"compound","parts":["sollicitatie","training"]}
+{"nl":"sollicitatietraining","lhx":"sollisitasiontreynmento","pos":"noun","kind":"compound","parts":["sollicitatie","training"]}
 {"nl":"solliciteren","lhx":"sollisiteren","pos":"verb","kind":"accent","accent":"south"}
 {"nl":"solmisatie","lhx":"solmisasion","pos":"noun","kind":"suffix"}
 {"nl":"solmiseren","lhx":"solmiserena","pos":"noun","kind":"accent","accent":"south"}
@@ -11684,7 +11684,7 @@
 {"nl":"speelafspraakje","lhx":"speulafsuerdoke","pos":"noun","kind":"derived","parts":["speelafspraak","-je"]}
 {"nl":"speelautomaat","lhx":"speulautina","pos":"noun","kind":"compound","parts":["spelen","automaat"]}
 {"nl":"speelautomatenhal","lhx":"speulautomatenueentrada","pos":"noun","kind":"compound","parts":["spelen","automatenhal"]}
-{"nl":"speelautomatenhall","lhx":"speulautomatenuelobada","pos":"noun","kind":"compound","parts":["spelen","auto","mat","hall"]}
+{"nl":"speelautomatenhall","lhx":"speulautinalobada","pos":"noun","kind":"compound","parts":["spelen","automaat","hall"]}
 {"nl":"speelavond","lhx":"speulkwarde","pos":"noun","kind":"compound","parts":["spelen","avond"]}
 {"nl":"speelbaar","lhx":"speulable","pos":"adj","kind":"derived","parts":["spelen","-baar"]}
 {"nl":"speelbaarheid","lhx":"speulabledad","pos":"noun","kind":"derived","parts":["speelbaar","-heid"]}
@@ -12089,7 +12089,7 @@
 {"nl":"spelersvrouw","lhx":"speulerodama","pos":"noun","kind":"compound","parts":["speler","vrouw"]}
 {"nl":"spelerswissel","lhx":"speulerovisimpiselo","pos":"noun","kind":"compound","parts":["speler","wissel"]}
 {"nl":"spelertje","lhx":"speuleroke","pos":"noun","kind":"derived","parts":["speler","-tje"]}
-{"nl":"speler-trainer","lhx":"speulerotrabahero","pos":"noun","kind":"compound","parts":["speler","trainer"]}
+{"nl":"speler-trainer","lhx":"speulerotreynero","pos":"noun","kind":"compound","parts":["speler","trainer"]}
 {"nl":"spelervaring","lhx":"speluegoerventmento","pos":"noun","kind":"compound","parts":["spel","ervaring"]}
 {"nl":"spelevaart","lhx":"speluegoveirad","pos":"noun","kind":"compound","parts":["spel","vaart"]}
 {"nl":"spelevaren","lhx":"speluegovoaregen","pos":"verb","kind":"compound","parts":["spel","varen"]}
@@ -12256,7 +12256,7 @@
 {"nl":"speltherapeute","lhx":"speluegoterapeuta","pos":"noun","kind":"compound","parts":["spel","therapeute"]}
 {"nl":"speltherapie","lhx":"speluegoterapie","pos":"noun","kind":"compound","parts":["spel","therapie"]}
 {"nl":"speltitel","lhx":"speluegotitulo","pos":"noun","kind":"compound","parts":["spel","titel"]}
-{"nl":"speltraining","lhx":"speluegotrabahmento","pos":"noun","kind":"compound","parts":["spel","training"]}
+{"nl":"speltraining","lhx":"speluegotreynmento","pos":"noun","kind":"compound","parts":["spel","training"]}
 {"nl":"speltype","lhx":"speluegotipuente","pos":"noun","kind":"compound","parts":["spel","type"]}
 {"nl":"speluitleg","lhx":"speluegouytleg","pos":"noun","kind":"compound","parts":["spel","uitleg"]}
 {"nl":"spelvaardigheid","lhx":"speluegoveirdigdad","pos":"noun","kind":"compound","parts":["spel","vaardigheid"]}
@@ -12508,7 +12508,7 @@
 {"nl":"spiertest","lhx":"spieruloekses","pos":"noun","kind":"compound","parts":["spier","test"]}
 {"nl":"spiertje","lhx":"spieruloke","pos":"noun","kind":"derived","parts":["spier","-tje"]}
 {"nl":"spiertonus","lhx":"spierulotonus","pos":"noun","kind":"compound","parts":["spier","tonus"]}
-{"nl":"spiertraining","lhx":"spierulotrabahmento","pos":"noun","kind":"compound","parts":["spier","training"]}
+{"nl":"spiertraining","lhx":"spierulotreynmento","pos":"noun","kind":"compound","parts":["spier","training"]}
 {"nl":"spiertrekking","lhx":"spierulotrirmento","pos":"noun","kind":"compound","parts":["spier","trekking"]}
 {"nl":"spieruithoudingsvermogen","lhx":"spierulouyttenmentoferpodon","pos":"noun","kind":"compound","parts":["spier","uithoudingsvermogen"]}
 {"nl":"spierverlamming","lhx":"spieruloferlamarmento","pos":"noun","kind":"compound","parts":["spier","verlamming"]}
@@ -12869,7 +12869,7 @@
 {"nl":"spitsenduo","lhx":"spitimapareha","pos":"noun","kind":"compound","parts":["spits","duo"]}
 {"nl":"spitsenkoppel","lhx":"spitimakopar","pos":"noun","kind":"compound","parts":["spits","koppel"]}
 {"nl":"spitsenprobleem","lhx":"spitimaproblema","pos":"noun","kind":"compound","parts":["spits","probleem"]}
-{"nl":"spitsentrainer","lhx":"spitimatrabahero","pos":"noun","kind":"compound","parts":["spits","trainer"]}
+{"nl":"spitsentrainer","lhx":"spitimatreynero","pos":"noun","kind":"compound","parts":["spits","trainer"]}
 {"nl":"spitser","lhx":"spitsero","pos":"noun","kind":"derived","parts":["spitsen","-er"]}
 {"nl":"spitsfluit","lhx":"spitimafluyauta","pos":"noun","kind":"compound","parts":["spits","fluit"]}
 {"nl":"spitsheffing","lhx":"spitimaavmento","pos":"noun","kind":"compound","parts":["spits","heffing"]}
@@ -15178,7 +15178,7 @@
 {"nl":"stadsdeelplan","lhx":"stadaddelarteplan","pos":"noun","kind":"compound","parts":["stadsdeel","plan"]}
 {"nl":"stadsdeelpolitiek","lhx":"stadaddelartepolitik","pos":"noun","kind":"compound","parts":["stad","deel","politiek"]}
 {"nl":"stadsdeelraad","lhx":"stadaddelarterodeho","pos":"noun","kind":"compound","parts":["stadsdeel","raad"]}
-{"nl":"stadsdeelraadsled","lhx":"stadaddelarterodeholised","pos":"noun","kind":"compound","parts":["stadsdeel","raad","led"]}
+{"nl":"stadsdeelraadsled","lhx":"stadaddelarterodeholised","pos":"noun","kind":"compound","parts":["stad","deel","raad","led"]}
 {"nl":"stadsdeelraadslid","lhx":"stadaddelarterodeholiro","pos":"noun","kind":"compound","parts":["stadsdeel","raadslid"]}
 {"nl":"stadsdeelrad","lhx":"stadaddelarterad","pos":"adj","kind":"compound","parts":["stadsdeel","rad"]}
 {"nl":"stadsdeelstelsel","lhx":"stadaddelartestobselo","pos":"noun","kind":"compound","parts":["stad","deel","stelsel"]}
@@ -16083,7 +16083,7 @@
 {"nl":"standaardtest","lhx":"stanieekses","pos":"noun","kind":"compound","parts":["standaard","test"]}
 {"nl":"standaardtijd","lhx":"stanietido","pos":"noun","kind":"compound","parts":["standaard","tijd"]}
 {"nl":"standaardtoets","lhx":"stanietekla","pos":"noun","kind":"compound","parts":["standaard","toets"]}
-{"nl":"standaardtraining","lhx":"stanietrabahmento","pos":"noun","kind":"compound","parts":["standaard","training"]}
+{"nl":"standaardtraining","lhx":"stanietreynmento","pos":"noun","kind":"compound","parts":["standaard","training"]}
 {"nl":"standaardtram","lhx":"stanietranvia","pos":"noun","kind":"compound","parts":["standaard","tram"]}
 {"nl":"standaardtype","lhx":"stanietipuente","pos":"noun","kind":"compound","parts":["standaard","type"]}
 {"nl":"standaarduitdrukking","lhx":"stanieuytalarmmento","pos":"noun","kind":"compound","parts":["standaard","uitdrukking"]}
@@ -17404,7 +17404,7 @@
 {"nl":"stemtest","lhx":"stosekses","pos":"noun","kind":"compound","parts":["stem","test"]}
 {"nl":"stemtoon","lhx":"stostimbre","pos":"noun","kind":"compound","parts":["stem","toon"]}
 {"nl":"stemtoonhoogte","lhx":"stostimbretalya","pos":"noun","kind":"compound","parts":["stem","toonhoogte"]}
-{"nl":"stemtraining","lhx":"stostrabahmento","pos":"noun","kind":"compound","parts":["stem","training"]}
+{"nl":"stemtraining","lhx":"stostreynmento","pos":"noun","kind":"compound","parts":["stem","training"]}
 {"nl":"stemtype","lhx":"stostipuente","pos":"noun","kind":"compound","parts":["stem","type"]}
 {"nl":"stemuitslag","lhx":"stosresano","pos":"noun","kind":"compound","parts":["stem","uitslag"]}
 {"nl":"stemvastheid","lhx":"stosvasdad","pos":"noun","kind":"compound","parts":["stem","vastheid"]}
@@ -19229,7 +19229,7 @@
 {"nl":"straalstrom","lhx":"straltromor","pos":"noun","kind":"compound","parts":["straal","trom"]}
 {"nl":"straalstroom","lhx":"stralspenoom","pos":"noun","kind":"compound","parts":["straal","stroom"]}
 {"nl":"straaltje","lhx":"stralleke","pos":"noun","kind":"derived","parts":["straal","-tje"]}
-{"nl":"straaltrainer","lhx":"straltrabahero","pos":"noun","kind":"compound","parts":["straal","trainer"]}
+{"nl":"straaltrainer","lhx":"straltreynero","pos":"noun","kind":"compound","parts":["straal","trainer"]}
 {"nl":"straalturbine","lhx":"stralturbina","pos":"noun","kind":"compound","parts":["straal","turbine"]}
 {"nl":"straalverbinding","lhx":"stralferbinatmento","pos":"noun","kind":"compound","parts":["straal","verbinding"]}
 {"nl":"straalverkeersvliegtuig","lhx":"straltrafikoavion","pos":"noun","kind":"compound","parts":["straal","verkeersvliegtuig"]}
@@ -19574,7 +19574,7 @@
 {"nl":"straftijd","lhx":"straftido","pos":"noun","kind":"compound","parts":["straf","tijd"]}
 {"nl":"straftoemeting","lhx":"straftilkemedmento","pos":"noun","kind":"compound","parts":["straf","toe","meting"]}
 {"nl":"straftoemetingsbeleid","lhx":"estraftumetingsbeleyd","pos":"noun","kind":"accent","accent":"south"}
-{"nl":"straftraining","lhx":"straftrabahmento","pos":"noun","kind":"compound","parts":["straf","training"]}
+{"nl":"straftraining","lhx":"straftreynmento","pos":"noun","kind":"compound","parts":["straf","training"]}
 {"nl":"straftribunaal","lhx":"straftribunal","pos":"noun","kind":"compound","parts":["straf","tribunaal"]}
 {"nl":"strafuitsluitingsgrond","lhx":"strafuytserrarmentotiera","pos":"noun","kind":"compound","parts":["straf","uitsluiting","grond"]}
 {"nl":"strafuitvoering","lhx":"strafuytmatentmento","pos":"noun","kind":"compound","parts":["straf","uitvoering"]}
@@ -21767,7 +21767,7 @@
 {"nl":"successtory","lhx":"sukitostori","pos":"noun","kind":"compound","parts":["succes","story"]}
 {"nl":"successtuk","lhx":"sukitostukarte","pos":"noun","kind":"compound","parts":["succes","stuk"]}
 {"nl":"successvolle","lhx":"sukitovolla","pos":"noun","kind":"compound","parts":["succes","volle"]}
-{"nl":"succestrainer","lhx":"sukitotrabahero","pos":"noun","kind":"compound","parts":["succes","trainer"]}
+{"nl":"succestrainer","lhx":"sukitotreynero","pos":"noun","kind":"compound","parts":["succes","trainer"]}
 {"nl":"succesverhaal","lhx":"sukitoverhal","pos":"noun","kind":"compound","parts":["succes","verhaal"]}
 {"nl":"succesvol","lhx":"sukiko","pos":"adj","kind":"braid","corners":["near","south"]}
 {"nl":"succubus","lhx":"sukkubus","pos":"noun","kind":"accent","accent":"south"}
@@ -22539,7 +22539,7 @@
 {"nl":"survivalkit","lhx":"survivalpolit","pos":"noun","kind":"compound","parts":["survival","kit"]}
 {"nl":"survivalprogramma","lhx":"survivalagenama","pos":"noun","kind":"compound","parts":["survival","programma"]}
 {"nl":"survivaltocht","lhx":"survivaldrok","pos":"noun","kind":"compound","parts":["survival","tocht"]}
-{"nl":"survivaltraining","lhx":"survivaltrabahmento","pos":"noun","kind":"compound","parts":["survival","training"]}
+{"nl":"survivaltraining","lhx":"survivaltreynmento","pos":"noun","kind":"compound","parts":["survival","training"]}
 {"nl":"susceptibel","lhx":"susseptibel","pos":"adj","kind":"accent","accent":"north"}
 {"nl":"susceptibiliteit","lhx":"susseptibilitet","pos":"noun","kind":"suffix"}
 {"nl":"sushi","lhx":"sushi","pos":"noun","kind":"braid","corners":["north","south"]}

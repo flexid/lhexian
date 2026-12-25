@@ -183,7 +183,7 @@
 {"nl":"zaalsport","lhx":"zoalodeporte","pos":"noun","kind":"compound","parts":["zaal","sport"]}
 {"nl":"zaaltitel","lhx":"zoalotitulo","pos":"noun","kind":"compound","parts":["zaal","titel"]}
 {"nl":"zaaltje","lhx":"zoalke","pos":"noun","kind":"derived","parts":["zaal","-tje"]}
-{"nl":"zaaltraining","lhx":"zoalotrabahmento","pos":"noun","kind":"compound","parts":["zaal","training"]}
+{"nl":"zaaltraining","lhx":"zoalotreynmento","pos":"noun","kind":"compound","parts":["zaal","training"]}
 {"nl":"zaaluitbater","lhx":"zoalouytboatero","pos":"noun","kind":"compound","parts":["zaal","uitbater"]}
 {"nl":"zaalverhuur","lhx":"zoaloverhura","pos":"noun","kind":"compound","parts":["zaal","verhuur"]}
 {"nl":"zaalverhuurder","lhx":"zoalokasero","pos":"noun","kind":"compound","parts":["zaal","verhuurder"]}
@@ -2422,7 +2422,7 @@
 {"nl":"ziekenhuisdirecteur","lhx":"sjukaldirektor","pos":"noun","kind":"compound","parts":["ziekenhuis","directeur"]}
 {"nl":"ziekenhuisdirectie","lhx":"sjukaldireksion","pos":"noun","kind":"compound","parts":["ziekenhuis","directie"]}
 {"nl":"ziekenhuisdossier","lhx":"sjukalekspediente","pos":"noun","kind":"compound","parts":["ziekenhuis","dossier"]}
-{"nl":"ziekenhuiseten","lhx":"sjukalkometen","pos":"verb","kind":"compound","parts":["ziekenhuis","eten"]}
+{"nl":"ziekenhuiseten","lhx":"sjukaleyten","pos":"verb","kind":"compound","parts":["ziekenhuis","eten"]}
 {"nl":"ziekenhuisfactuur","lhx":"sjukalfaktura","pos":"noun","kind":"compound","parts":["ziekenhuis","factuur"]}
 {"nl":"ziekenhuisfinanciering","lhx":"sjukalfinansimento","pos":"noun","kind":"compound","parts":["ziekenhuis","financiering"]}
 {"nl":"ziekenhuisfunctie","lhx":"sjukalfunksion","pos":"noun","kind":"compound","parts":["ziekenhuis","functie"]}
@@ -3023,7 +3023,7 @@
 {"nl":"zindel","lhx":"senindeloria","pos":"noun","kind":"compound","parts":["zin","del"]}
 {"nl":"zindelijk","lhx":"zindeil","pos":"adj","kind":"suffix"}
 {"nl":"zindelijkheid","lhx":"zindeildad","pos":"noun","kind":"derived","parts":["zindelijk","-heid"]}
-{"nl":"zindelijkheidstraining","lhx":"zindeildadtrabahmento","pos":"noun","kind":"compound","parts":["zindelijkheid","training"]}
+{"nl":"zindelijkheidstraining","lhx":"zindeildadtreynmento","pos":"noun","kind":"compound","parts":["zindelijkheid","training"]}
 {"nl":"zinderen","lhx":"senindereden","pos":"verb","kind":"compound","parts":["zin","deren"]}
 {"nl":"zindering","lhx":"seninderedmento","pos":"noun","kind":"derived","parts":["zinderen","-ing"]}
 {"nl":"zingbaar","lhx":"zantable","pos":"adj","kind":"derived","parts":["zingen","-baar"]}
@@ -3642,7 +3642,7 @@
 {"nl":"zomertortel","lhx":"veromerskalahomomento","pos":"noun","kind":"compound","parts":["zomer","tortel"]}
 {"nl":"zomertour","lhx":"veromerturno","pos":"noun","kind":"compound","parts":["zomer","tour"]}
 {"nl":"zomertournee","lhx":"veromerturnonay","pos":"noun","kind":"compound","parts":["zomer","tournee"]}
-{"nl":"zomertraining","lhx":"veromertrabahmento","pos":"noun","kind":"compound","parts":["zomer","training"]}
+{"nl":"zomertraining","lhx":"veromertreynmento","pos":"noun","kind":"compound","parts":["zomer","training"]}
 {"nl":"zomertransferperiode","lhx":"veromertraspasoperiodo","pos":"noun","kind":"compound","parts":["zomer","transferperiode"]}
 {"nl":"zomertruffel","lhx":"veromertrufa","pos":"noun","kind":"compound","parts":["zomer","truffel"]}
 {"nl":"zomertuin","lhx":"veromerhof","pos":"noun","kind":"compound","parts":["zomer","tuin"]}
@@ -3696,7 +3696,7 @@
 {"nl":"zondagamateur","lhx":"zondingoamator","pos":"noun","kind":"compound","parts":["zondag","amateur"]}
 {"nl":"zondagavond","lhx":"zondingokwarde","pos":"noun","kind":"compound","parts":["zondag","avond"]}
 {"nl":"zondagavondprogramma","lhx":"zondingokwardeagenama","pos":"noun","kind":"compound","parts":["zondagavond","programma"]}
-{"nl":"zondagavondtraining","lhx":"zondingokwardetrabahmento","pos":"noun","kind":"compound","parts":["zondag","avond","training"]}
+{"nl":"zondagavondtraining","lhx":"zondingokwardetreynmento","pos":"noun","kind":"compound","parts":["zondag","avond","training"]}
 {"nl":"zondagbijlage","lhx":"soldagfligise","pos":"noun","kind":"compound","parts":["zon","dag","bijlage"]}
 {"nl":"zondagclub","lhx":"zondingokluba","pos":"noun","kind":"compound","parts":["zondag","club"]}
 {"nl":"zondagcompetitie","lhx":"zondingokompetision","pos":"noun","kind":"compound","parts":["zondag","competitie"]}
@@ -3708,12 +3708,12 @@
 {"nl":"zondagkrant","lhx":"zondingotidant","pos":"noun","kind":"compound","parts":["zondag","krant"]}
 {"nl":"zondagmarkt","lhx":"zondingomerado","pos":"noun","kind":"compound","parts":["zondag","markt"]}
 {"nl":"zondagmiddag","lhx":"zondingomediodia","pos":"noun","kind":"compound","parts":["zondag","middag"]}
-{"nl":"zondagmiddagtraining","lhx":"zondingomediodiatrabahmento","pos":"noun","kind":"compound","parts":["zondag","middag","training"]}
+{"nl":"zondagmiddagtraining","lhx":"zondingomediodiatreynmento","pos":"noun","kind":"compound","parts":["zondag","middag","training"]}
 {"nl":"zondagmorgen","lhx":"zondingomorganya","pos":"adv","kind":"compound","parts":["zondag","morgen"]}
 {"nl":"zondagnacht","lhx":"zondingonako","pos":"noun","kind":"compound","parts":["zondag","nacht"]}
 {"nl":"zondagnamiddag","lhx":"soldagtarde","pos":"noun","kind":"compound","parts":["zon","dag","namiddag"]}
 {"nl":"zondagochtendnieuwsbrief","lhx":"zondingokweknieviasbriv","pos":"noun","kind":"compound","parts":["zondag","ochtend","nieuwsbrief"]}
-{"nl":"zondagochtendtraining","lhx":"soldagkwektrabahmento","pos":"noun","kind":"compound","parts":["zon","dag","ochtendtraining"]}
+{"nl":"zondagochtendtraining","lhx":"soldagkwektreynmento","pos":"noun","kind":"compound","parts":["zon","dag","ochtendtraining"]}
 {"nl":"zondagopenstelling","lhx":"soldagabriresolvmento","pos":"noun","kind":"compound","parts":["zon","dag","openstelling"]}
 {"nl":"zondagrust","lhx":"zondingotisus","pos":"noun","kind":"compound","parts":["zondag","rust"]}
 {"nl":"zondagsarbeid","lhx":"zondingoarbaho","pos":"noun","kind":"compound","parts":["zondag","arbeid"]}
@@ -5530,8 +5530,8 @@
 {"nl":"zwemtochtje","lhx":"zvenddrokske","pos":"noun","kind":"derived","parts":["zwemtocht","-je"]}
 {"nl":"zwemtoernooi","lhx":"zvendkampeonato","pos":"noun","kind":"compound","parts":["zwemen","toernooi"]}
 {"nl":"zwemtop","lhx":"zvendtopima","pos":"noun","kind":"compound","parts":["zwemen","top"]}
-{"nl":"zwemtrainer","lhx":"zvendtrabahero","pos":"noun","kind":"compound","parts":["zwemen","trainer"]}
-{"nl":"zwemtraining","lhx":"zvendtrabahmento","pos":"noun","kind":"compound","parts":["zwemen","training"]}
+{"nl":"zwemtrainer","lhx":"zvendtreynero","pos":"noun","kind":"compound","parts":["zwemen","trainer"]}
+{"nl":"zwemtraining","lhx":"zvendtreynmento","pos":"noun","kind":"compound","parts":["zwemen","training"]}
 {"nl":"zwemtrap","lhx":"zvendeskalera","pos":"noun","kind":"compound","parts":["zwemen","trap"]}
 {"nl":"zwemuur","lhx":"zvendura","pos":"noun","kind":"compound","parts":["zwemen","uur"]}
 {"nl":"zwemuurtje","lhx":"zvendurake","pos":"noun","kind":"derived","parts":["zwemuur","-tje"]}

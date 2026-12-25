@@ -4237,7 +4237,7 @@
 {"nl":"relatietherapeut","lhx":"relasionterabenina","pos":"noun","kind":"compound","parts":["relatie","therapeut"]}
 {"nl":"relatietherapeute","lhx":"relasionterapeuta","pos":"noun","kind":"compound","parts":["relatie","therapeute"]}
 {"nl":"relatietherapie","lhx":"relasionterapie","pos":"noun","kind":"compound","parts":["relatie","therapie"]}
-{"nl":"relatietraining","lhx":"relasiontrabahmento","pos":"noun","kind":"compound","parts":["relatie","training"]}
+{"nl":"relatietraining","lhx":"relasiontreynmento","pos":"noun","kind":"compound","parts":["relatie","training"]}
 {"nl":"relatievermogensrecht","lhx":"relasionferpodonrakek","pos":"adj","kind":"compound","parts":["relatie","vermogensrecht"]}
 {"nl":"relatievorm","lhx":"relasionforma","pos":"noun","kind":"compound","parts":["relatie","vorm"]}
 {"nl":"relatievorming","lhx":"relasionformmento","pos":"noun","kind":"compound","parts":["relatie","vorming"]}
@@ -6576,7 +6576,7 @@
 {"nl":"rijvaardigheid","lhx":"reyineaveirdigdad","pos":"noun","kind":"compound","parts":["rij","vaardigheid"]}
 {"nl":"rijvaardigheidsbewijs","lhx":"reyineaveirdigdadbevueba","pos":"noun","kind":"compound","parts":["rij","vaardigheid","bewijs"]}
 {"nl":"rijvaardigheidstest","lhx":"reyineaveirdigdadekses","pos":"noun","kind":"compound","parts":["rij","vaardigheid","test"]}
-{"nl":"rijvaardigheidstraining","lhx":"reyineaveirdigdadtrabahmento","pos":"noun","kind":"compound","parts":["rij","vaardigheid","training"]}
+{"nl":"rijvaardigheidstraining","lhx":"reyineaveirdigdadtreynmento","pos":"noun","kind":"compound","parts":["rij","vaardigheid","training"]}
 {"nl":"rijvak","lhx":"reyineajobaho","pos":"noun","kind":"compound","parts":["rij","vak"]}
 {"nl":"rijveiligheid","lhx":"reyineaveylikodad","pos":"noun","kind":"compound","parts":["rij","veiligheid"]}
 {"nl":"rijven","lhx":"reyven","pos":"verb","kind":"accent","accent":"near"}
@@ -6741,7 +6741,7 @@
 {"nl":"ringtheater","lhx":"ringteatro","pos":"noun","kind":"compound","parts":["ring","theater"]}
 {"nl":"ringtheorie","lhx":"ringteoria","pos":"noun","kind":"compound","parts":["ring","theorie"]}
 {"nl":"ringtoon","lhx":"ringtimbre","pos":"noun","kind":"compound","parts":["ring","toon"]}
-{"nl":"ringtraining","lhx":"ringtrabahmento","pos":"noun","kind":"compound","parts":["ring","training"]}
+{"nl":"ringtraining","lhx":"ringtreynmento","pos":"noun","kind":"compound","parts":["ring","training"]}
 {"nl":"ringvaart","lhx":"ringveirad","pos":"noun","kind":"compound","parts":["ring","vaart"]}
 {"nl":"ringvaccinatie","lhx":"ringvaksinasion","pos":"noun","kind":"compound","parts":["ring","vaccinatie"]}
 {"nl":"ringveld","lhx":"ringvelampo","pos":"noun","kind":"compound","parts":["ring","veld"]}
@@ -8032,7 +8032,7 @@
 {"nl":"rondlummelen","lhx":"rondlummelen","pos":"verb","kind":"compound","parts":["rond","lummelen"]}
 {"nl":"rondmaakt","lhx":"rondmoak","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"rondmaken","lhx":"rondmasen","pos":"verb","kind":"compound","parts":["rond","maken"]}
-{"nl":"rondneuken","lhx":"rondneukoden","pos":"verb","kind":"compound","parts":["rond","neuken"]}
+{"nl":"rondneuken","lhx":"rondnoyken","pos":"verb","kind":"compound","parts":["rond","neuken"]}
 {"nl":"rondneus","lhx":"rondneusato","pos":"noun","kind":"compound","parts":["rond","neus"]}
 {"nl":"rondneuzen","lhx":"rondneuzon","pos":"verb","kind":"compound","parts":["rond","neuzen"]}
 {"nl":"rondo","lhx":"rondo","pos":"noun","kind":"accent","accent":"south"}
@@ -8825,7 +8825,7 @@
 {"nl":"routinemissie","lhx":"funsionmission","pos":"noun","kind":"compound","parts":["routine","missie"]}
 {"nl":"routineonderzoek","lhx":"funsionbahosok","pos":"noun","kind":"compound","parts":["routine","onderzoek"]}
 {"nl":"routineoperatie","lhx":"funsionoperasion","pos":"noun","kind":"compound","parts":["routine","operatie"]}
-{"nl":"routinetraining","lhx":"funsiontrabahmento","pos":"noun","kind":"compound","parts":["routine","training"]}
+{"nl":"routinetraining","lhx":"funsiontreynmento","pos":"noun","kind":"compound","parts":["routine","training"]}
 {"nl":"routineus","lhx":"rautinoso","pos":"adj","kind":"suffix"}
 {"nl":"routinevlucht","lhx":"funsionvlukuelo","pos":"noun","kind":"compound","parts":["routine","vlucht"]}
 {"nl":"routinevraag","lhx":"funsionvragunta","pos":"noun","kind":"compound","parts":["routine","vraag"]}

@@ -28,10 +28,10 @@
 - chapter_nl: "Tijden"
   sentences:
     - {lhx: Alyer jo veul traverkade., nl: Gisteren werkte ik veel.}
-    - {lhx: 'Tu hade alya kometado, kwando nos kommade.', nl: Jij had al gegeten toen wij kwamen.}
+    - {lhx: 'Tu hade alya eytado, kwando nos kommade.', nl: Jij had al gegeten toen wij kwamen.}
     - {lhx: Morganya elyos stadadentil va vagen., nl: Morgen zullen zij naar de stad gaan.}
     - {lhx: 'Alsi jo geldero havade, jo vade un husa kompren.', nl: 'Als ik geld had, zou ik een huis kopen.'}
-    - {lhx: 'Kwando tu kommas, nos alya va ha kometado.', nl: 'Als jij komt, zullen wij al gegeten hebben.'}
+    - {lhx: 'Kwando tu kommas, nos alya va ha eytado.', nl: 'Als jij komt, zullen wij al gegeten hebben.'}
 - chapter_nl: "Wijzen en bijzondere vormen"
   sentences:
     - {lhx: Pjørlen dirlenpor se drebade., nl: Het bier werd door de vriend gedronken.}

@@ -167,7 +167,7 @@
 {"nl":"jaartitel","lhx":"anyartitulo","pos":"noun","kind":"compound","parts":["jaar","titel"]}
 {"nl":"jaartje","lhx":"anyarke","pos":"noun","kind":"derived","parts":["jaar","-tje"]}
 {"nl":"jaartotaal","lhx":"anyartotal","pos":"noun","kind":"compound","parts":["jaar","totaal"]}
-{"nl":"jaartraining","lhx":"anyartrabahmento","pos":"noun","kind":"compound","parts":["jaar","training"]}
+{"nl":"jaartraining","lhx":"anyartreynmento","pos":"noun","kind":"compound","parts":["jaar","training"]}
 {"nl":"jaartraject","lhx":"anyartrajek","pos":"noun","kind":"compound","parts":["jaar","traject"]}
 {"nl":"jaartrajectkaart","lhx":"anyartrajekkeirarta","pos":"noun","kind":"compound","parts":["jaar","traject","kaart"]}
 {"nl":"jaarultimo","lhx":"anyarultimo","pos":"noun","kind":"compound","parts":["jaar","ultimo"]}
@@ -324,7 +324,7 @@
 {"nl":"jachtterrein","lhx":"kasaarea","pos":"noun","kind":"compound","parts":["jacht","terrein"]}
 {"nl":"jachttijd","lhx":"kasatido","pos":"noun","kind":"compound","parts":["jacht","tijd"]}
 {"nl":"jachttoestel","lhx":"kasatusato","pos":"noun","kind":"compound","parts":["jacht","toestel"]}
-{"nl":"jachttraining","lhx":"kasatrabahmento","pos":"noun","kind":"compound","parts":["jacht","training"]}
+{"nl":"jachttraining","lhx":"kasatreynmento","pos":"noun","kind":"compound","parts":["jacht","training"]}
 {"nl":"jachttrip","lhx":"kasatripuelta","pos":"noun","kind":"compound","parts":["jacht","trip"]}
 {"nl":"jachttrofee","lhx":"kasapremofee","pos":"noun","kind":"compound","parts":["jacht","trofee"]}
 {"nl":"jachtveld","lhx":"kasavelampo","pos":"noun","kind":"compound","parts":["jacht","veld"]}
@@ -1164,9 +1164,9 @@
 {"nl":"jeugdtoernooi","lhx":"jeugansiakampeonato","pos":"noun","kind":"compound","parts":["jeugd","toernooi"]}
 {"nl":"jeugdtoneel","lhx":"jeugansiatonal","pos":"noun","kind":"compound","parts":["jeugd","toneel"]}
 {"nl":"jeugdtornooi","lhx":"jeugansiatoring","pos":"noun","kind":"compound","parts":["jeugd","tornooi"]}
-{"nl":"jeugdtrainer","lhx":"jeugansiatrabahero","pos":"noun","kind":"compound","parts":["jeugd","trainer"]}
-{"nl":"jeugdtrainerskorps","lhx":"jeugansiatrabaherokorps","pos":"noun","kind":"compound","parts":["jeugd","trainer","korps"]}
-{"nl":"jeugdtraining","lhx":"jeugansiatrabahmento","pos":"noun","kind":"compound","parts":["jeugd","training"]}
+{"nl":"jeugdtrainer","lhx":"jeugansiatreynero","pos":"noun","kind":"compound","parts":["jeugd","trainer"]}
+{"nl":"jeugdtrainerskorps","lhx":"jeugansiatreynerokorps","pos":"noun","kind":"compound","parts":["jeugd","trainer","korps"]}
+{"nl":"jeugdtraining","lhx":"jeugansiatreynmento","pos":"noun","kind":"compound","parts":["jeugd","training"]}
 {"nl":"jeugdtrauma","lhx":"jeugansiadanyo","pos":"noun","kind":"compound","parts":["jeugd","trauma"]}
 {"nl":"jeugdtrofee","lhx":"jeugansiapremofee","pos":"noun","kind":"compound","parts":["jeugd","trofee"]}
 {"nl":"jeugdunie","lhx":"jeugansiaunieliansa","pos":"noun","kind":"compound","parts":["jeugd","unie"]}
@@ -1899,8 +1899,8 @@
 {"nl":"judoteam","lhx":"hudoteamipo","pos":"noun","kind":"compound","parts":["judo","team"]}
 {"nl":"judotitel","lhx":"hudotitulo","pos":"noun","kind":"compound","parts":["judo","titel"]}
 {"nl":"judotoernooi","lhx":"hudokampeonato","pos":"noun","kind":"compound","parts":["judo","toernooi"]}
-{"nl":"judotrainer","lhx":"hudotrabahero","pos":"noun","kind":"compound","parts":["judo","trainer"]}
-{"nl":"judotraining","lhx":"hudotrabahmento","pos":"noun","kind":"compound","parts":["judo","training"]}
+{"nl":"judotrainer","lhx":"hudotreynero","pos":"noun","kind":"compound","parts":["judo","trainer"]}
+{"nl":"judotraining","lhx":"hudotreynmento","pos":"noun","kind":"compound","parts":["judo","training"]}
 {"nl":"judovereniging","lhx":"hudovereunmento","pos":"noun","kind":"compound","parts":["judo","vereniging"]}
 {"nl":"judowedstrijd","lhx":"hudotevueba","pos":"noun","kind":"compound","parts":["judo","wedstrijd"]}
 {"nl":"juf","lhx":"freukor","pos":"noun","kind":"braid","corners":["north","south"]}
@@ -1986,7 +1986,7 @@
 {"nl":"junglenimf","lhx":"junionninfa","pos":"noun","kind":"compound","parts":["jungle","nimf"]}
 {"nl":"junglesafari","lhx":"junioneksari","pos":"noun","kind":"compound","parts":["jungle","safari"]}
 {"nl":"jungletocht","lhx":"juniondrok","pos":"noun","kind":"compound","parts":["jungle","tocht"]}
-{"nl":"jungletraining","lhx":"juniontrabahmento","pos":"noun","kind":"compound","parts":["jungle","training"]}
+{"nl":"jungletraining","lhx":"juniontreynmento","pos":"noun","kind":"compound","parts":["jungle","training"]}
 {"nl":"jungletrekking","lhx":"juniontrirmento","pos":"noun","kind":"compound","parts":["jungle","trekking"]}
 {"nl":"junglewandeling","lhx":"junionpaselmento","pos":"noun","kind":"compound","parts":["jungle","wandeling"]}
 {"nl":"junianus","lhx":"junioanus","pos":"noun","kind":"compound","parts":["juni","anus"]}

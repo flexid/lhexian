@@ -107,7 +107,7 @@
 - {nl: en, lhx: i, pos: conjunction}
 - {nl: erg, lhx: muko, pos: adv}
 - {nl: ergens, lhx: algar, pos: adv}
-- {nl: eten, lhx: kometen, pos: verb, note_nl: 'kometen; het eten: komet'}
+- {nl: eten, lhx: eyten, pos: verb, note_nl: 'eyten; het eten: eyt'}
 - {nl: familie, lhx: familia, pos: noun}
 - {nl: februari, lhx: febrero, pos: noun}
 - {nl: feest, lhx: feesta, pos: noun}
@@ -415,6 +415,7 @@
 - {nl: toilet, lhx: banyo, pos: noun}
 - {nl: tot, lhx: -til, pos: postposition}
 - {nl: totdat, lhx: tilke, pos: conjunction}
+- {nl: trainen, lhx: treynen, pos: verb}
 - {nl: tram, lhx: tranvia, pos: noun}
 - {nl: trein, lhx: tren, pos: noun}
 - {nl: tussen, lhx: -entre, pos: postposition}

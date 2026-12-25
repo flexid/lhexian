@@ -224,7 +224,7 @@
 {"nl":"aandachtstekort","lhx":"oanionundit","pos":"noun","kind":"compound","parts":["aandacht","tekort"]}
 {"nl":"aandachtstekortstoornis","lhx":"oanionunditkronion","pos":"noun","kind":"compound","parts":["aandacht","tekort","stoornis"]}
 {"nl":"aandachtsterrein","lhx":"oanionarea","pos":"noun","kind":"compound","parts":["aandacht","terrein"]}
-{"nl":"aandachtstraining","lhx":"andaktrabahmento","pos":"noun","kind":"compound","parts":["aan","dacht","training"]}
+{"nl":"aandachtstraining","lhx":"andaktreynmento","pos":"noun","kind":"compound","parts":["aan","dacht","training"]}
 {"nl":"aandachtstreep","lhx":"oanionstreep","pos":"noun","kind":"compound","parts":["aandacht","streep"]}
 {"nl":"aandachtstreepje","lhx":"oanionstreepke","pos":"noun","kind":"derived","parts":["aandachtstreep","-je"]}
 {"nl":"aandachtstrekker","lhx":"oaniontrirero","pos":"noun","kind":"compound","parts":["aandacht","trekker"]}
@@ -5054,7 +5054,7 @@
 {"nl":"afdwong","lhx":"afdvong","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"afebriel","lhx":"afebriel","pos":"adj","kind":"accent","accent":"south"}
 {"nl":"afeisen","lhx":"afkrevanden","pos":"verb","kind":"compound","parts":["af","eisen"]}
-{"nl":"afeten","lhx":"afkometen","pos":"verb","kind":"compound","parts":["af","eten"]}
+{"nl":"afeten","lhx":"afeyten","pos":"verb","kind":"compound","parts":["af","eten"]}
 {"nl":"affaire","lhx":"affura","pos":"noun","kind":"braid","corners":["near","south"]}
 {"nl":"affairetje","lhx":"affurake","pos":"noun","kind":"derived","parts":["affaire","-tje"]}
 {"nl":"affairisme","lhx":"affairismo","pos":"noun","kind":"suffix"}
@@ -5273,7 +5273,7 @@
 {"nl":"afhaalchinees","lhx":"afhoalantjino","pos":"noun","kind":"compound","parts":["afhalen","chinees"]}
 {"nl":"afhaaldatum","lhx":"afhoalandatetja","pos":"noun","kind":"compound","parts":["afhalen","datum"]}
 {"nl":"afhaaldienst","lhx":"afhoalandikt","pos":"noun","kind":"compound","parts":["afhalen","dienst"]}
-{"nl":"afhaaleten","lhx":"afhoalankometen","pos":"verb","kind":"compound","parts":["afhalen","eten"]}
+{"nl":"afhaaleten","lhx":"afhoalaneyten","pos":"verb","kind":"compound","parts":["afhalen","eten"]}
 {"nl":"afhaalformulier","lhx":"afhoalanformulier","pos":"noun","kind":"compound","parts":["afhalen","formulier"]}
 {"nl":"afhaalgedeelte","lhx":"afhoalangedarte","pos":"noun","kind":"compound","parts":["afhalen","gedeelte"]}
 {"nl":"afhaalkaart","lhx":"afhoalankeirarta","pos":"noun","kind":"compound","parts":["afhalen","kaart"]}
@@ -6005,8 +6005,8 @@
 {"nl":"afscheidsdronk","lhx":"afskeydsdronorbo","pos":"noun","kind":"compound","parts":["afscheids","dronk"]}
 {"nl":"afscheidsduel","lhx":"afskeydsduelo","pos":"noun","kind":"compound","parts":["afscheids","duel"]}
 {"nl":"afscheidsel","lhx":"afskeyarselo","pos":"noun","kind":"derived","parts":["afscheiden","-sel"]}
-{"nl":"afscheidseten","lhx":"afskeydskometen","pos":"verb","kind":"compound","parts":["afscheids","eten"]}
-{"nl":"afscheidsetentje","lhx":"afskeydskometenke","pos":"noun","kind":"derived","parts":["afscheidseten","-tje"]}
+{"nl":"afscheidseten","lhx":"afskeydseyten","pos":"verb","kind":"compound","parts":["afscheids","eten"]}
+{"nl":"afscheidsetentje","lhx":"afskeydseytenke","pos":"noun","kind":"derived","parts":["afscheidseten","-tje"]}
 {"nl":"afscheidsfeest","lhx":"afskeydsfeesta","pos":"noun","kind":"compound","parts":["afscheids","feest"]}
 {"nl":"afscheidsfeestje","lhx":"afskeydsfeestake","pos":"noun","kind":"derived","parts":["afscheidsfeest","-je"]}
 {"nl":"afscheidsfoto","lhx":"afskeydsfoto","pos":"noun","kind":"compound","parts":["afscheids","foto"]}
@@ -6622,7 +6622,7 @@
 {"nl":"aftopping","lhx":"aftoppmento","pos":"noun","kind":"derived","parts":["aftoppen","-ing"]}
 {"nl":"aftoppingsgrens","lhx":"aftoppinerolimens","pos":"noun","kind":"compound","parts":["aftoppen","ping","grens"]}
 {"nl":"aftornen","lhx":"aftornen","pos":"verb","kind":"compound","parts":["af","tornen"]}
-{"nl":"aftrainen","lhx":"aftrabahen","pos":"verb","kind":"compound","parts":["af","trainen"]}
+{"nl":"aftrainen","lhx":"aftreynen","pos":"verb","kind":"compound","parts":["af","trainen"]}
 {"nl":"aftrap","lhx":"aftrap","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"aftrappen","lhx":"aftrappen","pos":"verb","kind":"compound","parts":["af","trappen"]}
 {"nl":"aftrapt","lhx":"aftrap","pos":"noun","kind":"accent","accent":"south"}
@@ -7526,7 +7526,7 @@
 {"nl":"aikidoschol","lhx":"aikidoskol","pos":"noun","kind":"compound","parts":["aikido","schol"]}
 {"nl":"aikidoschool","lhx":"aikidoskoolanko","pos":"noun","kind":"compound","parts":["aikido","school"]}
 {"nl":"aikidotechniek","lhx":"aikidoteknik","pos":"noun","kind":"compound","parts":["aikido","techniek"]}
-{"nl":"aikidotraining","lhx":"aikidotrabahmento","pos":"noun","kind":"compound","parts":["aikido","training"]}
+{"nl":"aikidotraining","lhx":"aikidotreynmento","pos":"noun","kind":"compound","parts":["aikido","training"]}
 {"nl":"aikidovereniging","lhx":"aikidovereunmento","pos":"noun","kind":"compound","parts":["aikido","vereniging"]}
 {"nl":"aikidowereld","lhx":"aikidomundel","pos":"noun","kind":"compound","parts":["aikido","wereld"]}
 {"nl":"aikidowereldje","lhx":"aikidomundelke","pos":"noun","kind":"derived","parts":["aikidowereld","-je"]}
@@ -8736,7 +8736,7 @@
 {"nl":"amateurtoneel","lhx":"amatortonal","pos":"noun","kind":"compound","parts":["amateur","toneel"]}
 {"nl":"amateurtoneelgezelschap","lhx":"amatortonalamigansa","pos":"noun","kind":"compound","parts":["amateur","toneelgezelschap"]}
 {"nl":"amateurtoneelgroep","lhx":"amatortonalgrup","pos":"noun","kind":"compound","parts":["amateurtoneel","groep"]}
-{"nl":"amateurtrainer","lhx":"amatortrabahero","pos":"noun","kind":"compound","parts":["amateur","trainer"]}
+{"nl":"amateurtrainer","lhx":"amatortreynero","pos":"noun","kind":"compound","parts":["amateur","trainer"]}
 {"nl":"amateurtuinder","lhx":"amatortuyero","pos":"noun","kind":"compound","parts":["amateur","tuinder"]}
 {"nl":"amateurvereniging","lhx":"amatorvereunmento","pos":"noun","kind":"compound","parts":["amateur","vereniging"]}
 {"nl":"amateurversie","lhx":"amatorversion","pos":"noun","kind":"compound","parts":["amateur","versie"]}
@@ -11276,7 +11276,7 @@
 {"nl":"arbeidstoeleiding","lhx":"arbahotilledevmento","pos":"noun","kind":"compound","parts":["arbeid","toe","leiding"]}
 {"nl":"arbeidstoeslag","lhx":"arbahotuslag","pos":"noun","kind":"compound","parts":["arbeid","toeslag"]}
 {"nl":"arbeidstoestand","lhx":"arbahotusado","pos":"noun","kind":"compound","parts":["arbeid","toestand"]}
-{"nl":"arbeidstraining","lhx":"arbahotrabahmento","pos":"noun","kind":"compound","parts":["arbeid","training"]}
+{"nl":"arbeidstraining","lhx":"arbahotreynmento","pos":"noun","kind":"compound","parts":["arbeid","training"]}
 {"nl":"arbeidstraject","lhx":"arbahotrajek","pos":"noun","kind":"compound","parts":["arbeid","traject"]}
 {"nl":"arbeidsuitstoot","lhx":"arbahouytion","pos":"noun","kind":"compound","parts":["arbeid","uitstoot"]}
 {"nl":"arbeidsuitval","lhx":"arbahouytida","pos":"noun","kind":"compound","parts":["arbeid","uitval"]}
@@ -12510,7 +12510,7 @@
 {"nl":"assertief","lhx":"assertiv","pos":"adj","kind":"suffix"}
 {"nl":"assertiviteit","lhx":"assertivitet","pos":"noun","kind":"suffix"}
 {"nl":"assertiviteitscursus","lhx":"assertivitetkursus","pos":"noun","kind":"compound","parts":["assertiviteit","cursus"]}
-{"nl":"assertiviteitstraining","lhx":"assertivitettrabahmento","pos":"noun","kind":"compound","parts":["assertiviteit","training"]}
+{"nl":"assertiviteitstraining","lhx":"assertivitettreynmento","pos":"noun","kind":"compound","parts":["assertiviteit","training"]}
 {"nl":"assessment","lhx":"assessment","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"assessmentinstrument","lhx":"assessmentinsorma","pos":"noun","kind":"compound","parts":["assessment","instrument"]}
 {"nl":"assessor","lhx":"assessor","pos":"noun","kind":"accent","accent":"near"}
@@ -12563,7 +12563,7 @@
 {"nl":"assistent-resident","lhx":"asistenteresident","pos":"noun","kind":"compound","parts":["assistent","resident"]}
 {"nl":"assistentschap","lhx":"asistentansa","pos":"noun","kind":"derived","parts":["assistent","-schap"]}
 {"nl":"assistent-scheidsrechter","lhx":"asistentedomitrorekero","pos":"noun","kind":"compound","parts":["assistent","scheidsrechter"]}
-{"nl":"assistent-trainer","lhx":"asistentetrabahero","pos":"noun","kind":"compound","parts":["assistent","trainer"]}
+{"nl":"assistent-trainer","lhx":"asistentetreynero","pos":"noun","kind":"compound","parts":["assistent","trainer"]}
 {"nl":"assisteren","lhx":"assistaeraben","pos":"verb","kind":"compound","parts":["assist","eren"]}
 {"nl":"associatie","lhx":"assosiasion","pos":"noun","kind":"suffix"}
 {"nl":"associatieakkoord","lhx":"assosiasionakket","pos":"noun","kind":"compound","parts":["associatie","akkoord"]}
@@ -12831,8 +12831,8 @@
 {"nl":"atletiekteam","lhx":"atletikteamipo","pos":"noun","kind":"compound","parts":["atletiek","team"]}
 {"nl":"atletiekterrein","lhx":"atletikarea","pos":"noun","kind":"compound","parts":["atletiek","terrein"]}
 {"nl":"atletiektoernooi","lhx":"atletikkampeonato","pos":"noun","kind":"compound","parts":["atletiek","toernooi"]}
-{"nl":"atletiektrainer","lhx":"atletiktrabahero","pos":"noun","kind":"compound","parts":["atletiek","trainer"]}
-{"nl":"atletiektraining","lhx":"atletiktrabahmento","pos":"noun","kind":"compound","parts":["atletiek","training"]}
+{"nl":"atletiektrainer","lhx":"atletiktreynero","pos":"noun","kind":"compound","parts":["atletiek","trainer"]}
+{"nl":"atletiektraining","lhx":"atletiktreynmento","pos":"noun","kind":"compound","parts":["atletiek","training"]}
 {"nl":"atletiekunie","lhx":"atletikunieliansa","pos":"noun","kind":"compound","parts":["atletiek","unie"]}
 {"nl":"atletiekveld","lhx":"atletikvelampo","pos":"noun","kind":"compound","parts":["atletiek","veld"]}
 {"nl":"atletiekvereniging","lhx":"atletikvereunmento","pos":"noun","kind":"compound","parts":["atletiek","vereniging"]}
@@ -13473,7 +13473,7 @@
 {"nl":"automate","lhx":"automatel","pos":"noun","kind":"compound","parts":["auto","mate"]}
 {"nl":"automatenbranche","lhx":"automatenuebranina","pos":"noun","kind":"compound","parts":["auto","mat","branche"]}
 {"nl":"automatenhal","lhx":"automatenueentrada","pos":"noun","kind":"compound","parts":["auto","mat","hal"]}
-{"nl":"automatenhall","lhx":"automatenuelobada","pos":"noun","kind":"compound","parts":["auto","mat","hall"]}
+{"nl":"automatenhall","lhx":"autinalobada","pos":"noun","kind":"compound","parts":["automaat","hall"]}
 {"nl":"automatenhandel","lhx":"automatenuehanersio","pos":"noun","kind":"compound","parts":["auto","mat","handel"]}
 {"nl":"automatenkoffie","lhx":"automatenuekofe","pos":"noun","kind":"compound","parts":["auto","mat","koffie"]}
 {"nl":"automatentheorie","lhx":"automatenueteoria","pos":"noun","kind":"compound","parts":["auto","mat","theorie"]}
@@ -13987,7 +13987,7 @@
 {"nl":"avondtocht","lhx":"kwardedrok","pos":"noun","kind":"compound","parts":["avond","tocht"]}
 {"nl":"avondtoezicht","lhx":"kwardetuzansia","pos":"noun","kind":"compound","parts":["avond","toezicht"]}
 {"nl":"avondtoilet","lhx":"kwardebanyo","pos":"noun","kind":"compound","parts":["avond","toilet"]}
-{"nl":"avondtraining","lhx":"kwardetrabahmento","pos":"noun","kind":"compound","parts":["avond","training"]}
+{"nl":"avondtraining","lhx":"kwardetreynmento","pos":"noun","kind":"compound","parts":["avond","training"]}
 {"nl":"avondtrein","lhx":"kwardetren","pos":"noun","kind":"compound","parts":["avond","trein"]}
 {"nl":"avonduitzending","lhx":"kwardeuytsketjmento","pos":"noun","kind":"compound","parts":["avond","uitzending"]}
 {"nl":"avonduur","lhx":"kwardeura","pos":"noun","kind":"compound","parts":["avond","uur"]}

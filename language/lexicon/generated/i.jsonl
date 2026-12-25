@@ -1676,7 +1676,7 @@
 {"nl":"indoortennistoernooi","lhx":"indortenniskampeonato","pos":"noun","kind":"compound","parts":["indoor","tennistoernooi"]}
 {"nl":"indoortitel","lhx":"indortitulo","pos":"noun","kind":"compound","parts":["indoor","titel"]}
 {"nl":"indoortoernooi","lhx":"indorkampeonato","pos":"noun","kind":"compound","parts":["indoor","toernooi"]}
-{"nl":"indoortraining","lhx":"endeurtrabahmento","pos":"noun","kind":"compound","parts":["in","door","training"]}
+{"nl":"indoortraining","lhx":"endeurtreynmento","pos":"noun","kind":"compound","parts":["in","door","training"]}
 {"nl":"indoorvolleybal","lhx":"indorvoleibol","pos":"noun","kind":"compound","parts":["indoor","volleybal"]}
 {"nl":"indoorwedstrijd","lhx":"indortevueba","pos":"noun","kind":"compound","parts":["indoor","wedstrijd"]}
 {"nl":"indoping","lhx":"endopismento","pos":"noun","kind":"compound","parts":["in","doping"]}
@@ -3417,7 +3417,7 @@
 {"nl":"innestelen","lhx":"enaniden","pos":"verb","kind":"compound","parts":["in","nestelen"]}
 {"nl":"innesteling","lhx":"enanidmento","pos":"noun","kind":"compound","parts":["in","nesteling"]}
 {"nl":"innestelingsbloeding","lhx":"enanidmentoblagmento","pos":"noun","kind":"compound","parts":["in","nesteling","bloeding"]}
-{"nl":"inneuken","lhx":"enneukoden","pos":"verb","kind":"compound","parts":["in","neuken"]}
+{"nl":"inneuken","lhx":"ennoyken","pos":"verb","kind":"compound","parts":["in","neuken"]}
 {"nl":"innig","lhx":"innig","pos":"adj","kind":"accent","accent":"south"}
 {"nl":"innigheid","lhx":"innigdad","pos":"noun","kind":"derived","parts":["innig","-heid"]}
 {"nl":"inning","lhx":"ineunmento","pos":"noun","kind":"derived","parts":["innen","-ing"]}
@@ -3800,7 +3800,7 @@
 {"nl":"insertie","lhx":"insersion","pos":"noun","kind":"suffix"}
 {"nl":"inserviceonderwijs","lhx":"inserviseonderveys","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"inserviceopleiding","lhx":"enservisiosobledevmento","pos":"noun","kind":"compound","parts":["in","service","opleiding"]}
-{"nl":"inservicetraining","lhx":"enservisiotrabahmento","pos":"noun","kind":"compound","parts":["in","service","training"]}
+{"nl":"inservicetraining","lhx":"enservisiotreynmento","pos":"noun","kind":"compound","parts":["in","service","training"]}
 {"nl":"insgelijks","lhx":"insgeleyks","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"inside-informatie","lhx":"insideynformasion","pos":"noun","kind":"suffix"}
 {"nl":"inside-information","lhx":"inses","pos":"noun","kind":"braid","corners":["near","south"]}
@@ -3898,7 +3898,7 @@
 {"nl":"inspanningsonderzoek","lhx":"efforbahosok","pos":"noun","kind":"compound","parts":["inspanning","onderzoek"]}
 {"nl":"inspanningstest","lhx":"efforekses","pos":"noun","kind":"compound","parts":["inspanning","test"]}
 {"nl":"inspanningstolerantie","lhx":"effortoleransion","pos":"noun","kind":"compound","parts":["inspanning","tolerantie"]}
-{"nl":"inspanningstraining","lhx":"enespannmentotrabahmento","pos":"noun","kind":"compound","parts":["in","spanning","training"]}
+{"nl":"inspanningstraining","lhx":"enespannmentotreynmento","pos":"noun","kind":"compound","parts":["in","spanning","training"]}
 {"nl":"inspanningsvermogen","lhx":"efforferpodon","pos":"verb","kind":"compound","parts":["inspanning","vermogen"]}
 {"nl":"inspanningsverplichting","lhx":"enespannmentoverigmento","pos":"noun","kind":"compound","parts":["in","spanning","verplichting"]}
 {"nl":"inspeciënt","lhx":"inspesient","pos":"noun","kind":"accent","accent":"south"}
@@ -4686,8 +4686,8 @@
 {"nl":"interim-regering","lhx":"interinregordmento","pos":"noun","kind":"compound","parts":["interim","regering"]}
 {"nl":"interimregering","lhx":"interinregordmento","pos":"noun","kind":"compound","parts":["interim","regering"]}
 {"nl":"interimsector","lhx":"interinsektor","pos":"noun","kind":"compound","parts":["interim","sector"]}
-{"nl":"interim-trainer","lhx":"interintrabahero","pos":"noun","kind":"compound","parts":["interim","trainer"]}
-{"nl":"interimtrainer","lhx":"interintrabahero","pos":"noun","kind":"compound","parts":["interim","trainer"]}
+{"nl":"interim-trainer","lhx":"interintreynero","pos":"noun","kind":"compound","parts":["interim","trainer"]}
+{"nl":"interimtrainer","lhx":"interintreynero","pos":"noun","kind":"compound","parts":["interim","trainer"]}
 {"nl":"interim-uitkering","lhx":"interinuytoterolvmento","pos":"noun","kind":"compound","parts":["interim","uitkering"]}
 {"nl":"interim-voorzitter","lhx":"interinveursentero","pos":"noun","kind":"compound","parts":["interim","voorzitter"]}
 {"nl":"interimwerk","lhx":"interintraverk","pos":"noun","kind":"compound","parts":["interim","werk"]}
@@ -5157,7 +5157,7 @@
 {"nl":"intervalperiode","lhx":"interovalperiodo","pos":"noun","kind":"compound","parts":["interval","periode"]}
 {"nl":"intervalschaal","lhx":"interovalskal","pos":"noun","kind":"compound","parts":["interval","schaal"]}
 {"nl":"intervaltijd","lhx":"interovaltido","pos":"noun","kind":"compound","parts":["interval","tijd"]}
-{"nl":"intervaltraining","lhx":"interovaltrabahmento","pos":"noun","kind":"compound","parts":["interval","training"]}
+{"nl":"intervaltraining","lhx":"interovaltreynmento","pos":"noun","kind":"compound","parts":["interval","training"]}
 {"nl":"intervenieerde","lhx":"intervenieerda","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"interveniëren","lhx":"intervenen","pos":"verb","kind":"braid","corners":["south","south"]}
 {"nl":"interventie","lhx":"intervension","pos":"noun","kind":"suffix"}
@@ -5423,7 +5423,7 @@
 {"nl":"invalsroute","lhx":"invidearautino","pos":"noun","kind":"compound","parts":["inval","route"]}
 {"nl":"invalster","lhx":"enkaerera","pos":"noun","kind":"derived","parts":["invallen","-ster"]}
 {"nl":"invalsweg","lhx":"invideaveg","pos":"noun","kind":"compound","parts":["inval","weg"]}
-{"nl":"invaltrainer","lhx":"invideatrabahero","pos":"noun","kind":"compound","parts":["inval","trainer"]}
+{"nl":"invaltrainer","lhx":"invideatreynero","pos":"noun","kind":"compound","parts":["inval","trainer"]}
 {"nl":"invalwerk","lhx":"invideatraverk","pos":"noun","kind":"compound","parts":["inval","werk"]}
 {"nl":"invang","lhx":"invang","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"invaren","lhx":"envoaregen","pos":"verb","kind":"compound","parts":["in","varen"]}

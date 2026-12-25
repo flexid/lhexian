@@ -731,7 +731,7 @@
 {"nl":"kadertekort","lhx":"barioundit","pos":"noun","kind":"compound","parts":["kader","tekort"]}
 {"nl":"kadertekst","lhx":"barioteketra","pos":"noun","kind":"compound","parts":["kader","tekst"]}
 {"nl":"kadertje","lhx":"barioke","pos":"noun","kind":"derived","parts":["kader","-tje"]}
-{"nl":"kadertraining","lhx":"bariotrabahmento","pos":"noun","kind":"compound","parts":["kader","training"]}
+{"nl":"kadertraining","lhx":"bariotreynmento","pos":"noun","kind":"compound","parts":["kader","training"]}
 {"nl":"kadervariant","lhx":"bariovarion","pos":"noun","kind":"compound","parts":["kader","variant"]}
 {"nl":"kaderverdrag","lhx":"barioverenio","pos":"noun","kind":"compound","parts":["kader","verdrag"]}
 {"nl":"kaderverhaal","lhx":"barioverhal","pos":"noun","kind":"compound","parts":["kader","verhaal"]}
@@ -1387,7 +1387,7 @@
 {"nl":"kamperveenstadion","lhx":"tolorteroteenestadio","pos":"noun","kind":"compound","parts":["kamperveen","stadion"]}
 {"nl":"kampervest","lhx":"tolorterokofeka","pos":"noun","kind":"compound","parts":["kamper","vest"]}
 {"nl":"kamperzeedijk","lhx":"tolorteromarzeedeyesa","pos":"noun","kind":"compound","parts":["kamper","zeedijk"]}
-{"nl":"kampeten","lhx":"kamionkometen","pos":"verb","kind":"compound","parts":["kamp","eten"]}
+{"nl":"kampeten","lhx":"kamioneyten","pos":"verb","kind":"compound","parts":["kamp","eten"]}
 {"nl":"kampgeld","lhx":"kamiongeldero","pos":"noun","kind":"compound","parts":["kamp","geld"]}
 {"nl":"kampgevangene","lhx":"kamiongevero","pos":"noun","kind":"compound","parts":["kamp","gevangene"]}
 {"nl":"kampgevangenis","lhx":"kamionprison","pos":"noun","kind":"compound","parts":["kamp","gevangenis"]}
@@ -1569,7 +1569,7 @@
 {"nl":"kanarieboom","lhx":"kanariotredol","pos":"noun","kind":"compound","parts":["kanarie","boom"]}
 {"nl":"kanariegeel","lhx":"kanariogelyo","pos":"noun","kind":"compound","parts":["kanarie","geel"]}
 {"nl":"kanariekooi","lhx":"kanariokoyaula","pos":"noun","kind":"compound","parts":["kanarie","kooi"]}
-{"nl":"kanarieneuker","lhx":"kanarioneukodero","pos":"noun","kind":"compound","parts":["kanarie","neuker"]}
+{"nl":"kanarieneuker","lhx":"kanarionoykero","pos":"noun","kind":"compound","parts":["kanarie","neuker"]}
 {"nl":"kanariepiet","lhx":"kanariopietad","pos":"noun","kind":"compound","parts":["kanarie","piet"]}
 {"nl":"kanariepietje","lhx":"kanariopietadeke","pos":"noun","kind":"derived","parts":["kanariepiet","-je"]}
 {"nl":"kanarietje","lhx":"kanarioke","pos":"noun","kind":"derived","parts":["kanarie","-tje"]}
@@ -2597,7 +2597,7 @@
 {"nl":"karateslag","lhx":"karateslagolpe","pos":"noun","kind":"compound","parts":["karate","slag"]}
 {"nl":"karatestijl","lhx":"karatesteyilo","pos":"noun","kind":"compound","parts":["karate","stijl"]}
 {"nl":"karatetoernooi","lhx":"karatekampeonato","pos":"noun","kind":"compound","parts":["karate","toernooi"]}
-{"nl":"karatetraining","lhx":"karatetrabahmento","pos":"noun","kind":"compound","parts":["karate","training"]}
+{"nl":"karatetraining","lhx":"karatetreynmento","pos":"noun","kind":"compound","parts":["karate","training"]}
 {"nl":"karatetrap","lhx":"karateeskalera","pos":"noun","kind":"compound","parts":["karate","trap"]}
 {"nl":"karatsjaj-tsjerkessië","lhx":"karatsjaytsjerkessie","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"karavaan","lhx":"karen","pos":"noun","kind":"braid","corners":["near","south"]}
@@ -3434,7 +3434,7 @@
 {"nl":"keelklacht","lhx":"keelantakeha","pos":"noun","kind":"compound","parts":["keel","klacht"]}
 {"nl":"keelklank","lhx":"keelantasank","pos":"noun","kind":"compound","parts":["keel","klank"]}
 {"nl":"keelklepje","lhx":"keelantalyaveke","pos":"noun","kind":"compound","parts":["keel","klepje"]}
-{"nl":"keelneuken","lhx":"keelantaneukoden","pos":"verb","kind":"compound","parts":["keel","neuken"]}
+{"nl":"keelneuken","lhx":"keelantanoyken","pos":"verb","kind":"compound","parts":["keel","neuken"]}
 {"nl":"keelonderzoek","lhx":"keelantabahosok","pos":"noun","kind":"compound","parts":["keel","onderzoek"]}
 {"nl":"keelontsteking","lhx":"keelantadessoralmento","pos":"noun","kind":"compound","parts":["keel","ontsteking"]}
 {"nl":"keelopening","lhx":"keelantaabrirmento","pos":"noun","kind":"compound","parts":["keel","opening"]}
@@ -3471,14 +3471,14 @@
 {"nl":"keepersshirt","lhx":"keeperosjorirt","pos":"noun","kind":"compound","parts":["keeper","shirt"]}
 {"nl":"keeperstalent","lhx":"keeperotalon","pos":"noun","kind":"compound","parts":["keeper","talent"]}
 {"nl":"keeperstenue","lhx":"keeperotenida","pos":"noun","kind":"compound","parts":["keeper","tenue"]}
-{"nl":"keeperstrainer","lhx":"keeperotrabahero","pos":"noun","kind":"compound","parts":["keeper","trainer"]}
-{"nl":"keeperstraining","lhx":"keeperotrabahmento","pos":"noun","kind":"compound","parts":["keeper","training"]}
+{"nl":"keeperstrainer","lhx":"keeperotreynero","pos":"noun","kind":"compound","parts":["keeper","trainer"]}
+{"nl":"keeperstraining","lhx":"keeperotreynmento","pos":"noun","kind":"compound","parts":["keeper","training"]}
 {"nl":"keeperstrui","lhx":"keeperotruyersei","pos":"noun","kind":"compound","parts":["keeper","trui"]}
 {"nl":"keepersvak","lhx":"keeperojobaho","pos":"noun","kind":"compound","parts":["keeper","vak"]}
 {"nl":"keeperswerk","lhx":"keeperotraverk","pos":"noun","kind":"compound","parts":["keeper","werk"]}
 {"nl":"keeperswissel","lhx":"keeperovisimpiselo","pos":"noun","kind":"compound","parts":["keeper","wissel"]}
-{"nl":"keepertrainer","lhx":"keeperotrabahero","pos":"noun","kind":"compound","parts":["keeper","trainer"]}
-{"nl":"keepertraining","lhx":"keeperotrabahmento","pos":"noun","kind":"compound","parts":["keeper","training"]}
+{"nl":"keepertrainer","lhx":"keeperotreynero","pos":"noun","kind":"compound","parts":["keeper","trainer"]}
+{"nl":"keepertraining","lhx":"keeperotreynmento","pos":"noun","kind":"compound","parts":["keeper","training"]}
 {"nl":"keeplat","lhx":"keepuralata","pos":"noun","kind":"compound","parts":["keep","lat"]}
 {"nl":"keepster","lhx":"keepera","pos":"noun","kind":"derived","parts":["keepen","-ster"]}
 {"nl":"keer","lhx":"geer","pos":"noun","kind":"braid","corners":["north","near"]}
@@ -3977,7 +3977,7 @@
 {"nl":"kennistoegang","lhx":"venidotilang","pos":"noun","kind":"compound","parts":["kennis","toegang"]}
 {"nl":"kennistoename","lhx":"venidoaumame","pos":"noun","kind":"compound","parts":["kennis","toename"]}
 {"nl":"kennistoets","lhx":"venidotekla","pos":"noun","kind":"compound","parts":["kennis","toets"]}
-{"nl":"kennistrainer","lhx":"venidotrabahero","pos":"noun","kind":"compound","parts":["kennis","trainer"]}
+{"nl":"kennistrainer","lhx":"venidotreynero","pos":"noun","kind":"compound","parts":["kennis","trainer"]}
 {"nl":"kennistraject","lhx":"venidotrajek","pos":"noun","kind":"compound","parts":["kennis","traject"]}
 {"nl":"kennistransfer","lhx":"venidotraspaso","pos":"noun","kind":"compound","parts":["kennis","transfer"]}
 {"nl":"kennisuitwisseling","lhx":"venidouytvisambimento","pos":"noun","kind":"compound","parts":["kennis","uitwisseling"]}
@@ -11243,10 +11243,10 @@
 {"nl":"komeetstelsel","lhx":"kometastobselo","pos":"noun","kind":"compound","parts":["komeet","stelsel"]}
 {"nl":"komeetstof","lhx":"kometapolof","pos":"noun","kind":"compound","parts":["komeet","stof"]}
 {"nl":"komenijswinkel","lhx":"sokketglasielotienda","pos":"noun","kind":"compound","parts":["kom","ijswinkel"]}
-{"nl":"kometenbaan","lhx":"sokketkometboanaho","pos":"noun","kind":"compound","parts":["kom","eten","baan"]}
+{"nl":"kometenbaan","lhx":"sokketeytboanaho","pos":"noun","kind":"compound","parts":["kom","eten","baan"]}
 {"nl":"kometenban","lhx":"kometabaniso","pos":"noun","kind":"compound","parts":["komeet","ban"]}
-{"nl":"kometenstaart","lhx":"sokketkometsteirola","pos":"noun","kind":"compound","parts":["kom","eten","staart"]}
-{"nl":"kometenzoeker","lhx":"sokketkometbuskarero","pos":"noun","kind":"compound","parts":["kom","eten","zoeker"]}
+{"nl":"kometenstaart","lhx":"sokketeytsteirola","pos":"noun","kind":"compound","parts":["kom","eten","staart"]}
+{"nl":"kometenzoeker","lhx":"sokketeytbuskarero","pos":"noun","kind":"compound","parts":["kom","eten","zoeker"]}
 {"nl":"komfoor","lhx":"sokketfoor","pos":"noun","kind":"compound","parts":["kom","foor"]}
 {"nl":"komfoortje","lhx":"sokketfoorke","pos":"noun","kind":"derived","parts":["komfoor","-tje"]}
 {"nl":"komgrens","lhx":"sokketlimens","pos":"noun","kind":"compound","parts":["kom","grens"]}
@@ -11281,7 +11281,7 @@
 {"nl":"kommagescheiden","lhx":"kommageskeydena","pos":"noun","kind":"compound","parts":["komma","gescheiden"]}
 {"nl":"kommagetal","lhx":"kommasifra","pos":"noun","kind":"compound","parts":["komma","getal"]}
 {"nl":"kommaliewant","lhx":"sokketmaletepos","pos":"conjunction","kind":"compound","parts":["kom","malie","want"]}
-{"nl":"kommaneuker","lhx":"kommaneukodero","pos":"noun","kind":"compound","parts":["komma","neuker"]}
+{"nl":"kommaneuker","lhx":"kommanoykero","pos":"noun","kind":"compound","parts":["komma","neuker"]}
 {"nl":"kommapunt","lhx":"kommapunt","pos":"noun","kind":"compound","parts":["komma","punt"]}
 {"nl":"kommavlinder","lhx":"kommapepel","pos":"noun","kind":"compound","parts":["komma","vlinder"]}
 {"nl":"kommavorm","lhx":"kommaforma","pos":"noun","kind":"compound","parts":["komma","vorm"]}
@@ -11596,7 +11596,7 @@
 {"nl":"kontkruiper","lhx":"koningatero","pos":"noun","kind":"compound","parts":["kont","kruiper"]}
 {"nl":"kontlikken","lhx":"koninlikken","pos":"verb","kind":"compound","parts":["kont","likken"]}
 {"nl":"kontlikker","lhx":"koninlikkero","pos":"noun","kind":"compound","parts":["kont","likker"]}
-{"nl":"kontneuken","lhx":"koninneukoden","pos":"verb","kind":"compound","parts":["kont","neuken"]}
+{"nl":"kontneuken","lhx":"koninnoyken","pos":"verb","kind":"compound","parts":["kont","neuken"]}
 {"nl":"kontspleet","lhx":"koninspleetieta","pos":"noun","kind":"compound","parts":["kont","spleet"]}
 {"nl":"kontzak","lhx":"kontzak","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"konvooi","lhx":"konvoi","pos":"noun","kind":"braid","corners":["near","south"]}
@@ -12389,7 +12389,7 @@
 {"nl":"koppeltijdrit","lhx":"kopartidooktase","pos":"noun","kind":"compound","parts":["koppel","tijdrit"]}
 {"nl":"koppeltje","lhx":"koparke","pos":"noun","kind":"derived","parts":["koppel","-tje"]}
 {"nl":"koppeltoernooi","lhx":"koparkampeonato","pos":"noun","kind":"compound","parts":["koppel","toernooi"]}
-{"nl":"koppeltraining","lhx":"kopartrabahmento","pos":"noun","kind":"compound","parts":["koppel","training"]}
+{"nl":"koppeltraining","lhx":"kopartreynmento","pos":"noun","kind":"compound","parts":["koppel","training"]}
 {"nl":"koppelverband","lhx":"koparvenda","pos":"noun","kind":"compound","parts":["koppel","verband"]}
 {"nl":"koppelverkoop","lhx":"koparventa","pos":"noun","kind":"compound","parts":["koppel","verkoop"]}
 {"nl":"koppelvlak","lhx":"koparplano","pos":"adj","kind":"compound","parts":["koppel","vlak"]}
@@ -12591,7 +12591,7 @@
 {"nl":"korfbalteam","lhx":"korfbalteamipo","pos":"noun","kind":"compound","parts":["korfbal","team"]}
 {"nl":"korfbalterrein","lhx":"korfbalarea","pos":"noun","kind":"compound","parts":["korfbal","terrein"]}
 {"nl":"korfbaltoernooi","lhx":"korfbalkampeonato","pos":"noun","kind":"compound","parts":["korfbal","toernooi"]}
-{"nl":"korfbaltrainer","lhx":"korfbaltrabahero","pos":"noun","kind":"compound","parts":["korfbal","trainer"]}
+{"nl":"korfbaltrainer","lhx":"korfbaltreynero","pos":"noun","kind":"compound","parts":["korfbal","trainer"]}
 {"nl":"korfbaluitslag","lhx":"korfbalresano","pos":"noun","kind":"compound","parts":["korfbal","uitslag"]}
 {"nl":"korfbalveld","lhx":"korfbalvelampo","pos":"noun","kind":"compound","parts":["korfbal","veld"]}
 {"nl":"korfbalverbond","lhx":"korfbalbaniansa","pos":"noun","kind":"compound","parts":["korfbal","verbond"]}
@@ -12856,7 +12856,7 @@
 {"nl":"kosmologisch","lhx":"kosmologiko","pos":"adj","kind":"suffix"}
 {"nl":"kosmoloog","lhx":"kosmolog","pos":"noun","kind":"braid","corners":["near","north"]}
 {"nl":"kosmonaut","lhx":"kosauta","pos":"noun","kind":"braid","corners":["near","south"]}
-{"nl":"kosmonautentrainingscentrum","lhx":"kosautatrabahmentosentro","pos":"noun","kind":"compound","parts":["kosmonaut","trainingscentrum"]}
+{"nl":"kosmonautentrainingscentrum","lhx":"kosautatreynmentosentro","pos":"noun","kind":"compound","parts":["kosmonaut","trainingscentrum"]}
 {"nl":"kosmopoliet","lhx":"kosmopoliet","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"kosmopolitisch","lhx":"kosmopolitiko","pos":"adj","kind":"suffix"}
 {"nl":"kosmopolitisme","lhx":"kosmopolitismo","pos":"noun","kind":"suffix"}
@@ -13555,9 +13555,9 @@
 {"nl":"krachtterm","lhx":"krakuersatermino","pos":"noun","kind":"compound","parts":["kracht","term"]}
 {"nl":"krachttoename","lhx":"krakuersaaumame","pos":"noun","kind":"compound","parts":["kracht","toename"]}
 {"nl":"krachttoer","lhx":"krakuersaturion","pos":"noun","kind":"compound","parts":["kracht","toer"]}
-{"nl":"krachttrainen","lhx":"krakuersatrabahen","pos":"verb","kind":"compound","parts":["kracht","trainen"]}
-{"nl":"krachttrainer","lhx":"krakuersatrabahero","pos":"noun","kind":"compound","parts":["kracht","trainer"]}
-{"nl":"krachttraining","lhx":"krakuersatrabahmento","pos":"noun","kind":"compound","parts":["kracht","training"]}
+{"nl":"krachttrainen","lhx":"krakuersatreynen","pos":"verb","kind":"compound","parts":["kracht","trainen"]}
+{"nl":"krachttrainer","lhx":"krakuersatreynero","pos":"noun","kind":"compound","parts":["kracht","trainer"]}
+{"nl":"krachttraining","lhx":"krakuersatreynmento","pos":"noun","kind":"compound","parts":["kracht","training"]}
 {"nl":"krachtuithoudingsvermogen","lhx":"krakuersauyttenmentoferpodon","pos":"noun","kind":"compound","parts":["kracht","uithoudingsvermogen"]}
 {"nl":"krachtvector","lhx":"krakuersavektor","pos":"noun","kind":"compound","parts":["kracht","vector"]}
 {"nl":"krachtveld","lhx":"krakuersavelampo","pos":"noun","kind":"compound","parts":["kracht","veld"]}
@@ -16136,7 +16136,7 @@
 {"nl":"kwalificatiesysteem","lhx":"kwalifikasionsisod","pos":"noun","kind":"compound","parts":["kwalificatie","systeem"]}
 {"nl":"kwalificatietijd","lhx":"kwalifikasiontido","pos":"noun","kind":"compound","parts":["kwalificatie","tijd"]}
 {"nl":"kwalificatietoernooi","lhx":"kwalifikasionkampeonato","pos":"noun","kind":"compound","parts":["kwalificatie","toernooi"]}
-{"nl":"kwalificatietraining","lhx":"kwalifikasiontrabahmento","pos":"noun","kind":"compound","parts":["kwalificatie","training"]}
+{"nl":"kwalificatietraining","lhx":"kwalifikasiontreynmento","pos":"noun","kind":"compound","parts":["kwalificatie","training"]}
 {"nl":"kwalificatietraject","lhx":"kwalifikasiontrajek","pos":"noun","kind":"compound","parts":["kwalificatie","traject"]}
 {"nl":"kwalificatiewedstrijd","lhx":"kwalifikasiontevueba","pos":"noun","kind":"compound","parts":["kwalificatie","wedstrijd"]}
 {"nl":"kwalificeren","lhx":"kwalifiseren","pos":"verb","kind":"accent","accent":"south"}

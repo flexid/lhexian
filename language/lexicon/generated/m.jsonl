@@ -220,7 +220,7 @@
 {"nl":"maandagnacht","lhx":"lundagnako","pos":"noun","kind":"compound","parts":["maandag","nacht"]}
 {"nl":"maandagnamiddag","lhx":"lunaandagtarde","pos":"noun","kind":"compound","parts":["maan","dag","namiddag"]}
 {"nl":"maandagochtendspit","lhx":"lundagkwekveketja","pos":"noun","kind":"compound","parts":["maandag","ochtend","pit"]}
-{"nl":"maandagtraining","lhx":"lunaandagtrabahmento","pos":"noun","kind":"compound","parts":["maan","dag","training"]}
+{"nl":"maandagtraining","lhx":"lunaandagtreynmento","pos":"noun","kind":"compound","parts":["maan","dag","training"]}
 {"nl":"maandagvoormiddag","lhx":"lunaandagveurmediodia","pos":"noun","kind":"compound","parts":["maan","dag","voormiddag"]}
 {"nl":"maandagziekte","lhx":"lundagziekal","pos":"noun","kind":"compound","parts":["maandag","ziekte"]}
 {"nl":"maandavond","lhx":"maneskwarde","pos":"noun","kind":"compound","parts":["maand","avond"]}
@@ -1642,7 +1642,7 @@
 {"nl":"managementtheorie","lhx":"manionteoria","pos":"noun","kind":"compound","parts":["management","theorie"]}
 {"nl":"managementtijd","lhx":"maniontido","pos":"noun","kind":"compound","parts":["management","tijd"]}
 {"nl":"managementtool","lhx":"maniontool","pos":"noun","kind":"compound","parts":["management","tool"]}
-{"nl":"managementtraining","lhx":"maniontrabahmento","pos":"noun","kind":"compound","parts":["management","training"]}
+{"nl":"managementtraining","lhx":"maniontreynmento","pos":"noun","kind":"compound","parts":["management","training"]}
 {"nl":"managementvaardigheid","lhx":"manionveirdigdad","pos":"noun","kind":"compound","parts":["management","vaardigheid"]}
 {"nl":"managementvisie","lhx":"manionvision","pos":"noun","kind":"compound","parts":["management","visie"]}
 {"nl":"managementwerk","lhx":"maniontraverk","pos":"noun","kind":"compound","parts":["management","werk"]}
@@ -2186,7 +2186,7 @@
 {"nl":"marathontempo","lhx":"maratontemad","pos":"noun","kind":"compound","parts":["marathon","tempo"]}
 {"nl":"marathontijd","lhx":"maratontido","pos":"noun","kind":"compound","parts":["marathon","tijd"]}
 {"nl":"marathontitel","lhx":"maratontitulo","pos":"noun","kind":"compound","parts":["marathon","titel"]}
-{"nl":"marathontraining","lhx":"maratontrabahmento","pos":"noun","kind":"compound","parts":["marathon","training"]}
+{"nl":"marathontraining","lhx":"maratontreynmento","pos":"noun","kind":"compound","parts":["marathon","training"]}
 {"nl":"marathonuitzending","lhx":"maratonuytsketjmento","pos":"noun","kind":"compound","parts":["marathon","uitzending"]}
 {"nl":"marathonvergadering","lhx":"maratonvergadermento","pos":"noun","kind":"compound","parts":["marathon","vergadering"]}
 {"nl":"marathonvoorstelling","lhx":"maratonveurresolvmento","pos":"noun","kind":"compound","parts":["marathon","voorstelling"]}
@@ -4329,8 +4329,8 @@
 {"nl":"mediationsakte","lhx":"mediationakte","pos":"noun","kind":"compound","parts":["mediation","akte"]}
 {"nl":"mediatisering","lhx":"mediatisering","pos":"noun","kind":"accent","accent":"north"}
 {"nl":"mediator","lhx":"medioskalaho","pos":"noun","kind":"compound","parts":["media","tor"]}
-{"nl":"mediatrainer","lhx":"mediotrabahero","pos":"noun","kind":"compound","parts":["media","trainer"]}
-{"nl":"mediatraining","lhx":"mediotrabahmento","pos":"noun","kind":"compound","parts":["media","training"]}
+{"nl":"mediatrainer","lhx":"mediotreynero","pos":"noun","kind":"compound","parts":["media","trainer"]}
+{"nl":"mediatraining","lhx":"mediotreynmento","pos":"noun","kind":"compound","parts":["media","training"]}
 {"nl":"mediatycoon","lhx":"mediotikoon","pos":"noun","kind":"compound","parts":["media","tycoon"]}
 {"nl":"mediatype","lhx":"mediotipuente","pos":"noun","kind":"compound","parts":["media","type"]}
 {"nl":"mediavertegenwoordigers","lhx":"mediofertegenvoordigero","pos":"noun","kind":"compound","parts":["media","vertegenwoordiger"]}
@@ -4458,7 +4458,7 @@
 {"nl":"meditatiesteen","lhx":"meditasionpiedeen","pos":"noun","kind":"compound","parts":["meditatie","steen"]}
 {"nl":"meditatietechniek","lhx":"meditasionteknik","pos":"noun","kind":"compound","parts":["meditatie","techniek"]}
 {"nl":"meditatietijd","lhx":"meditasiontido","pos":"noun","kind":"compound","parts":["meditatie","tijd"]}
-{"nl":"meditatietraining","lhx":"meditasiontrabahmento","pos":"noun","kind":"compound","parts":["meditatie","training"]}
+{"nl":"meditatietraining","lhx":"meditasiontreynmento","pos":"noun","kind":"compound","parts":["meditatie","training"]}
 {"nl":"meditatievorm","lhx":"meditasionforma","pos":"noun","kind":"compound","parts":["meditatie","vorm"]}
 {"nl":"mediteren","lhx":"refiton","pos":"verb","kind":"braid","corners":["north","south"]}
 {"nl":"mediterraan","lhx":"mediterroan","pos":"adj","kind":"accent","accent":"near"}
@@ -4512,8 +4512,8 @@
 {"nl":"meedroeg","lhx":"meedrug","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"meedronk","lhx":"meedronk","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"mee-eet","lhx":"meyeet","pos":"noun","kind":"compound","parts":["mee","eet"]}
-{"nl":"mee-eten","lhx":"meykometen","pos":"verb","kind":"compound","parts":["mee","eten"]}
-{"nl":"mee-eter","lhx":"meykometero","pos":"noun","kind":"derived","parts":["mee-eten","-er"]}
+{"nl":"mee-eten","lhx":"meyeyten","pos":"verb","kind":"compound","parts":["mee","eten"]}
+{"nl":"mee-eter","lhx":"meyeytero","pos":"noun","kind":"derived","parts":["mee-eten","-er"]}
 {"nl":"meefeesten","lhx":"meyfeesebren","pos":"verb","kind":"compound","parts":["mee","feesten"]}
 {"nl":"meefietsen","lhx":"meyfietalen","pos":"verb","kind":"compound","parts":["mee","fietsen"]}
 {"nl":"meefinancieren","lhx":"meyfinansien","pos":"verb","kind":"compound","parts":["mee","financieren"]}
@@ -5058,7 +5058,7 @@
 {"nl":"meetproject","lhx":"metaprojekto","pos":"noun","kind":"compound","parts":["meet","project"]}
 {"nl":"meetprotocol","lhx":"metaprotokol","pos":"noun","kind":"compound","parts":["meet","protocol"]}
 {"nl":"meetpunt","lhx":"metapunt","pos":"noun","kind":"compound","parts":["meet","punt"]}
-{"nl":"meetrainen","lhx":"meytrabahen","pos":"verb","kind":"compound","parts":["mee","trainen"]}
+{"nl":"meetrainen","lhx":"meytreynen","pos":"verb","kind":"compound","parts":["mee","trainen"]}
 {"nl":"meetrappen","lhx":"meytrappen","pos":"verb","kind":"compound","parts":["mee","trappen"]}
 {"nl":"meetrapport","lhx":"metarapion","pos":"noun","kind":"compound","parts":["meet","rapport"]}
 {"nl":"meetreeks","lhx":"metareekerie","pos":"noun","kind":"compound","parts":["meet","reeks"]}
@@ -5931,8 +5931,8 @@
 {"nl":"mensendochter","lhx":"zhentedotiha","pos":"noun","kind":"compound","parts":["mensen","dochter"]}
 {"nl":"mensendoder","lhx":"zhentebanino","pos":"noun","kind":"compound","parts":["mensen","doder"]}
 {"nl":"mensendorp","lhx":"zhentedurpo","pos":"adj","kind":"compound","parts":["mensen","dorp"]}
-{"nl":"menseneten","lhx":"zhentekometen","pos":"verb","kind":"compound","parts":["mensen","eten"]}
-{"nl":"menseneter","lhx":"zhentekometero","pos":"noun","kind":"derived","parts":["menseneten","-er"]}
+{"nl":"menseneten","lhx":"zhenteeyten","pos":"verb","kind":"compound","parts":["mensen","eten"]}
+{"nl":"menseneter","lhx":"zhenteeytero","pos":"noun","kind":"derived","parts":["menseneten","-er"]}
 {"nl":"mensenfamilie","lhx":"zhentefamilia","pos":"noun","kind":"compound","parts":["mensen","familie"]}
 {"nl":"mensenfiguur","lhx":"zhentefigura","pos":"noun","kind":"compound","parts":["mensen","figuur"]}
 {"nl":"mensenfotograaf","lhx":"zhentefotogroaf","pos":"noun","kind":"compound","parts":["mensen","fotograaf"]}
@@ -6155,7 +6155,7 @@
 {"nl":"mentorproject","lhx":"meneroprojekto","pos":"noun","kind":"compound","parts":["mentor","project"]}
 {"nl":"mentorschap","lhx":"meneransa","pos":"noun","kind":"derived","parts":["mentor","-schap"]}
 {"nl":"mentorsysteem","lhx":"menerosisod","pos":"noun","kind":"compound","parts":["mentor","systeem"]}
-{"nl":"mentortraining","lhx":"menerotrabahmento","pos":"noun","kind":"compound","parts":["mentor","training"]}
+{"nl":"mentortraining","lhx":"menerotreynmento","pos":"noun","kind":"compound","parts":["mentor","training"]}
 {"nl":"mentoruur","lhx":"meneroura","pos":"noun","kind":"compound","parts":["mentor","uur"]}
 {"nl":"mentrix","lhx":"mentriks","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"mentsj","lhx":"mentsja","pos":"noun","kind":"accent","accent":"south"}
@@ -7252,7 +7252,7 @@
 {"nl":"middagdutje","lhx":"mediodiatupada","pos":"noun","kind":"compound","parts":["middag","dutje"]}
 {"nl":"middageditie","lhx":"mediodiaedision","pos":"noun","kind":"compound","parts":["middag","editie"]}
 {"nl":"middagetappe","lhx":"mediodiaetapase","pos":"noun","kind":"compound","parts":["middag","etappe"]}
-{"nl":"middageten","lhx":"mediodiakometen","pos":"noun","kind":"compound","parts":["middag","eten"]}
+{"nl":"middageten","lhx":"mediodiaeyten","pos":"noun","kind":"compound","parts":["middag","eten"]}
 {"nl":"middaggebed","lhx":"mediodiabeuned","pos":"noun","kind":"compound","parts":["middag","gebed"]}
 {"nl":"middaggedeelte","lhx":"mediodiagedarte","pos":"noun","kind":"compound","parts":["middag","gedeelte"]}
 {"nl":"middaggroep","lhx":"mediodiagrup","pos":"noun","kind":"compound","parts":["middag","groep"]}
@@ -7299,7 +7299,7 @@
 {"nl":"middagtemperatuur","lhx":"mediodiatemperatura","pos":"noun","kind":"compound","parts":["middag","temperatuur"]}
 {"nl":"middagthee","lhx":"mediodiate","pos":"noun","kind":"compound","parts":["middag","thee"]}
 {"nl":"middagtocht","lhx":"mediodiadrok","pos":"noun","kind":"compound","parts":["middag","tocht"]}
-{"nl":"middagtraining","lhx":"mediodiatrabahmento","pos":"noun","kind":"compound","parts":["middag","training"]}
+{"nl":"middagtraining","lhx":"mediodiatreynmento","pos":"noun","kind":"compound","parts":["middag","training"]}
 {"nl":"middagtrein","lhx":"mediodiatren","pos":"noun","kind":"compound","parts":["middag","trein"]}
 {"nl":"middaguitzending","lhx":"mediodiauytsketjmento","pos":"noun","kind":"compound","parts":["middag","uitzending"]}
 {"nl":"middaguren","lhx":"mediodiaurena","pos":"noun","kind":"compound","parts":["middag","uren"]}
@@ -7655,7 +7655,7 @@
 {"nl":"mierenei","lhx":"miereney","pos":"noun","kind":"accent","accent":"near"}
 {"nl":"miereneier","lhx":"mierenirlandeses","pos":"noun","kind":"compound","parts":["mieren","ier"]}
 {"nl":"miereneter","lhx":"mierigakomedor","pos":"noun","kind":"compound","parts":["mier","eter"]}
-{"nl":"miereneuker","lhx":"mieriganeukodero","pos":"noun","kind":"compound","parts":["mier","neuker"]}
+{"nl":"miereneuker","lhx":"mieriganoykero","pos":"noun","kind":"compound","parts":["mier","neuker"]}
 {"nl":"mierengast","lhx":"mierigagased","pos":"noun","kind":"compound","parts":["mier","gast"]}
 {"nl":"mierenheuvel","lhx":"mierigaheuvulle","pos":"noun","kind":"compound","parts":["mier","heuvel"]}
 {"nl":"mierenhoning","lhx":"mierigahonmento","pos":"noun","kind":"compound","parts":["mier","honing"]}
@@ -7667,9 +7667,9 @@
 {"nl":"mierenlarf","lhx":"mierigalarf","pos":"noun","kind":"compound","parts":["mier","larf"]}
 {"nl":"mierenleeuw","lhx":"mierigaleev","pos":"noun","kind":"compound","parts":["mier","leeuw"]}
 {"nl":"mierennest","lhx":"mieriganesada","pos":"noun","kind":"compound","parts":["mier","nest"]}
-{"nl":"mierenneuken","lhx":"mieriganeukoden","pos":"verb","kind":"compound","parts":["mier","neuken"]}
-{"nl":"mierenneuker","lhx":"mieriganeukodero","pos":"noun","kind":"derived","parts":["mierenneuken","-er"]}
-{"nl":"mierenneukerij","lhx":"mieriganeukoderia","pos":"noun","kind":"derived","parts":["mierenneuken","-erij"]}
+{"nl":"mierenneuken","lhx":"mieriganoyken","pos":"verb","kind":"compound","parts":["mier","neuken"]}
+{"nl":"mierenneuker","lhx":"mieriganoykero","pos":"noun","kind":"derived","parts":["mierenneuken","-er"]}
+{"nl":"mierenneukerij","lhx":"mieriganoykeria","pos":"noun","kind":"derived","parts":["mierenneuken","-erij"]}
 {"nl":"mierenpad","lhx":"mierigapadero","pos":"noun","kind":"compound","parts":["mier","pad"]}
 {"nl":"mierensoort","lhx":"mierigatipo","pos":"noun","kind":"compound","parts":["mier","soort"]}
 {"nl":"mierenstaat","lhx":"mierigastoation","pos":"noun","kind":"compound","parts":["mier","staat"]}
@@ -10177,7 +10177,7 @@
 {"nl":"moedernaakt","lhx":"modreboak","pos":"adj","kind":"compound","parts":["moeder","naakt"]}
 {"nl":"moedernacht","lhx":"modrenako","pos":"noun","kind":"compound","parts":["moeder","nacht"]}
 {"nl":"moedernegotie","lhx":"modrenegosion","pos":"noun","kind":"compound","parts":["moeder","negotie"]}
-{"nl":"moederneuker","lhx":"modreneukodero","pos":"noun","kind":"compound","parts":["moeder","neuker"]}
+{"nl":"moederneuker","lhx":"modrenoykero","pos":"noun","kind":"compound","parts":["moeder","neuker"]}
 {"nl":"moederolifant","lhx":"modreolifante","pos":"noun","kind":"compound","parts":["moeder","olifant"]}
 {"nl":"moederonderneming","lhx":"modrebahotommento","pos":"noun","kind":"compound","parts":["moeder","onderneming"]}
 {"nl":"moederoplossing","lhx":"modresobslehmento","pos":"noun","kind":"compound","parts":["moeder","oplossing"]}
@@ -12078,7 +12078,7 @@
 {"nl":"motortoertocht","lhx":"motorturiondrok","pos":"noun","kind":"compound","parts":["motor","toertocht"]}
 {"nl":"motortorpedoboot","lhx":"motortorpedobarkot","pos":"noun","kind":"compound","parts":["motor","torpedoboot"]}
 {"nl":"motortractie","lhx":"motortraksion","pos":"noun","kind":"compound","parts":["motor","tractie"]}
-{"nl":"motortraining","lhx":"motortrabahmento","pos":"noun","kind":"compound","parts":["motor","training"]}
+{"nl":"motortraining","lhx":"motortreynmento","pos":"noun","kind":"compound","parts":["motor","training"]}
 {"nl":"motortram","lhx":"motortranvia","pos":"noun","kind":"compound","parts":["motor","tram"]}
 {"nl":"motortreffen","lhx":"motorsleffen","pos":"verb","kind":"compound","parts":["motor","treffen"]}
 {"nl":"motortrekker","lhx":"motortrirero","pos":"noun","kind":"compound","parts":["motor","trekker"]}

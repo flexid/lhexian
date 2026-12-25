@@ -2592,7 +2592,7 @@
 {"nl":"leegdrinken","lhx":"nafkenzifdreben","pos":"verb","kind":"compound","parts":["leeg","drinken"]}
 {"nl":"leegdronk","lhx":"nafkenzifdronorbo","pos":"noun","kind":"compound","parts":["leeg","dronk"]}
 {"nl":"leegdruk","lhx":"nafkenzifdruk","pos":"adj","kind":"compound","parts":["leeg","druk"]}
-{"nl":"leegeten","lhx":"nafkenzifkometen","pos":"verb","kind":"compound","parts":["leeg","eten"]}
+{"nl":"leegeten","lhx":"nafkenzifeyten","pos":"verb","kind":"compound","parts":["leeg","eten"]}
 {"nl":"leegganger","lhx":"nafkenzifgangero","pos":"noun","kind":"compound","parts":["leeg","ganger"]}
 {"nl":"leeggekocht","lhx":"nafkenzifgekok","pos":"noun","kind":"compound","parts":["leeg","gekocht"]}
 {"nl":"leeggeloop","lhx":"nafkenzifgeloop","pos":"noun","kind":"compound","parts":["leeg","geloop"]}
@@ -3178,7 +3178,7 @@
 {"nl":"leestoestel","lhx":"kursotusato","pos":"noun","kind":"compound","parts":["lee","toestel"]}
 {"nl":"leestoets","lhx":"kursotekla","pos":"noun","kind":"compound","parts":["lee","toets"]}
 {"nl":"leestoon","lhx":"kursotimbre","pos":"noun","kind":"compound","parts":["lee","toon"]}
-{"nl":"leestraining","lhx":"kursotrabahmento","pos":"noun","kind":"compound","parts":["lee","training"]}
+{"nl":"leestraining","lhx":"kursotreynmento","pos":"noun","kind":"compound","parts":["lee","training"]}
 {"nl":"leestrommel","lhx":"leesurabrol","pos":"noun","kind":"compound","parts":["leest","rommel"]}
 {"nl":"leesuur","lhx":"kursoura","pos":"noun","kind":"compound","parts":["lee","uur"]}
 {"nl":"leesuurtje","lhx":"kursourake","pos":"noun","kind":"derived","parts":["leesuur","-tje"]}
@@ -3430,7 +3430,7 @@
 {"nl":"legertijd","lhx":"legidatido","pos":"noun","kind":"compound","parts":["leger","tijd"]}
 {"nl":"legertje","lhx":"legidake","pos":"noun","kind":"derived","parts":["leger","-tje"]}
 {"nl":"legertop","lhx":"legidatopima","pos":"noun","kind":"compound","parts":["leger","top"]}
-{"nl":"legertraining","lhx":"legidatrabahmento","pos":"noun","kind":"compound","parts":["leger","training"]}
+{"nl":"legertraining","lhx":"legidatreynmento","pos":"noun","kind":"compound","parts":["leger","training"]}
 {"nl":"legertrein","lhx":"legidatren","pos":"noun","kind":"compound","parts":["leger","trein"]}
 {"nl":"legertroep","lhx":"legidatrup","pos":"noun","kind":"compound","parts":["leger","troep"]}
 {"nl":"legertros","lhx":"legidagrupo","pos":"noun","kind":"compound","parts":["leger","tros"]}
@@ -3538,7 +3538,7 @@
 {"nl":"leiderschapsrol","lhx":"ledeveransarolel","pos":"noun","kind":"compound","parts":["leiderschap","rol"]}
 {"nl":"leiderschapsstijl","lhx":"ledeveransasteyilo","pos":"noun","kind":"compound","parts":["leiderschap","stijl"]}
 {"nl":"leiderschapstheorie","lhx":"ledeveransateoria","pos":"noun","kind":"compound","parts":["leiderschap","theorie"]}
-{"nl":"leiderschapstraining","lhx":"ledeveransatrabahmento","pos":"noun","kind":"compound","parts":["leiderschap","training"]}
+{"nl":"leiderschapstraining","lhx":"ledeveransatreynmento","pos":"noun","kind":"compound","parts":["leiderschap","training"]}
 {"nl":"leiderschapsverkiezing","lhx":"ledeveransaferkiezegmento","pos":"noun","kind":"compound","parts":["leiderschap","verkiezing"]}
 {"nl":"leiderscultus","lhx":"ledeverokultus","pos":"noun","kind":"compound","parts":["leider","cultus"]}
 {"nl":"leidersduo","lhx":"ledeveropareha","pos":"noun","kind":"compound","parts":["leider","duo"]}
@@ -3794,7 +3794,7 @@
 {"nl":"lengteverdeling","lhx":"lonengteferdelarmento","pos":"noun","kind":"compound","parts":["lengte","verdeling"]}
 {"nl":"lengteverhouding","lhx":"lonengtefertenmento","pos":"noun","kind":"compound","parts":["lengte","verhouding"]}
 {"nl":"lengteverschil","lhx":"lonengtediferensia","pos":"noun","kind":"compound","parts":["lengte","verschil"]}
-{"nl":"lengteverschill","lhx":"lengteverskill","pos":"noun","kind":"accent","accent":"near"}
+{"nl":"lengteverschill","lhx":"lonengteversokilla","pos":"noun","kind":"compound","parts":["lengte","vers","chill"]}
 {"nl":"lengtewinst","lhx":"lonengtebenefisio","pos":"noun","kind":"compound","parts":["lengte","winst"]}
 {"nl":"lengtezijde","lhx":"lonengtelado","pos":"noun","kind":"compound","parts":["lengte","zijde"]}
 {"nl":"lenig","lhx":"kvikido","pos":"adj","kind":"braid","corners":["north","south"]}
@@ -3931,7 +3931,7 @@
 {"nl":"lentestemming","lhx":"lentaverastemmento","pos":"noun","kind":"compound","parts":["lente","stemming"]}
 {"nl":"lentestroom","lhx":"lentaveraspenoom","pos":"noun","kind":"compound","parts":["lente","stroom"]}
 {"nl":"lentetijd","lhx":"lentaveratido","pos":"noun","kind":"compound","parts":["lente","tijd"]}
-{"nl":"lentetraining","lhx":"lentaveratrabahmento","pos":"noun","kind":"compound","parts":["lente","training"]}
+{"nl":"lentetraining","lhx":"lentaveratreynmento","pos":"noun","kind":"compound","parts":["lente","training"]}
 {"nl":"lentetuin","lhx":"lentaverahof","pos":"noun","kind":"compound","parts":["lente","tuin"]}
 {"nl":"lente-ui","lhx":"lentaveraajuyn","pos":"noun","kind":"compound","parts":["lente","ui"]}
 {"nl":"lente-uitje","lhx":"lentaveraajuynke","pos":"noun","kind":"derived","parts":["lente-ui","-tje"]}
@@ -5992,7 +5992,7 @@
 {"nl":"lievelingsdochter","lhx":"amordotiha","pos":"noun","kind":"compound","parts":["lieveling","dochter"]}
 {"nl":"lievelingsdrank","lhx":"amordrikago","pos":"noun","kind":"compound","parts":["lieveling","drank"]}
 {"nl":"lievelingsdrankje","lhx":"amordrikagoke","pos":"noun","kind":"derived","parts":["lievelingsdrank","-je"]}
-{"nl":"lievelingseten","lhx":"amorkometen","pos":"noun","kind":"compound","parts":["lieveling","eten"]}
+{"nl":"lievelingseten","lhx":"amoreyten","pos":"noun","kind":"compound","parts":["lieveling","eten"]}
 {"nl":"lievelingsfilm","lhx":"amorfilula","pos":"noun","kind":"compound","parts":["lieveling","film"]}
 {"nl":"lievelingsfilosoof","lhx":"amorfilosofo","pos":"noun","kind":"compound","parts":["lieveling","filosoof"]}
 {"nl":"lievelingsfoto","lhx":"amorfoto","pos":"noun","kind":"compound","parts":["lieveling","foto"]}
@@ -6933,7 +6933,7 @@
 {"nl":"linksvoor","lhx":"linkerdapor","pos":"noun","kind":"compound","parts":["links","voor"]}
 {"nl":"linksysteem","lhx":"linksisod","pos":"noun","kind":"compound","parts":["link","systeem"]}
 {"nl":"linktijger","lhx":"linkteygero","pos":"noun","kind":"compound","parts":["link","tijger"]}
-{"nl":"linktrainer","lhx":"linktrabahero","pos":"noun","kind":"compound","parts":["link","trainer"]}
+{"nl":"linktrainer","lhx":"linktreynero","pos":"noun","kind":"compound","parts":["link","trainer"]}
 {"nl":"linnaeusklokje","lhx":"linnaeusklokja","pos":"noun","kind":"accent","accent":"south"}
 {"nl":"linnen","lhx":"lino","pos":"noun","kind":"braid","corners":["near","south"]}
 {"nl":"linnenbinding","lhx":"linobinatmento","pos":"noun","kind":"compound","parts":["linnen","binding"]}
@@ -8269,8 +8269,8 @@
 {"nl":"looptocht","lhx":"loopegdrok","pos":"noun","kind":"compound","parts":["loop","tocht"]}
 {"nl":"looptochtje","lhx":"loopegdrokske","pos":"noun","kind":"derived","parts":["looptocht","-je"]}
 {"nl":"looptouw","lhx":"loopegtaukuerda","pos":"noun","kind":"compound","parts":["loop","touw"]}
-{"nl":"looptrainer","lhx":"loopegtrabahero","pos":"noun","kind":"compound","parts":["loop","trainer"]}
-{"nl":"looptraining","lhx":"loopegtrabahmento","pos":"noun","kind":"compound","parts":["loop","training"]}
+{"nl":"looptrainer","lhx":"loopegtreynero","pos":"noun","kind":"compound","parts":["loop","trainer"]}
+{"nl":"looptraining","lhx":"loopegtreynmento","pos":"noun","kind":"compound","parts":["loop","training"]}
 {"nl":"looptraject","lhx":"loopegtrajek","pos":"noun","kind":"compound","parts":["loop","traject"]}
 {"nl":"looptroop","lhx":"loopegtalaen","pos":"noun","kind":"compound","parts":["loop","troop"]}
 {"nl":"loopvaardigheid","lhx":"loopegveirdigdad","pos":"noun","kind":"compound","parts":["loop","vaardigheid"]}
@@ -8735,7 +8735,7 @@
 {"nl":"luchtdrukverandering","lhx":"airedrukferandermento","pos":"noun","kind":"compound","parts":["luchtdruk","verandering"]}
 {"nl":"luchtdrukverdeling","lhx":"airedrukferdelarmento","pos":"noun","kind":"compound","parts":["luchtdruk","verdeling"]}
 {"nl":"luchtdrukverschil","lhx":"airedrukdiferensia","pos":"noun","kind":"compound","parts":["luchtdruk","verschil"]}
-{"nl":"luchtdrukverschill","lhx":"airedrukversokilla","pos":"noun","kind":"compound","parts":["luchtdruk","vers","chill"]}
+{"nl":"luchtdrukverschill","lhx":"airedrukversokilla","pos":"noun","kind":"compound","parts":["lucht","druk","vers","chill"]}
 {"nl":"luchtdrukwapen","lhx":"airedrukvoaparma","pos":"noun","kind":"compound","parts":["lucht","druk","wapen"]}
 {"nl":"luchtduel","lhx":"aireduelo","pos":"noun","kind":"compound","parts":["lucht","duel"]}
 {"nl":"luchteenheid","lhx":"aireundad","pos":"noun","kind":"compound","parts":["lucht","eenheid"]}
@@ -9344,9 +9344,9 @@
 {"nl":"luistertest","lhx":"tokuyeraekses","pos":"noun","kind":"compound","parts":["luister","test"]}
 {"nl":"luistertijd","lhx":"tokuyeratido","pos":"noun","kind":"compound","parts":["luister","tijd"]}
 {"nl":"luistertoets","lhx":"tokuyeratekla","pos":"noun","kind":"compound","parts":["luister","toets"]}
-{"nl":"luistertraining","lhx":"tokuyeratrabahmento","pos":"noun","kind":"compound","parts":["luister","training"]}
+{"nl":"luistertraining","lhx":"tokuyeratreynmento","pos":"noun","kind":"compound","parts":["luister","training"]}
 {"nl":"luistervaardigheid","lhx":"tokuyeraveirdigdad","pos":"noun","kind":"compound","parts":["luister","vaardigheid"]}
-{"nl":"luistervaardigheidstraining","lhx":"tokuyeraveirdigdadtrabahmento","pos":"noun","kind":"compound","parts":["luister","vaardigheid","training"]}
+{"nl":"luistervaardigheidstraining","lhx":"tokuyeraveirdigdadtreynmento","pos":"noun","kind":"compound","parts":["luister","vaardigheid","training"]}
 {"nl":"luistervergunning","lhx":"tokuyerafergunnmento","pos":"noun","kind":"compound","parts":["luister","vergunning"]}
 {"nl":"luisterverhaal","lhx":"tokuyeraverhal","pos":"noun","kind":"compound","parts":["luister","verhaal"]}
 {"nl":"luistervermogen","lhx":"tokuyeraferpodon","pos":"verb","kind":"compound","parts":["luister","vermogen"]}

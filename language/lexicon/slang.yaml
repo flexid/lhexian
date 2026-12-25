@@ -19,6 +19,7 @@ words:
   - {lhx: zeverario, nl: [zeveraar, kletsmajoor, kletskous], pos: noun}
   - {lhx: zagare, nl: [zeurpiet, zeikerd], pos: noun}
   - {lhx: zeveren, nl: [zeveren], pos: verb}
+  - {lhx: noyken, nl: [neuken], pos: verb}
   - {lhx: ankato, nl: [eend], pos: noun}
   - {lhx: furt, nl: [foert], pos: interjection}
   - {lhx: dalee, nl: [komaan], pos: interjection}
