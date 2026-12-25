@@ -1,0 +1,2 @@
+eslint .
+node scripts/check-secrecy.ts

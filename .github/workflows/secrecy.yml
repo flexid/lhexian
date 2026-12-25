@@ -1,0 +1,42 @@
+name: Secrecy
+
+# Runs for every pull request, forks included. `pull_request_target` gives the job access to the secret that
+# holds the patterns. To keep that safe, the job never executes code from the pull request: it runs the
+# checker from the base branch and treats the files of the pull request purely as data.
+on:
+  pull_request_target:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: secrecy-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  secrecy:
+    name: Secrecy check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the checker from the base branch
+        uses: actions/checkout@v7
+        with:
+          path: base
+      - name: Check out the pull request as data
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: base/.nvmrc
+      - name: Scan the files and commit messages of the pull request
+        run: >
+          node base/scripts/check-secrecy.ts
+          --root pr
+          --commits "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
+          --require
+        env:
+          SECRECY_PATTERNS: ${{ secrets.SECRECY_PATTERNS }}
