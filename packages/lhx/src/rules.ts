@@ -106,6 +106,12 @@ export interface Rules {
     modals: string[]
   }
   existential: { present: string, past: string }
+  syntax: {
+    /** The word that closes a question with yes or no for an answer. */
+    questionTag: string
+    /** The word that closes a denial with "at all". */
+    atAll: string
+  }
   adjectives: { fromNoun: string, superlative: string }
   numbers: {
     units: string[]
@@ -278,6 +284,10 @@ export function readRules(raw: unknown): Rules {
       modals: texts(raw, 'verbs.modals'),
     },
     existential: named(raw, 'syntax.existential', ['present', 'past']),
+    syntax: {
+      questionTag: match(raw, 'syntax.yes_no_question', /', (\p{L}+)'/u, 'statement order + \', noy\'')[0]!,
+      atAll: match(raw, 'syntax.negation', /; (\p{L}+) at the very end/u, 'inta directly before the verb; sprut at the very end')[0]!,
+    },
     adjectives: {
       fromNoun: text(raw, 'adjectives.from_noun.suffix'),
       superlative: text(raw, 'syntax.comparison.superlative_suffix'),

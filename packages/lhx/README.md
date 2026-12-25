@@ -15,6 +15,13 @@ grammar.numberToWords(21)                                    // tvostiez-eno
 grammar.clock(3, 30)                                         // Trie i halvo.
 grammar.pronounce('badjorlen').respelling                    // ba-DJOR-len
 grammar.analyse('dirosenkon')[0]?.parts.map(part => part.text) // dir, os, en, kon
+grammar.buildSentence({
+  time: 'vandia',
+  subject: { kind: 'pronoun', person: 'nos' },
+  object: { kind: 'noun', stem: 'pjør', adjective: 'frikil' },
+  verb: 'drikken',
+  tense: 'present',
+}).text                                                      // Vandia nos frikil pjør drikkamos.
 ```
 
 ## Where the rules live
@@ -26,7 +33,8 @@ object and fails with the path of the field when something is missing or reads d
   the irregular verb, the sounds of the letters, and the recipes of the tenses and moods ("stem + ade",
   "va ha + participle").
 - **Written in code, checked by tests:** the l-rule, the three steps of the stress, how a word splits into
-  syllables, and the order of the noun chain. The tests hold these against the examples in the manual and against
+  syllables, the order of the noun chain, and the order of the sentence (question word, time, who, with whom,
+  what, the denial, the verb). The tests hold these against the examples in the manual and against
   `tests/fixtures/grammar.json`.
 
 ## What it does not do
