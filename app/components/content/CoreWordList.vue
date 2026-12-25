@@ -84,6 +84,12 @@ const { data: letters } = await useAsyncData('core-word-list', async () => {
   break-inside: avoid;
 }
 
+/* A word that is wider than its share of the column breaks; it never pushes the list past the sheet. */
+.word-list-entry > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .word-list-entry [lang="lx"] {
   font-size: 9.2pt;
   text-align: right;
