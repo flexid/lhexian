@@ -48,11 +48,11 @@ test.describe('home page', () => {
     expect(names.length).toBeGreaterThanOrEqual(6)
   })
 
-  for (const [code, start, notice, brandLine] of [
-    ['de', 'Wo du anfängst', /Auf Deutsch gibt es die Lektionen noch nicht/, 'Niemandes Muttersprache. Noch nicht.'],
-    ['es', 'Por dónde empezar', /las lecciones aún no se han traducido/, 'La lengua materna de nadie. Todavía no.'],
-    ['fr', 'Par où commencer', /n’ont pas encore été traduites/, 'La langue maternelle de personne. Pas encore.'],
-    ['lx', 'Kwar tu empesaras', /Lesionosen aunog inta/, 'Modretalengva nadivan. Aunog inta.'],
+  for (const [code, start, lesson, brandLine] of [
+    ['de', 'Wo du anfängst', 'Das Nomen', 'Niemandes Muttersprache. Noch nicht.'],
+    ['es', 'Por dónde empezar', 'El sustantivo', 'La lengua materna de nadie. Todavía no.'],
+    ['fr', 'Par où commencer', 'Le nom', 'La langue maternelle de personne. Pas encore.'],
+    ['lx', 'Kwar tu empesaras', undefined, 'Modretalengva nadivan. Aunog inta.'],
   ] as const) {
     test(`speaks ${code}: the interface and the brand line in that language`, async ({ page }) => {
       await page.goto(`/${code}`)
@@ -65,12 +65,19 @@ test.describe('home page', () => {
       await expectAccessible(page)
     })
 
-    test(`speaks ${code}: a lesson that is not translated is shown in English, and says so`, async ({ page }) => {
+    test(`speaks ${code}: a lesson is shown in that language, or in English with a note when it is not translated`, async ({ page }) => {
       await page.goto(`/${code}/learn/nouns`)
 
-      await expect(page.getByRole('heading', { level: 1, name: 'The noun' })).toBeVisible()
-      await expect(page.locator('.lesson')).toHaveAttribute('lang', 'en')
-      await expect(page.getByText(notice)).toBeVisible()
+      if (lesson) {
+        await expect(page.getByRole('heading', { level: 1, name: lesson })).toBeVisible()
+        // A lesson in the language of the page needs no language mark of its own.
+        await expect(page.locator('.lesson')).not.toHaveAttribute('lang')
+      }
+      else {
+        await expect(page.getByRole('heading', { level: 1, name: 'The noun' })).toBeVisible()
+        await expect(page.locator('.lesson')).toHaveAttribute('lang', 'en')
+        await expect(page.getByText(/Lesionosen aunog inta/)).toBeVisible()
+      }
       await expectAccessible(page)
     })
   }

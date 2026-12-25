@@ -8,8 +8,13 @@ const root = join(import.meta.dirname, '../../..')
 /** The language the lessons are written in first. Every translation is held against it. */
 const SOURCE = 'en'
 
-/** The one respelling that is a word of the explanation and not of the language. */
-const TRANSLATED_RESPELLINGS: Record<string, string> = { 'like this': 'zo' }
+/** The one respelling that is a word of the explanation and not of the language: "like this", per language. */
+const TRANSLATED_RESPELLINGS: Record<string, Record<string, string>> = {
+  de: { 'like this': 'so' },
+  es: { 'like this': 'así' },
+  fr: { 'like this': 'comme ceci' },
+  nl: { 'like this': 'zo' },
+}
 
 interface Lesson {
   file: string
@@ -96,7 +101,7 @@ describe.each(translations)('the lessons in %s', (code) => {
   })
 
   it.each([...lessons.keys()])('%s gives the same respellings', (slug) => {
-    const expected = respellingsOf(source.get(slug)!.body).map(text => TRANSLATED_RESPELLINGS[text] ?? text)
+    const expected = respellingsOf(source.get(slug)!.body).map(text => TRANSLATED_RESPELLINGS[code]?.[text] ?? text)
     expect(respellingsOf(lessons.get(slug)!.body)).toEqual(expected)
   })
 
