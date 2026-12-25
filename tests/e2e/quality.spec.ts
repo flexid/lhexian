@@ -1,4 +1,4 @@
-import { expect, test } from './helpers'
+import { expect, expectAccessible, test } from './helpers'
 
 test.describe('speed', () => {
   // The dictionary is large: a page that only shows text must not fetch any of it. The index (counts and file
@@ -12,6 +12,46 @@ test.describe('speed', () => {
       })
       await page.goto(path, { waitUntil: 'networkidle' })
       expect(shards).toEqual([])
+    })
+  }
+})
+
+test.describe('speed', () => {
+  test('the search palette is fetched when it is asked for, and then it works', async ({ page }) => {
+    const scripts: string[] = []
+    page.on('request', (request) => {
+      if (request.resourceType() === 'script') scripts.push(request.url())
+    })
+    await page.goto('/en/about/privacy', { waitUntil: 'networkidle' })
+    const before = scripts.length
+    await page.getByRole('banner').getByRole('button', { name: 'Search' }).click()
+    const palette = page.getByRole('dialog')
+    await expect(palette.getByRole('textbox')).toBeFocused()
+    expect(scripts.length).toBeGreaterThan(before)
+
+    await page.keyboard.press('Escape')
+    await expect(palette).toHaveCount(0)
+    // The shortcut opens it again, without fetching anything new.
+    const loaded = scripts.length
+    await page.keyboard.press('/')
+    await expect(palette.getByRole('textbox')).toBeFocused()
+    expect(scripts.length).toBe(loaded)
+  })
+})
+
+test.describe('dark mode', () => {
+  const pages = [
+    '/en/learn', '/en/learn/sound-and-spelling', '/en/learn/word-by-word', '/en/learn/cheat-sheet', '/en/story',
+    '/en/dictionary?q=beer', '/en/word/bier', '/en/phrasebook', '/en/flashcards', '/en/tools',
+    '/en/tools/conjugator', '/en/tools/sentence-builder', '/en/tools/translator', '/en/contribute',
+    '/en/downloads', '/en/about/licences',
+  ]
+  for (const path of pages) {
+    test(`${path} keeps its contrast`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: 'dark' })
+      await page.goto(path, { waitUntil: 'networkidle' })
+      await expect(page.locator('html')).toHaveClass(/dark/)
+      await expectAccessible(page)
     })
   }
 })
