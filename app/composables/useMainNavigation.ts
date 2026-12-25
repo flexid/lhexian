@@ -22,5 +22,6 @@ export function useMainNavigation(): ComputedRef<NavigationMenuItem[]> {
     item(t('nav.phrasebook'), '/phrasebook'),
     item(t('nav.tools'), '/tools'),
     item(t('nav.story'), '/story'),
+    item(t('nav.contribute'), '/contribute'),
   ])
 }

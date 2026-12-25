@@ -2,13 +2,13 @@
 /** Home page: the name, the brand line, the search field and one sentence that says this is a beginning. */
 const { t, te } = useI18n()
 const localePath = useLocalePath()
-const { languageVersion, repoUrl } = useRuntimeConfig().public
+const { languageVersion } = useRuntimeConfig().public
 
 /** The three ways in. */
 const entries = computed(() => [
   { id: 'learn', to: localePath('/learn'), icon: 'i-lucide-book-open' },
   { id: 'lookup', to: localePath('/dictionary'), icon: 'i-lucide-search' },
-  { id: 'contribute', to: repoUrl, icon: 'i-lucide-git-pull-request', external: true },
+  { id: 'contribute', to: localePath('/contribute'), icon: 'i-lucide-git-pull-request' },
 ] as const)
 
 // A translation of the brand line is optional: the line itself always stays in English.
@@ -61,7 +61,6 @@ const brandLineLocal = computed(() => (te('site.brandLineLocal') ? t('site.brand
         >
           <NuxtLink
             :to="entry.to"
-            :target="'external' in entry ? '_blank' : undefined"
             class="flex h-full flex-col border-t-4 border-inverted bg-elevated px-5 py-4 hover:bg-accented focus-visible:outline-2 focus-visible:outline-primary"
           >
             <UIcon

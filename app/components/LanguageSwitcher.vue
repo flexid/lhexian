@@ -30,7 +30,8 @@ const items = computed<DropdownMenuItem[]>(() =>
       trailing-icon="i-lucide-chevron-down"
       :aria-label="t('a11y.chooseLanguage', { current: current?.name ?? locale })"
     >
-      <span class="hidden sm:inline">{{ current?.name ?? locale }}</span>
+      <!-- Where the full menu first fits in the header, the name of the language makes way for it. -->
+      <span class="hidden sm:inline lg:hidden xl:inline">{{ current?.name ?? locale }}</span>
     </UButton>
   </UDropdownMenu>
 </template>

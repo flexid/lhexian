@@ -85,7 +85,7 @@ watch(open, (isOpen) => {
     >
       <span class="hidden md:inline">{{ t('search.open') }}</span>
       <UKbd
-        class="hidden lg:inline-flex"
+        class="hidden xl:inline-flex"
         value="/"
       />
     </UButton>

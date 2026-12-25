@@ -1,8 +1,4 @@
 import type { Collections } from '@nuxt/content'
-import { fallbackLocale } from '~~/i18n/locales'
-
-/** The language the manual was first written in: the last resort when a lesson has no translation. */
-const MANUAL_SOURCE_LOCALE = 'nl'
 
 /** The collections that hold a manual, one per language. */
 type ManualCollection = Extract<keyof Collections, `manual_${string}`>
@@ -11,14 +7,6 @@ type PrintCollection = Extract<keyof Collections, `print_${string}`>
 
 /** A page that only exists in the PDFs: a cover, the word list, the colophon. */
 export type PrintPage = Collections[PrintCollection]
-
-/**
- * The languages to look in for a piece of content, in order: the language of the visitor, then the fallback
- * language, then the language the manual was written in. Only languages that have the content are kept.
- */
-function contentChain(locale: string, available: string[]): string[] {
-  return [...new Set([locale, fallbackLocale, MANUAL_SOURCE_LOCALE])].filter(code => available.includes(code))
-}
 
 /** What the overviews and the links between lessons need to know of a lesson. */
 export interface LessonSummary {

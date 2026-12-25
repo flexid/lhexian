@@ -27,7 +27,7 @@ test.describe('home page', () => {
     const entries = page.getByRole('navigation', { name: 'Waar je begint' })
     await expect(entries.getByRole('link', { name: /Leren/ })).toHaveAttribute('href', '/nl/learn')
     await expect(entries.getByRole('link', { name: /Opzoeken/ })).toHaveAttribute('href', '/nl/dictionary')
-    await expect(entries.getByRole('link', { name: /Meewerken/ })).toHaveAttribute('href', /github\.com/)
+    await expect(entries.getByRole('link', { name: /Meewerken/ })).toHaveAttribute('href', '/nl/contribute')
     await expectAccessible(page)
   })
 

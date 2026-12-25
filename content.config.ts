@@ -30,7 +30,13 @@ const printSchema = z.object({
   licence: z.string().optional(),
 })
 
-/** The folders of a kind (`manual`, `print`) that exist, one per interface language. */
+/** The front matter of a part of the page about contributing: the introduction, the file map, the guidelines. */
+const contributeSchema = z.object({
+  slug: z.string(),
+  lang: z.string(),
+})
+
+/** The folders of a kind (`manual`, `print`, `contribute`) that exist, one per interface language. */
 const localesWith = (folder: string) => interfaceLocales
   .filter(locale => existsSync(fileURLToPath(new URL(`./content/${locale.code}/${folder}`, import.meta.url))))
 
@@ -42,6 +48,8 @@ const collections = Object.fromEntries([
   ...localesWith('manual').map(locale => [`manual_${locale.code}`, defineCollection({ type: 'page', source: `${locale.code}/manual/*.md`, schema: lessonSchema })]),
   // The pages of the PDFs that are not lessons: `content/<code>/print/`.
   ...localesWith('print').map(locale => [`print_${locale.code}`, defineCollection({ type: 'page', source: `${locale.code}/print/*.md`, schema: printSchema })]),
+  // The page about contributing: `content/<code>/contribute/`. Two of its parts are also in CONTRIBUTING.md.
+  ...localesWith('contribute').map(locale => [`contribute_${locale.code}`, defineCollection({ type: 'page', source: `${locale.code}/contribute/*.md`, schema: contributeSchema })]),
 ])
 
 export default defineContentConfig({ collections })
