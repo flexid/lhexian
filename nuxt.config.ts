@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { fallbackLocale, interfaceLocales } from './i18n/locales'
 
 // The public URL of the site. Never hard-code the domain anywhere else: read it from runtime config.
@@ -27,6 +28,11 @@ export default defineNuxtConfig({
       repoUrl,
       languageVersion,
     },
+  },
+
+  alias: {
+    // The grammar engine: pure TypeScript that the site shares with the scripts and the tests.
+    '#lhx': fileURLToPath(new URL('./packages/lhx/src/index.ts', import.meta.url)),
   },
 
   compatibilityDate: '2026-12-01',
