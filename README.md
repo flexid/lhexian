@@ -39,6 +39,8 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/phrases/`](language/phrases/) | The phrasebook and the example sentences of the manual |
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
 | [`content/`](content/) | Lessons and fixed pages, one folder per interface language |
+| [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
+| [`shared/`](shared/) | Dictionary lookup and search, shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
 | [`i18n/`](i18n/) | Interface languages and their messages |
 | [`scripts/`](scripts/) | Build and validation scripts |
@@ -64,6 +66,9 @@ Other commands:
 | `pnpm lint` | Checks code style with ESLint (`pnpm lint:fix` repairs what it can) |
 | `pnpm typecheck` | Type-checks the whole project |
 | `pnpm test` | Runs the unit tests |
+| `pnpm test:e2e` | Runs the browser tests against the static site (run `pnpm generate` first) |
+| `pnpm lexicon:check` | Validates the language files: schema, spelling rules, duplicates, order |
+| `pnpm lexicon:build` | Builds the search files of the dictionary into `public/_lexicon/` |
 | `pnpm generate` | Builds the complete static site into `.output/public` |
 | `pnpm check:secrecy` | Runs the secrecy check (see below) |
 
@@ -121,9 +126,9 @@ By opening a pull request you place your contribution under the licence of the f
 
 | Phase | What | State |
 |---|---|---|
-| 0 | Skeleton: site framework, theme, interface languages, CI, secrecy check, licences | in progress |
-| 1 | Lexicon pipeline, search, word pages | planned |
-| 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser | planned |
+| 0 | Skeleton: site framework, theme, interface languages, CI, secrecy check, licences | done |
+| 1 | Lexicon pipeline, search, word pages | done |
+| 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser, pronunciation | done |
 | 3 | Lessons, exercises, flashcards, phrasebook | planned |
 | 4 | PDF build, downloads, deployment | planned |
 | 5 | Contribution flow: guidelines, templates, "improve this word" | planned |
