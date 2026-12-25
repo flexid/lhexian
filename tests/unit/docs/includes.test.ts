@@ -93,7 +93,7 @@ describe('the documents of the repository', () => {
 })
 
 describe('the translations of the page about contributing', () => {
-  const SOURCE = 'nl'
+  const SOURCE = 'en'
   const folder = (language: string) => join(root, 'content', language, 'contribute')
   const languages = readdirSync(join(root, 'content')).filter(language => language !== SOURCE && existsSync(folder(language)))
   const files = readdirSync(folder(SOURCE))
@@ -110,8 +110,8 @@ describe('the translations of the page about contributing', () => {
     }
   }
 
-  it('exist in English, the language of the documents of the repository', () => {
-    expect(languages).toContain('en')
+  it('exist in Dutch, the language of the headwords', () => {
+    expect(languages).toContain('nl')
   })
 
   it.each(languages.flatMap(language => files.map(file => [language, file] as const)))('%s/%s keeps the structure and the Lhexian of the source', (language, file) => {

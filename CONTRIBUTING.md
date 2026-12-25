@@ -120,7 +120,7 @@ The example shows the word as it is now. Your line has the new form.
 
 ### A proposal for the grammar or the spelling
 
-Three places at once: the rule in `language/grammar/rules.yaml`, the expected results in `tests/fixtures/grammar.json` and the lesson in `content/nl/manual/` that explains the rule.
+Three places at once: the rule in `language/grammar/rules.yaml`, the expected results in `tests/fixtures/grammar.json` and the lesson in `content/en/manual/` that explains the rule.
 
 ```yaml
 plural: {after_consonant: os, after_vowel: s}
@@ -148,15 +148,15 @@ A new language is one line in `i18n/locales.ts`, one file `i18n/locales/<code>.j
 
 ### A translation of a lesson
 
-Copy the file from `content/nl/manual/` to `content/<code>/manual/`, leave `slug` as it is, set `lang` to your own code and translate the text. Lhexian stays between `:lhx[` and `]`. Until the translation exists, the site shows the lesson in another language and says so.
+Copy the file from `content/en/manual/` to `content/<code>/manual/`, leave `slug` as it is, set `lang` to your own code and translate the text. Lhexian stays between `:lhx[` and `]`. Until the translation exists, the site shows the lesson in another language and says so.
 
 ```md
-Sindsdien heet de ochtend in het Lhexiaans :lhx[kwek].
+Ever since, the Lhexian word for morning is :lhx[kwek].
 ```
 
 ### A lesson or an exercise
 
-A lesson is a new file in `content/nl/manual/`; Dutch is the source language. The exercises are made from the word lists and from the example sentences in `language/phrases/examples.yaml`. A new sentence there is a new exercise.
+A lesson is a new file in `content/en/manual/`; English is the source language. The exercises are made from the word lists and from the example sentences in `language/phrases/examples.yaml`. A new sentence there is a new exercise.
 
 ```yaml
 - {lhx: dirosen, nl: de vrienden}

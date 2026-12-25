@@ -37,7 +37,7 @@ test.describe('contribute', () => {
     await expect(main.getByText('- {nl: aardappel, lhx: errepel, pos: noun}')).toBeVisible()
     await expect(main.getByRole('heading', { level: 3, name: 'Een opname van de uitspraak' })).toBeVisible()
     // Markup of the lessons that is shown as an example is not taken for Lhexian.
-    await expect(main.getByText('Sindsdien heet de ochtend in het Lhexiaans :lhx[kwek].')).toBeVisible()
+    await expect(main.getByText('Ever since, the Lhexian word for morning is :lhx[kwek].')).toBeVisible()
   })
 
   test('shows the guidelines in full, with what is welcome and what is not', async ({ page }) => {

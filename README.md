@@ -24,8 +24,8 @@ Vandia solzif, mero frikil.              Sunny today, but cold.
 A question or exclamation takes one mark only, upside down and in front, and the sentence ends with a plain full
 stop. The verb comes last. There is no grammatical gender, no irregular plural, and the verb "to be" is usually left
 out. The manual explains the rest in thirteen short chapters, starting with
-[Welcome to Lhexian](content/en/manual/01-welcome-to-lhexian.md). The lessons are written in Dutch first, in
-[`content/nl/manual/`](content/nl/manual/), and a test holds every translation against them.
+[Welcome to Lhexian](content/en/manual/01-welcome-to-lhexian.md). The lessons are written in English first, in
+[`content/en/manual/`](content/en/manual/), and a test holds every translation against them.
 
 ## What is in this repository
 

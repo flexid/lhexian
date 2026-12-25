@@ -55,7 +55,7 @@ Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vor
 
 ### Een voorstel voor de grammatica of de spelling
 
-Drie plaatsen tegelijk: de regel in `language/grammar/rules.yaml`, de verwachte uitkomsten in `tests/fixtures/grammar.json` en de les in `content/nl/manual/` waarin de regel staat.
+Drie plaatsen tegelijk: de regel in `language/grammar/rules.yaml`, de verwachte uitkomsten in `tests/fixtures/grammar.json` en de les in `content/en/manual/` waarin de regel staat.
 
 ```yaml
 plural: {after_consonant: os, after_vowel: s}
@@ -83,15 +83,15 @@ Een nieuwe taal is één regel in `i18n/locales.ts`, één bestand `i18n/locales
 
 ### Een vertaling van een les
 
-Kopieer het bestand uit `content/nl/manual/` naar `content/<code>/manual/`, laat `slug` staan, zet `lang` op je eigen code en vertaal de tekst. Lhexiaans blijft tussen `:lhx[` en `]` staan. Tot de vertaling er is, toont de site de les in een andere taal en zegt ze dat erbij.
+Kopieer het bestand uit `content/en/manual/` naar `content/<code>/manual/`, laat `slug` staan, zet `lang` op je eigen code en vertaal de tekst. Lhexiaans blijft tussen `:lhx[` en `]` staan. Tot de vertaling er is, toont de site de les in een andere taal en zegt ze dat erbij.
 
 ```md
-Sindsdien heet de ochtend in het Lhexiaans :lhx[kwek].
+Ever since, the Lhexian word for morning is :lhx[kwek].
 ```
 
 ### Een les of een oefening
 
-Een les is een nieuw bestand in `content/nl/manual/`; het Nederlands is de brontaal. De oefeningen worden gemaakt uit de woordenlijsten en uit de voorbeeldzinnen in `language/phrases/examples.yaml`. Een nieuwe zin daar is dus een nieuwe oefening.
+Een les is een nieuw bestand in `content/en/manual/`; het Engels is de brontaal. De oefeningen worden gemaakt uit de woordenlijsten en uit de voorbeeldzinnen in `language/phrases/examples.yaml`. Een nieuwe zin daar is dus een nieuwe oefening.
 
 ```yaml
 - {lhx: dirosen, nl: de vrienden}

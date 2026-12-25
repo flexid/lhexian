@@ -6,10 +6,10 @@ import { parse } from 'yaml'
 const root = join(import.meta.dirname, '../../..')
 
 /** The language the lessons are written in first. Every translation is held against it. */
-const SOURCE = 'nl'
+const SOURCE = 'en'
 
 /** The one respelling that is a word of the explanation and not of the language. */
-const TRANSLATED_RESPELLINGS: Record<string, string> = { zo: 'like this' }
+const TRANSLATED_RESPELLINGS: Record<string, string> = { 'like this': 'zo' }
 
 interface Lesson {
   file: string
@@ -69,8 +69,8 @@ describe('the lessons', () => {
     expect(orders).toEqual(orders.map((_, index) => index + 1))
   })
 
-  it('are translated into English', () => {
-    expect(translations).toContain('en')
+  it('are translated into Dutch, the language of the headwords', () => {
+    expect(translations).toContain('nl')
   })
 })
 
