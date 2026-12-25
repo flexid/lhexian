@@ -5,7 +5,7 @@ const { repoUrl, languageVersion } = useRuntimeConfig().public
 </script>
 
 <template>
-  <UFooter>
+  <UFooter class="print:hidden">
     <template #left>
       <p class="text-sm text-muted">
         {{ t('footer.everyone') }}

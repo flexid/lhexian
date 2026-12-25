@@ -6,6 +6,7 @@ const items = useMainNavigation()
 
 <template>
   <UHeader
+    class="print:hidden"
     :to="localePath('/')"
     :title="ENDONYM"
   >
