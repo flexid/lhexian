@@ -121,6 +121,19 @@ interface PairChunk {
   lhxKeys: string[]
 }
 
+/** Lookup tables per shard, built the first time a shard is asked for an exact word. */
+const tables = new WeakMap<object, Map<string, unknown>>()
+
+/** Finds the value whose first element is exactly `word`, through a table that is built once per shard. */
+function findByWord<T extends [string, ...unknown[]]>(values: T[], word: string): T | undefined {
+  let table = tables.get(values) as Map<string, T> | undefined
+  if (!table) {
+    table = new Map(values.map(value => [value[0], value]))
+    tables.set(values, table)
+  }
+  return table.get(word)
+}
+
 export function createLexicon(load: FileLoader) {
   let indexPromise: Promise<LexiconIndex> | undefined
   let pairsPromise: Promise<PairChunk[]> | undefined
@@ -139,7 +152,7 @@ export function createLexicon(load: FileLoader) {
   async function entry(nl: string): Promise<LexiconEntry | undefined> {
     const shard = shardForKey((await index()).shards.nl, normalizeKey(nl))
     if (!shard) return undefined
-    const packed = (await shardValues<PackedEntry>(shard)).find(candidate => candidate[0] === nl)
+    const packed = findByWord(await shardValues<PackedEntry>(shard), nl)
     return packed ? unpackEntry(packed) : undefined
   }
 
@@ -155,7 +168,7 @@ export function createLexicon(load: FileLoader) {
   async function headwordsOf(lhx: string): Promise<{ nl: string, pos: PartOfSpeech }[]> {
     const shard = shardForKey((await index()).shards.lhx, normalizeKey(lhx))
     if (!shard) return []
-    const found = (await shardValues<PackedReverse>(shard)).find(candidate => candidate[0] === lhx)
+    const found = findByWord(await shardValues<PackedReverse>(shard), lhx)
     return (found?.[1] ?? []).map(([nl, posIndex]) => ({ nl, pos: PARTS_OF_SPEECH[posIndex]! }))
   }
 
@@ -163,7 +176,7 @@ export function createLexicon(load: FileLoader) {
   async function uses(part: string): Promise<Uses> {
     const shard = shardForKey((await index()).shards.uses, normalizeKey(part))
     if (!shard) return { total: 0, words: [] }
-    const found = (await shardValues<PackedUses>(shard)).find(candidate => candidate[0] === part)
+    const found = findByWord(await shardValues<PackedUses>(shard), part)
     return found ? { total: found[1], words: found[2].map(([nl, lhx]) => ({ nl, lhx })) } : { total: 0, words: [] }
   }
 
