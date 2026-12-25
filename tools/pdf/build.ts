@@ -128,7 +128,7 @@ async function print(browser: Browser, url: string, path: string): Promise<Print
     sheets: Number(document.documentElement.dataset.sheets),
     overflowing: document.documentElement.dataset.overflowing ?? '',
     // A piece of a word (a letter, an ending) is marked as such and is not a word to check.
-    lhx: [...document.querySelectorAll('.sheet [lang="x-lhx"]:not([data-piece])')].map(element => element.textContent ?? ''),
+    lhx: [...document.querySelectorAll('.sheet [lang="lx"]:not([data-piece])')].map(element => element.textContent ?? ''),
   }))
   await page.pdf({ path, preferCSSPageSize: true, printBackground: true })
   await page.close()

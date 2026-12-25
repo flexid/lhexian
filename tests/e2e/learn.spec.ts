@@ -69,7 +69,7 @@ test.describe('lesson', () => {
   })
 
   test('keeps the same Lhexian in every language', async ({ request }) => {
-    const lhexianOf = (html: string) => [...html.matchAll(/<span[^>]*lang="x-lhx"[^>]*>([^<]*)</g)].map(match => match[1])
+    const lhexianOf = (html: string) => [...html.matchAll(/<span[^>]*lang="lx"[^>]*>([^<]*)</g)].map(match => match[1])
     const dutch = lhexianOf(await (await request.get('/nl/learn/tenses')).text())
     const english = lhexianOf(await (await request.get('/en/learn/tenses')).text())
     expect(english.length).toBeGreaterThan(40)

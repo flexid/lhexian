@@ -111,7 +111,7 @@ html.print-sheets body {
   color: var(--color-ink-900);
 }
 
-.print-sheets .sheet-foot :lang(x-lhx) {
+.print-sheets .sheet-foot [lang="lx"] {
   font-size: 8.5pt;
   letter-spacing: 0;
   text-transform: none;

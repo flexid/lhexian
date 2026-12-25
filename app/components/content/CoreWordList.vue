@@ -84,7 +84,7 @@ const { data: letters } = await useAsyncData('core-word-list', async () => {
   break-inside: avoid;
 }
 
-.word-list-entry :lang(x-lhx) {
+.word-list-entry [lang="lx"] {
   font-size: 9.2pt;
   text-align: right;
 }

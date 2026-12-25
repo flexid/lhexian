@@ -20,7 +20,7 @@ test.describe('dictionary', () => {
     const results = page.getByRole('region', { name: 'Resultaten' }).getByRole('link')
     await expect(results.first()).toContainText('errepel')
     await expect(results.first()).toContainText('aardappel')
-    await expect(results.first().locator('[lang="x-lhx"]')).toHaveText('errepel')
+    await expect(results.first().locator('[lang="lx"]')).toHaveText('errepel')
     expect(external).toEqual([])
   })
 

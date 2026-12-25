@@ -50,7 +50,7 @@ test.describe('contribute', () => {
     await expect(main.getByText('woorden of voorbeeldzinnen die een echte persoon aanvallen.')).toBeVisible()
     await expect(main.getByText('Smaak is geen reden om te weigeren.')).toBeVisible()
     // Lhexian is marked as such, here as everywhere.
-    await expect(main.locator('[lang="x-lhx"]', { hasText: 'pjørbadjor' })).toBeVisible()
+    await expect(main.locator('[lang="lx"]', { hasText: 'pjørbadjor' })).toBeVisible()
   })
 
   test('links to the lessons in the language of the page, and to the sections of the page', async ({ page }) => {

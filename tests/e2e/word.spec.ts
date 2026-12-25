@@ -5,14 +5,14 @@ test.describe('word page', () => {
     // The HTML itself must contain the word: no script is needed to read it.
     const html = await (await request.get('/nl/word/aardappel')).text()
     expect(html).toContain('errepel')
-    expect(html).toContain('lang="x-lhx"')
+    expect(html).toContain('lang="lx"')
   })
 
   test('shows the word, its meaning and where the definition comes from', async ({ page }) => {
     await page.goto('/nl/word/aardappel')
 
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('errepel')
-    await expect(page.getByRole('heading', { level: 1 }).locator('[lang="x-lhx"]')).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1 }).locator('[lang="lx"]')).toBeVisible()
     await expect(page.getByText('zelfstandig naamwoord')).toBeVisible()
     await expect(page.getByText('Open Dutch WordNet, CC BY-SA 4.0')).toBeVisible()
     await expect(page).toHaveTitle(/errepel · aardappel/)

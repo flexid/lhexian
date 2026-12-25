@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /**
- * Inline Lhexian text. Always rendered with lang="x-lhx": the theme styles that language tag,
+ * Inline Lhexian text. Always rendered with lang="lx": the theme styles that language tag,
  * and screen readers do not mistake the text for another language.
  */
 withDefaults(defineProps<{

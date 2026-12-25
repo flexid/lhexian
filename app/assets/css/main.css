@@ -171,10 +171,12 @@
   }
 
   /*
-   * Lhexian text is always marked with lang="x-lhx", so screen readers do not read it as another language.
+   * Lhexian text is always marked with lang="lx", so screen readers do not read it as another language.
+   * The selector takes the element that carries the mark, not what inherits it: on the site in Lhexian the
+   * whole page has that language, and the interface must not look like one long example.
    * `.lhx-look` gives other text the same look, for the one place that shows how Lhexian is printed.
    */
-  :lang(x-lhx),
+  [lang="lx"]:not(:root),
   .lhx-look {
     font-family: var(--font-serif);
     font-weight: 600;
