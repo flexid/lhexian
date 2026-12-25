@@ -2,6 +2,7 @@
 export const TOOLS = [
   { id: 'conjugator', path: '/tools/conjugator', icon: 'i-lucide-table' },
   { id: 'nounBuilder', path: '/tools/noun-builder', icon: 'i-lucide-link' },
+  { id: 'sentenceBuilder', path: '/tools/sentence-builder', icon: 'i-lucide-list-ordered' },
   { id: 'numbers', path: '/tools/numbers', icon: 'i-lucide-hash' },
   { id: 'analyser', path: '/tools/analyser', icon: 'i-lucide-split' },
   { id: 'pronunciation', path: '/tools/pronunciation', icon: 'i-lucide-audio-lines' },

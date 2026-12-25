@@ -1,13 +1,13 @@
 import { expect, expectAccessible, mainMenu, test } from './helpers'
 
 test.describe('tools overview', () => {
-  test('is in the main menu and lists the five tools', async ({ page }) => {
+  test('is in the main menu and lists the tools', async ({ page }) => {
     await page.goto('/nl')
     const menu = await mainMenu(page)
     await menu.getByRole('link', { name: 'Hulpmiddelen', exact: true }).click()
     await expect(page).toHaveURL(/\/nl\/tools$/)
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Hulpmiddelen')
-    for (const name of ['Vervoeger', 'Naamwoordbouwer', 'Getallen', 'Ontleder', 'Uitspraak']) {
+    for (const name of ['Vervoeger', 'Naamwoordbouwer', 'Zinsbouwer', 'Getallen', 'Ontleder', 'Uitspraak']) {
       await expect(page.getByRole('main').getByRole('link', { name: new RegExp(name) })).toBeVisible()
     }
     await expectAccessible(page)
