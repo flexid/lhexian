@@ -170,8 +170,12 @@
     color: var(--ui-text-highlighted);
   }
 
-  /* Lhexian text is always marked with lang="x-lhx", so screen readers do not read it as another language. */
-  :lang(x-lhx) {
+  /*
+   * Lhexian text is always marked with lang="x-lhx", so screen readers do not read it as another language.
+   * `.lhx-look` gives other text the same look, for the one place that shows how Lhexian is printed.
+   */
+  :lang(x-lhx),
+  .lhx-look {
     font-family: var(--font-serif);
     font-weight: 600;
     color: var(--lhx-word);
@@ -203,6 +207,31 @@
 
 .lesson-card-body > :last-child {
   margin-bottom: 0;
+}
+
+/* A short list of facts: a term in the serif of the manual, and what it stands for. */
+.fact-list {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  margin: 1rem 0;
+}
+
+/* A row is only a pair in the markup: its two cells stand in the columns of the list. */
+.fact-list > div {
+  display: contents;
+}
+
+.fact-list dt,
+.fact-list dd {
+  border-bottom: 1px dotted var(--ui-border-accented);
+  padding: 0.25rem 0;
+}
+
+.fact-list dt {
+  padding-right: 1rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--ui-secondary);
 }
 
 /* The cheat sheet fits a lot on little paper. */
