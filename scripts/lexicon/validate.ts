@@ -162,13 +162,59 @@ export function validateSources(sources: Sources, knownIssues: readonly KnownIss
     }
   }
 
-  // 8. Spelling of the generated words: counted, never fatal.
+  // 8. The words for on the way are headwords of the dictionary, each named once.
+  const travelSeen = new Set<string>()
+  for (const theme of sources.travel) {
+    for (const nl of theme.words) {
+      if (!headwords.has(nl)) issues.push({ level: 'error', ...theme.origin, rule: 'unknown-headword', message: `"${nl}" (theme ${theme.theme}) is not a headword of the lexicon` })
+      if (travelSeen.has(nl)) issues.push({ level: 'error', ...theme.origin, rule: 'duplicate-headword', message: `"${nl}" is listed twice among the words for on the way` })
+      travelSeen.add(nl)
+    }
+  }
+
+  // 9. The meanings: every file says what all the basics mean, and nothing points at what does not exist.
+  const basics = basicsOf(sources)
+  const everySentence = new Set(sentences.map(sentence => sentence.lhx))
+  const withLiteral = new Set(Object.values(sources.expressions).flat().filter(expression => expression.literal_nl).map(expression => expression.lhx))
+  for (const meanings of Object.values(sources.meanings)) {
+    const file = meanings.file
+    const report = (rule: string, message: string) => issues.push({ level: 'error', file, rule, message })
+    for (const nl of basics.words) if (!meanings.words[nl]) report('basics-not-covered', `the word "${nl}" has no meaning`)
+    for (const group of basics.groups) if (!meanings.groups[group]) report('basics-not-covered', `the heading "${group}" of the phrasebook has no translation`)
+    for (const lhx of basics.phrases) if (!meanings.phrases[lhx]) report('basics-not-covered', `the phrase "${lhx}" has no translation`)
+    for (const nl of Object.keys(meanings.words)) if (!headwords.has(nl)) report('unknown-headword', `"${nl}" is not a headword of the lexicon`)
+    for (const group of Object.keys(meanings.groups)) if (!basics.groups.has(group)) report('unknown-phrase', `"${group}" is not a heading of the phrasebook`)
+    for (const lhx of Object.keys(meanings.phrases)) if (!everySentence.has(lhx)) report('unknown-phrase', `"${lhx}" is not a phrase, an example or an expression of the language`)
+    for (const lhx of Object.keys(meanings.literal ?? {})) if (!withLiteral.has(lhx)) report('unknown-phrase', `"${lhx}" is not an expression with a literal meaning`)
+    for (const [nl, words] of Object.entries(meanings.words)) {
+      if (new Set(words).size !== words.length) report('duplicate-meaning', `"${nl}" has the same meaning twice`)
+      if (words.some(meaning => meaning.trim() !== meaning)) report('schema', `a meaning of "${nl}" starts or ends with a space`)
+    }
+  }
+
+  // 10. Spelling of the generated words: counted, never fatal.
   const generatedSpelling: Partial<Record<SpellingRule, number>> = {}
   for (const record of sources.generated) {
     for (const rule of checkWord(record.lhx, options)) generatedSpelling[rule] = (generatedSpelling[rule] ?? 0) + 1
   }
 
   return { issues, generatedSpelling }
+}
+
+/**
+ * The basics: what every language of the meanings must cover. The hand-made words, the words for on the way
+ * and the phrasebook with its headings.
+ */
+export function basicsOf(sources: Sources): { words: Set<string>, groups: Set<string>, phrases: Set<string> } {
+  return {
+    words: new Set([
+      ...sources.core.map(record => record.nl),
+      ...sources.regional.flatMap(record => record.nl),
+      ...sources.travel.flatMap(theme => theme.words),
+    ]),
+    groups: new Set(sources.phrasebook.map(group => group.group)),
+    phrases: new Set(sources.phrasebook.flatMap(group => group.phrases.map(phrase => phrase.lhx))),
+  }
 }
 
 /**

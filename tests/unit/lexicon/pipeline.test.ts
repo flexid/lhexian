@@ -22,6 +22,8 @@ function sources(overrides: Partial<Sources> = {}): Sources {
     examples: [],
     gloss: new Map(),
     lookup: new Map(),
+    meanings: {},
+    travel: [],
     ...overrides,
   }
 }
@@ -64,6 +66,15 @@ describe('mergeLexicon', () => {
     expect(entries[0]).toMatchObject({ gloss: 'gebouw om in te wonen', tr: { en: ['house'] } })
   })
 
+  it('lets a meaning written by hand take the place of what was matched automatically, per language', () => {
+    const { entries } = mergeLexicon(sources({
+      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }],
+      lookup: new Map([['huis', { en: ['domicile', 'house'], it: ['casa'] }]]),
+      meanings: { en: { ...noMeanings, words: { huis: ['house', 'home'] } }, de: { ...noMeanings, file: 'de.yaml', words: { huis: ['Haus'] } } },
+    }))
+    expect(entries[0]!.tr).toEqual({ en: ['house', 'home'], it: ['casa'], de: ['Haus'] })
+  })
+
   it('reports a headword that regional and slang both define', () => {
     const { issues } = mergeLexicon(sources({
       regional: [{ nl: ['kip'], lhx: 'kieke', group: 'eten', pos: 'noun', origin }],
@@ -72,6 +83,9 @@ describe('mergeLexicon', () => {
     expect(issues.map(issue => issue.rule)).toEqual(['duplicate-headword'])
   })
 })
+
+/** A file of meanings with nothing in it. */
+const noMeanings = { file: 'en.yaml', words: {}, groups: {}, phrases: {} }
 
 describe('validateSources', () => {
   const rulesOf = (input: Partial<Sources>, level = 'error') =>
@@ -114,6 +128,35 @@ describe('validateSources', () => {
     const result = validateSources(sources({ generated: [{ nl: 'eirond', lhx: 'eyrond', pos: 'adj', kind: 'accent', accent: 'near', origin }] }))
     expect(result.issues).toEqual([])
     expect(result.generatedSpelling).toEqual({ 'ei-before-r': 1 })
+  })
+
+  it('wants every file of meanings to cover the basics: the hand-made words, the words for on the way and the phrasebook', () => {
+    const basics = {
+      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun' as const, origin }],
+      regional: [{ nl: ['tuin', 'hof'], lhx: 'hof', group: 'eten' as const, pos: 'noun' as const, origin }],
+      generated: [{ nl: 'station', lhx: 'estasion', pos: 'noun' as const, kind: 'braid' as const, origin }],
+      travel: [{ theme: 'way' as const, words: ['station'], origin }],
+      phrasebook: [{ group: 'Begroeten', phrases: [{ nl: 'Hallo!', lhx: '¡Hoy.', pron_nl: 'hoi', origin }] }],
+    }
+    const complete = { ...noMeanings, words: { huis: ['house'], tuin: ['garden'], hof: ['garden'], station: ['station'] }, groups: { Begroeten: 'Greetings' }, phrases: { '¡Hoy.': 'Hello!' } }
+    expect(rulesOf({ ...basics, meanings: { en: complete } })).toEqual([])
+    expect(rulesOf({ ...basics, meanings: { en: noMeanings } })).toEqual(Array.from({ length: 6 }, () => 'basics-not-covered'))
+  })
+
+  it('reports a meaning for something the language does not have', () => {
+    expect(rulesOf({ meanings: { en: { ...noMeanings, words: { spook: ['ghost'] } } } })).toEqual(['unknown-headword'])
+    expect(rulesOf({ meanings: { en: { ...noMeanings, groups: { Spoken: 'Ghosts' }, phrases: { '¡Bu.': 'Boo!' }, literal: { '¡Bu.': 'boo' } } } })).toEqual(['unknown-phrase', 'unknown-phrase', 'unknown-phrase'])
+    expect(rulesOf({
+      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }],
+      meanings: { en: { ...noMeanings, words: { huis: ['house', 'house'] } } },
+    })).toEqual(['duplicate-meaning'])
+  })
+
+  it('wants the words for on the way to be headwords, each named once', () => {
+    expect(rulesOf({
+      core: [{ nl: 'trein', lhx: 'treyn', pos: 'noun', origin }],
+      travel: [{ theme: 'way', words: ['trein', 'zeppelin'], origin }, { theme: 'stay', words: ['trein'], origin }],
+    })).toEqual(['unknown-headword', 'duplicate-headword'])
   })
 
   it('reports third-party material for unknown headwords', () => {

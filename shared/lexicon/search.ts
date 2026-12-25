@@ -11,13 +11,17 @@ import type {
   Direction,
   LexiconEntry,
   LexiconIndex,
+  LookupLanguage,
+  PackedDaily,
   PackedEntry,
   PackedLookup,
   PackedReverse,
+  PackedTravel,
   PackedUses,
   PartOfSpeech,
   SearchLanguage,
   ShardInfo,
+  TravelTheme,
 } from './types.ts'
 
 /** Loads a file from the lexicon directory: parsed JSON for `.json`, text for `.txt`. */
@@ -63,6 +67,8 @@ export interface DailyWord {
   nl: string
   lhx: string
   pos: PartOfSpeech
+  /** Its usual meaning in the languages that have one. */
+  tr: Partial<Record<LookupLanguage, string>>
 }
 
 /** Words built with a part, as stored in the lexicon. */
@@ -193,12 +199,17 @@ export function createLexicon(load: FileLoader) {
     return (await load((await index()).featured) as PackedEntry[]).map(unpackEntry)
   }
 
+  /** The words for on the way, theme by theme. One small file. */
+  async function travel(): Promise<{ theme: TravelTheme, words: LexiconEntry[] }[]> {
+    return (await load((await index()).travel) as PackedTravel[]).map(([theme, words]) => ({ theme, words: words.map(unpackEntry) }))
+  }
+
   /** The word of the day where the visitor is. It costs one small file, not the dictionary. */
   async function daily(date: Date): Promise<DailyWord | undefined> {
-    const words = await load((await index()).daily) as [string, string, number][]
+    const words = await load((await index()).daily) as PackedDaily[]
     if (words.length === 0) return undefined
-    const [nl, lhx, posIndex] = words[dailyIndex(words.length, date)]!
-    return { nl, lhx, pos: PARTS_OF_SPEECH[posIndex]! }
+    const [nl, lhx, posIndex, tr] = words[dailyIndex(words.length, date)]!
+    return { nl, lhx, pos: PARTS_OF_SPEECH[posIndex]!, tr }
   }
 
   /** Hits of one direction among the values of the given shards, for keys that satisfy `test`. */
@@ -299,7 +310,7 @@ export function createLexicon(load: FileLoader) {
     return { hits: rank(dedupe(deepHits), limit), canGoDeeper: false }
   }
 
-  return { index, entry, entriesByKey, headwordsOf, uses, featured, daily, search }
+  return { index, entry, entriesByKey, headwordsOf, uses, featured, travel, daily, search }
 }
 
 export type Lexicon = ReturnType<typeof createLexicon>

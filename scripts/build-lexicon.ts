@@ -11,8 +11,9 @@
  *   uses-*.json      a word or suffix → the words built with it
  *   pairs-*.txt      every headword with its Lhexian word, for "contains" and approximate search
  *   featured.*.json  the hand-made core and regional words, for the flashcards and the exercises
- *   daily.*.json     the words one of which is the word of the day: headword, Lhexian word, word class
- *   prerender.json   the headwords whose pages are generated ahead of time: the hand-made ones and the rest
+ *   daily.*.json     the words one of which is the word of the day: headword, Lhexian word, word class, meanings
+ *   travel.*.json    the words for on the way, theme by theme, as full entries
+ *   prerender.json   the headwords whose pages are generated ahead of time: the basics and the rest
  *
  * The build is skipped when no input changed since the last run (pass --force to build anyway).
  */
@@ -23,14 +24,14 @@ import { packEntry } from '../shared/lexicon/codec.ts'
 import { isDailyWord } from '../shared/lexicon/daily.ts'
 import { compareHeadwords, lhxKeys, normalizeKey } from '../shared/lexicon/keys.ts'
 import { KINDS, LOOKUP_LANGUAGES, PARTS_OF_SPEECH, SOURCES } from '../shared/lexicon/types.ts'
-import type { Direction, LexiconEntry, LexiconIndex, LexiconStats, PackedEntry, PackedLookup, PackedReverse, PackedUses, ShardInfo } from '../shared/lexicon/types.ts'
+import type { Direction, LexiconEntry, LexiconIndex, LexiconStats, PackedDaily, PackedEntry, PackedLookup, PackedReverse, PackedTravel, PackedUses, ShardInfo } from '../shared/lexicon/types.ts'
 import { mergeLexicon } from './lexicon/merge.ts'
 import { buildShards, chunkLines, contentHash, shardInfo } from './lexicon/shards.ts'
 import type { Keyed, Shard } from './lexicon/shards.ts'
 import { loadSources } from './lexicon/sources.ts'
 
 /** Bump when the format of the output changes, so that an unchanged input still triggers a rebuild. */
-const FORMAT_VERSION = 3
+const FORMAT_VERSION = 4
 /** How many of the words built with a part are stored with it; the total is stored next to them. */
 const MAX_USES = 200
 /** How many of the most productive base words get a page that is generated ahead of time. */
@@ -170,16 +171,38 @@ const featuredJson = JSON.stringify(entries.filter(entry => entry.source === 'co
 const featured = `featured.${contentHash(featuredJson)}.json`
 writeFileSync(join(outDir, featured), featuredJson)
 
-// The words one of which is the word of the day, with only what that card shows. A page that shows the card
-// fetches this small list and not the dictionary.
+// The words one of which is the word of the day, with only what that card shows: the word, its word class
+// and its usual meaning in the languages that have one. A page that shows the card fetches this small list
+// and not the dictionary.
 const dailyJson = JSON.stringify(entries
   .filter(entry => (entry.source === 'core' || entry.source === 'regional') && isDailyWord(entry))
-  .map(entry => [entry.nl, entry.lhx, PARTS_OF_SPEECH.indexOf(entry.pos)]))
+  .map((entry): PackedDaily => [
+    entry.nl,
+    entry.lhx,
+    PARTS_OF_SPEECH.indexOf(entry.pos),
+    Object.fromEntries(Object.entries(sources.meanings).flatMap(([language, meanings]) => {
+      const first = meanings.words[entry.nl]?.[0]
+      return first === undefined ? [] : [[language, first]]
+    })),
+  ]))
 const daily = `daily.${contentHash(dailyJson)}.json`
 writeFileSync(join(outDir, daily), dailyJson)
 
-// Pages generated ahead of time: the hand-made words and the base words that build the most other words.
-const handMade = entries.filter(entry => entry.source === 'core' || entry.source === 'regional').map(entry => entry.nl)
+// The words for on the way, whatever file they come from, in the order of their themes.
+const byHeadword = new Map(entries.map(entry => [entry.nl, entry]))
+const travelJson = JSON.stringify(sources.travel.map((theme): PackedTravel => [
+  theme.theme,
+  theme.words.flatMap(nl => byHeadword.get(nl) ?? []).map(packEntry),
+]))
+const travel = `travel.${contentHash(travelJson)}.json`
+writeFileSync(join(outDir, travel), travelJson)
+
+// Pages generated ahead of time: the hand-made words, the words for on the way, and the base words that
+// build the most other words.
+const handMade = [
+  ...entries.filter(entry => entry.source === 'core' || entry.source === 'regional').map(entry => entry.nl),
+  ...sources.travel.flatMap(theme => theme.words).filter(nl => byHeadword.has(nl)),
+]
 const productive = entries
   .filter(entry => entry.source === 'generated' && (entry.kind === 'braid' || entry.kind === 'accent') && uses.has(entry.nl))
   .sort((a, b) => uses.get(b.nl)!.length - uses.get(a.nl)!.length || compareHeadwords(a.nl, b.nl))
@@ -206,7 +229,7 @@ const stats: LexiconStats = {
   covered: Object.fromEntries(LOOKUP_LANGUAGES.map(language => [language, entries.filter(entry => entry.tr?.[language]?.length).length])) as LexiconStats['covered'],
 }
 
-const index: LexiconIndex = { version: sources.version, hash, shards, pairs, featured, daily, stats }
+const index: LexiconIndex = { version: sources.version, hash, shards, pairs, featured, daily, travel, stats }
 writeFileSync(indexPath, JSON.stringify(index))
 
 console.log(`Built the lexicon (${entries.length.toLocaleString('en')} headwords, version ${sources.version}) in ${((Date.now() - started) / 1000).toFixed(1)} s`)

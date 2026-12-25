@@ -34,12 +34,16 @@ export type Source = typeof SOURCES[number]
 export const REGIONAL_GROUPS = ['eten', 'mensen', 'dingen', 'doen', 'hoe', 'klein'] as const
 export type RegionalGroup = typeof REGIONAL_GROUPS[number]
 
+/** The themes of the words for on the way, in the order the phrasebook shows them. */
+export const TRAVEL_THEMES = ['talk', 'questions', 'doing', 'way', 'stay', 'table', 'money', 'help', 'time', 'numbers', 'how'] as const
+export type TravelTheme = typeof TRAVEL_THEMES[number]
+
 /** Languages with lookup words, next to Dutch. Sorted alphabetically by code. */
-export const LOOKUP_LANGUAGES = ['en', 'es', 'fr', 'it', 'pt', 'sv'] as const
+export const LOOKUP_LANGUAGES = ['de', 'en', 'es', 'fr', 'it', 'pt', 'sv'] as const
 export type LookupLanguage = typeof LOOKUP_LANGUAGES[number]
 
 /** Every language a visitor can search in: Dutch covers all headwords, the others a part. */
-export const SEARCH_LANGUAGES = ['en', 'es', 'fr', 'it', 'nl', 'pt', 'sv'] as const
+export const SEARCH_LANGUAGES = ['de', 'en', 'es', 'fr', 'it', 'nl', 'pt', 'sv'] as const
 export type SearchLanguage = typeof SEARCH_LANGUAGES[number]
 
 /** A merged dictionary entry: one Dutch headword and everything known about its Lhexian word. */
@@ -65,7 +69,10 @@ export interface LexiconEntry {
   audio?: string
   /** Short Dutch definition. Third-party material (CC BY-SA 4.0). */
   gloss?: string
-  /** Lookup words per language. Third-party material, matched automatically. */
+  /**
+   * Lookup words per language. Written by hand for the basics (`language/meanings/`); for every other word
+   * third-party material that was matched automatically.
+   */
   tr?: Partial<Record<LookupLanguage, string[]>>
 }
 
@@ -94,6 +101,12 @@ export interface PackedExtras {
   /** lookup words */
   t?: Partial<Record<LookupLanguage, string[]>>
 }
+
+/** A word of the day as stored in its file: headword, Lhexian word, pos index, its usual meaning per language. */
+export type PackedDaily = [string, string, number, Partial<Record<LookupLanguage, string>>]
+
+/** The words for on the way as stored in their file: a theme and its words. */
+export type PackedTravel = [TravelTheme, PackedEntry[]]
 
 /** Shard of the reverse direction: Lhexian word → the headwords it translates, each with its word class index. */
 export type PackedReverse = [string, [string, number][]]
@@ -133,8 +146,10 @@ export interface LexiconIndex {
   pairs: string[]
   /** File with the hand-made core and regional words, as packed entries. */
   featured: string
-  /** File with the words one of which is the word of the day: `[headword, Lhexian word, pos index]`. */
+  /** File with the words one of which is the word of the day, as `PackedDaily`. */
   daily: string
+  /** File with the words for on the way, theme by theme, as packed entries. */
+  travel: string
   /** Counts shown in the interface. */
   stats: LexiconStats
 }

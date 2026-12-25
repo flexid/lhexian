@@ -6,6 +6,7 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { wordOfTheDay } from '../../../shared/lexicon/daily.ts'
 import { allowedMistakes, createLexicon, shardForKey, shardsForPrefix, withinDistance } from '../../../shared/lexicon/search.ts'
 import type { Lexicon } from '../../../shared/lexicon/search.ts'
+import { TRAVEL_THEMES } from '../../../shared/lexicon/types.ts'
 import type { ShardInfo } from '../../../shared/lexicon/types.ts'
 
 describe('withinDistance', () => {
@@ -71,7 +72,7 @@ describe('the built lexicon', () => {
     // Hand-made words are added over time, so these are floors, not exact numbers.
     expect(index.stats.entries).toBeGreaterThanOrEqual(250_000)
     expect(index.stats.sources.core).toBeGreaterThanOrEqual(480)
-    expect(Object.keys(index.stats.covered)).toEqual(['en', 'es', 'fr', 'it', 'pt', 'sv'])
+    expect(Object.keys(index.stats.covered)).toEqual(['de', 'en', 'es', 'fr', 'it', 'pt', 'sv'])
   })
 
   it('finds every headword of every shard boundary by exact lookup', async () => {
@@ -157,9 +158,28 @@ describe('the built lexicon', () => {
     const date = new Date(2027, 0, 12)
     const word = await lexicon.daily(date)
     const expected = wordOfTheDay(await lexicon.featured(), date)!
-    expect(word).toEqual({ nl: expected.nl, lhx: expected.lhx, pos: expected.pos })
+    expect(word).toMatchObject({ nl: expected.nl, lhx: expected.lhx, pos: expected.pos })
+    // The card says what the word means without loading the dictionary: its usual meaning travels with it.
+    expect(word!.tr.en).toBe(expected.tr!.en![0])
+    expect(Object.keys(word!.tr)).toEqual(['de', 'en', 'es', 'fr'])
     const file = (await lexicon.index()).daily
     expect(file).toMatch(/^daily\.[0-9a-f]+\.json$/)
+  })
+
+  it('finds the basics in every language that has their meanings, the most basic words included', async () => {
+    for (const [language, query, headword] of [['en', 'yes', 'ja'], ['de', 'wo', 'waar'], ['es', 'hola', 'hallo'], ['fr', 'merci', 'bedankt']] as const) {
+      const { hits } = await lexicon.search(query, { language })
+      expect(hits.some(hit => hit.nl === headword && hit.via === language && hit.match === 'exact'), `${language}: ${query}`).toBe(true)
+    }
+  })
+
+  it('gives the words for on the way theme by theme, each with a meaning in every one of those languages', async () => {
+    const themes = await lexicon.travel()
+    expect(themes.map(theme => theme.theme)).toEqual([...TRAVEL_THEMES])
+    for (const word of themes.flatMap(theme => theme.words)) {
+      for (const language of ['de', 'en', 'es', 'fr'] as const) expect(word.tr?.[language]?.length, `${word.nl} in ${language}`).toBeGreaterThan(0)
+    }
+    expect(themes.find(theme => theme.theme === 'way')!.words.map(word => word.nl)).toContain('station')
   })
 
   it('answers a search quickly once the shards are loaded', async () => {

@@ -5,7 +5,7 @@
  *   core  >  regional and slang  >  overrides  >  generated.
  */
 import { compareHeadwords } from '../../shared/lexicon/keys.ts'
-import type { LexiconEntry } from '../../shared/lexicon/types.ts'
+import type { LexiconEntry, LookupLanguage } from '../../shared/lexicon/types.ts'
 import type { Issue, Sources } from './sources.ts'
 
 /** Rank per source file; the lowest rank wins. */
@@ -117,7 +117,15 @@ export function mergeLexicon(sources: Sources): MergeResult {
     const gloss = sources.gloss.get(entry.nl)
     if (gloss) entry.gloss = gloss
     const tr = sources.lookup.get(entry.nl)
-    if (tr) entry.tr = tr
+    if (tr) entry.tr = { ...tr }
+  }
+
+  // A meaning written by hand takes the place of whatever was matched automatically for that language.
+  for (const [language, meanings] of Object.entries(sources.meanings) as [LookupLanguage, { words: Record<string, string[]> }][]) {
+    for (const [nl, words] of Object.entries(meanings.words)) {
+      const entry = byHeadword.get(nl)
+      if (entry) entry.tr = { ...entry.tr, [language]: words }
+    }
   }
 
   const entries = [...byHeadword.values()].sort((a, b) => compareHeadwords(a.nl, b.nl))
