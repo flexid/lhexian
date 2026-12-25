@@ -1,0 +1,25 @@
+# Words for on the way: the first words you need in a new place. A selection from the dictionary, theme by theme.
+# words: Dutch headwords, each of which must be in the lexicon. A word is listed once.
+# Every file in language/meanings/ must say what each of these words means.
+- theme: talk
+  words: [ja, nee, misschien, hallo, bedankt, alsjeblieft, sorry, naam, land, taal, vriend, man, vrouw, kind, familie, ik, jij, hij, zij, wij, jullie]
+- theme: questions
+  words: [waar, wanneer, hoe, hoeveel, wat, wie, waarom]
+- theme: doing
+  words: [hebben, zijn, gaan, komen, willen, kunnen, moeten, weten, begrijpen, spreken, zoeken, vinden, vragen, helpen, wachten, slapen, eten, drinken, betalen, kopen]
+- theme: way
+  words: [station, trein, bus, tram, taxi, auto, fiets, boot, vliegtuig, luchthaven, haven, kaartje, paspoort, bagage, koffer, straat, plein, brug, stad, dorp, centrum, ingang, uitgang, links, rechts, rechtdoor, dichtbij, ver, hier, daar]
+- theme: stay
+  words: [hotel, kamer, bed, sleutel, douche, toilet, nacht]
+- theme: table
+  words: [restaurant, café, bar, water, bier, wijn, koffie, thee, melk, brood, kaas, vlees, vis, groente, fruit, soep, ontbijt, lunch, avondeten, menu, rekening, tafel, glas, fles]
+- theme: money
+  words: [geld, prijs, duur, goedkoop, winkel, markt, open, dicht]
+- theme: help
+  words: [hulp, dokter, ziekenhuis, apotheek, politie, brand, gevaar, ziek, pijn, telefoon]
+- theme: time
+  words: [vandaag, morgen, gisteren, nu, vroeg, laat, uur, minuut, dag, week, maand, jaar, maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag, ochtend, middag, avond]
+- theme: numbers
+  words: [nul, een, twee, drie, vier, vijf, zes, zeven, acht, negen, tien, twintig, honderd, duizend]
+- theme: how
+  words: [groot, klein, goed, slecht, warm, koud, nieuw, oud, mooi]

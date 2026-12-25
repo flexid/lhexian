@@ -1,0 +1,859 @@
+# What the basics of Lhexian mean, in the language whose code this file is named after.
+# Written and checked by hand; corrections are welcome.
+#
+# words    by Dutch headword (the dictionary is kept in Dutch). One to four meanings; the first is the usual
+#          one and the one a flashcard shows. These take the place of the lookup words that were matched
+#          automatically.
+# groups   the headings of the phrasebook, by their Dutch name.
+# phrases  by the Lhexian text: the phrasebook, and where they are translated the example sentences and
+#          the expressions.
+# literal  what an expression says word for word, by its Lhexian text.
+#
+# Every file here must cover the basics: the words of core.yaml and regional.yaml, the words for on the way
+# (phrases/travel.yaml) and the phrasebook. "pnpm lexicon:check" says what is missing.
+words:
+  aan: [to, at, on]
+  aangeschoten: [tipsy, slightly drunk]
+  aardappel: [potato]
+  aardbei: [strawberry]
+  abuis: [mistake, error]
+  accordeon: [accordion]
+  acht: [eight]
+  achter: [behind]
+  achttien: [eighteen]
+  al: [already]
+  alleen: [alone, only]
+  alleman: [everyone, everybody]
+  alles: [everything, all]
+  als: [if, when]
+  alsjeblieft: [please, here you are]
+  altijd: [always]
+  amper: [barely, hardly]
+  ander: [other, another]
+  andere: [other, another]
+  antwoord: [answer, reply]
+  apotheek: [pharmacy, chemist's]
+  april: [April]
+  augurk: [gherkin, pickle]
+  augustus: [August]
+  auto: [car]
+  automobiel: [automobile, motor car, car]
+  avond: [evening]
+  avondeten: [dinner, supper, evening meal]
+  bagage: [luggage, baggage]
+  bajes: [jail, clink]
+  bank: [bench, sofa, couch]
+  bar: [bar, bar counter]
+  bassen: [bark (dog)]
+  bastaard: [bastard, illegitimate child]
+  bed: [bed]
+  bedankt: [thanks, thank you]
+  bediende: [servant, employee]
+  beetje: [a little, a bit]
+  beginnen: [begin, start]
+  begrijpen: [understand]
+  behalve: [except, besides]
+  beminnen: [love]
+  beneden: [below, downstairs, down]
+  besneeuwd: [snowy, snow-covered]
+  betalen: [pay]
+  bier: [beer]
+  biertje: [glass of beer, beer]
+  bij: [at, near, by]
+  bijna: [almost, nearly]
+  binnen: [inside, indoors]
+  binnenkomen: [come in, enter]
+  blaffen: [bark (dog)]
+  blauw: [blue]
+  blij: [happy, glad]
+  blijven: [stay, remain]
+  boek: [book]
+  boerderij: [farm, farmhouse]
+  boevenwagen: [police van, prison van]
+  boos: [angry, cross]
+  boot: [boat]
+  boterham: [slice of bread, sandwich]
+  boven: [above, upstairs, up]
+  braden: [roast, fry]
+  brand: [fire, blaze]
+  breekijzer: [crowbar]
+  brengen: [bring, take (somewhere)]
+  broer: [brother]
+  brood: [bread]
+  brug: [bridge]
+  buiten: [outside, outdoors]
+  bus: [bus]
+  cafe: [café, pub]
+  café: [café, pub]
+  cafeetje: [little café, small pub]
+  centrum: [centre, center]
+  champetter: [village policeman, rural constable]
+  chic: [chic, posh, elegant]
+  daar: [there]
+  dadelijk: [immediately, right away]
+  dag: [day]
+  dan: [then]
+  dankzij: [thanks to]
+  dansen: [dance]
+  dat: [that]
+  de: [the]
+  december: [December]
+  denken: [think]
+  derde: [third]
+  dertien: [thirteen]
+  dertig: [thirty]
+  deugniet: [rascal, scamp, rogue]
+  deur: [door]
+  deze: [this, these]
+  dicht: [closed, shut, dense]
+  dichtbij: [nearby, close by, near]
+  die: [that, those]
+  dienstbode: [maid, maidservant]
+  dierbaar: [dear, beloved, precious]
+  dikwijls: [often, frequently]
+  dinsdag: [Tuesday]
+  dit: [this]
+  doe-werkwoord: [action verb, do-verb]
+  doei: [bye, bye-bye, see you]
+  doen: [do]
+  dokter: [doctor]
+  donderdag: [Thursday]
+  door: [through, by]
+  dorp: [village]
+  douche: [shower]
+  drie: [three]
+  drinken: [drink]
+  dromen: [dream]
+  dronkaard: [drunkard, drunk]
+  dronken: [drunk]
+  druppel: [drop (of liquid), droplet]
+  dubbel: [double]
+  duizend: [thousand, one thousand]
+  dus: [so, therefore, thus]
+  duur: [expensive, duration]
+  duurvorm: [continuous form, progressive form, durative]
+  een: [one, a, an]
+  eens: [once, one time]
+  eergisteren: [day before yesterday]
+  eerste: [first]
+  elf: [eleven]
+  elk: [each, every]
+  elkaar: [each other, one another]
+  en: [and]
+  erg: [very, really]
+  ergens: [somewhere]
+  etalage: [shop window, window display]
+  eten: [eat, food]
+  evenals: [just like, as well as]
+  familie: [family, household]
+  februari: [February]
+  feest: [party, celebration]
+  ferm: [firm, sturdy, solid]
+  fiets: [bicycle, bike]
+  fles: [bottle]
+  flink: [sturdy, robust, firm]
+  foor: [funfair, fair]
+  friet: [fries, chips]
+  frieten: [fries, chips]
+  fruit: [fruit]
+  gaan: [go]
+  gaarne: [gladly, with pleasure]
+  gappen: [pinch (steal), swipe, filch]
+  gauw: [quickly, soon]
+  gedurende: [during, for]
+  geel: [yellow]
+  geen: [no (not any), none]
+  gek: [crazy, mad, foolish]
+  geld: [money]
+  geleden: [ago]
+  gelijk: [equal, alike, same]
+  geloven: [believe]
+  gendarme: [gendarme, military policeman]
+  genoeg: [enough]
+  gevaar: [danger]
+  gevangenis: [prison, jail]
+  geven: [give]
+  gisteren: [yesterday]
+  glas: [glass]
+  goed: [good, well, fine]
+  goedkoop: [cheap, inexpensive]
+  goesting: [desire, appetite, inclination]
+  graag: [gladly, with pleasure, willingly]
+  grijsaard: [old man, greybeard]
+  groen: [green]
+  groente: [vegetable, vegetables]
+  groot: [big, large, tall]
+  grootmoeder: [grandmother]
+  grootvader: [grandfather]
+  haar: [her, hair]
+  half: [half]
+  hallo: [hello, hi]
+  hand: [hand]
+  handtas: [handbag, purse]
+  hart: [heart]
+  haven: [harbour, port, harbor]
+  hebben: [have]
+  heel: [very, really]
+  heen: [away, there (to a place)]
+  heer: [gentleman, lord]
+  heffen: [lift, raise]
+  helpen: [help]
+  hem: [him]
+  herfst: [autumn, fall]
+  herinneren: [remember, remind]
+  het: [it, the]
+  heten: [be called, be named]
+  hier: [here]
+  hij: [he]
+  hoe: [how]
+  hoed: [hat]
+  hoeveel: [how much, how many]
+  hoeven: [need, have to]
+  hoewel: [although, though]
+  hof: [court (royal), garden]
+  hond: [dog]
+  honderd: [hundred, one hundred]
+  hoofd: [head]
+  hopen: [hope]
+  horen: [hear]
+  hotel: [hotel]
+  houden: [keep, hold]
+  huis: [house, home]
+  hulp: [help, aid, assistance]
+  hulpwoord: [auxiliary word, helper word]
+  hun: [their]
+  ieder: [each, every]
+  iedereen: [everyone, everybody]
+  iemand: [someone, somebody]
+  iets: [something]
+  ik: [I]
+  in: [in, into]
+  ingang: [entrance, way in]
+  inspanning: [effort, exertion]
+  ja: [yes]
+  jaar: [year]
+  januari: [January]
+  jas: [coat, jacket]
+  jatten: [pinch (steal), swipe, nick]
+  je: [you (singular)]
+  jij: [you (singular)]
+  joekel: [whopper, giant]
+  jongen: [boy, lad]
+  jou: [you (singular)]
+  jouw: [your (singular)]
+  juli: [July]
+  jullie: [you (plural)]
+  juni: [June]
+  kaart: [card, playing card]
+  kaartje: [ticket]
+  kaas: [cheese]
+  kalm: [calm, quiet]
+  kamer: [room]
+  kanjer: [whopper, giant]
+  kat: [cat]
+  kater: [hangover, tomcat]
+  kelk: [goblet, chalice]
+  kennen: [know (be familiar with), be acquainted with]
+  kerel: [guy, fellow, bloke]
+  kermis: [funfair, fair]
+  kernwoordenlijst: [core word list, core vocabulary]
+  kijken: [look, watch]
+  kikker: [frog]
+  kind: [child, kid]
+  kip: [chicken, hen]
+  klein: [small, little]
+  kleur: [colour, color]
+  kleuterschool: [nursery school, kindergarten, preschool]
+  klinken: [clink glasses, toast (drink to)]
+  knikker: [marble (toy)]
+  knipogen: [wink]
+  koffer: [suitcase, trunk]
+  koffie: [coffee]
+  komen: [come]
+  komkommer: [cucumber]
+  kopen: [buy]
+  kopje: [cup]
+  kosten: [cost]
+  koud: [cold]
+  krijgen: [get, receive]
+  kroeg: [pub, bar, tavern]
+  kunnen: [can, be able to]
+  kwart: [quarter]
+  l-regel: [l-rule]
+  laars: [boot (footwear)]
+  laat: [late]
+  laatst: [recently, last]
+  laatste: [last, final]
+  lachen: [laugh]
+  lafaard: [coward]
+  land: [country, land]
+  lang: [long, tall]
+  langs: [along, past]
+  langzaam: [slow, slowly]
+  laten: [let, leave]
+  leeg: [empty]
+  leggen: [lay, put]
+  lekker: [tasty, delicious, nice]
+  lente: [spring (season)]
+  leren: [learn]
+  leven: [live (be alive)]
+  lezen: [read]
+  lied: [song]
+  liedje: [little song, ditty, tune]
+  lief: [sweetheart, darling, beloved]
+  liefde: [love]
+  liefhebben: [love]
+  lieveheersbeestje: [ladybird, ladybug]
+  liggen: [lie (recline), be lying]
+  links: [left (direction), on the left]
+  lopen: [walk]
+  losjes: [loosely, casually]
+  luchthaven: [airport]
+  luiaard: [lazybones, idler]
+  luisteren: [listen]
+  lunch: [lunch]
+  maan: [moon]
+  maand: [month]
+  maandag: [Monday]
+  maar: [but]
+  maart: [March]
+  maken: [make]
+  man: [man]
+  markt: [market]
+  me: [me]
+  mee: [along, with (someone)]
+  meer: [more]
+  mei: [May]
+  meisje: [girl]
+  melk: [milk]
+  meneer: [sir, mister, gentleman]
+  mens: [human, person, human being]
+  mensen: [people]
+  menu: [menu]
+  merel: [blackbird]
+  met: [with]
+  meteen: [immediately, at once, right away]
+  middag: [afternoon, midday]
+  mij: [me]
+  mijn: [my]
+  miljard: [billion]
+  miljoen: [million]
+  minder: [less, fewer]
+  minuut: [minute]
+  mismaakt: [deformed, misshapen]
+  misschien: [maybe, perhaps]
+  missen: [miss (long for)]
+  mist: [fog, mist]
+  misvormd: [misshapen, deformed]
+  moe: [tired]
+  moeder: [mother]
+  moeten: [must, have to]
+  mogen: [may, be allowed to]
+  mok: [mug]
+  moment: [moment, instant]
+  mond: [mouth]
+  mooi: [beautiful, pretty, nice]
+  morgen: [tomorrow]
+  mormel: [mutt, mongrel, cur]
+  muziek: [music]
+  na: [after]
+  naam: [name]
+  naamwoordbouwer: [noun builder]
+  naar: [to, towards]
+  naartoe: [to (a place), towards]
+  naast: [next to, beside]
+  nacht: [night]
+  nadat: [after]
+  nauw: [narrow, tight]
+  nauwelijks: [hardly, barely, scarcely]
+  nee: [no]
+  neef: [nephew, cousin (male)]
+  negen: [nine]
+  negentien: [nineteen]
+  negentig: [ninety]
+  nemen: [take]
+  nergens: [nowhere]
+  niemand: [nobody, no one]
+  niet: [not]
+  niets: [nothing]
+  nieuw: [new]
+  noch: [nor, neither]
+  nog: [still, yet]
+  nooit: [never]
+  november: [November]
+  nu: [now]
+  nul: [zero]
+  ochtend: [morning]
+  of: [or]
+  oktober: [October]
+  om: [around, round]
+  oma: [grandma, grandmother]
+  omdat: [because]
+  ondanks: [despite, in spite of]
+  onder: [under, below]
+  ons: [our]
+  ontbijt: [breakfast]
+  ontleder: [parser]
+  onze: [our]
+  onzin: [nonsense, rubbish, drivel]
+  oog: [eye]
+  ook: [also, too]
+  oom: [uncle]
+  op: [on, upon]
+  opa: [grandpa, grandfather]
+  open: [open]
+  openen: [open]
+  opnieuw: [again, anew]
+  opscheppen: [brag, boast, show off]
+  opschepper: [show-off, braggart, boaster]
+  oud: [old]
+  over: [about, over]
+  overal: [everywhere]
+  overmorgen: [day after tomorrow]
+  pannenkoek: [pancake]
+  pardon: [excuse me, sorry, pardon]
+  paspoort: [passport]
+  penicilline: [penicillin]
+  per: [per, by]
+  pezen: [cram, study hard, swot]
+  pijn: [pain, ache]
+  pikken: [pinch (steal), peck]
+  pinken: [wink]
+  pint: [glass of beer, pint]
+  plein: [square (town), plaza]
+  plezier: [pleasure, fun, enjoyment]
+  pochen: [boast, brag]
+  pocher: [boaster, braggart, show-off]
+  politie: [police]
+  praten: [talk, chat]
+  pret: [fun, amusement]
+  prijs: [price, cost]
+  probleem: [problem]
+  proeven: [taste]
+  pront: [hale and hearty, sturdy, sprightly]
+  proost: [cheers]
+  proosten: [toast (drink to), clink glasses]
+  puinhoop: [mess, shambles, rubble]
+  rap: [quickly, fast]
+  rechtdoor: [straight ahead, straight on]
+  rechts: [right (direction), on the right]
+  regelbestand: [rule file, rules file]
+  regen: [rain]
+  regenen: [rain]
+  regenworm: [earthworm, worm]
+  rekening: [bill, check (restaurant)]
+  restaurant: [restaurant]
+  rijden: [drive, ride]
+  rommel: [junk, mess, clutter]
+  rond: [around, round]
+  rood: [red]
+  roodharig: [red-haired, redheaded]
+  roodharige: [redhead]
+  ros: [red-haired, reddish]
+  rosse: [redhead]
+  ruiken: [smell]
+  ruzie: [quarrel, argument, row]
+  samen: [together]
+  schaar: [scissors]
+  scharensliep: [knife grinder, scissor grinder]
+  scharenslijper: [knife grinder, scissor grinder]
+  scheef: [crooked, lopsided, askew]
+  schilderij: [painting, picture]
+  schommel: [swing (playground)]
+  schoonmaken: [clean]
+  schouder: [shoulder]
+  schrijven: [write]
+  seconde: [second (time)]
+  september: [September]
+  sinds: [since]
+  sjiek: [posh, chic, elegant]
+  slaan: [hit, strike, beat]
+  slager: [butcher]
+  slapen: [sleep]
+  slecht: [bad, poor]
+  slechts: [only, merely, just]
+  sleutel: [key]
+  sluiten: [close, shut]
+  smoel: [gob (mouth), mug (face)]
+  smoelwerk: [mug (face), face]
+  sneeuw: [snow]
+  snel: [fast, quick]
+  snoeven: [brag, boast]
+  snoever: [braggart, boaster, show-off]
+  soep: [soup]
+  sommige: [some]
+  soms: [sometimes]
+  sorry: [sorry, excuse me]
+  spat: [splash, spatter, drop]
+  speelman: [minstrel, fiddler, travelling musician]
+  speldenkussen: [pincushion]
+  spelen: [play]
+  spilzak: [pincushion, local (mocking nickname)]
+  spin: [spider]
+  spreken: [speak, talk]
+  staan: [stand]
+  stad: [city, town]
+  station: [station, railway station]
+  ster: [star]
+  sterven: [die]
+  stevig: [sturdy, firm, solid]
+  stilletjes: [quietly, silently, stealthily]
+  stoefen: [brag, show off, boast]
+  stoel: [chair]
+  stoppen: [stop]
+  straat: [street]
+  straathond: [stray dog, mutt]
+  straf: [strong, tough, impressive]
+  straks: [later, soon, in a moment]
+  streekwoord: [regional word, dialect word]
+  taal: [language]
+  tableau: [painting, picture]
+  tachtig: [eighty]
+  tafel: [table]
+  tante: [aunt]
+  taxi: [taxi, cab]
+  te: [too (excessively)]
+  tegen: [against]
+  tegenover: [opposite, across from]
+  telefoon: [telephone, phone]
+  terug: [back]
+  terwijl: [while, whereas]
+  tesamen: [together]
+  tezamen: [together]
+  thee: [tea]
+  tien: [ten]
+  tijd: [time]
+  tijdens: [during]
+  tjonge: [wow, goodness me]
+  toen: [then, at that time]
+  toilet: [toilet, bathroom, restroom]
+  tomaat: [tomato]
+  tot: [until, to, up to]
+  totdat: [until]
+  tram: [tram, streetcar]
+  trein: [train]
+  trek: [appetite, craving]
+  trekharmonica: [accordion, squeezebox]
+  trekzak: [squeezebox, accordion]
+  triest: [sad, dreary]
+  triestig: [sad, gloomy]
+  tronie: [mug (face), face]
+  tuin: [garden]
+  tussen: [between, among]
+  twaalf: [twelve]
+  twee: [two]
+  tweede: [second (ordinal)]
+  twintig: [twenty]
+  u: [you (formal)]
+  ui: [onion]
+  uit: [from, out of]
+  uitgang: [exit, way out]
+  uur: [hour]
+  uw: [your (formal)]
+  vaak: [often, frequently]
+  vader: [father]
+  vallen: [fall]
+  van: [of, from]
+  vandaag: [today]
+  varken: [pig]
+  vat: [barrel, cask, vat]
+  veel: [much, many, a lot]
+  veertien: [fourteen]
+  veertig: [forty]
+  veldwachter: [village policeman, rural constable]
+  ver: [far, far away]
+  veranderen: [change]
+  verdomd: [damned, damn]
+  verdrietig: [sad, sorrowful]
+  vergeten: [forget]
+  vergissing: [mistake, error]
+  verliefd: [in love]
+  vervoeger: [conjugator]
+  vier: [four]
+  vijf: [five]
+  vijftien: [fifteen]
+  vijftig: [fifty]
+  vinden: [find]
+  vis: [fish]
+  vitrine: [display case, showcase]
+  vlechtwoord: [braided word, blend word]
+  vlees: [meat, flesh]
+  vliegen: [fly]
+  vliegtuig: [aeroplane, airplane, plane]
+  vlinder: [butterfly]
+  vlug: [quickly, fast]
+  voel-werkwoord: [feeling verb, feel-verb]
+  voelen: [feel]
+  voet: [foot]
+  vol: [full]
+  volgens: [according to]
+  volk: [people, nation, folk]
+  voor: [for, before, in front of]
+  voordat: [before]
+  vooruit: [come on, go on]
+  vraag: [question]
+  vragen: [ask]
+  vriend: [friend, mate]
+  vriendin: [friend (female)]
+  vrijdag: [Friday]
+  vroeg: [early]
+  vroeger: [formerly, in the past, earlier]
+  vrouw: [woman, lady]
+  waar: [where]
+  waarderen: [appreciate, value]
+  waarheid: [truth]
+  waarom: [why]
+  waarschuwen: [warn]
+  wachten: [wait]
+  wanneer: [when]
+  want: [because, for]
+  warm: [warm, hot]
+  wat: [what]
+  water: [water]
+  wauw: [wow]
+  we: [we]
+  week: [week]
+  weer: [weather]
+  weg: [away, gone]
+  weide: [meadow, pasture]
+  weinig: [few, little, not much]
+  welk: [which, what]
+  welke: [which, what]
+  welkom: [welcome]
+  welnu: [well then, well]
+  wensvorm: [wish form, optative]
+  wereld: [world]
+  werk: [work, job]
+  werken: [work]
+  weten: [know (a fact)]
+  wie: [who]
+  wij: [we]
+  wijn: [wine]
+  willen: [want]
+  winkel: [shop, store]
+  winter: [winter]
+  wit: [white]
+  woede: [anger, rage, fury]
+  woensdag: [Wednesday]
+  wonen: [live (reside), dwell]
+  woord: [word]
+  worden: [become, get]
+  wreedaard: [brute, cruel person]
+  zakdoek: [handkerchief, hanky]
+  zaterdag: [Saturday]
+  ze: [they]
+  zee: [sea]
+  zeer: [very, highly]
+  zeggen: [say, tell]
+  zeker: [certainly, sure, surely]
+  zelf: [self, myself, yourself]
+  zelfde: [same]
+  zes: [six]
+  zestien: [sixteen]
+  zestig: [sixty]
+  zetten: [put, set, place]
+  zeuren: [whine, nag, moan]
+  zeven: [seven]
+  zeventien: [seventeen]
+  zeventig: [seventy]
+  zich: [oneself, himself, herself, themselves]
+  ziek: [sick, ill]
+  ziekenhuis: [hospital]
+  zien: [see]
+  zij: [she]
+  zijn: [be, his]
+  zingen: [sing]
+  zinsbouwer: [sentence builder]
+  zitten: [sit]
+  zoals: [as, like, such as]
+  zodat: [so that]
+  zoeken: [look for, search, seek]
+  zomer: [summer]
+  zon: [sun]
+  zondag: [Sunday]
+  zonder: [without]
+  zonnig: [sunny]
+  zullen: [will, shall]
+  zus: [sister]
+  zwart: [black]
+  zwemmen: [swim]
+groups:
+  Begroeten: Greetings
+  Beleefd blijven: Staying polite
+  Kennismaken: Getting acquainted
+  Onderweg en aan tafel: Out and about and at the table
+  Afscheid: Saying goodbye
+phrases:
+  ¡Hoy.: Hello!
+  ¡Brueno kwek.: Good morning!
+  ¡Brueno kwarde.: Good evening!
+  ¡Brueno nak.: Good night!
+  ¡Entra pyeurlen.: Come in!
+  ¿Kwomo stas.: How are you?
+  Brueno sto, dankas.: Fine, thanks.
+  Dankas muko.: Thank you very much.
+  Nafpor.: You're welcome.
+  Alsjevor.: Please.
+  Perdona.: Sorry.
+  Sja · noy · miskis: Yes · no · maybe
+  Problemasin.: No problem.
+  ¡Amai.: Wow!
+  ¡Allee.: Come on!
+  Jo … hetto.: My name is …
+  ¿Kwomo du hettas.: What's your name?
+  Belgiavan / Nederlandvan kommo.: I'm from Belgium / the Netherlands.
+  Jo pokje Lhexian sprablo.: I speak a little Lhexian.
+  Inta begrendo.: I don't understand.
+  ¿Kwar banyolen.: Where is the toilet?
+  ¿Kwanto kostar.: How much is it?
+  Pjørlenkeers, alsjevor.: Another beer, please.
+  Kwentalen, alsjevor.: The bill, please.
+  ¡Lakriko.: Delicious!
+  ¡Konavenpifp.: Cheers!
+  ¡Vagenpifp.: Let's go!
+  Du amo.: I love you.
+  ¡Morganyatil.: See you tomorrow!
+  ¡Aduy.: Goodbye!
+  diros: friends
+  dirosen: the friends
+  husas: houses
+  husasin: these houses
+  meyn husa: "my house: no article after meyn, deyn and so on"
+  Husalen meyne.: "The house is mine: mine, with an extra -e"
+  badjorlen dirlen: "the friend's glass: first the thing owned, then the owner"
+  drikken: to drink
+  vagen: to go
+  zanten: to sing
+  baylansen: to dance
+  amon: to love
+  penkon: to think
+  davelon: to remember
+  nessesiton: to need
+  Kofe drikko.: I drink coffee.
+  Vinyo kwilyamos.: We want wine.
+  Elyos muzika amane.: They love music.
+  Hen un hondero havar.: He (or she) has a dog.
+  Pjørlenkeers nessesitamos.: We need another beer.
+  Alyer jo veul traverkade.: Yesterday I worked a lot.
+  Du hade alya kometado, kwando nos kommade.: You had already eaten when we came.
+  Morganya elyos stadadentil va vagen.: Tomorrow they will go to the city.
+  Alsi jo geldero havade, jo vade un husa kompren.: If I had money, I would buy a house.
+  Kwando du kommas, nos alya va ha kometado.: When you come, we will already have eaten.
+  Pjørlen dirlenpor se drikkade.: The beer was drunk by the friend.
+  ¿Du se sentas brueno, noy.: Are you feeling well?
+  Jo kofe drikken kwilyo.: I want to drink coffee.
+  Du inta vagen debas.: You must not go.
+  ¿Nos entren podamos, noy.: May we come in?
+  ¡Hoy, Mateo. ¿Kwomo stas.: Hello, Mateo! How are you?
+  Malig. Alyer jo veul drikkade.: Bad. Yesterday I drank a lot.
+  ¿Resakater havas, noy.: Do you have a hangover?
+  Sja. Jo zhoom ha vergidido.: Yes. I've forgotten everything.
+  ¡Krogalentil vagenpifp.: Let's go to the pub!
+  Pjørlen frikil.: The beer is cold.
+  Pjørlen frikil dast.: The beer IS cold.
+  Pjørlen frikil dade.: The beer was cold.
+  Jo inta traverko.: I don't work.
+  Pjørlen inta frikil.: The beer is not cold.
+  Jo inta traverko sprut.: I don't work at all.
+  ¿Du kofe kwilyas, noy.: Do you want coffee?
+  ¿Kwa drikkas.: What are you drinking?
+  ¿Kwar treynen.: Where is the train?
+  ¿Porkwa risakas.: Why are you laughing?
+  Hay pjør.: There is beer.
+  Inta hay pjør.: There is no beer.
+  Alyer zhoom pelikastrum.: Yesterday everything was a glorious mess.
+  Inta vago, porke jo musado.: I'm not going, because I'm tired.
+  Alsi hay renger, inta vagamos.: If it rains, we won't go.
+  Nos esperamos, tilke du kommas.: We'll wait until you come.
+  Aunke hen musado, hen traverkar.: Although he is tired, he works.
+  Anteke du vagas, ¡drikk un kofe.: Have a coffee before you go!
+  Hen tan grandot komo jo.: He (or she) is as tall as I am.
+  Vinyolen menos duro ke pjørlen.: The wine is less expensive than the beer.
+  Jo sabeto, ke du kommas.: I know that you're coming.
+  Hen desirar, ke hay pjør.: He (or she) says that there is beer.
+  Dirlen, ke hiki vonirar, meyn brormano dast.: The friend who lives here is my brother.
+  Libokin, ke du leeras, mojito.: The book that you're reading is beautiful.
+  Jo inta sabeto, kwar hen vonirar.: I don't know where he (or she) lives.
+  ¿Sabetas, alsi treynen kommar.: Do you know whether the train is coming?
+  un grandot husa: a big house
+  grandot husalen: the big house
+  kleynyo kinyosen: the small children
+  Vinyolen mas duro ke pjørlen.: The wine is more expensive than the beer.
+  ¡Tje. Pjørlen nafkenzif.: Hey! The beer's all gone.
+  ¡Kutjabrol. ¿Alya.: Fucking mess! Already?
+  Sja. Inta meyn ankato.: Yes. Not my problem.
+  ¡Du klotudo. Du zhoom ha drikkado.: You bastard! You drank it all.
+  Alya dade. ¡Lugilo. Morganya hay pjør.: What's done is done. Take it easy! There'll be beer tomorrow.
+  Mjerda mismo. ¡Dalee, vagenpifp.: Don't care. Come on, let's go!
+  ¡Fanyoke.: darn
+  ¡Verdommelik.: darn it all
+  ¡Trie somatos.: good heavens
+  ¡Pjørsin.: what a disaster
+  ¡Fanyo.: damn
+  ¡Mjerda.: shit
+  ¡Helvernotil.: well, I'll be damned
+  ¡Kutja.: fuck
+  ¡Kutjabrol.: fucking mess
+  ¡Diosfanyo.: goddammit
+  ¡Kutjalen ankatolen.: untranslatable
+  du kieke: you dope
+  dumbobo: dimwit, dunce
+  pagadder: rascal
+  stufero: show-off, bighead
+  zeverario: driveller, windbag
+  zagare: whiner
+  nafkenzif tunat: good-for-nothing
+  luludo: prick, dickhead
+  klotudo: bastard
+  mjerdaboto: jerk, scumbag
+  ¡Vag veg.: buzz off
+  ¡Serrar deyn smul.: shut your trap
+  ¡Vag misieblalenken.: take a hike
+  ¡Kaer marzeelenken.: drop dead
+  ¡Furt.: suit yourself
+  Mjerda mismo.: I don't give a shit
+  Inta meyn ankato.: not my problem
+  Alya dade.: what's done is done, never mind
+  Ningidee.: no idea, how should I know
+  Ningo gusting.: don't feel like it
+  ¡Veul gustingkon.: I'd love to
+  Seffens, seffens.: it'll happen, someday
+  Sja, sja.: if you say so
+  ¡Lugilo.: take it easy, chill
+  ¡Inta zever.: don't talk rubbish
+  ¡Amai meyn foties.: you can't be serious
+  Hen dast helvernotil.: it's gone to pot
+  Kwa pelikastrum.: what a mess
+  ¡Tje.: hey, listen
+  ¡Dalee.: okay, go ahead
+  Awel.: well then, oh well
+  ¡Basta.: that's enough now
+literal:
+  ¡Fanyoke.: little damn
+  ¡Trie somatos.: three hats
+  ¡Pjørsin.: without beer
+  ¡Mjerda.: dung
+  ¡Helvernotil.: to hell
+  ¡Kutjabrol.: twat + junk
+  ¡Kutjalen ankatolen.: the duck's twat
+  du kieke: you chicken
+  zagare: sawyer
+  nafkenzif tunat: empty barrel
+  mjerdaboto: shit boot
+  ¡Vag veg.: go away
+  ¡Serrar deyn smul.: close your gob
+  ¡Vag misieblalenken.: go into the fog
+  ¡Kaer marzeelenken.: fall into the sea
+  Mjerda mismo.: shit, the same
+  Inta meyn ankato.: not my duck
+  Alya dade.: it already was
+  Ningo gusting.: no desire
+  ¡Veul gustingkon.: with much desire
+  Seffens, seffens.: later, later
+  Sja, sja.: yes, yes
+  ¡Lugilo.: calm
+  ¡Inta zever.: don't drivel
+  ¡Amai meyn foties.: wow, my feet
+  Hen dast helvernotil.: it has gone to hell
+  Kwa pelikastrum.: what a heap of rubble
+  ¡Basta.: enough
