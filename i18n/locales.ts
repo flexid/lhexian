@@ -5,9 +5,24 @@
  *   1. add one line below;
  *   2. add the folder `content/<code>/` and the file `i18n/locales/<code>.json`.
  *
- * Lessons that are not translated yet fall back to English.
+ * Lessons and pages that are not translated yet fall back to English, with a note that says so.
  */
 import type { LocaleObject } from '@nuxtjs/i18n'
+
+/**
+ * The name of a language in that language, with a capital: what a language chooser shows. It comes from the
+ * language data of the platform, so no list of names has to be kept here.
+ */
+function endonym(code: string): string {
+  const name = new Intl.DisplayNames([code], { type: 'language' }).of(code) ?? code
+  return name.charAt(0).toLocaleUpperCase(code) + name.slice(1)
+}
+
+/** An interface language whose code is also its BCP 47 tag and the name of its message file. */
+function language(code: string): LocaleObject {
+  // The module derives the type of a code from this very list, so the list cannot be typed with it.
+  return { code, language: code, name: endonym(code), file: `${code}.json` } as LocaleObject
+}
 
 /**
  * Per language:
@@ -16,10 +31,7 @@ import type { LocaleObject } from '@nuxtjs/i18n'
  *   name      name of the language in the language itself;
  *   file      message file inside `i18n/locales/`.
  */
-export const interfaceLocales: LocaleObject[] = [
-  { code: 'en', language: 'en', name: 'English', file: 'en.json' },
-  { code: 'nl', language: 'nl', name: 'Nederlands', file: 'nl.json' },
-]
+export const interfaceLocales: LocaleObject[] = ['de', 'en', 'es', 'fr', 'nl'].map(language)
 
 /** Locale used when the visitor's language is not available, and as fallback for missing messages. */
 export const fallbackLocale = 'en'

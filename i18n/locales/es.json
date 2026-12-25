@@ -1,0 +1,545 @@
+{
+  "site": {
+    "languageName": "Lhexian",
+    "description": "Aprende lhexian, una lengua construida que es de todos: busca palabras, sigue las lecciones, practica y ayuda a construirla."
+  },
+  "a11y": {
+    "skipToContent": "Ir al contenido",
+    "chooseLanguage": "Elige una lengua. Lengua actual: {current}"
+  },
+  "home": {
+    "beginning": "La versión {version} es un comienzo, no una lengua terminada. Cualquiera puede ayudar a construirla.",
+    "entries": "Por dónde empezar",
+    "learn": {
+      "title": "Aprender",
+      "text": "Trece capítulos cortos, ejercicios y tarjetas de memoria."
+    },
+    "lookup": {
+      "title": "Consultar",
+      "text": "El diccionario, la guía de conversación y herramientas que conjugan, construyen y cuentan."
+    },
+    "contribute": {
+      "title": "Colaborar",
+      "text": "Una palabra nueva, una corrección, una traducción. No hace falta permiso."
+    }
+  },
+  "footer": {
+    "everyone": "El lhexian es de todos. Sin dueño, sin necesidad de permiso.",
+    "languageVersion": "Versión de la lengua {version}",
+    "source": "Código fuente",
+    "licences": "Fuentes y licencias",
+    "privacy": "Privacidad",
+    "contact": "Contacto"
+  },
+  "error": {
+    "notFoundTitle": "Esta página no está en el mapa",
+    "notFoundText": "Lhexia tampoco, y eso no ha detenido a nadie. La página que pedías no existe, o se ha mudado sin dejar aviso.",
+    "genericTitle": "Algo ha encallado",
+    "genericText": "Se ha producido un error inesperado. Inténtalo de nuevo en un momento.",
+    "home": "Volver al principio"
+  },
+  "nav": {
+    "dictionary": "Diccionario",
+    "tools": "Herramientas",
+    "learn": "Aprender",
+    "phrasebook": "Guía de conversación",
+    "story": "La historia",
+    "downloads": "Descargas",
+    "contribute": "Colaborar"
+  },
+  "search": {
+    "title": "Buscar en el diccionario",
+    "open": "Buscar",
+    "submit": "Consultar",
+    "placeholder": "Una palabra en lhexian o en tu propia lengua",
+    "hint": "Escribe una palabra. Se busca a la vez en lhexian y en tu propia lengua.",
+    "results": "Resultados",
+    "searching": "Buscando…",
+    "nothing": "No se ha encontrado nada para «{query}».",
+    "failed": "No se ha podido cargar el diccionario. Comprueba tu conexión e inténtalo de nuevo.",
+    "allResults": "Todos los resultados para «{query}»",
+    "approximate": "coincidencia aproximada",
+    "matchedAutomatically": "{language}, emparejado automáticamente",
+    "count": "Sin resultados | Un resultado | {count} resultados",
+    "formOf": "{form} es una forma de",
+    "baseWords": "Palabra base",
+    "baseOf": "palabra base de {form}",
+    "propose": "Proponer esta palabra"
+  },
+  "dictionary": {
+    "kicker": "Consultar",
+    "title": "Diccionario",
+    "description": "Busca una palabra en lhexian, en neerlandés o en una de otras seis lenguas. Un cuarto de millón de entradas, y sitio para más.",
+    "lead": "Un solo campo para todo. Escribe en lhexian o en tu propia lengua; el diccionario averigua cuál es cuál.",
+    "searchLanguage": "Tu lengua",
+    "coverageAll": "{language}: todas las entradas ({count}).",
+    "coveragePart": "{language}: {count} de {total} entradas ({share}). El resto solo se encuentra en neerlandés.",
+    "searchDutchInstead": "Buscar en neerlandés",
+    "missingWord": "La lengua no está terminada. Si falta una palabra, puedes añadirla.",
+    "tryThese": "¿No sabes por dónde empezar? Prueba una de estas.",
+    "coverageTitle": "Lo que cubre cada lengua",
+    "coverageText": "El diccionario está construido sobre entradas en neerlandés. Las palabras de búsqueda en otras lenguas se emparejaron automáticamente y cubren solo una parte. Contienen errores; las correcciones son bienvenidas.",
+    "language": "Lengua",
+    "headwords": "Entradas"
+  },
+  "word": {
+    "description": "{lhx}: así se dice en lhexian la palabra neerlandesa {nl}.",
+    "headword": "Neerlandés:",
+    "postposition": "El guion indica una posposición: va pegada detrás del sustantivo.",
+    "regional": "Una palabra regional, de cerca",
+    "meaning": "Significado",
+    "glossCredit": "Definición: Open Dutch WordNet, CC BY-SA 4.0.",
+    "translations": "En otras lenguas",
+    "translationsNote": "Estas palabras de búsqueda se emparejaron automáticamente y pueden estar mal. Las correcciones son bienvenidas.",
+    "structure": "Cómo está construida",
+    "braidStart": "Una palabra trenzada. Principio:",
+    "braidEnd": "final:",
+    "accent": "Una palabra con una sola forma conocida, con el acento de:",
+    "sameForm": "La misma palabra también significa",
+    "uses": "Ninguna palabra construida con esta palabra | Una palabra construida con esta palabra | {count} palabras construidas con esta palabra",
+    "showMore": "Mostrar {count} más",
+    "usesCapped": "Se muestran las primeras {shown} de {count}.",
+    "improveTitle": "Mejorar esta palabra",
+    "improveText": "¿Crees que debería ser distinta? Di qué está mal; basta con una cuenta de GitHub. Si sabes git, cambia tú la línea: la palabra vive en {file}.",
+    "improveForm": "Proponer una mejora",
+    "improveEdit": "Editar el archivo",
+    "improveGuidelines": "Lee primero las pautas.",
+    "notFoundTitle": "«{word}» no está en el diccionario",
+    "notFoundText": "Todavía no, al menos. La lengua no está terminada: una palabra que falta es una invitación.",
+    "notFoundSearch": "Buscar «{word}»",
+    "pronunciation": "Suena como",
+    "pronunciationHow": "Cómo se calcula esto",
+    "forms": "Formas",
+    "formsNounMore": "Añadir una posposición",
+    "formsVerbMore": "Todos los tiempos y modos"
+  },
+  "pos": {
+    "noun": "sustantivo",
+    "verb": "verbo",
+    "adj": "adjetivo",
+    "adv": "adverbio",
+    "pronoun": "pronombre",
+    "numeral": "numeral",
+    "postposition": "posposición",
+    "conjunction": "conjunción",
+    "interjection": "interjección",
+    "article": "artículo"
+  },
+  "kind": {
+    "core": "palabra básica, hecha a mano",
+    "braid": "palabra trenzada",
+    "accent": "palabra con acento regional",
+    "suffix": "palabra con una terminación fija",
+    "derived": "derivación",
+    "compound": "compuesto"
+  },
+  "corner": {
+    "north": {
+      "letter": "N",
+      "name": "norte"
+    },
+    "south": {
+      "letter": "S",
+      "name": "sur"
+    },
+    "near": {
+      "letter": "C",
+      "name": "cerca"
+    }
+  },
+  "regionalGroup": {
+    "eten": "Huerto y mesa",
+    "mensen": "Gente",
+    "dingen": "Cosas y lugares",
+    "doen": "Hacer",
+    "hoe": "Cómo son las cosas",
+    "klein": "Palabras pequeñas"
+  },
+  "grammar": {
+    "chain": "Cómo está pegada la palabra",
+    "singular": "singular",
+    "dutchMeanings": "Los significados vienen de la fuente neerlandesa y aún no están traducidos.",
+    "role": {
+      "stem": "raíz",
+      "feminine": "femenino",
+      "plural": "plural",
+      "link": "la regla de la l",
+      "article": "artículo",
+      "postposition": "posposición",
+      "person": "persona",
+      "past": "pasado",
+      "participle": "participio",
+      "progressive": "forma progresiva",
+      "imperative": "imperativo",
+      "optative": "deseo",
+      "infinitive": "verbo entero",
+      "hortative": "propuesta",
+      "ordinal": "ordinal",
+      "quality": "forma una cualidad",
+      "superlative": "superlativo",
+      "independent": "va solo",
+      "word": "palabra"
+    },
+    "article": {
+      "none": "sin artículo",
+      "indefinite": "un, una",
+      "neutral": "el, la",
+      "near": "este, esta",
+      "far": "ese, esa"
+    },
+    "person": {
+      "jo": "yo",
+      "du": "tú",
+      "hen": "él, ella, ello",
+      "nos": "nosotros",
+      "jullos": "vosotros, ustedes",
+      "elyos": "ellos, ellas"
+    },
+    "class": {
+      "do": "Verbo de hacer en -en: lo que haces con las manos, los pies o la boca",
+      "feel": "Verbo de sentir en -on: lo que pasa en la cabeza o en el corazón"
+    },
+    "tense": {
+      "present": "Presente",
+      "past": "Pasado",
+      "perfect": "Perfecto",
+      "pluperfect": "Pluscuamperfecto",
+      "future": "Futuro",
+      "future_perfect": "Futuro perfecto",
+      "conditional": "Condicional",
+      "conditional_perfect": "Condicional perfecto"
+    },
+    "mood": {
+      "imperative": "Imperativo",
+      "prohibition": "Prohibición",
+      "optative": "Deseo",
+      "hortative": "Propuesta",
+      "progressive": "Forma progresiva",
+      "passive": "Pasiva, ahora y en el pasado",
+      "quality": "Como cualidad delante de un sustantivo"
+    },
+    "category": {
+      "pronoun": "pronombre",
+      "possessive": "posesivo",
+      "independent": "posesivo que va solo",
+      "reflexive": "reflexivo y pasiva",
+      "demonstrative": "demostrativo",
+      "question": "palabra interrogativa",
+      "conjunction": "conjunción",
+      "auxiliary": "palabra auxiliar de un tiempo",
+      "existential": "hay, había",
+      "article": "artículo",
+      "negation": "negación",
+      "helper": "auxiliar de la forma progresiva",
+      "name": "el nombre de la lengua"
+    }
+  },
+  "tools": {
+    "kicker": "Usar",
+    "title": "Herramientas",
+    "description": "Conjuga un verbo, construye un sustantivo o una frase entera, cuenta, desmonta una frase, oye dónde cae el acento y pide una traducción aproximada. Todo funciona en tu navegador.",
+    "lead": "Todas funcionan con un mismo motor gramatical y siguen las reglas de la lengua al pie de la letra, que es más de lo que puede decirse de la mayoría de los hablantes de la mayoría de las lenguas. Solo el traductor adivina, y lo dice.",
+    "tryOne": "Prueba:",
+    "result": "Resultado",
+    "notInDictionary": "No está en el diccionario. Las formas siguen las reglas de todos modos.",
+    "conjugator": {
+      "title": "Conjugador",
+      "description": "Todos los tiempos y todos los modos de un verbo. El lhexian tiene un solo verbo irregular, y es el que cabría esperar.",
+      "field": "Un verbo, tal como lo da el diccionario",
+      "fieldHelp": "El verbo entero termina en -en o en -on.",
+      "notAVerb": "Eso no es un verbo entero. Un verbo del lhexian termina en -en (verbos de hacer) o en -on (verbos de sentir).",
+      "irregular": "Este verbo va por su cuenta en el presente, el pasado y el participio.",
+      "presentNote": "La terminación dice quién lo hace, así que el sujeto suele omitirse.",
+      "otherTenses": "Los demás tiempos",
+      "otherTensesNote": "Una sola forma para todos. Nombra el sujeto, porque el verbo ya no lo hace.",
+      "moods": "Modos y formas especiales"
+    },
+    "nounBuilder": {
+      "title": "Constructor de sustantivos",
+      "description": "Raíz, plural, artículo y posposición, pegados en un orden fijo. La regla de la l se muestra allí donde golpea.",
+      "field": "Un sustantivo, tal como lo da el diccionario",
+      "noPostposition": "sin posposición",
+      "feminine": "Femenino",
+      "feminineHelp": "Opcional, y solo para personas.",
+      "notAWord": "Escribe una sola palabra, solo letras.",
+      "linkYes": "La palabra termina en {letter} delante del artículo. Tras una vocal o una r se cuela una l.",
+      "linkNo": "La palabra termina en {letter} delante del artículo. Solo una vocal o una r piden una l, así que no se cuela nada.",
+      "allArticles": "Todos los artículos"
+    },
+    "sentenceBuilder": {
+      "title": "Constructor de frases",
+      "description": "Elige quién, qué, cuándo y qué verbo. La frase sale en el orden del lhexian: el verbo al final, para que nadie prometa nada antes de tiempo.",
+      "verb": "Verbo",
+      "tense": "Tiempo",
+      "whoOrWhat": "Pronombre o sustantivo",
+      "aNoun": "un sustantivo",
+      "none": "ninguno",
+      "noun": "Sustantivo, tal como lo da el diccionario",
+      "adjective": "Cualidad delante (puede quedar vacío)",
+      "dropSubject": "Omitir el sujeto",
+      "dropSubjectHelp": "Solo con un pronombre en presente: ahí la terminación ya dice quién lo hace.",
+      "complementHelp": "Con quién, adónde, para quién. La posposición va pegada detrás de la palabra.",
+      "around": "Cuándo, negación y pregunta",
+      "question": "Pregunta",
+      "noQuestion": "sin pregunta",
+      "yesNo": "sí o no (con {tag})",
+      "negation": "Negación ({word})",
+      "atAll": "En absoluto ({word})",
+      "role": {
+        "question": "Palabra interrogativa",
+        "time": "Cuándo",
+        "subject": "Quién",
+        "complement": "Con quién, adónde",
+        "object": "Qué",
+        "negation": "Negación",
+        "verb": "Verbo",
+        "emphasis": "En absoluto",
+        "tag": "Pregunta"
+      },
+      "buildUp": "La construcción, palabra por palabra",
+      "why": "Por qué así",
+      "analyse": "Desmontar esta frase",
+      "lesson": "Las reglas están en el capítulo 8, Frases.",
+      "notes": {
+        "verbLast": "El verbo va al final. Antes van el tiempo, quién y qué, en ese orden.",
+        "subjectDropped": "El sujeto se omite: la terminación del verbo ya dice quién lo hace.",
+        "subjectNamed": "Fuera del presente, el verbo tiene una sola forma para todos. Por eso se nombra el sujeto.",
+        "thirdPerson": "Tras un sustantivo, el verbo toma la terminación de él, ella o ello, o la de ellos cuando son varios.",
+        "helper": "La palabra auxiliar del tiempo va justo delante del verbo y es la misma para todos.",
+        "negation": "{negation} va justo delante del verbo, y por tanto también delante de la palabra auxiliar.",
+        "atAll": "{atAll} cierra la frase: ni gota, en absoluto.",
+        "yesNo": "Una pregunta de sí o no mantiene el orden de una afirmación. Lleva ¿ delante y {tag} detrás, y termina con un punto.",
+        "questionWord": "La palabra interrogativa va primero. La frase empieza con ¿ y termina con un simple punto."
+      }
+    },
+    "numbers": {
+      "title": "Números",
+      "description": "De cifras a lhexian y vuelta, con ordinales y el reloj.",
+      "toWords": "De cifras a lhexian",
+      "digits": "Un número",
+      "notANumber": "Escribe un número entero, solo cifras.",
+      "notSettled": "El lhexian cuenta según las reglas hasta {largest}, y tiene palabras para cien, mil y un millón. Cómo se dicen los números intermedios aún no está decidido. Quien lo decida puede abrir un pull request.",
+      "toDigits": "De lhexian a cifras",
+      "words": "Un número o un ordinal en lhexian",
+      "notRead": "Eso no es un número en lhexian.",
+      "clock": "El reloj",
+      "hour": "Hora",
+      "half": "y media",
+      "clockNote": "La media hora se suma a la hora: las tres y media son, literalmente, tres y media. El lhexian aún no tiene manera de decir los minutos intermedios."
+    },
+    "analyser": {
+      "title": "Analizador",
+      "description": "Pega una frase en lhexian y mira, palabra por palabra, cuál es la palabra base y qué se le ha pegado.",
+      "field": "Una frase en lhexian",
+      "fieldHelp": "Como máximo {count} palabras cada vez.",
+      "submit": "Desmontar",
+      "or": "o",
+      "unknown": "No reconocida. Puede ser un nombre, un error al teclear o una palabra que la lengua aún no tiene.",
+      "empty": "Ahí no hay ninguna palabra."
+    },
+    "pronunciation": {
+      "title": "Pronunciación",
+      "description": "Dónde cae el acento y cómo suena una palabra, calculado a partir de las reglas. Aún no hay grabaciones.",
+      "field": "Una palabra o una frase en lhexian",
+      "respelling": "En ortografía neerlandesa",
+      "ipa": "IPA, aproximado",
+      "empty": "Escribe una palabra.",
+      "stressTitle": "El acento en tres pasos",
+      "stress1": "{suffix} siempre lleva el acento.",
+      "stress2": "Si no, lo lleva una vocal escrita doble (aa, ee, oo, ie).",
+      "stress3": "Si no, cae en la penúltima sílaba. Pega algo detrás y el acento se desplaza con ello.",
+      "soundsTitle": "Letras que suenan distinto",
+      "soundsNote": "Todas las demás letras se leen como en neerlandés. Las pistas nombran una palabra neerlandesa con el mismo sonido.",
+      "letters": "Escrito",
+      "soundsLike": "Suena como"
+    },
+    "translator": {
+      "title": "Traductor",
+      "description": "De neerlandés a lhexian y vuelta, sin servidor. Busca las palabras, pone el verbo al final y pega lo que hay que pegar. No entiende nada.",
+      "rough": "traducción aproximada",
+      "wordForWord": "palabra por palabra, en el orden del lhexian",
+      "toLhexian": "Neerlandés → lhexian",
+      "toDutch": "Lhexian → neerlandés",
+      "swap": "Invertir",
+      "field": "Tu texto",
+      "helpDutch": "Neerlandés, como máximo {count} caracteres. Las frases cortas y enteras funcionan mejor.",
+      "helpLhexian": "Lhexian, como máximo {count} palabras.",
+      "submit": "Traducir",
+      "dropSubject": "Omitir el sujeto donde la terminación ya dice quién lo hace",
+      "empty": "Escribe algo que traducir.",
+      "analyse": "Desmontar la traducción",
+      "analyseAll": "Ver todas las lecturas en el analizador",
+      "missingTitle": "No encontradas",
+      "missingText": "Estas palabras no están en el diccionario. En la frase aparecen entre corchetes, sin traducir.",
+      "propose": "Proponer {word}",
+      "pieces": "Palabra por palabra",
+      "notFound": "no encontrada",
+      "fromPhrasebook": "de la guía de conversación",
+      "name": "nombre, sin traducir",
+      "also": "O:",
+      "leftOut": "Sin palabra propia en la traducción:",
+      "cut": "El resto se ha omitido: como máximo {count} palabras cada vez.",
+      "did": "Lo que hizo el traductor",
+      "notes": {
+        "phrase": "Esta frase está en la guía de conversación y se ha tomado de ella tal cual.",
+        "verbLast": "El verbo va al final.",
+        "copula": "«Ser» se cae en presente.",
+        "article": "El artículo va pegado detrás del sustantivo.",
+        "postposition": "La preposición se ha vuelto posposición y va pegada detrás de su palabra.",
+        "helper": "La palabra auxiliar del tiempo va justo delante del verbo y es la misma para todos.",
+        "negation": "{negation} va justo delante del verbo, o delante de lo que se niega cuando no hay verbo.",
+        "question": "Una pregunta empieza con ¿ y termina con un punto. Una pregunta de sí o no lleva {tag} al final.",
+        "existential": "«Hay» es {existential}, y va primero.",
+        "possession": "La posesión no necesita palabrita: primero lo poseído, luego el poseedor. «Mío» es una sola palabra.",
+        "passive": "La pasiva es {passive} con el verbo. Quien lo hace lleva -{agent}.",
+        "command": "Una orden empieza por el verbo, como raíz desnuda.",
+        "subjectDropped": "El sujeto se omite: la terminación del verbo ya dice quién lo hace."
+      },
+      "limitsTitle": "Lo que no sabe hacer",
+      "limits": "El traductor conoce las palabras y las reglas, no lo que quieres decir. Toma las expresiones al pie de la letra, separa los verbos separables y, de una palabra con dos significados, elige uno, no necesariamente el tuyo. Úsalo para empezar y comprueba el resultado con el analizador o con las lecciones. Quien lo ponga en un tatuaje sin comprobarlo lo hace por su cuenta y riesgo.",
+      "dutchOnly": "Por ahora el traductor lee y escribe neerlandés: el diccionario se mantiene en neerlandés, y las demás lenguas solo tienen palabras de búsqueda."
+    }
+  },
+  "copy": {
+    "label": "Copiar {text}",
+    "done": "Copiado"
+  },
+  "audio": {
+    "listen": "Escuchar {text}",
+    "stop": "Detener la grabación"
+  },
+  "learn": {
+    "kicker": "Aprender",
+    "title": "Aprender lhexian",
+    "description": "Un curso en trece capítulos cortos, con palabras de cerca, palabrotas, charla suelta y una hoja de trucos.",
+    "lead": "Trece capítulos cortos, desde tu primer saludo hasta frases enteras que quieren decir algo. La mayoría de los lectores llega al final.",
+    "notTranslated": "{language}: las lecciones aún no se han traducido. Se muestran en: {shown}.",
+    "helpTranslate": "Ayuda a traducirlas.",
+    "start": "Empieza aquí",
+    "course": "Los capítulos",
+    "extras": "Más allá del curso",
+    "chapter": "Capítulo {number}",
+    "progress": "{done} de {total} hechos",
+    "done": "Hecho",
+    "markDone": "Marcar como hecho",
+    "progressNote": "Se guarda en tu navegador. Nadie más se entera.",
+    "otherLessons": "Otras lecciones",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "print": "Imprimir la hoja de trucos",
+    "rude": "Grosero",
+    "wordOfTheDay": "Palabra del día"
+  },
+  "warning": {
+    "title": "Antes de seguir leyendo",
+    "text": "En esta página se dicen palabrotas, en lhexian y en traducción. Solo tienes que decir que sí una vez; tu navegador lo recuerda y nadie más se entera.",
+    "accept": "Enséñamelo",
+    "back": "Volver al curso"
+  },
+  "phrasebook": {
+    "kicker": "Decir",
+    "title": "Guía de conversación",
+    "description": "Lo que se dice primero: saludar, mantener la cortesía, conocer a alguien, pedir y marcharse. Con cómo suena.",
+    "lead": "Las frases que te bastan para pasar una primera velada. Repítelas tal cual; la gramática puede esperar hasta el capítulo 3.",
+    "pronunciation": "Pronunciación",
+    "dutchOnly": "Las traducciones están en neerlandés por ahora. La pronunciación se escribe a la neerlandesa, con la sílaba acentuada en mayúsculas."
+  },
+  "expressions": {
+    "section": {
+      "expletives": "Exabruptos, de lo leve a lo irreparable",
+      "insults": "Insultos",
+      "curses": "Maldiciones",
+      "shrugs": "Encogimientos de hombros",
+      "fillers": "Muletillas"
+    },
+    "strength": "Fuerza {strength} de {strongest}"
+  },
+  "exercises": {
+    "title": "Ejercicios",
+    "intro": "{count} preguntas, hechas en el acto a partir de las reglas, las listas de palabras y las frases del manual. Cada ronda es distinta.",
+    "start": "Empezar",
+    "again": "Otra ronda",
+    "failed": "La lista de palabras no se ha cargado. Inténtalo de nuevo en un momento.",
+    "position": "Pregunta {position} de {total}",
+    "ask": {
+      "present": "Presente, para: {person}",
+      "tense": "Pon el verbo en este tiempo: {tense}",
+      "mood": "Da esta forma: {mood}",
+      "noun": "Pega esto a la palabra:",
+      "number": "Escribe este número en lhexian",
+      "digits": "Escribe este número en cifras",
+      "word": "¿Cómo se dice esto en lhexian?",
+      "meaning": "¿Qué significa esto?",
+      "sentence": "Traduce al lhexian"
+    },
+    "answer": "Tu respuesta",
+    "insert": "Insertar la letra {letter}",
+    "check": "Comprobar",
+    "right": "Correcto.",
+    "wrong": "No del todo. Es:",
+    "manualSays": "El manual lo dice así:",
+    "otherWays": "Un sujeto omitido o nombrado también puede ser correcto. El manual da una manera.",
+    "next": "Siguiente",
+    "finish": "Ver la puntuación",
+    "score": "{right} de {total} bien."
+  },
+  "flashcards": {
+    "kicker": "Practicar",
+    "title": "Tarjetas de memoria",
+    "description": "Tarjetas de memoria con repetición espaciada para las palabras básicas, las palabras de cerca y la guía de conversación. Tu progreso se queda en tu navegador.",
+    "lead": "Una tarjeta que sabías vuelve más tarde, y cada vez más tarde aún. Una tarjeta que no sabías vuelve hoy. Ese es todo el método.",
+    "decks": "Mazos",
+    "deck": {
+      "core": "Palabras básicas",
+      "regional": "De cerca",
+      "phrasebook": "Guía de conversación"
+    },
+    "summary": "{due} pendientes · {fresh} nuevas · {known} sabidas",
+    "direction": "Mostrar primero el significado",
+    "start": "Empezar con {count} tarjetas",
+    "nothing": "No hay nada pendiente en este mazo. Vuelve mañana.",
+    "left": "quedan {count}",
+    "turn": "Dar la vuelta a la tarjeta",
+    "again": "Todavía no",
+    "known": "La sabía",
+    "done": "Eso ha sido la sesión.",
+    "another": "Otra sesión",
+    "reset": "Olvidar este mazo",
+    "resetConfirm": "¿Olvidar todo lo que has aprendido en este mazo? No se puede deshacer.",
+    "loading": "Barajando las tarjetas…",
+    "failed": "Las tarjetas no se han cargado. Inténtalo de nuevo en un momento."
+  },
+  "contribute": {
+    "kicker": "Es de todos",
+    "onThisPage": "En esta página",
+    "notTranslated": "{language}: esta página aún no se ha traducido del todo. Una parte se muestra en: {shown}.",
+    "forms": {
+      "label": "Los formularios",
+      "newWord": "Proponer una palabra",
+      "improvement": "Mejorar una palabra",
+      "siteBug": "Informar de un error en el sitio"
+    }
+  },
+  "downloads": {
+    "kicker": "En papel",
+    "title": "Descargas",
+    "description": "El manual y el diccionario en PDF: por separado o en un solo archivo. Se reconstruyen cada vez que cambia la lengua.",
+    "lead": "Para quienes prefieren hojear a desplazarse. Los PDF se reconstruyen con cada cambio, a partir de las mismas fuentes que este sitio, así que nunca se quedan atrás.",
+    "dutchOnly": "Los PDF están en neerlandés.",
+    "edition": "Versión {version}, {date}",
+    "pages": "{count} páginas",
+    "download": "Descargar",
+    "downloadFile": "Descargar {title} (PDF, {size})",
+    "kind": {
+      "manual": "Todas las lecciones: pronunciación, gramática, frases, ejercicios, las palabras de cerca, la hoja de trucos y la lista de palabras básicas.",
+      "dictionary": "Cada entrada neerlandesa con su clase de palabra, su palabra en lhexian y una definición breve. En letra muy pequeña.",
+      "combined": "El manual y el diccionario en un solo archivo, con numeración de páginas continua."
+    },
+    "licenceTitle": "Lo que puedes hacer con ellos",
+    "licence": "Lo que quieras. El manual y las palabras del lhexian son de todos (CC0). Las definiciones breves del diccionario proceden de Open Dutch WordNet y tienen licencia CC BY-SA 4.0: quien redistribuya el diccionario mantiene esa licencia y la atribución.",
+    "missing": "Los PDF aún no se han generado aquí. Aparecerán la próxima vez que se publique el sitio."
+  },
+  "about": {
+    "kicker": "Sobre este sitio"
+  }
+}

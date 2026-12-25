@@ -39,6 +39,40 @@ test.describe('home page', () => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/nl$/)
   })
 
+  test('lists every interface language in the chooser, under its own name', async ({ page }) => {
+    await page.goto('/en')
+    await page.getByRole('button', { name: /Choose a language/ }).click()
+    const names = await page.getByRole('menuitem').allTextContents()
+    expect(names.map(name => name.trim())).toEqual(expect.arrayContaining(['Deutsch', 'English', 'Français', 'Nederlands']))
+    expect(names.length).toBeGreaterThanOrEqual(5)
+  })
+
+  for (const [code, start, notice] of [
+    ['de', 'Wo du anfängst', /Auf Deutsch gibt es die Lektionen noch nicht/],
+    ['es', 'Por dónde empezar', /las lecciones aún no se han traducido/],
+    ['fr', 'Par où commencer', /n’ont pas encore été traduites/],
+  ] as const) {
+    test(`speaks ${code}: the interface in that language, the brand line in English`, async ({ page }) => {
+      await page.goto(`/${code}`)
+
+      await expect(page.locator('html')).toHaveAttribute('lang', code)
+      await expect(page.getByText(BRAND_LINE, { exact: true })).toBeVisible()
+      await expect(page.getByRole('navigation', { name: start })).toBeVisible()
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', new RegExp(`/${code}$`))
+      await expect(page.locator(`link[rel="alternate"][hreflang="${code}"]`)).toHaveAttribute('href', new RegExp(`/${code}$`))
+      await expectAccessible(page)
+    })
+
+    test(`speaks ${code}: a lesson that is not translated is shown in English, and says so`, async ({ page }) => {
+      await page.goto(`/${code}/learn/nouns`)
+
+      await expect(page.getByRole('heading', { level: 1, name: 'The noun' })).toBeVisible()
+      await expect(page.locator('.lesson')).toHaveAttribute('lang', 'en')
+      await expect(page.getByText(notice)).toBeVisible()
+      await expectAccessible(page)
+    })
+  }
+
   test('switches language and stays on the same page', async ({ page }) => {
     await page.goto('/en')
     await page.getByRole('button', { name: /Choose a language/ }).click()

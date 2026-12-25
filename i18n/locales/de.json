@@ -1,0 +1,545 @@
+{
+  "site": {
+    "languageName": "Lhexian",
+    "description": "Lerne Lhexian, eine konstruierte Sprache, die allen gehört: Schlag Wörter nach, folge den Lektionen, übe und bau mit."
+  },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen",
+    "chooseLanguage": "Wähle eine Sprache. Aktuelle Sprache: {current}"
+  },
+  "home": {
+    "beginning": "Version {version} ist ein Anfang, keine fertige Sprache. Alle dürfen mitbauen.",
+    "entries": "Wo du anfängst",
+    "learn": {
+      "title": "Lernen",
+      "text": "Dreizehn kurze Kapitel, Übungen und Karteikarten."
+    },
+    "lookup": {
+      "title": "Nachschlagen",
+      "text": "Das Wörterbuch, der Sprachführer und Werkzeuge, die konjugieren, bauen und zählen."
+    },
+    "contribute": {
+      "title": "Mitmachen",
+      "text": "Ein neues Wort, eine Korrektur, eine Übersetzung. Eine Erlaubnis brauchst du nicht."
+    }
+  },
+  "footer": {
+    "everyone": "Lhexian gehört allen. Kein Eigentümer, keine Erlaubnis nötig.",
+    "languageVersion": "Sprachversion {version}",
+    "source": "Quellcode",
+    "licences": "Quellen und Lizenzen",
+    "privacy": "Datenschutz",
+    "contact": "Kontakt"
+  },
+  "error": {
+    "notFoundTitle": "Diese Seite steht nicht auf der Karte",
+    "notFoundText": "Lhexia auch nicht, und das hat noch niemanden aufgehalten. Die Seite, die du suchst, gibt es nicht, oder sie ist umgezogen, ohne Bescheid zu sagen.",
+    "genericTitle": "Etwas ist auf Grund gelaufen",
+    "genericText": "Ein unerwarteter Fehler ist aufgetreten. Versuch es gleich noch einmal.",
+    "home": "Zurück zum Anfang"
+  },
+  "nav": {
+    "dictionary": "Wörterbuch",
+    "tools": "Werkzeuge",
+    "learn": "Lernen",
+    "phrasebook": "Sprachführer",
+    "story": "Die Geschichte",
+    "downloads": "Downloads",
+    "contribute": "Mitmachen"
+  },
+  "search": {
+    "title": "Im Wörterbuch suchen",
+    "open": "Suchen",
+    "submit": "Nachschlagen",
+    "placeholder": "Ein Wort auf Lhexian oder in deiner eigenen Sprache",
+    "hint": "Tippe ein Wort. Lhexian und deine eigene Sprache werden gleichzeitig durchsucht.",
+    "results": "Ergebnisse",
+    "searching": "Suche läuft…",
+    "nothing": "Nichts gefunden für „{query}“.",
+    "failed": "Das Wörterbuch konnte nicht geladen werden. Prüfe deine Verbindung und versuch es noch einmal.",
+    "allResults": "Alle Ergebnisse für „{query}“",
+    "approximate": "ungefährer Treffer",
+    "matchedAutomatically": "{language}, automatisch zugeordnet",
+    "count": "Keine Ergebnisse | Ein Ergebnis | {count} Ergebnisse",
+    "formOf": "{form} ist eine Form von",
+    "baseWords": "Grundwort",
+    "baseOf": "Grundwort von {form}",
+    "propose": "Dieses Wort vorschlagen"
+  },
+  "dictionary": {
+    "kicker": "Nachschlagen",
+    "title": "Wörterbuch",
+    "description": "Schlag ein Wort auf Lhexian, auf Niederländisch oder in einer von sechs weiteren Sprachen nach. Eine Viertelmillion Stichwörter, und Platz für mehr.",
+    "lead": "Ein Feld für alles. Tippe Lhexian oder deine eigene Sprache; das Wörterbuch findet selbst heraus, was was ist.",
+    "searchLanguage": "Deine Sprache",
+    "coverageAll": "{language} deckt alle {count} Stichwörter ab.",
+    "coveragePart": "{language} deckt {count} von {total} Stichwörtern ab ({share}). Den Rest findest du nur auf Niederländisch.",
+    "searchDutchInstead": "Stattdessen auf Niederländisch suchen",
+    "missingWord": "Die Sprache ist nicht fertig. Fehlt ein Wort, darfst du es hinzufügen.",
+    "tryThese": "Keine Ahnung, wo du anfangen sollst? Probier eines von diesen.",
+    "coverageTitle": "Was jede Sprache abdeckt",
+    "coverageText": "Das Wörterbuch ist auf niederländischen Stichwörtern aufgebaut. Die Suchwörter in anderen Sprachen wurden automatisch zugeordnet und decken nur einen Teil ab. Sie enthalten Fehler; Korrekturen sind willkommen.",
+    "language": "Sprache",
+    "headwords": "Stichwörter"
+  },
+  "word": {
+    "description": "{lhx} ist Lhexian für das niederländische Wort {nl}.",
+    "headword": "Niederländisch:",
+    "postposition": "Der Bindestrich kennzeichnet eine Postposition: Sie wird hinten an das Nomen geklebt.",
+    "regional": "Ein regionales Wort, aus der Nähe",
+    "meaning": "Bedeutung",
+    "glossCredit": "Definition: Open Dutch WordNet, CC BY-SA 4.0.",
+    "translations": "In anderen Sprachen",
+    "translationsNote": "Diese Suchwörter wurden automatisch zugeordnet und können falsch sein. Korrekturen sind willkommen.",
+    "structure": "Wie es gebaut ist",
+    "braidStart": "Ein Flechtwort. Anfang:",
+    "braidEnd": "Ende:",
+    "accent": "Ein Wort mit einer bekannten Form, im Zungenschlag von:",
+    "sameForm": "Dasselbe Wort bedeutet auch",
+    "uses": "Keine Wörter, die mit diesem Wort gebaut sind | Ein Wort, das mit diesem Wort gebaut ist | {count} Wörter, die mit diesem Wort gebaut sind",
+    "showMore": "{count} weitere zeigen",
+    "usesCapped": "Zu sehen sind die ersten {shown} von {count}.",
+    "improveTitle": "Dieses Wort verbessern",
+    "improveText": "Findest du, es sollte anders sein? Sag, was nicht stimmt; ein GitHub-Konto genügt. Wenn du git kennst, ändere die Zeile selbst: Das Wort steht in {file}.",
+    "improveForm": "Eine Verbesserung vorschlagen",
+    "improveEdit": "Die Datei bearbeiten",
+    "improveGuidelines": "Lies zuerst die Richtlinien.",
+    "notFoundTitle": "„{word}“ steht nicht im Wörterbuch",
+    "notFoundText": "Noch nicht, jedenfalls. Die Sprache ist nicht fertig: Ein fehlendes Wort ist eine Einladung.",
+    "notFoundSearch": "Nach „{word}“ suchen",
+    "pronunciation": "Klingt wie",
+    "pronunciationHow": "Wie das ermittelt wird",
+    "forms": "Formen",
+    "formsNounMore": "Eine Postposition anhängen",
+    "formsVerbMore": "Alle Zeiten und Modi"
+  },
+  "pos": {
+    "noun": "Nomen",
+    "verb": "Verb",
+    "adj": "Adjektiv",
+    "adv": "Adverb",
+    "pronoun": "Pronomen",
+    "numeral": "Zahlwort",
+    "postposition": "Postposition",
+    "conjunction": "Konjunktion",
+    "interjection": "Interjektion",
+    "article": "Artikel"
+  },
+  "kind": {
+    "core": "Kernwort, von Hand gemacht",
+    "braid": "Flechtwort",
+    "accent": "Wort mit Zungenschlag",
+    "suffix": "Wort mit fester Endung",
+    "derived": "Ableitung",
+    "compound": "Zusammensetzung"
+  },
+  "corner": {
+    "north": {
+      "letter": "N",
+      "name": "Nord"
+    },
+    "south": {
+      "letter": "S",
+      "name": "Süd"
+    },
+    "near": {
+      "letter": "U",
+      "name": "um die Ecke"
+    }
+  },
+  "regionalGroup": {
+    "eten": "Garten und Tisch",
+    "mensen": "Leute",
+    "dingen": "Dinge und Orte",
+    "doen": "Tun",
+    "hoe": "Wie etwas ist",
+    "klein": "Kleine Wörter"
+  },
+  "grammar": {
+    "chain": "Wie das Wort zusammengeklebt ist",
+    "singular": "Singular",
+    "dutchMeanings": "Die Bedeutungen stammen aus der niederländischen Quelle und sind noch nicht übersetzt.",
+    "role": {
+      "stem": "Stamm",
+      "feminine": "feminin",
+      "plural": "Plural",
+      "link": "die l-Regel",
+      "article": "Artikel",
+      "postposition": "Postposition",
+      "person": "Person",
+      "past": "Vergangenheit",
+      "participle": "Partizip",
+      "progressive": "Verlaufsform",
+      "imperative": "Imperativ",
+      "optative": "Wunsch",
+      "infinitive": "ganzes Verb",
+      "hortative": "Vorschlag",
+      "ordinal": "Ordnungszahl",
+      "quality": "macht eine Eigenschaft",
+      "superlative": "Superlativ",
+      "independent": "steht für sich",
+      "word": "Wort"
+    },
+    "article": {
+      "none": "kein Artikel",
+      "indefinite": "ein, eine",
+      "neutral": "der, die, das",
+      "near": "dieser, diese, dieses",
+      "far": "jener, jene, jenes"
+    },
+    "person": {
+      "jo": "ich",
+      "du": "du",
+      "hen": "er, sie, es",
+      "nos": "wir",
+      "jullos": "ihr",
+      "elyos": "sie"
+    },
+    "class": {
+      "do": "Tu-Verb auf -en: was du mit Händen, Füßen oder Mund tust",
+      "feel": "Fühl-Verb auf -on: was in Kopf oder Herz geschieht"
+    },
+    "tense": {
+      "present": "Präsens",
+      "past": "Präteritum",
+      "perfect": "Perfekt",
+      "pluperfect": "Plusquamperfekt",
+      "future": "Futur",
+      "future_perfect": "Futur II",
+      "conditional": "Konditional",
+      "conditional_perfect": "Konditional II"
+    },
+    "mood": {
+      "imperative": "Imperativ",
+      "prohibition": "Verbot",
+      "optative": "Wunsch",
+      "hortative": "Vorschlag",
+      "progressive": "Verlaufsform",
+      "passive": "Passiv, jetzt und in der Vergangenheit",
+      "quality": "Als Eigenschaft vor einem Nomen"
+    },
+    "category": {
+      "pronoun": "Pronomen",
+      "possessive": "Possessivpronomen",
+      "independent": "Possessivpronomen, das für sich steht",
+      "reflexive": "reflexiv und Passiv",
+      "demonstrative": "Demonstrativpronomen",
+      "question": "Fragewort",
+      "conjunction": "Konjunktion",
+      "auxiliary": "Hilfswort einer Zeit",
+      "existential": "es gibt, es gab",
+      "article": "Artikel",
+      "negation": "Verneinung",
+      "helper": "Hilfswort der Verlaufsform",
+      "name": "der Name der Sprache"
+    }
+  },
+  "tools": {
+    "kicker": "Benutzen",
+    "title": "Werkzeuge",
+    "description": "Konjugiere ein Verb, baue ein Nomen oder einen ganzen Satz, zähle, zerlege einen Satz, höre, wo die Betonung liegt, und bitte um eine grobe Übersetzung. Alles läuft in deinem Browser.",
+    "lead": "Sie laufen alle auf derselben Grammatik-Engine und befolgen die Regeln der Sprache buchstabengetreu, was mehr ist, als man von den meisten Sprechern der meisten Sprachen behaupten kann. Nur der Übersetzer rät, und sagt das auch.",
+    "tryOne": "Probier:",
+    "result": "Ergebnis",
+    "notInDictionary": "Steht nicht im Wörterbuch. Die Formen folgen trotzdem den Regeln.",
+    "conjugator": {
+      "title": "Konjugator",
+      "description": "Jede Zeit und jeder Modus eines Verbs. Lhexian hat ein einziges unregelmäßiges Verb, und es ist das, das du erwartest.",
+      "field": "Ein Verb, wie es im Wörterbuch steht",
+      "fieldHelp": "Das ganze Verb endet auf -en oder -on.",
+      "notAVerb": "Das ist kein ganzes Verb. Ein lhexianisches Verb endet auf -en (Tu-Verben) oder -on (Fühl-Verben).",
+      "irregular": "Dieses Verb geht im Präsens, im Präteritum und im Partizip seinen eigenen Weg.",
+      "presentNote": "Die Endung sagt, wer es tut, deshalb wird das Subjekt meist weggelassen.",
+      "otherTenses": "Die anderen Zeiten",
+      "otherTensesNote": "Eine Form für alle. Nenne das Subjekt, denn das Verb tut es nicht mehr.",
+      "moods": "Modi und besondere Formen"
+    },
+    "nounBuilder": {
+      "title": "Nomenbauer",
+      "description": "Stamm, Plural, Artikel und Postposition, in fester Reihenfolge angeklebt. Die l-Regel wird dort gezeigt, wo sie zuschlägt.",
+      "field": "Ein Nomen, wie es im Wörterbuch steht",
+      "noPostposition": "keine Postposition",
+      "feminine": "Feminin",
+      "feminineHelp": "Freiwillig, und nur bei Personen.",
+      "notAWord": "Tippe ein einzelnes Wort, nur Buchstaben.",
+      "linkYes": "Das Wort endet vor dem Artikel auf {letter}. Nach einem Vokal oder r schiebt sich ein l dazwischen.",
+      "linkNo": "Das Wort endet vor dem Artikel auf {letter}. Nur ein Vokal oder r verlangt ein l, also schiebt sich nichts dazwischen.",
+      "allArticles": "Alle Artikel"
+    },
+    "sentenceBuilder": {
+      "title": "Satzbauer",
+      "description": "Wähle wer, was, wann und welches Verb. Der Satz kommt in der lhexianischen Reihenfolge heraus: das Verb zuletzt, damit niemand zu früh etwas verspricht.",
+      "verb": "Verb",
+      "tense": "Zeit",
+      "whoOrWhat": "Pronomen oder Nomen",
+      "aNoun": "ein Nomen",
+      "none": "keines",
+      "noun": "Nomen, wie es im Wörterbuch steht",
+      "adjective": "Eigenschaft davor (darf leer bleiben)",
+      "dropSubject": "Subjekt weglassen",
+      "dropSubjectHelp": "Nur bei einem Pronomen im Präsens: Dort sagt die Endung schon, wer es tut.",
+      "complementHelp": "Mit wem, wohin, für wen. Die Postposition wird hinten an das Wort geklebt.",
+      "around": "Wann, Verneinung und Frage",
+      "question": "Frage",
+      "noQuestion": "keine Frage",
+      "yesNo": "ja oder nein (mit {tag})",
+      "negation": "Verneinung ({word})",
+      "atAll": "Überhaupt nicht ({word})",
+      "role": {
+        "question": "Fragewort",
+        "time": "Wann",
+        "subject": "Wer",
+        "complement": "Mit wem, wohin",
+        "object": "Was",
+        "negation": "Verneinung",
+        "verb": "Verb",
+        "emphasis": "Überhaupt nicht",
+        "tag": "Frage"
+      },
+      "buildUp": "Der Aufbau, Wort für Wort",
+      "why": "Warum so",
+      "analyse": "Diesen Satz zerlegen",
+      "lesson": "Die Regeln stehen in Kapitel 8, Sätze.",
+      "notes": {
+        "verbLast": "Das Verb steht am Ende. Davor kommen Zeit, wer und was, in dieser Reihenfolge.",
+        "subjectDropped": "Das Subjekt ist weggelassen: Die Endung des Verbs sagt schon, wer es tut.",
+        "subjectNamed": "Außerhalb des Präsens hat das Verb eine Form für alle. Deshalb wird das Subjekt genannt.",
+        "thirdPerson": "Nach einem Nomen bekommt das Verb die Endung von er, sie oder es, oder die von sie, wenn es mehrere sind.",
+        "helper": "Das Hilfswort der Zeit steht direkt vor dem Verb und ist für alle gleich.",
+        "negation": "{negation} steht unmittelbar vor dem Verb, also auch vor dem Hilfswort.",
+        "atAll": "{atAll} schließt den Satz ab: kein bisschen, überhaupt nicht.",
+        "yesNo": "Eine Ja-Nein-Frage behält die Reihenfolge einer Aussage. Sie bekommt ¿ davor und {tag} dahinter und endet mit einem Punkt.",
+        "questionWord": "Ein Fragewort steht am Anfang. Der Satz beginnt mit ¿ und endet mit einem gewöhnlichen Punkt."
+      }
+    },
+    "numbers": {
+      "title": "Zahlen",
+      "description": "Von Ziffern zu Lhexian und zurück, mit Ordnungszahlen und der Uhr.",
+      "toWords": "Von Ziffern zu Lhexian",
+      "digits": "Eine Zahl",
+      "notANumber": "Tippe eine ganze Zahl, nur Ziffern.",
+      "notSettled": "Lhexian zählt nach Regel bis {largest} und hat Wörter für hundert, tausend und eine Million. Wie man die Zahlen dazwischen sagt, ist noch nicht festgelegt. Wer es festlegt, darf einen Pull Request öffnen.",
+      "toDigits": "Von Lhexian zu Ziffern",
+      "words": "Eine Zahl oder eine Ordnungszahl auf Lhexian",
+      "notRead": "Das ist keine lhexianische Zahl.",
+      "clock": "Die Uhr",
+      "hour": "Stunde",
+      "half": "und eine halbe",
+      "clockNote": "Eine halbe Stunde zählt auf die Stunde obendrauf: halb vier ist drei und eine halbe. Für die Minuten dazwischen hat Lhexian noch keine Ausdrucksweise."
+    },
+    "analyser": {
+      "title": "Zerleger",
+      "description": "Füge einen lhexianischen Satz ein und sieh Wort für Wort, was das Grundwort ist und was daran geklebt wurde.",
+      "field": "Ein Satz auf Lhexian",
+      "fieldHelp": "Höchstens {count} Wörter auf einmal.",
+      "submit": "Zerlegen",
+      "or": "oder",
+      "unknown": "Nicht erkannt. Es kann ein Name sein, ein Tippfehler oder ein Wort, das die Sprache noch nicht hat.",
+      "empty": "Da steht kein Wort drin."
+    },
+    "pronunciation": {
+      "title": "Aussprache",
+      "description": "Wo die Betonung liegt und wie ein Wort klingt, aus den Regeln ermittelt. Aufnahmen gibt es noch keine.",
+      "field": "Ein Wort oder ein Satz auf Lhexian",
+      "respelling": "In niederländischer Schreibweise",
+      "ipa": "IPA, ungefähr",
+      "empty": "Tippe ein Wort.",
+      "stressTitle": "Die Betonung in drei Schritten",
+      "stress1": "{suffix} trägt immer die Betonung.",
+      "stress2": "Sonst trägt sie ein Vokal, der doppelt geschrieben wird (aa, ee, oo, ie).",
+      "stress3": "Sonst liegt sie auf der vorletzten Silbe. Kleb etwas an, und die Betonung wandert mit.",
+      "soundsTitle": "Buchstaben, die anders klingen",
+      "soundsNote": "Alle anderen Buchstaben werden wie im Niederländischen gelesen. Die Hinweise nennen ein niederländisches Wort mit demselben Laut.",
+      "letters": "Geschrieben",
+      "soundsLike": "Klingt wie"
+    },
+    "translator": {
+      "title": "Übersetzer",
+      "description": "Von Niederländisch zu Lhexian und zurück, ohne Server. Er schlägt die Wörter nach, stellt das Verb ans Ende und klebt an, was angeklebt werden muss. Er versteht nichts.",
+      "rough": "grobe Übersetzung",
+      "wordForWord": "Wort für Wort, in der Reihenfolge des Lhexian",
+      "toLhexian": "Niederländisch → Lhexian",
+      "toDutch": "Lhexian → Niederländisch",
+      "swap": "Umdrehen",
+      "field": "Dein Text",
+      "helpDutch": "Niederländisch, höchstens {count} Zeichen. Kurze, ganze Sätze gehen am besten.",
+      "helpLhexian": "Lhexian, höchstens {count} Wörter.",
+      "submit": "Übersetzen",
+      "dropSubject": "Subjekt weglassen, wo die Endung schon sagt, wer es tut",
+      "empty": "Tippe etwas zum Übersetzen.",
+      "analyse": "Die Übersetzung zerlegen",
+      "analyseAll": "Jede Lesart im Zerleger ansehen",
+      "missingTitle": "Nicht gefunden",
+      "missingText": "Diese Wörter stehen nicht im Wörterbuch. Im Satz stehen sie in Klammern, unübersetzt.",
+      "propose": "{word} vorschlagen",
+      "pieces": "Wort für Wort",
+      "notFound": "nicht gefunden",
+      "fromPhrasebook": "aus dem Sprachführer",
+      "name": "Name, unübersetzt",
+      "also": "Oder:",
+      "leftOut": "Ohne eigenes Wort in der Übersetzung:",
+      "cut": "Der Rest wurde weggelassen: höchstens {count} Wörter auf einmal.",
+      "did": "Was der Übersetzer getan hat",
+      "notes": {
+        "phrase": "Dieser Satz steht im Sprachführer und wurde unverändert von dort übernommen.",
+        "verbLast": "Das Verb steht am Ende.",
+        "copula": "„Sein“ fällt im Präsens weg.",
+        "article": "Der Artikel wird hinten an das Nomen geklebt.",
+        "postposition": "Die Präposition ist zur Postposition geworden und wird hinten an ihr Wort geklebt.",
+        "helper": "Das Hilfswort der Zeit steht direkt vor dem Verb und ist für alle gleich.",
+        "negation": "{negation} steht unmittelbar vor dem Verb, oder vor dem, was verneint wird, wenn es kein Verb gibt.",
+        "question": "Eine Frage beginnt mit ¿ und endet mit einem Punkt. Eine Ja-Nein-Frage bekommt {tag} ans Ende.",
+        "existential": "„Es gibt“ ist {existential}, und es steht am Anfang.",
+        "possession": "Besitz braucht kein kleines Wort: erst das, was jemandem gehört, dann der Besitzer. „Meins“ ist ein einziges Wort.",
+        "passive": "Das Passiv ist {passive} mit dem Verb. Wer es tut, bekommt -{agent}.",
+        "command": "Ein Befehl beginnt mit dem Verb, als bloßem Stamm.",
+        "subjectDropped": "Das Subjekt ist weggelassen: Die Endung des Verbs sagt schon, wer es tut."
+      },
+      "limitsTitle": "Was er nicht kann",
+      "limits": "Der Übersetzer kennt die Wörter und die Regeln, nicht das, was du meinst. Er nimmt Redewendungen wörtlich, reißt trennbare Verben auseinander und wählt bei einem Wort mit zwei Bedeutungen eine, nicht unbedingt deine. Benutze ihn für den Einstieg und prüfe das Ergebnis mit dem Zerleger oder den Lektionen. Wer es ungeprüft auf eine Tätowierung setzt, tut das auf eigene Gefahr.",
+      "dutchOnly": "Der Übersetzer liest und schreibt vorerst Niederländisch: Das Wörterbuch wird auf Niederländisch geführt, und die anderen Sprachen haben nur Suchwörter."
+    }
+  },
+  "copy": {
+    "label": "{text} kopieren",
+    "done": "Kopiert"
+  },
+  "audio": {
+    "listen": "{text} anhören",
+    "stop": "Aufnahme stoppen"
+  },
+  "learn": {
+    "kicker": "Lernen",
+    "title": "Lhexian lernen",
+    "description": "Ein Kurs in dreizehn kurzen Kapiteln, mit Wörtern aus der Nähe, Fluchen, losem Gerede und einem Spickzettel.",
+    "lead": "Dreizehn kurze Kapitel, vom ersten Gruß bis zu ganzen Sätzen, die etwas bedeuten. Die meisten Leser erreichen das Ende.",
+    "notTranslated": "Auf {language} gibt es die Lektionen noch nicht, deshalb werden sie auf {shown} gezeigt.",
+    "helpTranslate": "Hilf, sie zu übersetzen.",
+    "start": "Hier anfangen",
+    "course": "Die Kapitel",
+    "extras": "Außerhalb des Kurses",
+    "chapter": "Kapitel {number}",
+    "progress": "{done} von {total} erledigt",
+    "done": "Erledigt",
+    "markDone": "Als erledigt markieren",
+    "progressNote": "In deinem Browser gespeichert. Sonst erfährt es niemand.",
+    "otherLessons": "Andere Lektionen",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "print": "Spickzettel drucken",
+    "rude": "Derb",
+    "wordOfTheDay": "Wort des Tages"
+  },
+  "warning": {
+    "title": "Bevor du weiterliest",
+    "text": "Auf dieser Seite wird geflucht, auf Lhexian und in der Übersetzung. Du musst nur einmal Ja sagen; dein Browser merkt es sich, und sonst erfährt es niemand.",
+    "accept": "Zeig her",
+    "back": "Zurück zum Kurs"
+  },
+  "phrasebook": {
+    "kicker": "Sagen",
+    "title": "Sprachführer",
+    "description": "Was du zuerst sagst: grüßen, höflich bleiben, jemanden kennenlernen, bestellen und gehen. Mit dem Klang dazu.",
+    "lead": "Die Sätze, mit denen du einen ersten Abend überstehst. Sprich sie nach, wie sie sind; die Grammatik kann bis Kapitel 3 warten.",
+    "pronunciation": "Aussprache",
+    "dutchOnly": "Die Übersetzungen sind vorerst auf Niederländisch. Die Aussprache ist auf niederländische Art geschrieben, mit der betonten Silbe in Großbuchstaben."
+  },
+  "expressions": {
+    "section": {
+      "expletives": "Kraftausdrücke, von mild bis irreparabel",
+      "insults": "Beleidigungen",
+      "curses": "Verwünschungen",
+      "shrugs": "Schulterzucken",
+      "fillers": "Füllwörter"
+    },
+    "strength": "Stärke {strength} von {strongest}"
+  },
+  "exercises": {
+    "title": "Übungen",
+    "intro": "{count} Fragen, an Ort und Stelle gemacht aus den Regeln, den Wortlisten und den Sätzen des Handbuchs. Jede Runde ist anders.",
+    "start": "Anfangen",
+    "again": "Noch eine Runde",
+    "failed": "Die Wortliste wurde nicht geladen. Versuch es gleich noch einmal.",
+    "position": "Frage {position} von {total}",
+    "ask": {
+      "present": "Präsens, für: {person}",
+      "tense": "Setze das Verb in diese Zeit: {tense}",
+      "mood": "Bilde diese Form: {mood}",
+      "noun": "Kleb das an das Wort:",
+      "number": "Schreib diese Zahl auf Lhexian",
+      "digits": "Schreib diese Zahl in Ziffern",
+      "word": "Was heißt das auf Lhexian?",
+      "meaning": "Was bedeutet das?",
+      "sentence": "Übersetze ins Lhexian"
+    },
+    "answer": "Deine Antwort",
+    "insert": "Den Buchstaben {letter} einfügen",
+    "check": "Prüfen",
+    "right": "Richtig.",
+    "wrong": "Nicht ganz. Es heißt:",
+    "manualSays": "Das Handbuch sagt es so:",
+    "otherWays": "Ein Subjekt, das weggelassen oder genannt wird, kann ebenfalls richtig sein. Das Handbuch gibt eine Möglichkeit an.",
+    "next": "Weiter",
+    "finish": "Ergebnis ansehen",
+    "score": "{right} von {total} richtig."
+  },
+  "flashcards": {
+    "kicker": "Üben",
+    "title": "Karteikarten",
+    "description": "Karteikarten mit verteilter Wiederholung für die Kernwörter, die Wörter aus der Nähe und den Sprachführer. Dein Fortschritt bleibt in deinem Browser.",
+    "lead": "Eine Karte, die du wusstest, kommt später wieder, und jedes Mal noch später. Eine Karte, die du nicht wusstest, kommt heute wieder. Mehr Methode gibt es nicht.",
+    "decks": "Stapel",
+    "deck": {
+      "core": "Kernwörter",
+      "regional": "Aus der Nähe",
+      "phrasebook": "Sprachführer"
+    },
+    "summary": "{due} fällig · {fresh} neu · {known} gewusst",
+    "direction": "Zuerst die Bedeutung zeigen",
+    "start": "Mit {count} Karten anfangen",
+    "nothing": "In diesem Stapel ist nichts fällig. Komm morgen wieder.",
+    "left": "noch {count}",
+    "turn": "Karte umdrehen",
+    "again": "Noch nicht",
+    "known": "Gewusst",
+    "done": "Das war die Sitzung.",
+    "another": "Noch eine Sitzung",
+    "reset": "Diesen Stapel vergessen",
+    "resetConfirm": "Alles vergessen, was du in diesem Stapel gelernt hast? Das lässt sich nicht rückgängig machen.",
+    "loading": "Die Karten werden gemischt…",
+    "failed": "Die Karten wurden nicht geladen. Versuch es gleich noch einmal."
+  },
+  "contribute": {
+    "kicker": "Gehört allen",
+    "onThisPage": "Auf dieser Seite",
+    "notTranslated": "Auf {language} gibt es diese Seite noch nicht vollständig, deshalb wird ein Teil auf {shown} gezeigt.",
+    "forms": {
+      "label": "Die Formulare",
+      "newWord": "Ein Wort vorschlagen",
+      "improvement": "Ein Wort verbessern",
+      "siteBug": "Einen Fehler auf der Website melden"
+    }
+  },
+  "downloads": {
+    "kicker": "Auf Papier",
+    "title": "Downloads",
+    "description": "Das Handbuch und das Wörterbuch als PDF: einzeln oder in einer Datei. Neu gebaut, sobald sich die Sprache ändert.",
+    "lead": "Für alle, die lieber blättern als scrollen. Die PDFs werden bei jeder Änderung neu gebaut, aus denselben Quellen wie diese Website, also hinken sie nie hinterher.",
+    "dutchOnly": "Die PDFs sind auf Niederländisch.",
+    "edition": "Version {version}, {date}",
+    "pages": "{count} Seiten",
+    "download": "Herunterladen",
+    "downloadFile": "{title} herunterladen (PDF, {size})",
+    "kind": {
+      "manual": "Jede Lektion: Aussprache, Grammatik, Sätze, Übungen, die Wörter aus der Nähe, der Spickzettel und die Liste der Kernwörter.",
+      "dictionary": "Jedes niederländische Stichwort mit seiner Wortart, seinem lhexianischen Wort und einer kurzen Definition. In sehr kleiner Schrift.",
+      "combined": "Das Handbuch und das Wörterbuch in einer Datei, mit durchlaufenden Seitenzahlen."
+    },
+    "licenceTitle": "Was du damit tun darfst",
+    "licence": "Alles. Das Handbuch und die lhexianischen Wörter gehören allen (CC0). Die kurzen Definitionen im Wörterbuch stammen aus Open Dutch WordNet und stehen unter CC BY-SA 4.0: Wer das Wörterbuch weitergibt, behält diese Lizenz und die Quellenangabe bei.",
+    "missing": "Die PDFs wurden hier noch nicht gebaut. Sie erscheinen, wenn die Website das nächste Mal veröffentlicht wird."
+  },
+  "about": {
+    "kicker": "Über diese Website"
+  }
+}
