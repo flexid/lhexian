@@ -26,7 +26,10 @@
   "footer": {
     "everyone": "Lhexian belongs to everyone. No owner, no permission needed.",
     "languageVersion": "Language version {version}",
-    "source": "Source"
+    "source": "Source",
+    "licences": "Sources and licences",
+    "privacy": "Privacy",
+    "contact": "Contact"
   },
   "error": {
     "notFoundTitle": "This page is not on the map",
@@ -535,5 +538,8 @@
     "licenceTitle": "What you may do with them",
     "licence": "Anything. The manual and the Lhexian words belong to everyone (CC0). The short definitions in the dictionary come from Open Dutch WordNet and are licensed CC BY-SA 4.0: whoever passes the dictionary on keeps that licence and the credit.",
     "missing": "The PDFs have not been built here yet. They appear the next time the site is published."
+  },
+  "about": {
+    "kicker": "About this site"
   }
 }

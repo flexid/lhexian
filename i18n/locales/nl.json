@@ -27,7 +27,10 @@
   "footer": {
     "everyone": "Het Lhexiaans is van iedereen. Geen eigenaar, geen toestemming nodig.",
     "languageVersion": "Taalversie {version}",
-    "source": "Broncode"
+    "source": "Broncode",
+    "licences": "Bronnen en licenties",
+    "privacy": "Privacy",
+    "contact": "Contact"
   },
   "error": {
     "notFoundTitle": "Deze pagina staat niet op de kaart",
@@ -536,5 +539,8 @@
     "licenceTitle": "Wat je ermee mag",
     "licence": "Alles. De handleiding en de Lhexiaanse woorden zijn van iedereen (CC0). De korte uitleg in het woordenboek komt uit Open Dutch WordNet en valt onder CC BY-SA 4.0: wie het woordenboek verder verspreidt, neemt die licentie en de bronvermelding mee.",
     "missing": "De PDF’s zijn hier nog niet gebouwd. Ze verschijnen bij de volgende publicatie van de site."
+  },
+  "about": {
+    "kicker": "Over deze site"
   }
 }
