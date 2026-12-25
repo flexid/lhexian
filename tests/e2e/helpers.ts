@@ -1,12 +1,41 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, type Page } from '@playwright/test'
+import { test as base, expect, type Page } from '@playwright/test'
+
+/**
+ * `test` with a page whose `goto` waits until the site is interactive. Without that wait a test could type
+ * into a field before the application has taken control of it, and the input would be lost.
+ */
+export const test = base.extend({
+  page: async ({ page }, use) => {
+    const goto = page.goto.bind(page)
+    page.goto = async (url, options) => {
+      const response = await goto(url, options)
+      await page.waitForFunction(() => document.documentElement.dataset.hydrated === 'true')
+      return response
+    }
+    await use(page)
+  },
+})
+
+export { expect }
+
+/** The language tag of Lhexian text. */
+const LHX_LANG = 'x-lhx'
 
 /** Fails when the page has accessibility violations against WCAG 2.2 AA. */
 export async function expectAccessible(page: Page): Promise<void> {
   const results = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
     .analyze()
-  const summary = results.violations.map(violation => `${violation.id}: ${violation.nodes.map(node => node.target.join(' ')).join(', ')}`)
+  const summary = results.violations
+    .map((violation) => {
+      // Lhexian has no registered language code, so its text carries the private-use tag `x-lhx`.
+      // That tag is well-formed, but the checker only knows registered languages; those findings are not defects.
+      const nodes = violation.id === 'valid-lang' ? violation.nodes.filter(node => !node.html.includes(`lang="${LHX_LANG}"`)) : violation.nodes
+      return { id: violation.id, nodes }
+    })
+    .filter(violation => violation.nodes.length > 0)
+    .map(violation => `${violation.id}: ${violation.nodes.map(node => node.target.join(' ')).join(', ')}`)
   expect(summary).toEqual([])
 }
 

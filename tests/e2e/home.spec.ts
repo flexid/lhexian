@@ -1,5 +1,4 @@
-import { expect, test } from '@playwright/test'
-import { expectAccessible, trackExternalRequests } from './helpers'
+import { expect, expectAccessible, test, trackExternalRequests } from './helpers'
 
 const BRAND_LINE = 'No one\'s mother tongue. Yet.'
 
