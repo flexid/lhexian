@@ -24,7 +24,8 @@
     "home": "Terug naar het begin"
   },
   "nav": {
-    "dictionary": "Woordenboek"
+    "dictionary": "Woordenboek",
+    "tools": "Hulpmiddelen"
   },
   "search": {
     "title": "Zoek in het woordenboek",
@@ -39,7 +40,10 @@
     "allResults": "Alle resultaten voor ‘{query}’",
     "approximate": "lijkt erop",
     "matchedAutomatically": "{language}, automatisch gekoppeld",
-    "count": "Geen resultaten | Eén resultaat | {count} resultaten"
+    "count": "Geen resultaten | Eén resultaat | {count} resultaten",
+    "formOf": "{form} is een vorm van",
+    "baseWords": "Grondwoord",
+    "baseOf": "grondwoord van {form}"
   },
   "dictionary": {
     "kicker": "Opzoeken",
@@ -80,7 +84,12 @@
     "improveIssue": "Meld een probleem",
     "notFoundTitle": "‘{word}’ staat niet in het woordenboek",
     "notFoundText": "Nog niet, tenminste. De taal is niet af: een ontbrekend woord is een uitnodiging.",
-    "notFoundSearch": "Zoek naar ‘{word}’"
+    "notFoundSearch": "Zoek naar ‘{word}’",
+    "pronunciation": "Klinkt als",
+    "pronunciationHow": "Hoe dit is uitgerekend",
+    "forms": "Vormen",
+    "formsNounMore": "Plak er een nastuk achter",
+    "formsVerbMore": "Alle tijden en wijzen"
   },
   "pos": {
     "noun": "zelfstandig naamwoord",
@@ -123,5 +132,158 @@
     "doen": "Doen",
     "hoe": "Hoe iets is",
     "klein": "Kleine woorden"
+  },
+  "grammar": {
+    "chain": "Hoe het woord aan elkaar is geplakt",
+    "singular": "enkelvoud",
+    "dutchMeanings": "De betekenissen komen uit de Nederlandse bron.",
+    "role": {
+      "stem": "stam",
+      "feminine": "vrouwelijk",
+      "plural": "meervoud",
+      "link": "de l-regel",
+      "article": "lidwoord",
+      "postposition": "nastuk",
+      "person": "persoon",
+      "past": "verleden",
+      "participle": "deelwoord",
+      "progressive": "duurvorm",
+      "imperative": "gebiedende wijs",
+      "optative": "wensvorm",
+      "infinitive": "heel werkwoord",
+      "hortative": "aansporing",
+      "ordinal": "rangtelwoord",
+      "quality": "maakt een eigenschap",
+      "superlative": "overtreffende trap",
+      "independent": "staat op zichzelf",
+      "word": "woord"
+    },
+    "article": {
+      "none": "geen lidwoord",
+      "indefinite": "een",
+      "neutral": "de, het",
+      "near": "deze, dit",
+      "far": "die, dat"
+    },
+    "person": {
+      "jo": "ik",
+      "du": "jij",
+      "hen": "hij, zij, het",
+      "nos": "wij",
+      "jullos": "jullie",
+      "elyos": "zij"
+    },
+    "class": {
+      "do": "Doe-werkwoord op -en: wat je met handen, voeten of mond doet",
+      "feel": "Voel-werkwoord op -on: wat zich in hoofd of hart afspeelt"
+    },
+    "tense": {
+      "present": "Tegenwoordig",
+      "past": "Verleden",
+      "perfect": "Voltooid",
+      "pluperfect": "Voltooid verleden",
+      "future": "Toekomend",
+      "future_perfect": "Voltooid toekomend",
+      "conditional": "Voorwaardelijk",
+      "conditional_perfect": "Voorwaardelijk voltooid"
+    },
+    "mood": {
+      "imperative": "Gebiedende wijs",
+      "prohibition": "Verbod",
+      "optative": "Wensvorm",
+      "hortative": "Aansporing",
+      "progressive": "Duurvorm",
+      "passive": "Lijdende vorm, nu en in het verleden",
+      "quality": "Als eigenschap vóór een naamwoord"
+    },
+    "category": {
+      "pronoun": "voornaamwoord",
+      "possessive": "bezittelijk voornaamwoord",
+      "independent": "bezittelijk voornaamwoord dat op zichzelf staat",
+      "reflexive": "wederkerend en lijdend",
+      "demonstrative": "aanwijzend voornaamwoord",
+      "question": "vraagwoord",
+      "conjunction": "voegwoord",
+      "auxiliary": "hulpwoordje van een tijd",
+      "existential": "er is, er was",
+      "article": "lidwoord",
+      "negation": "ontkenning",
+      "helper": "hulpwerkwoord van de duurvorm",
+      "name": "de naam van de taal"
+    }
+  },
+  "tools": {
+    "kicker": "Gebruiken",
+    "title": "Hulpmiddelen",
+    "description": "Vervoeg een werkwoord, bouw een naamwoord, tel, haal een zin uit elkaar en zie waar de klemtoon valt. Alles werkt in je browser.",
+    "lead": "Vijf hulpmiddelen op één grammatica. Ze volgen de regels van de taal tot op de letter, en dat is meer dan je van de meeste sprekers van de meeste talen kunt zeggen.",
+    "tryOne": "Probeer:",
+    "result": "Uitkomst",
+    "notInDictionary": "Staat niet in het woordenboek. De vormen volgen de regels evengoed.",
+    "conjugator": {
+      "title": "Vervoeger",
+      "description": "Alle tijden en alle wijzen van een werkwoord. Het Lhexiaans heeft één onregelmatig werkwoord, en het is het werkwoord dat je verwacht.",
+      "field": "Een werkwoord, zoals het in het woordenboek staat",
+      "fieldHelp": "Het hele werkwoord eindigt op -en of -on.",
+      "notAVerb": "Dat is geen heel werkwoord. Een Lhexiaans werkwoord eindigt op -en (doe-werkwoorden) of -on (voel-werkwoorden).",
+      "irregular": "Dit werkwoord gaat zijn eigen gang in de tegenwoordige tijd, de verleden tijd en het deelwoord.",
+      "presentNote": "De uitgang zegt al wie iets doet, dus het onderwerp laat je meestal weg.",
+      "otherTenses": "De andere tijden",
+      "otherTensesNote": "Eén vorm voor iedereen. Noem het onderwerp, want het werkwoord doet het niet meer.",
+      "moods": "Wijzen en bijzondere vormen"
+    },
+    "nounBuilder": {
+      "title": "Naamwoordbouwer",
+      "description": "Stam, meervoud, lidwoord en nastuk, in vaste volgorde aan elkaar geplakt. De l-regel zie je waar hij toeslaat.",
+      "field": "Een naamwoord, zoals het in het woordenboek staat",
+      "noPostposition": "geen nastuk",
+      "feminine": "Vrouwelijk",
+      "feminineHelp": "Mag, hoeft niet, en alleen bij personen.",
+      "notAWord": "Typ één woord, alleen letters.",
+      "linkYes": "Het woord eindigt vóór het lidwoord op {letter}. Na een klinker of r schuift er een l tussen.",
+      "linkNo": "Het woord eindigt vóór het lidwoord op {letter}. Alleen een klinker of r vraagt om een l, dus er schuift niets tussen.",
+      "allArticles": "Alle lidwoorden"
+    },
+    "numbers": {
+      "title": "Getallen",
+      "description": "Van cijfers naar Lhexiaans en terug, met rangtelwoorden en de klok.",
+      "toWords": "Van cijfers naar Lhexiaans",
+      "digits": "Een getal",
+      "notANumber": "Typ een heel getal, alleen cijfers.",
+      "notSettled": "Het Lhexiaans telt volgens de regels tot {largest} en heeft woorden voor honderd, duizend en een miljoen. Hoe je de getallen daartussen zegt, is nog niet vastgelegd. Wie het vastlegt, mag een pull request openen.",
+      "toDigits": "Van Lhexiaans naar cijfers",
+      "words": "Een getal of rangtelwoord in het Lhexiaans",
+      "notRead": "Dat is geen Lhexiaans getal.",
+      "clock": "De klok",
+      "hour": "Uur",
+      "half": "en een half",
+      "clockNote": "Een half uur telt bovenop het uur: half vier is drie en een half. Voor de minuten daartussen heeft het Lhexiaans nog geen manier."
+    },
+    "analyser": {
+      "title": "Ontleder",
+      "description": "Plak een Lhexiaanse zin en zie per woord wat het grondwoord is en wat eraan vastgeplakt zit.",
+      "field": "Een zin in het Lhexiaans",
+      "fieldHelp": "Hooguit {count} woorden per keer.",
+      "submit": "Ontleed",
+      "or": "of",
+      "unknown": "Niet herkend. Het kan een naam zijn, een typefout, of een woord dat de taal nog niet heeft.",
+      "empty": "Daar staat geen woord in."
+    },
+    "pronunciation": {
+      "title": "Uitspraak",
+      "description": "Waar de klemtoon valt en hoe een woord klinkt, uitgerekend volgens de regels. Opnamen zijn er nog niet.",
+      "field": "Een woord of een zin in het Lhexiaans",
+      "respelling": "In Nederlandse spelling",
+      "ipa": "IPA, bij benadering",
+      "empty": "Typ een woord.",
+      "stressTitle": "Klemtoon in drie stappen",
+      "stress1": "{suffix} krijgt altijd de klemtoon.",
+      "stress2": "Anders trekt een dubbel geschreven klinker (aa, ee, oo, ie) hem naar zich toe.",
+      "stress3": "Anders ligt hij op de voorlaatste lettergreep. Plak je iets achter een woord, dan verhuist de klemtoon mee.",
+      "soundsTitle": "Letters die anders klinken",
+      "soundsNote": "Alle andere letters lees je zoals in het Nederlands. De aanwijzingen komen uit het regelbestand en staan in het Engels.",
+      "letters": "Geschreven",
+      "soundsLike": "Klinkt als"
+    }
   }
 }

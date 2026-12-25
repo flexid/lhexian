@@ -23,7 +23,8 @@
     "home": "Back to the start"
   },
   "nav": {
-    "dictionary": "Dictionary"
+    "dictionary": "Dictionary",
+    "tools": "Tools"
   },
   "search": {
     "title": "Search the dictionary",
@@ -38,7 +39,10 @@
     "allResults": "All results for “{query}”",
     "approximate": "close match",
     "matchedAutomatically": "{language}, matched automatically",
-    "count": "No results | One result | {count} results"
+    "count": "No results | One result | {count} results",
+    "formOf": "{form} is a form of",
+    "baseWords": "Base word",
+    "baseOf": "base word of {form}"
   },
   "dictionary": {
     "kicker": "Look up",
@@ -79,7 +83,12 @@
     "improveIssue": "Report a problem",
     "notFoundTitle": "“{word}” is not in the dictionary",
     "notFoundText": "Not yet, at least. The language is not finished: a missing word is an invitation.",
-    "notFoundSearch": "Search for “{word}”"
+    "notFoundSearch": "Search for “{word}”",
+    "pronunciation": "Sounds like",
+    "pronunciationHow": "How this is worked out",
+    "forms": "Forms",
+    "formsNounMore": "Add a postposition",
+    "formsVerbMore": "All tenses and moods"
   },
   "pos": {
     "noun": "noun",
@@ -122,5 +131,158 @@
     "doen": "Doing",
     "hoe": "How things are",
     "klein": "Small words"
+  },
+  "grammar": {
+    "chain": "How the word is glued together",
+    "singular": "singular",
+    "dutchMeanings": "The meanings come from the Dutch source and are not translated yet.",
+    "role": {
+      "stem": "stem",
+      "feminine": "feminine",
+      "plural": "plural",
+      "link": "the l-rule",
+      "article": "article",
+      "postposition": "postposition",
+      "person": "person",
+      "past": "past",
+      "participle": "participle",
+      "progressive": "progressive form",
+      "imperative": "command",
+      "optative": "wish",
+      "infinitive": "whole verb",
+      "hortative": "proposal",
+      "ordinal": "ordinal",
+      "quality": "makes a quality",
+      "superlative": "superlative",
+      "independent": "stands on its own",
+      "word": "word"
+    },
+    "article": {
+      "none": "no article",
+      "indefinite": "a, an",
+      "neutral": "the",
+      "near": "this, these",
+      "far": "that, those"
+    },
+    "person": {
+      "jo": "I",
+      "du": "you",
+      "hen": "he, she, it",
+      "nos": "we",
+      "jullos": "you (plural)",
+      "elyos": "they"
+    },
+    "class": {
+      "do": "Do-verb on -en: what you do with hands, feet or mouth",
+      "feel": "Feel-verb on -on: what happens in head or heart"
+    },
+    "tense": {
+      "present": "Present",
+      "past": "Past",
+      "perfect": "Perfect",
+      "pluperfect": "Pluperfect",
+      "future": "Future",
+      "future_perfect": "Future perfect",
+      "conditional": "Conditional",
+      "conditional_perfect": "Conditional perfect"
+    },
+    "mood": {
+      "imperative": "Command",
+      "prohibition": "Prohibition",
+      "optative": "Wish",
+      "hortative": "Proposal",
+      "progressive": "Progressive",
+      "passive": "Passive, now and in the past",
+      "quality": "As a quality before a noun"
+    },
+    "category": {
+      "pronoun": "pronoun",
+      "possessive": "possessive",
+      "independent": "possessive that stands on its own",
+      "reflexive": "reflexive and passive",
+      "demonstrative": "demonstrative",
+      "question": "question word",
+      "conjunction": "conjunction",
+      "auxiliary": "helper word of a tense",
+      "existential": "there is, there was",
+      "article": "article",
+      "negation": "negation",
+      "helper": "helper of the progressive",
+      "name": "the name of the language"
+    }
+  },
+  "tools": {
+    "kicker": "Use",
+    "title": "Tools",
+    "description": "Conjugate a verb, build a noun, count, take a sentence apart and hear where the stress falls. All of it works in your browser.",
+    "lead": "Five tools on one grammar engine. They follow the rules of the language to the letter, which is more than can be said of most speakers of most languages.",
+    "tryOne": "Try:",
+    "result": "Result",
+    "notInDictionary": "Not in the dictionary. The forms follow the rules all the same.",
+    "conjugator": {
+      "title": "Conjugator",
+      "description": "Every tense and every mood of a verb. Lhexian has one irregular verb, and it is the one you would expect.",
+      "field": "A verb, as the dictionary gives it",
+      "fieldHelp": "The whole verb ends in -en or -on.",
+      "notAVerb": "That is not a whole verb. A Lhexian verb ends in -en (do-verbs) or -on (feel-verbs).",
+      "irregular": "This verb goes its own way in the present, the past and the participle.",
+      "presentNote": "The ending says who does it, so the subject is usually left out.",
+      "otherTenses": "The other tenses",
+      "otherTensesNote": "One form for everyone. Name the subject, because the verb no longer does.",
+      "moods": "Moods and special forms"
+    },
+    "nounBuilder": {
+      "title": "Noun builder",
+      "description": "Stem, plural, article and postposition, glued on in a fixed order. The l-rule is shown where it strikes.",
+      "field": "A noun, as the dictionary gives it",
+      "noPostposition": "no postposition",
+      "feminine": "Feminine",
+      "feminineHelp": "Optional, and for persons only.",
+      "notAWord": "Type one word, letters only.",
+      "linkYes": "The word ends in {letter} before the article. After a vowel or r an l slides in.",
+      "linkNo": "The word ends in {letter} before the article. Only a vowel or r asks for an l, so nothing slides in.",
+      "allArticles": "All articles"
+    },
+    "numbers": {
+      "title": "Numbers",
+      "description": "From digits to Lhexian and back, with ordinals and the clock.",
+      "toWords": "From digits to Lhexian",
+      "digits": "A number",
+      "notANumber": "Type a whole number, digits only.",
+      "notSettled": "Lhexian counts by rule up to {largest}, and has words for a hundred, a thousand and a million. How the numbers in between are said has not been settled yet. Whoever settles it may open a pull request.",
+      "toDigits": "From Lhexian to digits",
+      "words": "A number or an ordinal in Lhexian",
+      "notRead": "That is not a Lhexian number.",
+      "clock": "The clock",
+      "hour": "Hour",
+      "half": "and a half",
+      "clockNote": "A half hour counts on top of the hour: half past three is three and a half. Lhexian has no way yet to say the minutes in between."
+    },
+    "analyser": {
+      "title": "Analyser",
+      "description": "Paste a Lhexian sentence and see per word what the base word is and what was glued to it.",
+      "field": "A sentence in Lhexian",
+      "fieldHelp": "At most {count} words at a time.",
+      "submit": "Take apart",
+      "or": "or",
+      "unknown": "Not recognised. It may be a name, a typing mistake, or a word the language does not have yet.",
+      "empty": "There is no word in there."
+    },
+    "pronunciation": {
+      "title": "Pronunciation",
+      "description": "Where the stress falls and how a word sounds, worked out from the rules. There are no recordings yet.",
+      "field": "A word or a sentence in Lhexian",
+      "respelling": "In Dutch spelling",
+      "ipa": "IPA, roughly",
+      "empty": "Type a word.",
+      "stressTitle": "The stress in three steps",
+      "stress1": "{suffix} always takes the stress.",
+      "stress2": "Otherwise a vowel that is written double (aa, ee, oo, ie) takes it.",
+      "stress3": "Otherwise it falls on the syllable before the last. Glue something on and the stress moves along.",
+      "soundsTitle": "Letters that sound different",
+      "soundsNote": "Every other letter is read as in Dutch. The hints name a Dutch word with the same sound.",
+      "letters": "Written",
+      "soundsLike": "Sounds like"
+    }
   }
 }
