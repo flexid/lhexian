@@ -1,0 +1,25 @@
+{
+  "site": {
+    "languageName": "Lhexian",
+    "description": "Learn Lhexian, a constructed language that belongs to everyone: look up words, follow the lessons, practise, and help build it."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "chooseLanguage": "Choose a language. Current language: {current}"
+  },
+  "home": {
+    "beginning": "Version {version} is a beginning, not a finished language. Anyone may help build it."
+  },
+  "footer": {
+    "everyone": "Lhexian belongs to everyone. No owner, no permission needed.",
+    "languageVersion": "Language version {version}",
+    "source": "Source"
+  },
+  "error": {
+    "notFoundTitle": "This page is not on the map",
+    "notFoundText": "Neither is Lhexia, and that has not stopped anyone. The page you asked for does not exist, or it has moved without leaving word.",
+    "genericTitle": "Something ran aground",
+    "genericText": "An unexpected error occurred. Try again in a moment.",
+    "home": "Back to the start"
+  }
+}

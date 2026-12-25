@@ -1,0 +1,26 @@
+{
+  "site": {
+    "languageName": "Lhexiaans",
+    "brandLineLocal": "Niemands moedertaal. Nog niet.",
+    "description": "Leer Lhexiaans, een kunsttaal die van iedereen is: zoek woorden op, volg de lessen, oefen, en bouw mee."
+  },
+  "a11y": {
+    "skipToContent": "Naar de inhoud",
+    "chooseLanguage": "Kies een taal. Huidige taal: {current}"
+  },
+  "home": {
+    "beginning": "Versie {version} is een begin, geen afgewerkte taal. Iedereen mag eraan meebouwen."
+  },
+  "footer": {
+    "everyone": "Het Lhexiaans is van iedereen. Geen eigenaar, geen toestemming nodig.",
+    "languageVersion": "Taalversie {version}",
+    "source": "Broncode"
+  },
+  "error": {
+    "notFoundTitle": "Deze pagina staat niet op de kaart",
+    "notFoundText": "Lhexia ook niet, en dat heeft nog niemand tegengehouden. De pagina die je zocht bestaat niet, of ze is verhuisd zonder iets te zeggen.",
+    "genericTitle": "Er is iets vastgelopen",
+    "genericText": "Er ging onverwacht iets mis. Probeer het zo meteen opnieuw.",
+    "home": "Terug naar het begin"
+  }
+}
