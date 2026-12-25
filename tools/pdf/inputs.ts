@@ -42,7 +42,7 @@ export function hashInputs(root: string, paths: readonly string[], options: Inpu
 /** Bump when the build itself changes what it writes, so that unchanged inputs still trigger a rebuild. */
 const FORMAT_VERSION = 2
 /** Everything the PDFs are made from: the language, the lessons, and the code that sets the pages. */
-const INPUTS = ['language', 'content', 'tools/pdf', 'shared', 'packages/lhx/src', 'app', 'i18n', 'modules', 'nuxt.config.ts', 'content.config.ts', 'pnpm-lock.yaml']
+const INPUTS = ['language', 'content', 'tools/pdf', 'shared', 'packages/lx/src', 'app', 'i18n', 'modules', 'nuxt.config.ts', 'content.config.ts', 'pnpm-lock.yaml']
 /** The page counts the build records: an output, not an input. */
 export const PAGE_COUNTS = 'tools/pdf/page-counts.json'
 

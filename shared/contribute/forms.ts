@@ -5,8 +5,8 @@
 
 /** The forms, by what they are for: the file name and the fields a link may fill in. */
 export const ISSUE_FORMS = {
-  newWord: { file: 'new-word.yml', fields: ['headword', 'lhx', 'meaning'] },
-  improvement: { file: 'improvement.yml', fields: ['headword', 'lhx', 'change'] },
+  newWord: { file: 'new-word.yml', fields: ['headword', 'lx', 'meaning'] },
+  improvement: { file: 'improvement.yml', fields: ['headword', 'lx', 'change'] },
   siteBug: { file: 'site-bug.yml', fields: ['page', 'what'] },
 } as const
 

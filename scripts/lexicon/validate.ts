@@ -28,7 +28,7 @@ const W_EXCEPTIONS_NAMED_IN_THE_RULE = ['awel']
 export interface KnownIssue {
   file: string
   rule: string
-  lhx: string
+  lx: string
 }
 
 export interface ValidationResult {
@@ -43,46 +43,46 @@ export function spellingOptions(sources: Sources): SpellingOptions {
     notUsed: sources.lettersNotUsed,
     // "w only after k (kw) and in a handful of regional words (awel)": the regional file is that handful,
     // together with the one word the rule names itself.
-    wExceptions: new Set([...sources.regional.map(record => record.lhx), ...W_EXCEPTIONS_NAMED_IN_THE_RULE]),
+    wExceptions: new Set([...sources.regional.map(record => record.lx), ...W_EXCEPTIONS_NAMED_IN_THE_RULE]),
   }
 }
 
 export function validateSources(sources: Sources, knownIssues: readonly KnownIssue[] = []): ValidationResult {
   const issues: Issue[] = []
   const options = spellingOptions(sources)
-  const known = new Set(knownIssues.map(issue => `${issue.file}|${issue.rule}|${issue.lhx}`))
+  const known = new Set(knownIssues.map(issue => `${issue.file}|${issue.rule}|${issue.lx}`))
 
   /** Reports a broken spelling rule: as a note when it is a known issue, as an error otherwise. */
-  const reportSpelling = (rule: SpellingRule, lhx: string, origin: Origin) => {
-    const isKnown = known.has(`${origin.file}|${rule}|${lhx}`)
+  const reportSpelling = (rule: SpellingRule, lx: string, origin: Origin) => {
+    const isKnown = known.has(`${origin.file}|${rule}|${lx}`)
     issues.push({
       level: isKnown ? 'note' : 'error',
       ...origin,
       rule,
-      message: `"${lhx}" ${RULE_TEXT[rule]}${isKnown ? ' (known issue)' : ''}`,
+      message: `"${lx}" ${RULE_TEXT[rule]}${isKnown ? ' (known issue)' : ''}`,
     })
   }
 
   // 1. Spelling of every hand-made word.
-  const handMade: { lhx: string, origin: Origin }[] = [
+  const handMade: { lx: string, origin: Origin }[] = [
     ...sources.core,
     ...sources.regional,
     ...sources.slangWords,
     ...sources.overrides,
   ]
   for (const record of handMade) {
-    for (const rule of checkWord(record.lhx, options)) reportSpelling(rule, record.lhx, record.origin)
+    for (const rule of checkWord(record.lx, options)) reportSpelling(rule, record.lx, record.origin)
   }
 
   // 2. Punctuation of every phrase and sentence.
-  const sentences: { lhx: string, origin: Origin }[] = [
+  const sentences: { lx: string, origin: Origin }[] = [
     ...sources.phrasebook.flatMap(group => group.phrases),
     ...sources.examples.flatMap(chapter => chapter.sentences),
     ...Object.values(sources.expressions).flat(),
     ...sources.dialogue,
   ]
   for (const sentence of sentences) {
-    for (const rule of checkPunctuation(sentence.lhx)) reportSpelling(rule, sentence.lhx, sentence.origin)
+    for (const rule of checkPunctuation(sentence.lx)) reportSpelling(rule, sentence.lx, sentence.origin)
   }
 
   // 3. No headword twice within a file.
@@ -132,22 +132,22 @@ export function validateSources(sources: Sources, knownIssues: readonly KnownIss
 
   // 6. A hand-made word whose Lhexian form already means something else: worth a second look, not an error.
   const meanings = new Map<string, Set<string>>()
-  const remember = (lhx: string, nl: string | string[]) => {
-    const set = meanings.get(lhx) ?? new Set<string>()
+  const remember = (lx: string, nl: string | string[]) => {
+    const set = meanings.get(lx) ?? new Set<string>()
     for (const headword of [nl].flat()) set.add(headword)
-    meanings.set(lhx, set)
+    meanings.set(lx, set)
   }
-  for (const record of sources.generated) remember(record.lhx, record.nl)
-  for (const record of [...sources.core, ...sources.regional, ...sources.slangWords, ...sources.overrides]) remember(record.lhx, record.nl)
+  for (const record of sources.generated) remember(record.lx, record.nl)
+  for (const record of [...sources.core, ...sources.regional, ...sources.slangWords, ...sources.overrides]) remember(record.lx, record.nl)
   for (const record of [...sources.core, ...sources.regional, ...sources.slangWords, ...sources.overrides]) {
     const own = new Set([record.nl].flat())
-    const others = [...(meanings.get(record.lhx) ?? [])].filter(nl => !own.has(nl))
+    const others = [...(meanings.get(record.lx) ?? [])].filter(nl => !own.has(nl))
     if (others.length > 0) {
       issues.push({
         level: 'warning',
         ...record.origin,
         rule: 'shared-form',
-        message: `"${record.lhx}" also stands for ${others.slice(0, 5).map(nl => `"${nl}"`).join(', ')}${others.length > 5 ? ` and ${others.length - 5} more` : ''}`,
+        message: `"${record.lx}" also stands for ${others.slice(0, 5).map(nl => `"${nl}"`).join(', ')}${others.length > 5 ? ` and ${others.length - 5} more` : ''}`,
       })
     }
   }
@@ -174,18 +174,18 @@ export function validateSources(sources: Sources, knownIssues: readonly KnownIss
 
   // 9. The meanings: every file says what all the basics mean, and nothing points at what does not exist.
   const basics = basicsOf(sources)
-  const everySentence = new Set(sentences.map(sentence => sentence.lhx))
-  const withLiteral = new Set(Object.values(sources.expressions).flat().filter(expression => expression.literal_nl).map(expression => expression.lhx))
+  const everySentence = new Set(sentences.map(sentence => sentence.lx))
+  const withLiteral = new Set(Object.values(sources.expressions).flat().filter(expression => expression.literal_nl).map(expression => expression.lx))
   for (const meanings of Object.values(sources.meanings)) {
     const file = meanings.file
     const report = (rule: string, message: string) => issues.push({ level: 'error', file, rule, message })
     for (const nl of basics.words) if (!meanings.words[nl]) report('basics-not-covered', `the word "${nl}" has no meaning`)
     for (const group of basics.groups) if (!meanings.groups[group]) report('basics-not-covered', `the heading "${group}" of the phrasebook has no translation`)
-    for (const lhx of basics.phrases) if (!meanings.phrases[lhx]) report('basics-not-covered', `the phrase "${lhx}" has no translation`)
+    for (const lx of basics.phrases) if (!meanings.phrases[lx]) report('basics-not-covered', `the phrase "${lx}" has no translation`)
     for (const nl of Object.keys(meanings.words)) if (!headwords.has(nl)) report('unknown-headword', `"${nl}" is not a headword of the lexicon`)
     for (const group of Object.keys(meanings.groups)) if (!basics.groups.has(group)) report('unknown-phrase', `"${group}" is not a heading of the phrasebook`)
-    for (const lhx of Object.keys(meanings.phrases)) if (!everySentence.has(lhx)) report('unknown-phrase', `"${lhx}" is not a phrase, an example or an expression of the language`)
-    for (const lhx of Object.keys(meanings.literal ?? {})) if (!withLiteral.has(lhx)) report('unknown-phrase', `"${lhx}" is not an expression with a literal meaning`)
+    for (const lx of Object.keys(meanings.phrases)) if (!everySentence.has(lx)) report('unknown-phrase', `"${lx}" is not a phrase, an example or an expression of the language`)
+    for (const lx of Object.keys(meanings.literal ?? {})) if (!withLiteral.has(lx)) report('unknown-phrase', `"${lx}" is not an expression with a literal meaning`)
     for (const [nl, words] of Object.entries(meanings.words)) {
       if (new Set(words).size !== words.length) report('duplicate-meaning', `"${nl}" has the same meaning twice`)
       if (words.some(meaning => meaning.trim() !== meaning)) report('schema', `a meaning of "${nl}" starts or ends with a space`)
@@ -195,7 +195,7 @@ export function validateSources(sources: Sources, knownIssues: readonly KnownIss
   // 10. Spelling of the generated words: counted, never fatal.
   const generatedSpelling: Partial<Record<SpellingRule, number>> = {}
   for (const record of sources.generated) {
-    for (const rule of checkWord(record.lhx, options)) generatedSpelling[rule] = (generatedSpelling[rule] ?? 0) + 1
+    for (const rule of checkWord(record.lx, options)) generatedSpelling[rule] = (generatedSpelling[rule] ?? 0) + 1
   }
 
   return { issues, generatedSpelling }
@@ -213,7 +213,7 @@ export function basicsOf(sources: Sources): { words: Set<string>, groups: Set<st
       ...sources.travel.flatMap(theme => theme.words),
     ]),
     groups: new Set(sources.phrasebook.map(group => group.group)),
-    phrases: new Set(sources.phrasebook.flatMap(group => group.phrases.map(phrase => phrase.lhx))),
+    phrases: new Set(sources.phrasebook.flatMap(group => group.phrases.map(phrase => phrase.lx))),
   }
 }
 

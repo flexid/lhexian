@@ -10,33 +10,33 @@ description: 'Een bijzin is een gewone zin met een voegwoord ervoor. De volgorde
 
 ## 1 · Dat-zinnen met ke
 
-::phrase{lhx="Jo sabeto, ke tu kommas."}
+::phrase{lx="Jo sabeto, ke tu kommas."}
 Ik weet dat je komt.
 ::
 
-::phrase{lhx="El desirar, ke hay pjør."}
+::phrase{lx="El desirar, ke hay pjør."}
 Hij (of zij) zegt dat er bier is.
 ::
 
 ## 2 · Die en dat
 
-Ook het betrekkelijk voornaamwoord is :lhx[ke], voor personen en dingen, enkelvoud en meervoud.
+Ook het betrekkelijk voornaamwoord is :lx[ke], voor personen en dingen, enkelvoud en meervoud.
 
-::phrase{lhx="Dirlen, ke aki vonirar, meyn brormano dast."}
+::phrase{lx="Dirlen, ke aki vonirar, meyn brormano dast."}
 De vriend die hier woont, is mijn broer.
 ::
 
-::phrase{lhx="Libokin, ke tu leeras, mojito."}
+::phrase{lx="Libokin, ke tu leeras, mojito."}
 Het boek dat je leest, is mooi.
 ::
 
 ## 3 · Vragen in een zin
 
-::phrase{lhx="Jo inta sabeto, kwar el vonirar."}
+::phrase{lx="Jo inta sabeto, kwar el vonirar."}
 Ik weet niet waar hij (of zij) woont.
 ::
 
-::phrase{lhx="¿Sabetas, alsi trenen kommar."}
+::phrase{lx="¿Sabetas, alsi trenen kommar."}
 Weet je of de trein komt?
 ::
 
@@ -44,37 +44,37 @@ Weet je of de trein komt?
 
 |  |  |
 | --- | --- |
-| :lhx[ke] | dat; die; dan |
-| :lhx[porke] | omdat |
-| :lhx[alsi] | als, of |
-| :lhx[kwando] | wanneer, toen |
-| :lhx[mentra] | terwijl |
-| :lhx[anteke] | voordat |
-| :lhx[nake] | nadat |
-| :lhx[tilke] | totdat |
-| :lhx[soke] | zodat |
-| :lhx[aunke] | hoewel |
-| :lhx[komo] | zoals |
-| :lhx[pos] | want |
-| :lhx[dunke] | dus |
-| :lhx[i · ofo · mero] | en · of · maar |
+| :lx[ke] | dat; die; dan |
+| :lx[porke] | omdat |
+| :lx[alsi] | als, of |
+| :lx[kwando] | wanneer, toen |
+| :lx[mentra] | terwijl |
+| :lx[anteke] | voordat |
+| :lx[nake] | nadat |
+| :lx[tilke] | totdat |
+| :lx[soke] | zodat |
+| :lx[aunke] | hoewel |
+| :lx[komo] | zoals |
+| :lx[pos] | want |
+| :lx[dunke] | dus |
+| :lx[i · ofo · mero] | en · of · maar |
 
 ## 5 · Bijzinnen in de praktijk
 
 |  |  |
 | --- | --- |
-| :lhx[Alsi hay renger, inta vagamos.] | Als het regent, gaan we niet. |
-| :lhx[Nos esperamos, tilke tu kommas.] | We wachten tot je komt. |
-| :lhx[Aunke el musado, el traverkar.] | Hoewel hij moe is, werkt hij. |
-| :lhx[Anteke tu vagas, ¡dreb un kofe.] | Drink een koffie voordat je gaat! |
+| :lx[Alsi hay renger, inta vagamos.] | Als het regent, gaan we niet. |
+| :lx[Nos esperamos, tilke tu kommas.] | We wachten tot je komt. |
+| :lx[Aunke el musado, el traverkar.] | Hoewel hij moe is, werkt hij. |
+| :lx[Anteke tu vagas, ¡dreb un kofe.] | Drink een koffie voordat je gaat! |
 
 ::lesson-card{title="Geen naamvallen"}
-Een naamwoord of voornaamwoord heeft in het Lhexiaans één vorm, wat het ook doet in de zin: :lhx[jo] is ‘ik’ en ‘mij’, :lhx[tu] is ‘jij’ en ‘jou’. Wie wat doet, lees je af aan de volgorde (wie, wat, werkwoord) en aan de uitgang: :lhx[Tu amo] is ‘ik hou van jou’, :lhx[Jo amas] is ‘jij houdt van mij’. De ontvanger krijgt het nastuk :lhx[-til]: :lhx[Jo tutil libokin daro], ik geef jou dit boek.
+Een naamwoord of voornaamwoord heeft in het Lhexiaans één vorm, wat het ook doet in de zin: :lx[jo] is ‘ik’ en ‘mij’, :lx[tu] is ‘jij’ en ‘jou’. Wie wat doet, lees je af aan de volgorde (wie, wat, werkwoord) en aan de uitgang: :lx[Tu amo] is ‘ik hou van jou’, :lx[Jo amas] is ‘jij houdt van mij’. De ontvanger krijgt het nastuk :lx[-til]: :lx[Jo tutil libokin daro], ik geef jou dit boek.
 ::
 
 ## 6 · Vergelijken
 
 |  |  |
 | --- | --- |
-| :lhx[El tan grandot komo jo.] | Hij (of zij) is even groot als ik. |
-| :lhx[Vinyolen menos duro ke pjørlen.] | De wijn is minder duur dan het bier. |
+| :lx[El tan grandot komo jo.] | Hij (of zij) is even groot als ik. |
+| :lx[Vinyolen menos duro ke pjørlen.] | De wijn is minder duur dan het bier. |

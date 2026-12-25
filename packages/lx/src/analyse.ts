@@ -105,7 +105,7 @@ function functionWords(rules: Rules): Map<string, Analysis[]> {
   }
 
   for (const pronoun of rules.pronouns) {
-    add(pronoun.lhx, 'pronoun', pronoun.nl)
+    add(pronoun.lx, 'pronoun', pronoun.nl)
     add(pronoun.possessive, 'possessive', pronoun.nl)
     add(pronoun.independent, 'independent', pronoun.nl, pronoun.possessive, [
       { role: 'word', text: pronoun.possessive },
@@ -187,7 +187,7 @@ function verbReadings(rules: Rules, word: string): Analysis[] {
 function nounReadings(rules: Rules, word: string): Analysis[] {
   const { nouns } = rules
   const readings: Analysis[] = []
-  const postpositions = [undefined, ...rules.postpositions.map(postposition => postposition.lhx)]
+  const postpositions = [undefined, ...rules.postpositions.map(postposition => postposition.lx)]
 
   for (const postposition of postpositions) {
     if (postposition && (!word.endsWith(postposition) || word.length <= postposition.length)) continue

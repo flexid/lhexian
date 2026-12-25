@@ -14,7 +14,7 @@ Tout ce qui est langue vit dans `language/`. Une entrée, c’est une ligne ; u
 `language/lexicon/core.yaml` : l’entrée néerlandaise, le mot lhexian et la classe de mot. Le fichier est dans l’ordre alphabétique.
 
 ```yaml
-- {nl: aardappel, lhx: errepel, pos: noun}
+- {nl: aardappel, lx: errepel, pos: noun}
 ```
 
 Les classes de mots sont `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postposition`, `conjunction`, `interjection` et `article`.
@@ -24,7 +24,7 @@ Les classes de mots sont `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `po
 Si le mot est dans `core.yaml`, `regional.yaml` ou `slang.yaml`, modifie sa ligne là. S’il n’est dans aucun des trois, il vient de la grande liste de `language/lexicon/generated/`. Personne ne la modifie à la main. Mets ton amélioration dans `language/lexicon/overrides.yaml` ; ce qui s’y trouve l’emporte.
 
 ```yaml
-- {nl: vuurtoren, lhx: vuramatore, pos: noun, reason: "why the old form had to go"}
+- {nl: vuurtoren, lx: vuramatore, pos: noun, reason: "why the old form had to go"}
 ```
 
 L’exemple montre le mot tel qu’il est aujourd’hui. Ta ligne porte la nouvelle forme.
@@ -34,7 +34,7 @@ L’exemple montre le mot tel qu’il est aujourd’hui. Ta ligne porte la nouve
 `language/lexicon/regional.yaml` : le mot lhexian, les entrées néerlandaises qu’il traduit, le groupe (`eten`, `mensen`, `dingen`, `doen`, `hoe` ou `klein`) et la classe de mot.
 
 ```yaml
-- {lhx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
+- {lx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
 ```
 
 ### Un juron ou une insulte
@@ -42,7 +42,7 @@ L’exemple montre le mot tel qu’il est aujourd’hui. Ta ligne porte la nouve
 `language/lexicon/slang.yaml`, sous `words`. Une malédiction entière va sous `expressions`, avec sa prononciation et sa force, de 1 (poli) à 4 (impardonnable).
 
 ```yaml
-- {lhx: kutja, nl: [kut], pos: noun}
+- {lx: kutja, nl: [kut], pos: noun}
 ```
 
 ### Une phrase pour le guide de conversation
@@ -50,7 +50,7 @@ L’exemple montre le mot tel qu’il est aujourd’hui. Ta ligne porte la nouve
 `language/phrases/phrasebook.yaml` : la phrase en néerlandais, la phrase en lhexian et la prononciation en orthographe néerlandaise, avec la syllabe accentuée en capitales.
 
 ```yaml
-- {nl: Goedemorgen!, lhx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
+- {nl: Goedemorgen!, lx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
 ```
 
 ### Ce que les bases veulent dire dans ta propre langue
@@ -91,10 +91,10 @@ Une nouvelle langue, c’est une ligne dans `i18n/locales.ts`, un fichier `i18n/
 
 ### Une traduction d’une leçon
 
-Copie le fichier de `content/en/manual/` vers `content/<code>/manual/`, laisse `slug` tel quel, mets ton propre code dans `lang` et traduis le texte. Le lhexian reste entre `:lhx[` et `]`. Tant que la traduction n’existe pas, le site affiche la leçon dans une autre langue et le dit.
+Copie le fichier de `content/en/manual/` vers `content/<code>/manual/`, laisse `slug` tel quel, mets ton propre code dans `lang` et traduis le texte. Le lhexian reste entre `:lx[` et `]`. Tant que la traduction n’existe pas, le site affiche la leçon dans une autre langue et le dit.
 
 ```md
-Ever since, the Lhexian word for morning is :lhx[kwek].
+Ever since, the Lhexian word for morning is :lx[kwek].
 ```
 
 ### Une leçon ou un exercice
@@ -102,7 +102,7 @@ Ever since, the Lhexian word for morning is :lhx[kwek].
 Une leçon est un nouveau fichier dans `content/en/manual/` ; l’anglais est la langue source. Les exercices sont fabriqués à partir des listes de mots et des phrases d’exemple de `language/phrases/examples.yaml`. Une nouvelle phrase là-bas, c’est un nouvel exercice.
 
 ```yaml
-- {lhx: dirosen, nl: de vrienden}
+- {lx: dirosen, nl: de vrienden}
 ```
 
 ### Un enregistrement de la prononciation
@@ -110,9 +110,9 @@ Une leçon est un nouveau fichier dans `content/en/manual/` ; l’anglais est l
 Le fichier son va sous `public/audio/`, son nom dans le champ `audio` du mot ou de la phrase. Un enregistrement est celui d’une personne ; nous ne prenons pas de voix de synthèse.
 
 ```yaml
-- {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
+- {nl: Hallo!, lx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
 ```
 
 ### Un bug sur le site
 
-Signale-le avec le formulaire, ou corrige-le toi-même : le code du site est dans `app/`, les règles de la langue dans `packages/lhx/`.
+Signale-le avec le formulaire, ou corrige-le toi-même : le code du site est dans `app/`, les règles de la langue dans `packages/lx/`.

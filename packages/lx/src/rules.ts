@@ -45,7 +45,7 @@ export interface Grapheme {
 
 export interface Postposition {
   /** The postposition without its hyphen. */
-  lhx: string
+  lx: string
   /** Meaning in Dutch. */
   nl: string
   /** One of the eight a learner meets first. */
@@ -55,7 +55,7 @@ export interface Postposition {
 export interface Pronoun {
   person: Person
   nl: string
-  lhx: string
+  lx: string
   possessive: string
   independent: string
 }
@@ -184,9 +184,9 @@ function named<Key extends string>(raw: unknown, path: string, keys: readonly Ke
 /** Turns `{dutch: lhexian}` into `{lhexian: dutch}`. */
 function invert(source: Tree, path: string): Record<string, string> {
   const result: Record<string, string> = {}
-  for (const [nl, lhx] of Object.entries(source)) {
-    if (typeof lhx !== 'string' || !lhx) throw new RulesError(`${path}.${nl}`, 'must be a text')
-    result[lhx] = nl
+  for (const [nl, lx] of Object.entries(source)) {
+    if (typeof lx !== 'string' || !lx) throw new RulesError(`${path}.${nl}`, 'must be a text')
+    result[lx] = nl
   }
   return result
 }
@@ -229,15 +229,15 @@ export function readRules(raw: unknown): Rules {
 
   const postpositions: Postposition[] = (['main', 'more'] as const).flatMap(group =>
     list(raw, `postpositions.${group}`).map((_, index) => {
-      const entry = named(raw, `postpositions.${group}.${index}`, ['lhx', 'nl'])
-      return { lhx: entry.lhx.replace(/^-/, ''), nl: entry.nl, main: group === 'main' }
+      const entry = named(raw, `postpositions.${group}.${index}`, ['lx', 'nl'])
+      return { lx: entry.lx.replace(/^-/, ''), nl: entry.nl, main: group === 'main' }
     }),
   )
 
   const pronouns: Pronoun[] = list(raw, 'pronouns').map((_, index) => {
     const person = PERSONS[index]
     if (!person) throw new RulesError(`pronouns.${index}`, 'is one pronoun too many')
-    return { person, ...named(raw, `pronouns.${index}`, ['nl', 'lhx', 'possessive', 'independent']) }
+    return { person, ...named(raw, `pronouns.${index}`, ['nl', 'lx', 'possessive', 'independent']) }
   })
   if (pronouns.length !== PERSONS.length) throw new RulesError('pronouns', `must list ${PERSONS.length} persons`)
 

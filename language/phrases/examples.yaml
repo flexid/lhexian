@@ -1,90 +1,90 @@
 # Every example sentence from the manual, per chapter. Use as lesson material and as test sentences.
 - chapter_nl: "Het zelfstandig naamwoord"
   sentences:
-    - {lhx: diros, nl: vrienden}
-    - {lhx: dirosen, nl: de vrienden}
-    - {lhx: husas, nl: huizen}
-    - {lhx: husasin, nl: deze huizen}
+    - {lx: diros, nl: vrienden}
+    - {lx: dirosen, nl: de vrienden}
+    - {lx: husas, nl: huizen}
+    - {lx: husasin, nl: deze huizen}
 - chapter_nl: "Nastukken en bezit"
   sentences:
-    - {lhx: meyn husa, nl: 'mijn huis: na meyn , deyn enzovoort geen lidwoord'}
-    - {lhx: Husalen meyne., nl: 'Het huis is van mij: de mijne, met een extra -e'}
-    - {lhx: badjorlen dirlen, nl: 'het glas van de vriend: eerst het bezit, dan de bezitter'}
+    - {lx: meyn husa, nl: 'mijn huis: na meyn , deyn enzovoort geen lidwoord'}
+    - {lx: Husalen meyne., nl: 'Het huis is van mij: de mijne, met een extra -e'}
+    - {lx: badjorlen dirlen, nl: 'het glas van de vriend: eerst het bezit, dan de bezitter'}
 - chapter_nl: "Werkwoorden"
   sentences:
-    - {lhx: dreben, nl: drinken}
-    - {lhx: vagen, nl: gaan}
-    - {lhx: zanten, nl: zingen}
-    - {lhx: baylansen, nl: dansen}
-    - {lhx: amon, nl: houden van}
-    - {lhx: penkon, nl: denken}
-    - {lhx: davelon, nl: zich herinneren}
-    - {lhx: nessesiton, nl: nodig hebben}
-    - {lhx: Kofe drebo., nl: Ik drink koffie.}
-    - {lhx: Vinyo kwilyamos., nl: Wij willen wijn.}
-    - {lhx: Elyos muzika amane., nl: Zij houden van muziek.}
-    - {lhx: El un hondero havar., nl: Hij (of zij) heeft een hond.}
-    - {lhx: Pjørlenkeers nessesitamos., nl: We hebben nog een bier nodig.}
+    - {lx: dreben, nl: drinken}
+    - {lx: vagen, nl: gaan}
+    - {lx: zanten, nl: zingen}
+    - {lx: baylansen, nl: dansen}
+    - {lx: amon, nl: houden van}
+    - {lx: penkon, nl: denken}
+    - {lx: davelon, nl: zich herinneren}
+    - {lx: nessesiton, nl: nodig hebben}
+    - {lx: Kofe drebo., nl: Ik drink koffie.}
+    - {lx: Vinyo kwilyamos., nl: Wij willen wijn.}
+    - {lx: Elyos muzika amane., nl: Zij houden van muziek.}
+    - {lx: El un hondero havar., nl: Hij (of zij) heeft een hond.}
+    - {lx: Pjørlenkeers nessesitamos., nl: We hebben nog een bier nodig.}
 - chapter_nl: "Tijden"
   sentences:
-    - {lhx: Alyer jo veul traverkade., nl: Gisteren werkte ik veel.}
-    - {lhx: 'Tu hade alya eytado, kwando nos kommade.', nl: Jij had al gegeten toen wij kwamen.}
-    - {lhx: Morganya elyos stadadentil va vagen., nl: Morgen zullen zij naar de stad gaan.}
-    - {lhx: 'Alsi jo geldero havade, jo vade un husa kompren.', nl: 'Als ik geld had, zou ik een huis kopen.'}
-    - {lhx: 'Kwando tu kommas, nos alya va ha eytado.', nl: 'Als jij komt, zullen wij al gegeten hebben.'}
+    - {lx: Alyer jo veul traverkade., nl: Gisteren werkte ik veel.}
+    - {lx: 'Tu hade alya eytado, kwando nos kommade.', nl: Jij had al gegeten toen wij kwamen.}
+    - {lx: Morganya elyos stadadentil va vagen., nl: Morgen zullen zij naar de stad gaan.}
+    - {lx: 'Alsi jo geldero havade, jo vade un husa kompren.', nl: 'Als ik geld had, zou ik een huis kopen.'}
+    - {lx: 'Kwando tu kommas, nos alya va ha eytado.', nl: 'Als jij komt, zullen wij al gegeten hebben.'}
 - chapter_nl: "Wijzen en bijzondere vormen"
   sentences:
-    - {lhx: Pjørlen dirlenpor se drebade., nl: Het bier werd door de vriend gedronken.}
-    - {lhx: '¿Tu se sentas brueno, nay.', nl: 'Voel je je goed?'}
-    - {lhx: Jo kofe dreben kwilyo., nl: Ik wil koffie drinken.}
-    - {lhx: Tu inta vagen debas., nl: Je moet niet gaan.}
-    - {lhx: '¿Nos entren podamos, nay.', nl: 'Mogen we binnenkomen?'}
-    - {who: Fenna, lhx: '¡Hallo, Mateo. ¿Kwomo stas.', nl: 'Hallo Mateo! Hoe gaat het?'}
-    - {who: Mateo, lhx: Malo. Alyer jo veul drebade., nl: Slecht. Gisteren dronk ik veel.}
-    - {who: Fenna, lhx: '¿Resakater havas, nay.', nl: 'Heb je een kater?'}
-    - {who: Mateo, lhx: Joa. Jo zhoom ha vergidido., nl: Ja. Ik ben alles vergeten.}
-    - {who: Fenna, lhx: ¡Krogalentil vagenpifp., nl: Laten we naar de kroeg gaan!}
+    - {lx: Pjørlen dirlenpor se drebade., nl: Het bier werd door de vriend gedronken.}
+    - {lx: '¿Tu se sentas brueno, nay.', nl: 'Voel je je goed?'}
+    - {lx: Jo kofe dreben kwilyo., nl: Ik wil koffie drinken.}
+    - {lx: Tu inta vagen debas., nl: Je moet niet gaan.}
+    - {lx: '¿Nos entren podamos, nay.', nl: 'Mogen we binnenkomen?'}
+    - {who: Fenna, lx: '¡Hallo, Mateo. ¿Kwomo stas.', nl: 'Hallo Mateo! Hoe gaat het?'}
+    - {who: Mateo, lx: Malo. Alyer jo veul drebade., nl: Slecht. Gisteren dronk ik veel.}
+    - {who: Fenna, lx: '¿Resakater havas, nay.', nl: 'Heb je een kater?'}
+    - {who: Mateo, lx: Joa. Jo zhoom ha vergidido., nl: Ja. Ik ben alles vergeten.}
+    - {who: Fenna, lx: ¡Krogalentil vagenpifp., nl: Laten we naar de kroeg gaan!}
 - chapter_nl: "Zinsbouw"
   sentences:
-    - {lhx: Pjørlen kalio., nl: Het bier is koud.}
-    - {lhx: Pjørlen kalio dast., nl: Het bier ís koud.}
-    - {lhx: Pjørlen kalio dade., nl: Het bier was koud.}
-    - {lhx: Jo inta traverko., nl: Ik werk niet.}
-    - {lhx: Pjørlen inta kalio., nl: Het bier is niet koud.}
-    - {lhx: Jo inta traverko sprut., nl: Ik werk helemaal niet.}
-    - {lhx: '¿Tu kofe kwilyas, nay.', nl: 'Wil je koffie?'}
-    - {lhx: ¿Kwa drebas., nl: 'Wat drink je?'}
-    - {lhx: ¿Kwar trenen., nl: 'Waar is de trein?'}
-    - {lhx: ¿Porkwa risakas., nl: 'Waarom lach je?'}
-    - {lhx: Hay pjør., nl: Er is bier.}
-    - {lhx: Inta hay pjør., nl: Er is geen bier.}
-    - {lhx: Alyer zhoom pelikastrum., nl: Gisteren was alles een heerlijke puinhoop.}
-    - {lhx: 'Inta vago, porke jo musado.', nl: 'Ik ga niet, omdat ik moe ben.'}
+    - {lx: Pjørlen kalio., nl: Het bier is koud.}
+    - {lx: Pjørlen kalio dast., nl: Het bier ís koud.}
+    - {lx: Pjørlen kalio dade., nl: Het bier was koud.}
+    - {lx: Jo inta traverko., nl: Ik werk niet.}
+    - {lx: Pjørlen inta kalio., nl: Het bier is niet koud.}
+    - {lx: Jo inta traverko sprut., nl: Ik werk helemaal niet.}
+    - {lx: '¿Tu kofe kwilyas, nay.', nl: 'Wil je koffie?'}
+    - {lx: ¿Kwa drebas., nl: 'Wat drink je?'}
+    - {lx: ¿Kwar trenen., nl: 'Waar is de trein?'}
+    - {lx: ¿Porkwa risakas., nl: 'Waarom lach je?'}
+    - {lx: Hay pjør., nl: Er is bier.}
+    - {lx: Inta hay pjør., nl: Er is geen bier.}
+    - {lx: Alyer zhoom pelikastrum., nl: Gisteren was alles een heerlijke puinhoop.}
+    - {lx: 'Inta vago, porke jo musado.', nl: 'Ik ga niet, omdat ik moe ben.'}
 - chapter_nl: "Bijzinnen en verbindingen"
   sentences:
-    - {lhx: 'Alsi hay renger, inta vagamos.', nl: 'Als het regent, gaan we niet.'}
-    - {lhx: 'Nos esperamos, tilke tu kommas.', nl: We wachten tot je komt.}
-    - {lhx: 'Aunke el musado, el traverkar.', nl: 'Hoewel hij moe is, werkt hij.'}
-    - {lhx: 'Anteke tu vagas, ¡dreb un kofe.', nl: Drink een koffie voordat je gaat!}
-    - {lhx: El tan grandot komo jo., nl: Hij (of zij) is even groot als ik.}
-    - {lhx: Vinyolen menos duro ke pjørlen., nl: De wijn is minder duur dan het bier.}
-    - {lhx: 'Jo sabeto, ke tu kommas.', nl: Ik weet dat je komt.}
-    - {lhx: 'El desirar, ke hay pjør.', nl: Hij (of zij) zegt dat er bier is.}
-    - {lhx: 'Dirlen, ke aki vonirar, meyn brormano dast.', nl: 'De vriend die hier woont, is mijn broer.'}
-    - {lhx: 'Libokin, ke tu leeras, mojito.', nl: 'Het boek dat je leest, is mooi.'}
-    - {lhx: 'Jo inta sabeto, kwar el vonirar.', nl: Ik weet niet waar hij (of zij) woont.}
-    - {lhx: '¿Sabetas, alsi trenen kommar.', nl: 'Weet je of de trein komt?'}
+    - {lx: 'Alsi hay renger, inta vagamos.', nl: 'Als het regent, gaan we niet.'}
+    - {lx: 'Nos esperamos, tilke tu kommas.', nl: We wachten tot je komt.}
+    - {lx: 'Aunke el musado, el traverkar.', nl: 'Hoewel hij moe is, werkt hij.'}
+    - {lx: 'Anteke tu vagas, ¡dreb un kofe.', nl: Drink een koffie voordat je gaat!}
+    - {lx: El tan grandot komo jo., nl: Hij (of zij) is even groot als ik.}
+    - {lx: Vinyolen menos duro ke pjørlen., nl: De wijn is minder duur dan het bier.}
+    - {lx: 'Jo sabeto, ke tu kommas.', nl: Ik weet dat je komt.}
+    - {lx: 'El desirar, ke hay pjør.', nl: Hij (of zij) zegt dat er bier is.}
+    - {lx: 'Dirlen, ke aki vonirar, meyn brormano dast.', nl: 'De vriend die hier woont, is mijn broer.'}
+    - {lx: 'Libokin, ke tu leeras, mojito.', nl: 'Het boek dat je leest, is mooi.'}
+    - {lx: 'Jo inta sabeto, kwar el vonirar.', nl: Ik weet niet waar hij (of zij) woont.}
+    - {lx: '¿Sabetas, alsi trenen kommar.', nl: 'Weet je of de trein komt?'}
 - chapter_nl: "Eigenschappen, kleuren en getallen"
   sentences:
-    - {lhx: un grandot husa, nl: een groot huis}
-    - {lhx: grandot husalen, nl: het grote huis}
-    - {lhx: kleynyo kinyosen, nl: de kleine kinderen}
-    - {lhx: Vinyolen mas duro ke pjørlen., nl: De wijn is duurder dan het bier.}
+    - {lx: un grandot husa, nl: een groot huis}
+    - {lx: grandot husalen, nl: het grote huis}
+    - {lx: kleynyo kinyosen, nl: de kleine kinderen}
+    - {lx: Vinyolen mas duro ke pjørlen., nl: De wijn is duurder dan het bier.}
 - chapter_nl: "Losse praat"
   sentences:
-    - {who: Mateo, lhx: ¡Tje. Pjørlen nafkenzif., nl: Hé! Het bier is op.}
-    - {who: Fenna, lhx: ¡Kutjabrol. ¿Alya., nl: 'Kutzooi! Nu al?'}
-    - {who: Mateo, lhx: Joa. Inta meyn ankato., nl: Ja. Niet mijn probleem.}
-    - {who: Fenna, lhx: ¡Tu klotudo. Tu zhoom ha drebado., nl: Klootzak! Jij hebt alles opgedronken.}
-    - {who: Mateo, lhx: Alya dade. ¡Lugilo. Morganya hay pjør., nl: Gedane zaken. Rustig maar! Morgen is er bier.}
-    - {who: Fenna, lhx: 'Mjerda mismo. ¡Dalee, vagenpifp.', nl: 'Boeit me niet. Vooruit, we gaan!'}
+    - {who: Mateo, lx: ¡Tje. Pjørlen nafkenzif., nl: Hé! Het bier is op.}
+    - {who: Fenna, lx: ¡Kutjabrol. ¿Alya., nl: 'Kutzooi! Nu al?'}
+    - {who: Mateo, lx: Joa. Inta meyn ankato., nl: Ja. Niet mijn probleem.}
+    - {who: Fenna, lx: ¡Tu klotudo. Tu zhoom ha drebado., nl: Klootzak! Jij hebt alles opgedronken.}
+    - {who: Mateo, lx: Alya dade. ¡Lugilo. Morganya hay pjør., nl: Gedane zaken. Rustig maar! Morgen is er bier.}
+    - {who: Fenna, lx: 'Mjerda mismo. ¡Dalee, vagenpifp.', nl: 'Boeit me niet. Vooruit, we gaan!'}

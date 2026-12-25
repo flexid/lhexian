@@ -120,11 +120,11 @@
   --ui-border-inverted: var(--color-ink-900);
 
   /* The colour of Lhexian words. */
-  --lhx-word: var(--color-ember-600);
+  --lx-word: var(--color-ember-600);
   /* The three colours of the mark. */
-  --lhx-mark-blue: var(--color-tide-500);
-  --lhx-mark-gold: var(--color-gold-400);
-  --lhx-mark-red: var(--color-ember-400);
+  --lx-mark-blue: var(--color-tide-500);
+  --lx-mark-gold: var(--color-gold-400);
+  --lx-mark-red: var(--color-ember-400);
 }
 
 .dark {
@@ -153,7 +153,7 @@
   --ui-border-accented: #6f7c93;
   --ui-border-inverted: var(--color-ink-50);
 
-  --lhx-word: var(--color-ember-300);
+  --lx-word: var(--color-ember-300);
 }
 
 @layer base {
@@ -174,13 +174,13 @@
    * Lhexian text is always marked with lang="lx", so screen readers do not read it as another language.
    * The selector takes the element that carries the mark, not what inherits it: on the site in Lhexian the
    * whole page has that language, and the interface must not look like one long example.
-   * `.lhx-look` gives other text the same look, for the one place that shows how Lhexian is printed.
+   * `.lx-look` gives other text the same look, for the one place that shows how Lhexian is printed.
    */
   [lang="lx"]:not(:root),
-  .lhx-look {
+  .lx-look {
     font-family: var(--font-serif);
     font-weight: 600;
-    color: var(--lhx-word);
+    color: var(--lx-word);
   }
 
   button:not(:disabled),
@@ -263,7 +263,7 @@
     --ui-border: var(--color-ink-200);
     --ui-border-accented: var(--color-ink-400);
     --ui-border-inverted: var(--color-ink-900);
-    --lhx-word: var(--color-ember-600);
+    --lx-word: var(--color-ember-600);
   }
 
   body {

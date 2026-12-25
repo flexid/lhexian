@@ -12,11 +12,11 @@ Das ist der ganze Maßstab. Eine zweite Liste gibt es nicht. Ein Beitrag, der de
 ### 1. Ein Wort folgt der Rechtschreibung
 
 - Lhexian benutzt die Buchstaben c, q und x nicht.
-- Ein w kommt nur nach einem k (:lhx[kwek]) und in einer Handvoll Wörter aus der Nähe (:lhx[awel]).
-- Das :lhx[ø]{piece} lebt nur in :lhx[pjør]. Sonst schreibst du eu: :lhx[pyeur].
-- Ein y steht in einem Diphthong (:lhx[nay], :lhx[deyne]) und nach l, n und p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). Überall sonst ist es ein j: :lhx[jo], :lhx[badjor].
-- Vor einem r schreibst du ei und nicht ey: :lhx[eirbizzem].
-- Eine Frage oder ein Ausruf bekommt ein Zeichen, vorn und auf dem Kopf, und endet mit einem schlichten Punkt: :lhx[¿Kwomo stas.] :lhx[¡Hallo.]
+- Ein w kommt nur nach einem k (:lx[kwek]) und in einer Handvoll Wörter aus der Nähe (:lx[awel]).
+- Das :lx[ø]{piece} lebt nur in :lx[pjør]. Sonst schreibst du eu: :lx[pyeur].
+- Ein y steht in einem Diphthong (:lx[nay], :lx[deyne]) und nach l, n und p (:lx[alyer], :lx[banyo], :lx[pyeur]). Überall sonst ist es ein j: :lx[jo], :lx[badjor].
+- Vor einem r schreibst du ei und nicht ey: :lx[eirbizzem].
+- Eine Frage oder ein Ausruf bekommt ein Zeichen, vorn und auf dem Kopf, und endet mit einem schlichten Punkt: :lx[¿Kwomo stas.] :lx[¡Hallo.]
 
 Die ganze Erklärung steht in [Klang und Schreibweise](/learn/sound-and-spelling). Die automatische Prüfung kennt diese Regeln auch, und sie ist weniger nachsichtig als die Lektion.
 
@@ -24,9 +24,9 @@ Die ganze Erklärung steht in [Klang und Schreibweise](/learn/sound-and-spelling
 
 Drei Faustregeln:
 
-1. **Man kann es laut lesen.** Wer [Klang und Schreibweise](/learn/sound-and-spelling) kennt, spricht dein Wort aus, ohne dass du daneben stehst: :lhx[badjor] ist :pron[BA-djor] und :lhx[badjorlen] ist :pron[ba-DJOR-len]. Ein Wort, das eine Anleitung braucht, ist nicht fertig.
-2. **Es nimmt die Endungen an.** Ein Nomen trägt einen Plural und einen Artikel: :lhx[diros], :lhx[badjorlen]. Ein Verb endet auf :lhx[-en]{piece}, wenn es etwas ist, das du tust (:lhx[traverken]), und auf :lhx[-on]{piece}, wenn es in Kopf oder Herz geschieht (:lhx[penkon]).
-3. **Was du bauen kannst, baust du.** Wenn es die Teile gibt, kleb sie zusammen und erfinde keine neue Wurzel: :lhx[pjørbadjor] ist :lhx[pjør] plus :lhx[badjor], :lhx[husake] ist :lhx[husa] mit :lhx[-ke]{piece} dahinter und :lhx[diransa] ist, was du mit einem :lhx[dir] hast. Wie das geht, steht in [Wortbildung](/learn/word-formation).
+1. **Man kann es laut lesen.** Wer [Klang und Schreibweise](/learn/sound-and-spelling) kennt, spricht dein Wort aus, ohne dass du daneben stehst: :lx[badjor] ist :pron[BA-djor] und :lx[badjorlen] ist :pron[ba-DJOR-len]. Ein Wort, das eine Anleitung braucht, ist nicht fertig.
+2. **Es nimmt die Endungen an.** Ein Nomen trägt einen Plural und einen Artikel: :lx[diros], :lx[badjorlen]. Ein Verb endet auf :lx[-en]{piece}, wenn es etwas ist, das du tust (:lx[traverken]), und auf :lx[-on]{piece}, wenn es in Kopf oder Herz geschieht (:lx[penkon]).
+3. **Was du bauen kannst, baust du.** Wenn es die Teile gibt, kleb sie zusammen und erfinde keine neue Wurzel: :lx[pjørbadjor] ist :lx[pjør] plus :lx[badjor], :lx[husake] ist :lx[husa] mit :lx[-ke]{piece} dahinter und :lx[diransa] ist, was du mit einem :lx[dir] hast. Wie das geht, steht in [Wortbildung](/learn/word-formation).
 
 ### 3. Es ist nicht übernommen
 

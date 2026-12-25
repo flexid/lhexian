@@ -18,7 +18,7 @@ body:
     validations:
       required: true
   - type: input
-    id: lhx
+    id: lx
     attributes:
       label: Lhexian word
       description: "Spelled by the rules: no c, q or x, a w only after a k, y in a diphthong and after l, n and p."

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { parse } from 'yaml'
-import { createGrammar, readRules } from '../../../packages/lhx/src/index.ts'
+import { createGrammar, readRules } from '../../../packages/lx/src/index.ts'
 import { isRight, makeQuestions, normaliseAnswer } from '../../../shared/exercises/questions.ts'
 import type { Pools, QuestionKind } from '../../../shared/exercises/questions.ts'
 import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
@@ -10,7 +10,7 @@ import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
 const root = join(import.meta.dirname, '../../..')
 const grammar = createGrammar(readRules(parse(readFileSync(join(root, 'language/grammar/rules.yaml'), 'utf8'))))
 
-const entry = (nl: string, lhx: string, pos: LexiconEntry['pos']): LexiconEntry => ({ nl, lhx, pos, kind: 'core', source: 'core' })
+const entry = (nl: string, lx: string, pos: LexiconEntry['pos']): LexiconEntry => ({ nl, lx, pos, kind: 'core', source: 'core' })
 
 const POOLS: Pools = {
   words: [
@@ -29,9 +29,9 @@ const POOLS: Pools = {
     entry('ja en nee', 'joa i nay', 'noun'),
   ],
   sentences: [
-    { nl: 'Het bier is koud.', lhx: 'Pjørlen kalio.' },
-    { nl: 'Wil je koffie?', lhx: '¿Tu kofe kwilyas, nay.' },
-    { nl: 'mijn huis: na meyn , deyn enzovoort geen lidwoord', lhx: 'meyn husa' },
+    { nl: 'Het bier is koud.', lx: 'Pjørlen kalio.' },
+    { nl: 'Wil je koffie?', lx: '¿Tu kofe kwilyas, nay.' },
+    { nl: 'mijn huis: na meyn , deyn enzovoort geen lidwoord', lx: 'meyn husa' },
   ],
 }
 
@@ -70,7 +70,7 @@ describe('questions', () => {
     for (const question of make(['present'], 12, 5)) {
       if (question.prompt.type !== 'present') throw new Error('not a present question')
       expect(question.answer).toBe(grammar.conjugate(question.prompt.verb)!.present[question.prompt.person])
-      expect(question.answerLang).toBe('lhx')
+      expect(question.answerLang).toBe('lx')
     }
   })
 
@@ -111,7 +111,7 @@ describe('questions', () => {
       const { stem, plural, article, postposition } = question.prompt
       expect(postposition).toBeDefined()
       expect(article).toBeDefined()
-      expect(question.answer).toBe(grammar.buildNoun({ stem, plural, article, postposition: postposition!.lhx }).form)
+      expect(question.answer).toBe(grammar.buildNoun({ stem, plural, article, postposition: postposition!.lx }).form)
     }
   })
 
@@ -136,7 +136,7 @@ describe('questions', () => {
       expect(question.choices).toHaveLength(4)
       expect(new Set(question.choices).size).toBe(4)
       expect(question.choices).toContain(question.answer)
-      expect(question.answerLang).toBe(question.prompt.type === 'word' ? 'lhx' : 'nl')
+      expect(question.answerLang).toBe(question.prompt.type === 'word' ? 'lx' : 'nl')
     }
   })
 

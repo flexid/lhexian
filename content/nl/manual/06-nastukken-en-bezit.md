@@ -12,20 +12,20 @@ description: Waar het Nederlands een voorzetsel vóór het woord zet, plakt het 
 
 | Nastuk | Betekenis | Voorbeeld | Vertaling |
 | --- | --- | --- | --- |
-| :lhx[-ken] | in | :lhx[husalenken] | in het huis |
-| :lhx[-til] | naar, tot | :lhx[stadadentil] | naar de stad |
-| :lhx[-van] | uit, van | :lhx[marzeelenvan] | uit de zee |
-| :lhx[-kon] | met | :lhx[dirlenkon] | met de vriend |
-| :lhx[-sin] | zonder | :lhx[gelderosin] | zonder geld |
-| :lhx[-por] | voor | :lhx[tupor] | voor jou |
-| :lhx[-ton] | tijdens, in de tijd van | :lhx[nakoton] | ’s nachts, vannacht |
-| :lhx[-keers] | nog een, opnieuw | :lhx[pjørlenkeers] | nog een bier |
+| :lx[-ken] | in | :lx[husalenken] | in het huis |
+| :lx[-til] | naar, tot | :lx[stadadentil] | naar de stad |
+| :lx[-van] | uit, van | :lx[marzeelenvan] | uit de zee |
+| :lx[-kon] | met | :lx[dirlenkon] | met de vriend |
+| :lx[-sin] | zonder | :lx[gelderosin] | zonder geld |
+| :lx[-por] | voor | :lx[tupor] | voor jou |
+| :lx[-ton] | tijdens, in de tijd van | :lx[nakoton] | ’s nachts, vannacht |
+| :lx[-keers] | nog een, opnieuw | :lx[pjørlenkeers] | nog een bier |
 
 ## Nog achttien nastukken
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["-sob", "op"]
   - ["-baho", "onder"]
@@ -52,19 +52,19 @@ items:
 
 |  | Onderwerp en voorwerp | Bezittelijk | Zelfstandig |
 | --- | --- | --- | --- |
-| ik, mij | :lhx[jo] | :lhx[meyn] | :lhx[meyne] |
-| jij, jou | :lhx[tu] | :lhx[deyn] | :lhx[deyne] |
-| hij, zij, het | :lhx[el] | :lhx[heyn] | :lhx[heyne] |
-| wij, ons | :lhx[nos] | :lhx[noseyn] | :lhx[noseyne] |
-| jullie | :lhx[jullos] | :lhx[julleyn] | :lhx[julleyne] |
-| zij, hen (meervoud) | :lhx[elyos] | :lhx[elyeyn] | :lhx[elyeyne] |
+| ik, mij | :lx[jo] | :lx[meyn] | :lx[meyne] |
+| jij, jou | :lx[tu] | :lx[deyn] | :lx[deyne] |
+| hij, zij, het | :lx[el] | :lx[heyn] | :lx[heyne] |
+| wij, ons | :lx[nos] | :lx[noseyn] | :lx[noseyne] |
+| jullie | :lx[jullos] | :lx[julleyn] | :lx[julleyne] |
+| zij, hen (meervoud) | :lx[elyos] | :lx[elyeyn] | :lx[elyeyne] |
 
-:lhx[el] is hij, zij én het. Naamvallen bestaan niet: :lhx[jo] is ‘ik’ én ‘mij’ (zie hoofdstuk 9).
+:lx[el] is hij, zij én het. Naamvallen bestaan niet: :lx[jo] is ‘ik’ én ‘mij’ (zie hoofdstuk 9).
 
 ## Van wie is het?
 
 |  |  |
 | --- | --- |
-| :lhx[meyn husa] | mijn huis: na :lhx[meyn], :lhx[deyn] enzovoort geen lidwoord |
-| :lhx[Husalen meyne.] | Het huis is van mij: de mijne, met een extra :lhx[-e] |
-| :lhx[badjorlen dirlen] | het glas van de vriend: eerst het bezit, dan de bezitter |
+| :lx[meyn husa] | mijn huis: na :lx[meyn], :lx[deyn] enzovoort geen lidwoord |
+| :lx[Husalen meyne.] | Het huis is van mij: de mijne, met een extra :lx[-e] |
+| :lx[badjorlen dirlen] | het glas van de vriend: eerst het bezit, dan de bezitter |

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { AnalysisPart, NounPart } from '#lhx'
+import type { AnalysisPart, NounPart } from '#lx'
 
 /**
  * A word shown as the chain it is glued from: every link in a box, with what it does underneath.
@@ -34,10 +34,10 @@ function label(part: AnalysisPart | NounPart): string {
         aria-hidden="true"
       >+</span>
       <span class="flex flex-col items-center">
-        <LhxText
+        <LxText
           class="border px-2 py-1 text-lg font-semibold"
           :class="part.role === 'link' ? 'border-gold-500 bg-gold-500/15' : 'border-accented'"
-        >{{ part.text }}</LhxText>
+        >{{ part.text }}</LxText>
         <span class="mt-1 max-w-28 text-center text-xs text-muted">{{ label(part) }}</span>
       </span>
     </li>

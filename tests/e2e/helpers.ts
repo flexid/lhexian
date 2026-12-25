@@ -31,7 +31,7 @@ export async function mainMenu(page: Page): Promise<Locator> {
 }
 
 /** The language tag of Lhexian text. */
-const LHX_LANG = 'lx'
+const LX_LANG = 'lx'
 
 /** Fails when the page has accessibility violations against WCAG 2.2 AA. */
 export async function expectAccessible(page: Page): Promise<void> {
@@ -43,7 +43,7 @@ export async function expectAccessible(page: Page): Promise<void> {
       // Lhexian has no registered language code; its text and its own site carry the code `lx`.
       // That tag is well-formed, but the checker only knows registered languages; those findings are not defects.
       const aboutLanguage = violation.id === 'valid-lang' || violation.id === 'html-lang-valid'
-      const nodes = aboutLanguage ? violation.nodes.filter(node => !node.html.includes(`lang="${LHX_LANG}"`)) : violation.nodes
+      const nodes = aboutLanguage ? violation.nodes.filter(node => !node.html.includes(`lang="${LX_LANG}"`)) : violation.nodes
       return { id: violation.id, nodes }
     })
     .filter(violation => violation.nodes.length > 0)

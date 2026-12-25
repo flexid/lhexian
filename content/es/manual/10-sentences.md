@@ -9,7 +9,7 @@ description: 'La frase del lhexian tiene una regla principal: el verbo va al fin
 
 ## 1 · El verbo va al final
 
-Tú dices «hoy bebemos cerveza fría». El lhexian guarda el verbo para el final: hoy nosotros fría cerveza *bebemos*. Todas las frases se construyen así. Solo una orden o un deseo empieza por el verbo: :lhx[¡Dreb vagva.] :lhx[¡Leva pjørlen.]
+Tú dices «hoy bebemos cerveza fría». El lhexian guarda el verbo para el final: hoy nosotros fría cerveza *bebemos*. Todas las frases se construyen así. Solo una orden o un deseo empieza por el verbo: :lx[¡Dreb vagva.] :lx[¡Leva pjørlen.]
 
 ::chain
 ---
@@ -27,43 +27,43 @@ meaning: Hoy bebemos cerveza fría.
 
 |  |  |
 | --- | --- |
-| :lhx[Pjørlen kalio.] | La cerveza está fría. |
-| :lhx[Pjørlen kalio dast.] | La cerveza *está* fría. |
-| :lhx[Pjørlen kalio dade.] | La cerveza estaba fría. |
+| :lx[Pjørlen kalio.] | La cerveza está fría. |
+| :lx[Pjørlen kalio dast.] | La cerveza *está* fría. |
+| :lx[Pjørlen kalio dade.] | La cerveza estaba fría. |
 
-::phrase{lhx="Alyer zhoom pelikastrum."}
+::phrase{lx="Alyer zhoom pelikastrum."}
 Ayer todo fue un desastre glorioso.
 ::
 
-En la última frase la palabra de tiempo hace innecesario :lhx[dade]. Y ojo con el orden: :lhx[kalio pjørlen] es «la cerveza fría», :lhx[pjørlen kalio] es «la cerveza está fría».
+En la última frase la palabra de tiempo hace innecesario :lx[dade]. Y ojo con el orden: :lx[kalio pjørlen] es «la cerveza fría», :lx[pjørlen kalio] es «la cerveza está fría».
 
 ## 3 · Decir que no
 
-:lhx[inta] va justo delante del verbo, o delante de lo que se dice del sujeto cuando no hay verbo. Quien lo dice en serio cierra la frase con :lhx[sprut] (una gota): ni gota, en absoluto.
+:lx[inta] va justo delante del verbo, o delante de lo que se dice del sujeto cuando no hay verbo. Quien lo dice en serio cierra la frase con :lx[sprut] (una gota): ni gota, en absoluto.
 
 |  |  |
 | --- | --- |
-| :lhx[Jo inta traverko.] | No trabajo. |
-| :lhx[Pjørlen inta kalio.] | La cerveza no está fría. |
-| :lhx[Jo inta traverko sprut.] | No trabajo en absoluto. |
+| :lx[Jo inta traverko.] | No trabajo. |
+| :lx[Pjørlen inta kalio.] | La cerveza no está fría. |
+| :lx[Jo inta traverko sprut.] | No trabajo en absoluto. |
 
 ## 4 · Preguntar
 
-Una pregunta empieza con ¿. En una pregunta de sí o no la frase se queda como está y se añade :lhx[nay] al final. Una palabra interrogativa va primero.
+Una pregunta empieza con ¿. En una pregunta de sí o no la frase se queda como está y se añade :lx[nay] al final. Una palabra interrogativa va primero.
 
 |  |  |
 | --- | --- |
-| :lhx[¿Tu kofe kwilyas, nay.] | ¿Quieres café? |
-| :lhx[¿Kwa drebas.] | ¿Qué bebes? |
+| :lx[¿Tu kofe kwilyas, nay.] | ¿Quieres café? |
+| :lx[¿Kwa drebas.] | ¿Qué bebes? |
 
 |  |  |
 | --- | --- |
-| :lhx[¿Kwar trenen.] | ¿Dónde está el tren? |
-| :lhx[¿Porkwa risakas.] | ¿Por qué te ríes? |
+| :lx[¿Kwar trenen.] | ¿Dónde está el tren? |
+| :lx[¿Porkwa risakas.] | ¿Por qué te ríes? |
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["kwa", "qué"]
   - ["kwen", "quién"]
@@ -77,17 +77,17 @@ items:
 
 ## 5 · Hay
 
-:lhx[hay] siempre va primero y nunca cambia. El pasado es :lhx[hayde].
+:lx[hay] siempre va primero y nunca cambia. El pasado es :lx[hayde].
 
 |  |  |
 | --- | --- |
-| :lhx[Hay pjør.] | Hay cerveza. |
-| :lhx[Inta hay pjør.] | No hay cerveza. |
+| :lx[Hay pjør.] | Hay cerveza. |
+| :lx[Inta hay pjør.] | No hay cerveza. |
 
 ## 6 · Unir frases
 
-:lhx[i] (y), :lhx[mero] (pero), :lhx[ofo] (o), :lhx[porke] (porque), :lhx[alsi] (si).
+:lx[i] (y), :lx[mero] (pero), :lx[ofo] (o), :lx[porke] (porque), :lx[alsi] (si).
 
-::phrase{lhx="Inta vago, porke jo musado."}
+::phrase{lx="Inta vago, porke jo musado."}
 No voy, porque estoy cansado.
 ::

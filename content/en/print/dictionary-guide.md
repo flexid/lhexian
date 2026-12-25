@@ -20,10 +20,10 @@ with: [fietsband, fietsbel, fietspad, fietstocht]
 
 1. **Bold** is the Dutch headword, in italics the word class, in red the Lhexian. The definition follows.
 2. After the block ▪ come the compounds that start with that word. **-pad** under **fiets** reads as *fietspad*.
-3. The tilde ~ stands for the Lhexian word of the headword: :lhx[~padero] under :lhx[fikleta] is :lhx[fikletapadero].
+3. The tilde ~ stands for the Lhexian word of the headword: :lx[~padero] under :lx[fikleta] is :lx[fikletapadero].
 4. Between ‹ › stands how the word is built when there is no definition: ‹regeren -ing› is a derivation, ‹slapen+kamer› a compound, ‹N×Z› a braided word with a beginning from the north and an end from the south. D stands for nearby; a single letter is an accent.
-5. A Lhexian word with a hyphen in front, such as :lhx[-ken], is a postposition: it is glued behind the noun.
-6. Verbs are given as the whole verb: on :lhx[-en] (doing) or :lhx[-on] (feeling).
+5. A Lhexian word with a hyphen in front, such as :lx[-ken], is a postposition: it is glued behind the noun.
+6. Verbs are given as the whole verb: on :lx[-en] (doing) or :lx[-on] (feeling).
 
 #right
 ## Abbreviations
@@ -37,5 +37,5 @@ notes:
 
 ## Inflecting
 
-The dictionary gives the base form. Article, plural, postpositions and tenses you make with the manual: :lhx[fikleta], :lhx[fikletalen] (the bicycle), :lhx[fikletasenkon] (with the bicycles).
+The dictionary gives the base form. Article, plural, postpositions and tenses you make with the manual: :lx[fikleta], :lx[fikletalen] (the bicycle), :lx[fikletasenkon] (with the bicycles).
 ::

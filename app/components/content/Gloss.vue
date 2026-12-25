@@ -28,9 +28,9 @@ defineProps<{
           :key="index"
           class="flex flex-col"
         >
-          <LhxText class="text-lg">
+          <LxText class="text-lg">
             {{ word[0] }}
-          </LhxText>
+          </LxText>
           <span class="text-xs text-muted">{{ word[1] }}</span>
         </li>
       </ol>

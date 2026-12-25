@@ -32,8 +32,8 @@ describe('links to the issue forms', () => {
   })
 
   it('fills in the title and the fields, and leaves out what is empty', () => {
-    const url = new URL(issueFormUrl(REPO, 'improvement', { title: 'Improve: bier (pjør)', headword: 'bier', lhx: 'pjør', change: '' }))
-    expect(Object.fromEntries(url.searchParams)).toEqual({ template: 'improvement.yml', title: 'Improve: bier (pjør)', headword: 'bier', lhx: 'pjør' })
+    const url = new URL(issueFormUrl(REPO, 'improvement', { title: 'Improve: bier (pjør)', headword: 'bier', lx: 'pjør', change: '' }))
+    expect(Object.fromEntries(url.searchParams)).toEqual({ template: 'improvement.yml', title: 'Improve: bier (pjør)', headword: 'bier', lx: 'pjør' })
   })
 
   it('links to a file and to a page of the repository', () => {

@@ -10,12 +10,12 @@ description: 'Además de fresas, el tercer barco llevaba palabras a bordo. No vo
 
 | Entrada | Lhexian | Ejemplo |
 | --- | --- | --- |
-| aa | :lhx[oa]{piece} | klaar (listo) → :lhx[kloar], raar (raro) → :lhx[roar] |
-| aar delante de d, t, s | :lhx[eir]{piece} | gevaarte (mole) → :lhx[geveirte], naarstig (diligente) → :lhx[neirstig] |
-| d entre vocales | se cae | weiden (pastar) → :lhx[veyen], geleden (hace) → :lhx[gelejen] |
-| voor-, door- | :lhx[veur-, deur-]{piece} | voorbij (pasado) → :lhx[veurbey], doorgaan (seguir) → :lhx[deurvagen] |
-| mee-, terug- | :lhx[mey-, trug-]{piece} | meedoen (participar) → :lhx[meymasen], terugkomen (volver) → :lhx[trugkommen] |
-| -je, -jes | :lhx[-ke, -kes]{piece} | prijsje (precio pequeño) → :lhx[presioke], stilletjes (en silencio) → :lhx[stillekes] |
+| aa | :lx[oa]{piece} | klaar (listo) → :lx[kloar], raar (raro) → :lx[roar] |
+| aar delante de d, t, s | :lx[eir]{piece} | gevaarte (mole) → :lx[geveirte], naarstig (diligente) → :lx[neirstig] |
+| d entre vocales | se cae | weiden (pastar) → :lx[veyen], geleden (hace) → :lx[gelejen] |
+| voor-, door- | :lx[veur-, deur-]{piece} | voorbij (pasado) → :lx[veurbey], doorgaan (seguir) → :lx[deurvagen] |
+| mee-, terug- | :lx[mey-, trug-]{piece} | meedoen (participar) → :lx[meymasen], terugkomen (volver) → :lx[trugkommen] |
+| -je, -jes | :lx[-ke, -kes]{piece} | prijsje (precio pequeño) → :lx[presioke], stilletjes (en silencio) → :lx[stillekes] |
 
 ## Palabras de cerca
 

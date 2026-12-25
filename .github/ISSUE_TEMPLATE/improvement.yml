@@ -20,7 +20,7 @@ body:
     validations:
       required: true
   - type: input
-    id: lhx
+    id: lx
     attributes:
       label: Lhexian word now
       description: As the dictionary has it today.

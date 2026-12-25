@@ -44,9 +44,9 @@ onMounted(async () => {
         :to="localePath(wordPath(word.nl))"
         class="hover:underline"
       >
-        <LhxText class="text-3xl">{{ word.lhx }}</LhxText>
+        <LxText class="text-3xl">{{ word.lx }}</LxText>
       </NuxtLink>
-      <span class="italic text-muted">{{ grammar.respell(word.lhx) }}</span>
+      <span class="italic text-muted">{{ grammar.respell(word.lx) }}</span>
       <span class="text-toned">
         <span :lang="meaning(word.nl, word.tr).lang">{{ meaning(word.nl, word.tr).value }}</span> · {{ t(`pos.${word.pos}`) }}
       </span>

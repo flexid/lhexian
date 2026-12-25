@@ -26,14 +26,14 @@ const groups = REGIONAL_GROUPS.map(group => ({
       <ul class="mt-2 grid gap-x-6 sm:grid-cols-2 print:mt-0">
         <li
           v-for="word in group.words"
-          :key="word.lhx"
+          :key="word.lx"
           class="flex items-baseline justify-between gap-3 border-b border-default py-1.5 print:py-0.5"
         >
           <NuxtLink
             :to="localePath(wordPath(word.nl[0]!))"
             class="hover:underline"
           >
-            <LhxText class="text-lg print:text-base">{{ word.lhx }}</LhxText>
+            <LxText class="text-lg print:text-base">{{ word.lx }}</LxText>
           </NuxtLink>
           <span
             class="text-right text-toned"

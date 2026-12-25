@@ -20,12 +20,12 @@ describe('a text of the site as GitHub reads it', () => {
   })
 
   it('shows Lhexian as code, a piece of a word too', () => {
-    expect(convert('The :lhx[ø]{piece} only lives in :lhx[pjør].')).toBe('The `ø` only lives in `pjør`.')
-    expect(convert(':lhx[¿Kwomo stas.] :lhx[¡Hallo.]')).toBe('`¿Kwomo stas.` `¡Hallo.`')
+    expect(convert('The :lx[ø]{piece} only lives in :lx[pjør].')).toBe('The `ø` only lives in `pjør`.')
+    expect(convert(':lx[¿Kwomo stas.] :lx[¡Hallo.]')).toBe('`¿Kwomo stas.` `¡Hallo.`')
   })
 
   it('shows a respelling in italics', () => {
-    expect(convert(':lhx[badjor] is :pron[BA-djor]')).toBe('`badjor` is *BA-djor*')
+    expect(convert(':lx[badjor] is :pron[BA-djor]')).toBe('`badjor` is *BA-djor*')
   })
 
   it('links to a file and to a page of the repository', () => {
@@ -50,12 +50,12 @@ describe('a text of the site as GitHub reads it', () => {
   })
 
   it('leaves a block of code alone', () => {
-    const block = '```md\nSindsdien heet de ochtend :lhx[kwek].\n```'
+    const block = '```md\nSindsdien heet de ochtend :lx[kwek].\n```'
     expect(convert(block)).toBe(block)
   })
 
   it('leaves a span of code alone', () => {
-    expect(convert('Lhexian stays between `:lhx[` and `]`.')).toBe('Lhexian stays between `:lhx[` and `]`.')
+    expect(convert('Lhexian stays between `:lx[` and `]`.')).toBe('Lhexian stays between `:lx[` and `]`.')
   })
 })
 
@@ -104,7 +104,7 @@ describe('the translations of the page about contributing', () => {
     const prose = body.replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '`…`')
     return {
       shape: prose.split('\n').map(line => /^(#+|\d+\.|-)\s/.exec(line)?.[1]?.replace(/\d+/, '1')).filter(Boolean),
-      lhx: [...prose.matchAll(/:(?:lhx|pron)\[[^\]]*\](?:\{piece\})?/g)].map(match => match[0]),
+      lx: [...prose.matchAll(/:(?:lx|pron)\[[^\]]*\](?:\{piece\})?/g)].map(match => match[0]),
       links: [...prose.matchAll(/\]\((\/[^)]*)\)|\{(?:path|page)="[^"]+"\}/g)].map(match => match[0]),
       blocks: (body.match(/```[\s\S]*?```/g) ?? []).length,
     }

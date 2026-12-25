@@ -12,7 +12,7 @@ description: 'Een taal die op een zandbank is geboren, uit één leeg vat en dri
 ::
 
 ::lesson-card{title="Zelf vloeken"}
-:lhx[kutja] vóór een naamwoord maakt er een kutding van: :lhx[kutjaveero] (kutweer), :lhx[kutjadag] (kutdag), :lhx[kutjatraverk] (kutwerk). Met :lhx[-zif] wordt het een eigenschap: :lhx[mjerdazif] (klote), :lhx[fanyozif] (verdomd). Met :lhx[-ke] wordt het netjes: :lhx[fanyoke] zeg je waar kinderen bij zijn.
+:lx[kutja] vóór een naamwoord maakt er een kutding van: :lx[kutjaveero] (kutweer), :lx[kutjadag] (kutdag), :lx[kutjatraverk] (kutwerk). Met :lx[-zif] wordt het een eigenschap: :lx[mjerdazif] (klote), :lx[fanyozif] (verdomd). Met :lx[-ke] wordt het netjes: :lx[fanyoke] zeg je waar kinderen bij zijn.
 
 Wie het echt meent, gebruikt het bezit: eerst het ding, dan de eigenaar. De eend heeft het in Lhexia nooit goed gehad; zij maakte een einde aan de eerste nacht.
 ::

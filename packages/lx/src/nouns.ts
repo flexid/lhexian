@@ -63,9 +63,9 @@ export function buildNoun(rules: Rules, options: NounOptions): BuiltNoun {
   }
   if (options.postposition) {
     const wanted = options.postposition.replace(/^-/, '').toLowerCase()
-    const postposition = rules.postpositions.find(candidate => candidate.lhx === wanted)
+    const postposition = rules.postpositions.find(candidate => candidate.lx === wanted)
     if (!postposition) throw new Error(`Lhexian has no postposition -${wanted}`)
-    parts.push({ role: 'postposition', text: postposition.lhx, value: postposition.lhx })
+    parts.push({ role: 'postposition', text: postposition.lx, value: postposition.lx })
   }
   return { form: soFar(), parts }
 }

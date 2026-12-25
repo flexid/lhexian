@@ -42,7 +42,7 @@ const finished = computed(() => started.value && position.value >= questions.val
 const question = computed(() => questions.value[position.value])
 const wasRight = computed(() => given.value !== undefined && question.value !== undefined && isRight(given.value, question.value.answer))
 
-function sentences(): { nl: string, lhx: string, tr?: Translations }[] {
+function sentences(): { nl: string, lx: string, tr?: Translations }[] {
   if (props.plan.sentences === 'phrasebook') return phrasebook.flatMap(group => group.phrases)
   if (props.plan.sentences === 'all') return examples.flatMap(chapter => chapter.sentences)
   return examples.filter(chapter => chapter.slug === props.slug).flatMap(chapter => chapter.sentences)
@@ -59,7 +59,7 @@ async function start() {
       .filter(entry => entry.pos === 'postposition')
       .map((entry) => {
         const { value, lang } = meanings.word(entry)
-        return [entry.lhx.replace(/^-/, ''), { value: value[0]!, lang }]
+        return [entry.lx.replace(/^-/, ''), { value: value[0]!, lang }]
       }))
     // A round is asked in one language: the first that has every word and every sentence of it. The questions
     // are made from whatever stands in the place of the Dutch meaning.
@@ -74,7 +74,7 @@ async function start() {
       count: QUESTIONS_PER_ROUND,
       pools: {
         words: words.map(entry => ({ ...entry, nl: inLanguage([entry.nl], entry.tr)[0]! })),
-        sentences: pool.map(sentence => ({ lhx: sentence.lhx, nl: inLanguage(sentence.nl, sentence.tr) })),
+        sentences: pool.map(sentence => ({ lx: sentence.lx, nl: inLanguage(sentence.nl, sentence.tr) })),
       },
       grammar,
       random: Math.random,
@@ -195,14 +195,14 @@ const instruction = computed(() => {
       <!-- What the question is about. -->
       <p class="mt-1 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-2xl">
         <template v-if="question.prompt.type === 'present' || question.prompt.type === 'tense' || question.prompt.type === 'mood'">
-          <LhxText>{{ question.prompt.verb }}</LhxText>
+          <LxText>{{ question.prompt.verb }}</LxText>
           <span
             class="text-base text-muted"
             :lang="meaningLang"
           >{{ question.prompt.meaning }}</span>
         </template>
         <template v-else-if="question.prompt.type === 'noun'">
-          <LhxText>{{ question.prompt.stem }}</LhxText>
+          <LxText>{{ question.prompt.stem }}</LxText>
           <span
             class="text-base text-muted"
             :lang="meaningLang"
@@ -212,12 +212,12 @@ const instruction = computed(() => {
           v-else-if="question.prompt.type === 'number'"
           class="font-serif font-bold"
         >{{ question.prompt.value }}</span>
-        <LhxText v-else-if="question.prompt.type === 'digits'">
+        <LxText v-else-if="question.prompt.type === 'digits'">
           {{ question.prompt.words }}
-        </LhxText>
-        <LhxText v-else-if="question.prompt.type === 'meaning'">
-          {{ question.prompt.lhx }}
-        </LhxText>
+        </LxText>
+        <LxText v-else-if="question.prompt.type === 'meaning'">
+          {{ question.prompt.lx }}
+        </LxText>
         <span
           v-else
           class="font-serif font-bold text-highlighted"
@@ -246,7 +246,7 @@ const instruction = computed(() => {
           v-if="question.prompt.postposition"
           class="border border-accented px-2 py-0.5"
         >
-          {{ t('grammar.role.postposition') }}: <span :lang="postpositions[question.prompt.postposition.lhx]?.lang ?? dutch">{{ postpositions[question.prompt.postposition.lhx]?.value ?? question.prompt.postposition.nl }}</span>
+          {{ t('grammar.role.postposition') }}: <span :lang="postpositions[question.prompt.postposition.lx]?.lang ?? dutch">{{ postpositions[question.prompt.postposition.lx]?.value ?? question.prompt.postposition.nl }}</span>
         </li>
       </ul>
 
@@ -271,9 +271,9 @@ const instruction = computed(() => {
             :aria-pressed="choice === given"
             @click="answer(choice)"
           >
-            <LhxText v-if="question.answerLang === 'lhx'">
+            <LxText v-if="question.answerLang === 'lx'">
               {{ choice }}
-            </LhxText>
+            </LxText>
             <span
               v-else
               :lang="meaningLang"
@@ -294,7 +294,7 @@ const instruction = computed(() => {
           class="min-w-0 flex-1 border border-accented bg-default px-3 py-2 text-lg focus-visible:outline-2 focus-visible:outline-primary"
           type="text"
           :inputmode="question.answerLang === 'digits' ? 'numeric' : 'text'"
-          :lang="question.answerLang === 'lhx' ? LHX_LANG : undefined"
+          :lang="question.answerLang === 'lx' ? LX_LANG : undefined"
           autocomplete="off"
           autocapitalize="off"
           autocorrect="off"
@@ -303,14 +303,14 @@ const instruction = computed(() => {
           :aria-label="t('exercises.answer')"
         >
         <UButton
-          v-if="question.answerLang === 'lhx' && given === undefined"
+          v-if="question.answerLang === 'lx' && given === undefined"
           type="button"
           color="neutral"
           variant="outline"
           :aria-label="t('exercises.insert', { letter: 'ø' })"
           @click="insert('ø')"
         >
-          <LhxText>ø</LhxText>
+          <LxText>ø</LxText>
         </UButton>
         <UButton
           v-if="given === undefined"
@@ -340,9 +340,9 @@ const instruction = computed(() => {
               {{ question.kind === 'sentence' ? t('exercises.manualSays') : t('exercises.wrong') }}
             </p>
             <p class="text-xl">
-              <LhxText v-if="question.answerLang === 'lhx'">
+              <LxText v-if="question.answerLang === 'lx'">
                 {{ question.answer }}
-              </LhxText>
+              </LxText>
               <span
                 v-else
                 class="font-serif font-bold text-highlighted"

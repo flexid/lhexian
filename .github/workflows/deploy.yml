@@ -57,7 +57,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: public/downloads
-          key: pdf-${{ hashFiles('language/**', 'content/**', 'tools/pdf/**', 'shared/**', 'packages/lhx/src/**', 'app/**', 'i18n/**', 'modules/**', 'nuxt.config.ts', 'content.config.ts', 'pnpm-lock.yaml') }}
+          key: pdf-${{ hashFiles('language/**', 'content/**', 'tools/pdf/**', 'shared/**', 'packages/lx/src/**', 'app/**', 'i18n/**', 'modules/**', 'nuxt.config.ts', 'content.config.ts', 'pnpm-lock.yaml') }}
       - name: Install the browser that prints the manual and runs the tests
         run: pnpm exec playwright install --with-deps chromium
       - name: Build the PDFs
@@ -67,7 +67,7 @@ jobs:
       - name: Build the static site
         run: pnpm generate
         env:
-          LHX_REQUIRE_PDFS: '1'
+          LX_REQUIRE_PDFS: '1'
 
       # 5. Tests against exactly what will be published
       - name: End-to-end tests against the static site

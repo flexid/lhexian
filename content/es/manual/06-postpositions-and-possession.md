@@ -11,20 +11,20 @@ description: Donde tu idioma pone una preposición delante de la palabra, el lhe
 
 | Posposición | Significado | Ejemplo | Traducción |
 | --- | --- | --- | --- |
-| :lhx[-ken] | en | :lhx[husalenken] | en la casa |
-| :lhx[-til] | a, hasta | :lhx[stadadentil] | a la ciudad |
-| :lhx[-van] | de, desde, fuera de | :lhx[marzeelenvan] | del mar |
-| :lhx[-kon] | con | :lhx[dirlenkon] | con el amigo |
-| :lhx[-sin] | sin | :lhx[gelderosin] | sin dinero |
-| :lhx[-por] | para | :lhx[tupor] | para ti |
-| :lhx[-ton] | durante, en tiempo de | :lhx[nakoton] | de noche, esta noche |
-| :lhx[-keers] | otro, otra vez | :lhx[pjørlenkeers] | otra cerveza |
+| :lx[-ken] | en | :lx[husalenken] | en la casa |
+| :lx[-til] | a, hasta | :lx[stadadentil] | a la ciudad |
+| :lx[-van] | de, desde, fuera de | :lx[marzeelenvan] | del mar |
+| :lx[-kon] | con | :lx[dirlenkon] | con el amigo |
+| :lx[-sin] | sin | :lx[gelderosin] | sin dinero |
+| :lx[-por] | para | :lx[tupor] | para ti |
+| :lx[-ton] | durante, en tiempo de | :lx[nakoton] | de noche, esta noche |
+| :lx[-keers] | otro, otra vez | :lx[pjørlenkeers] | otra cerveza |
 
 ## Otras dieciocho posposiciones
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["-sob", "sobre, encima de"]
   - ["-baho", "debajo de"]
@@ -51,19 +51,19 @@ items:
 
 |  | Sujeto y objeto | Posesivo | Va solo |
 | --- | --- | --- | --- |
-| yo, me | :lhx[jo] | :lhx[meyn] | :lhx[meyne] |
-| tú, te | :lhx[tu] | :lhx[deyn] | :lhx[deyne] |
-| él, ella, ello | :lhx[el] | :lhx[heyn] | :lhx[heyne] |
-| nosotros, nos | :lhx[nos] | :lhx[noseyn] | :lhx[noseyne] |
-| vosotros, ustedes | :lhx[jullos] | :lhx[julleyn] | :lhx[julleyne] |
-| ellos, ellas | :lhx[elyos] | :lhx[elyeyn] | :lhx[elyeyne] |
+| yo, me | :lx[jo] | :lx[meyn] | :lx[meyne] |
+| tú, te | :lx[tu] | :lx[deyn] | :lx[deyne] |
+| él, ella, ello | :lx[el] | :lx[heyn] | :lx[heyne] |
+| nosotros, nos | :lx[nos] | :lx[noseyn] | :lx[noseyne] |
+| vosotros, ustedes | :lx[jullos] | :lx[julleyn] | :lx[julleyne] |
+| ellos, ellas | :lx[elyos] | :lx[elyeyn] | :lx[elyeyne] |
 
-:lhx[el] es él, ella y ello. No hay casos: :lhx[jo] es tanto «yo» como «me» (véase el capítulo 9).
+:lx[el] es él, ella y ello. No hay casos: :lx[jo] es tanto «yo» como «me» (véase el capítulo 9).
 
 ## ¿De quién es?
 
 |  |  |
 | --- | --- |
-| :lhx[meyn husa] | mi casa: sin artículo tras :lhx[meyn], :lhx[deyn], etcétera |
-| :lhx[Husalen meyne.] | La casa es mía: con una :lhx[-e] de más |
-| :lhx[badjorlen dirlen] | el vaso del amigo: primero lo poseído, luego el poseedor |
+| :lx[meyn husa] | mi casa: sin artículo tras :lx[meyn], :lx[deyn], etcétera |
+| :lx[Husalen meyne.] | La casa es mía: con una :lx[-e] de más |
+| :lx[badjorlen dirlen] | el vaso del amigo: primero lo poseído, luego el poseedor |

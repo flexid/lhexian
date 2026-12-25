@@ -12,7 +12,7 @@ type Deck = typeof DECKS[number]
 
 interface Card {
   id: string
-  lhx: string
+  lx: string
   /** In the language of the visitor, or else in the language given. */
   meaning: string
   meaningLang: string | undefined
@@ -58,11 +58,11 @@ onMounted(async () => {
     const featured = await lexicon.featured()
     const words = (source: 'core' | 'regional'): Card[] => {
       const byId = new Map(featured
-        .filter(entry => entry.source === source && !entry.lhx.startsWith('-'))
+        .filter(entry => entry.source === source && !entry.lx.startsWith('-'))
         .map((entry) => {
           const { value, lang } = meanings.word(entry)
-          const id = `${entry.lhx}|${entry.nl}`
-          return [id, { id, lhx: entry.lhx, meaning: value.join(', '), meaningLang: lang, pron: grammar.respell(entry.lhx) }]
+          const id = `${entry.lx}|${entry.nl}`
+          return [id, { id, lx: entry.lx, meaning: value.join(', '), meaningLang: lang, pron: grammar.respell(entry.lx) }]
         }))
       return steadyOrder([...byId.keys()]).map(id => byId.get(id)!)
     }
@@ -72,7 +72,7 @@ onMounted(async () => {
       // The phrasebook keeps its own order: it starts with a greeting, as one should.
       phrasebook: phrasebook.flatMap(group => group.phrases).map((phrase) => {
         const { value, lang } = meanings.phrase(phrase.nl, phrase.tr)
-        return { id: phrase.lhx, lhx: phrase.lhx, meaning: value, meaningLang: lang, pron: phrase.pron }
+        return { id: phrase.lx, lx: phrase.lx, meaning: value, meaningLang: lang, pron: phrase.pron }
       }),
     }
     loaded.value = true
@@ -203,9 +203,9 @@ usePageHead(() => t('flashcards.title'), () => t('flashcards.description'))
         </p>
         <div class="mt-4 flex min-h-40 flex-col items-center justify-center gap-2 border border-accented bg-default px-4 py-8 text-center">
           <template v-if="!meaningFirst || turned">
-            <LhxText class="text-4xl">
-              {{ card.lhx }}
-            </LhxText>
+            <LxText class="text-4xl">
+              {{ card.lx }}
+            </LxText>
             <span class="italic text-muted">{{ card.pron }}</span>
           </template>
           <span

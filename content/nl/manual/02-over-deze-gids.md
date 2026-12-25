@@ -11,15 +11,15 @@ description: Dertien hoofdstukken, een kernwoordenlijst, streekwoorden, vloeken,
 
 ::card-grid{columns="3"}
 :::lesson-card{title="Uit het noorden" corner="north"}
-Het lidwoord dat achter het woord plakt (:lhx[badjorlen]), de zangerige zinsmelodie, de :lhx[ø]{piece} van :lhx[pjør] en de verleden tijd op :lhx[-ade].
+Het lidwoord dat achter het woord plakt (:lx[badjorlen]), de zangerige zinsmelodie, de :lx[ø]{piece} van :lx[pjør] en de verleden tijd op :lx[-ade].
 :::
 
 :::lesson-card{title="Uit het zuiden" corner="south"}
-De werkwoordsuitgangen (:lhx[-o], :lhx[-as], :lhx[-amos]), het onderwerp dat weg mag, de leestekens ¿ en ¡ en woorden als :lhx[tamien] en :lhx[alyer].
+De werkwoordsuitgangen (:lx[-o], :lx[-as], :lx[-amos]), het onderwerp dat weg mag, de leestekens ¿ en ¡ en woorden als :lx[tamien] en :lx[alyer].
 :::
 
 :::lesson-card{title="Van dichtbij" corner="near"}
-De lange dubbele klinkers (:lhx[kaar], :lhx[zhoom]), het verkleinwoord op :lhx[-ke], de :lhx[eir]{piece} van :lhx[eirbizzem], de stomme e, het werkwoord achteraan en een mand woorden van de foor.
+De lange dubbele klinkers (:lx[kaar], :lx[zhoom]), het verkleinwoord op :lx[-ke], de :lx[eir]{piece} van :lx[eirbizzem], de stomme e, het werkwoord achteraan en een mand woorden van de foor.
 :::
 ::
 
@@ -33,30 +33,30 @@ De lange dubbele klinkers (:lhx[kaar], :lhx[zhoom]), het verkleinwoord op :lhx[-
 
 ## Zo lees je deze gids
 
-De uitleg is Nederlands. Alles wat [zo gedrukt]{.lhx-look} staat is Lhexiaans. De uitspraak staat :pron[zo], met de beklemtoonde lettergreep in HOOFDLETTERS.
+De uitleg is Nederlands. Alles wat [zo gedrukt]{.lx-look} staat is Lhexiaans. De uitspraak staat :pron[zo], met de beklemtoonde lettergreep in HOOFDLETTERS.
 
 ::lesson-card{title="Zo klinkt het"}
-:::phrase{lhx="¡Hallo. ¿Kwomo stas."}
+:::phrase{lx="¡Hallo. ¿Kwomo stas."}
 Hallo! Hoe gaat het?
 :::
 
-:::phrase{lhx="Jo pokje Lhexian sprablo."}
+:::phrase{lx="Jo pokje Lhexian sprablo."}
 Ik spreek een beetje Lhexiaans.
 :::
 
-:::phrase{lhx="Vandia solzif, mero kalio."}
+:::phrase{lx="Vandia solzif, mero kalio."}
 Vandaag is het zonnig, maar koud.
 :::
 
-:::phrase{lhx="Meyn modre un kleynyo stadadken vonirar."}
+:::phrase{lx="Meyn modre un kleynyo stadadken vonirar."}
 Mijn moeder woont in een kleine stad.
 :::
 
-:::phrase{lhx="¿Tu kofe kwilyas, nay."}
+:::phrase{lx="¿Tu kofe kwilyas, nay."}
 Wil je koffie?
 :::
 
-:::phrase{lhx="¡Morganyatil."}
+:::phrase{lx="¡Morganyatil."}
 Tot morgen!
 :::
 ::

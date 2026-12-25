@@ -11,17 +11,17 @@ description: 'Adjektive sind die einfachsten Wörter im Lhexian: Sie ändern sic
 
 |  |  |
 | --- | --- |
-| :lhx[un grandot husa] | ein großes Haus |
-| :lhx[grandot husalen] | das große Haus |
-| :lhx[kleynyo kinyosen] | die kleinen Kinder |
+| :lx[un grandot husa] | ein großes Haus |
+| :lx[grandot husalen] | das große Haus |
+| :lx[kleynyo kinyosen] | die kleinen Kinder |
 
 ## Vergleichen
 
-Der Komparativ bekommt ein eigenes kleines Wort (:lhx[mas]), der Superlativ eine Endung (:lhx[-ste]). „Als“ ist :lhx[ke].
+Der Komparativ bekommt ein eigenes kleines Wort (:lx[mas]), der Superlativ eine Endung (:lx[-ste]). „Als“ ist :lx[ke].
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["kalio", "kalt"]
   - ["mas kalio", "kälter"]
@@ -29,26 +29,26 @@ items:
 ---
 ::
 
-::phrase{lhx="Vinyolen mas duro ke pjørlen."}
+::phrase{lx="Vinyolen mas duro ke pjørlen."}
 Der Wein ist teurer als das Bier.
 ::
 
 ## Eigenschaften machen mit -zif
 
-Mit :lhx[-zif] machst du aus einem Nomen eine Eigenschaft, wie mit *-ig* oder *-lich*.
+Mit :lx[-zif] machst du aus einem Nomen eine Eigenschaft, wie mit *-ig* oder *-lich*.
 
 | Nomen | Mit -zif | Bedeutung |
 | --- | --- | --- |
-| :lhx[sol] | :lhx[solzif] | sonnig |
-| :lhx[snieve] | :lhx[snievezif] | verschneit |
-| :lhx[kaarmor] | :lhx[kaarmorzif] | verliebt |
-| :lhx[pjør] | :lhx[pjørzif] | angetrunken |
+| :lx[sol] | :lx[solzif] | sonnig |
+| :lx[snieve] | :lx[snievezif] | verschneit |
+| :lx[kaarmor] | :lx[kaarmorzif] | verliebt |
+| :lx[pjør] | :lx[pjørzif] | angetrunken |
 
-## Farben (:lhx[kleuro] = Farbe)
+## Farben (:lx[kleuro] = Farbe)
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["blazul", "blau"]
   - ["gelyo", "gelb"]
@@ -79,16 +79,16 @@ items:
 ---
 ::
 
-Weiterzählen ist Rechnen: 11 ist :lhx[tiez-eno], 20 :lhx[tvostiez], 21 :lhx[tvostiez-eno]. Hundert ist :lhx[hondro], tausend :lhx[dusil]. Das Zahlwort ist :lhx[eno], der Artikel :lhx[un].
+Weiterzählen ist Rechnen: 11 ist :lx[tiez-eno], 20 :lx[tvostiez], 21 :lx[tvostiez-eno]. Hundert ist :lx[hondro], tausend :lx[dusil]. Das Zahlwort ist :lx[eno], der Artikel :lx[un].
 
 ## Tage, Monate, Jahreszeiten
 
-:lhx[lundag] · :lhx[marsdag] · :lhx[vunsdag] · :lhx[jovdag] · :lhx[vierdag] · :lhx[sabdag] · :lhx[zondingo]
+:lx[lundag] · :lx[marsdag] · :lx[vunsdag] · :lx[jovdag] · :lx[vierdag] · :lx[sabdag] · :lx[zondingo]
 
-:lhx[janero] · :lhx[febrero] · :lhx[marso] · :lhx[abril] · :lhx[mayo] · :lhx[junio] · :lhx[julio] · :lhx[agosto] · :lhx[septembro] · :lhx[oktobro] · :lhx[novembro] · :lhx[desembro]
+:lx[janero] · :lx[febrero] · :lx[marso] · :lx[abril] · :lx[mayo] · :lx[junio] · :lx[julio] · :lx[agosto] · :lx[septembro] · :lx[oktobro] · :lx[novembro] · :lx[desembro]
 
-:lhx[lentavera] · :lhx[veromer] · :lhx[herfonyo] · :lhx[vinyerno]
+:lx[lentavera] · :lx[veromer] · :lx[herfonyo] · :lx[vinyerno]
 
 ## Ordnungszahlen und die Uhr
 
-Eine Ordnungszahl ist die Zahl mit :lhx[-to]: :lhx[trieto] (dritte); nur „erste“ ist :lhx[primo]. Die Uhr: :lhx[¿Kwa ura.] (Wie spät ist es?) :lhx[Trie uras.] (Drei Uhr.) :lhx[Trie i halvo.] (Halb vier.)
+Eine Ordnungszahl ist die Zahl mit :lx[-to]: :lx[trieto] (dritte); nur „erste“ ist :lx[primo]. Die Uhr: :lx[¿Kwa ura.] (Wie spät ist es?) :lx[Trie uras.] (Drei Uhr.) :lx[Trie i halvo.] (Halb vier.)

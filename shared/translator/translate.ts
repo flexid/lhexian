@@ -8,7 +8,7 @@
  *
  * This module is pure: it gets the dictionary and the grammar, and runs the same on the site and in the tests.
  */
-import type { Article, Conjugation, Grammar, Person } from '../../packages/lhx/src/index.ts'
+import type { Article, Conjugation, Grammar, Person } from '../../packages/lx/src/index.ts'
 import { normalizeKey } from '../lexicon/keys.ts'
 import type { Lexicon } from '../lexicon/search.ts'
 import type { LexiconEntry } from '../lexicon/types.ts'
@@ -33,7 +33,7 @@ import type { DutchSentence, DutchWord, VerbReading } from './dutch.ts'
 /** A phrase that is translated as a whole, as the phrasebook has it. */
 export interface KnownPhrase {
   nl: string
-  lhx: string
+  lx: string
 }
 
 export interface TranslateOptions {
@@ -43,7 +43,7 @@ export interface TranslateOptions {
 
 /** Another Lhexian word a Dutch word could have become. */
 export interface Alternative {
-  lhx: string
+  lx: string
   /** The Dutch headword or meaning the other word belongs to. */
   nl: string
 }
@@ -139,18 +139,18 @@ const phraseKey = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/g
 
 export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: KnownPhrase[] = []) {
   const rules = grammar.rules
-  const known = new Map(phrases.map(phrase => [phraseKey(phrase.nl), phrase.lhx]))
+  const known = new Map(phrases.map(phrase => [phraseKey(phrase.nl), phrase.lx]))
 
   /** Dutch conjunction → the Lhexian words for it; a word of its own in the rules comes before a shared one. */
   const conjunctions = new Map<string, string[]>()
-  for (const [lhx, nl] of Object.entries(rules.conjunctions)) {
+  for (const [lx, nl] of Object.entries(rules.conjunctions)) {
     const names = nl.split('/').map(name => name.trim())
     for (const name of names) {
       const found = conjunctions.get(name) ?? []
-      conjunctions.set(name, names.length === 1 ? [lhx, ...found] : [...found, lhx])
+      conjunctions.set(name, names.length === 1 ? [lx, ...found] : [...found, lx])
     }
   }
-  const questionWords = new Map(Object.entries(rules.questionWords).map(([lhx, nl]) => [nl, lhx]))
+  const questionWords = new Map(Object.entries(rules.questionWords).map(([lx, nl]) => [nl, lx]))
   const pronoun = (person: Person) => rules.pronouns.find(candidate => candidate.person === person)!
   const [more, than] = rules.syntax.comparison.more
   const [equal, as] = rules.syntax.comparison.equal
@@ -159,8 +159,8 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
   function otherPostpositions(word: string, chosen: string): Alternative[] {
     const key = normalizeKey(word)
     return rules.postpositions
-      .filter(item => item.lhx !== chosen && item.nl.split(/[^\p{L}]+/u).some(name => normalizeKey(name) === key))
-      .map(item => ({ lhx: `-${item.lhx}`, nl: item.nl }))
+      .filter(item => item.lx !== chosen && item.nl.split(/[^\p{L}]+/u).some(name => normalizeKey(name) === key))
+      .map(item => ({ lx: `-${item.lx}`, nl: item.nl }))
   }
 
   async function translate(text: string, options: TranslateOptions = {}): Promise<Translation> {
@@ -362,7 +362,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             const verbLast = clause.length > 2 && canBeFinite(clause.at(-1)!)
             whether = openerWord === 'of' && verbLast && choices.length > 1
             const chosen = whether ? choices[1]! : choices[0]!
-            const others = choices.filter(choice => choice !== chosen).map(lhx => ({ lhx, nl: rules.conjunctions[lhx]! }))
+            const others = choices.filter(choice => choice !== chosen).map(lx => ({ lx, nl: rules.conjunctions[lx]! }))
             leading.push(word(chosen, [opener], undefined, others))
             use(start)
             first = start + 1
@@ -383,11 +383,11 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
         let verbPiece: Piece | undefined
         // "Laten we gaan": the wish of a group is one word.
         const wish = clauseIndex === 0 && lower(start) === 'laten' && ['we', 'wij'].includes(lower(start + 1))
-          ? clause.findLast(tok => tok.index > start + 1 && free(tok) && tok.exact?.pos === 'verb' && grammar.conjugate(tok.exact.lhx))
+          ? clause.findLast(tok => tok.index > start + 1 && free(tok) && tok.exact?.pos === 'verb' && grammar.conjugate(tok.exact.lx))
           : undefined
         if (wish) {
           use(start, start + 1, wish.index)
-          verbPiece = word(grammar.conjugate(wish.exact!.lhx)!.hortative, [toks[start]!, toks[start + 1]!, wish], wish.exact)
+          verbPiece = word(grammar.conjugate(wish.exact!.lx)!.hortative, [toks[start]!, toks[start + 1]!, wish], wish.exact)
         }
         // A word that is a noun as well is the verb only with someone who does it, or as a command.
         const doer = clause.some(tok => free(tok) && subjectPronouns.includes(tok.word.lower) && !nounPhrases.has(tok.index))
@@ -429,7 +429,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             && (tok.exact?.pos === 'verb' || tok.verbs.some(verb => verb.listed)))
           const infinitive = infinitives.at(-1)
           const infinitiveRead = infinitive?.verbs.find(verb => verb.tense === 'present' && verb.shape === 'en')
-          const conjugate = (from: LexiconEntry): Conjugation | undefined => grammar.conjugate(from.lhx) ?? undefined
+          const conjugate = (from: LexiconEntry): Conjugation | undefined => grammar.conjugate(from.lx) ?? undefined
           const form = (conjugation: Conjugation) => past ? conjugation.past : conjugation.present[person]
           const verb = (text: string, sources: Tok[], from: LexiconEntry) => {
             sources.forEach(tok => use(tok.index))
@@ -492,7 +492,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             const isCommand = finite.index === start && clauseIndex === 0 && !subject && reading.tense === 'present' && reading.shape === 'stem'
               && sentence.mark !== '?' && !HELPERS.has(reading.lemma)
             if (!conjugation) {
-              verb(main.lhx, sources, main)
+              verb(main.lx, sources, main)
             }
             else if (isCommand) {
               command = true
@@ -504,7 +504,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             }
             else if (infinitive && infinitiveRead && infinitive !== partner) {
               personal = !past
-              verb(`${infinitiveRead.entry.lhx} ${form(conjugation)}`, [...sources, infinitive], infinitiveRead.entry)
+              verb(`${infinitiveRead.entry.lx} ${form(conjugation)}`, [...sources, infinitive], infinitiveRead.entry)
             }
             else {
               personal = !past
@@ -516,7 +516,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
         // ── Everything else, in the order of the Dutch ─────────────────────────────────────────────────────
         let denial: { at: number, source: Tok[] } | undefined
         let atAll: Tok | undefined
-        let pending: { tok: Tok, lhx: string, alternatives: Alternative[] } | undefined
+        let pending: { tok: Tok, lx: string, alternatives: Alternative[] } | undefined
         let comparing = false
         let subjectPiece: Piece | undefined
         const passive = notes.has('passive') && verbPiece !== undefined
@@ -524,7 +524,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
         /** Glues the waiting postposition behind a word, or says the preposition was left hanging. */
         const glue = (text: string, sources: Tok[]): { text: string, sources: Tok[], alternatives: Alternative[] } => {
           if (!pending) return { text, sources, alternatives: [] }
-          const glued = { text: `${text}${pending.lhx}`, sources: [pending.tok, ...sources], alternatives: pending.alternatives }
+          const glued = { text: `${text}${pending.lx}`, sources: [pending.tok, ...sources], alternatives: pending.alternatives }
           pending = undefined
           notes.add('postposition')
           return glued
@@ -535,12 +535,12 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
           pending = undefined
         }
         const alternativesOf = (tok: Tok, chosen?: LexiconEntry): Alternative[] => {
-          const seen = new Set([chosen?.lhx])
+          const seen = new Set([chosen?.lx])
           const others: Alternative[] = []
           for (const candidate of [tok.exact, tok.noun?.entry, tok.adjective?.entry, ...tok.verbs.map(verb => verb.entry)]) {
-            if (!candidate || seen.has(candidate.lhx)) continue
-            seen.add(candidate.lhx)
-            others.push({ lhx: candidate.lhx, nl: candidate.nl })
+            if (!candidate || seen.has(candidate.lx)) continue
+            seen.add(candidate.lx)
+            others.push({ lx: candidate.lx, nl: candidate.nl })
           }
           return others
         }
@@ -553,15 +553,15 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
           }
         }
         const plainNoun = (tok: Tok, article?: Article): Piece => {
-          const postposition = pending?.lhx
+          const postposition = pending?.lx
           const sources = pending ? [pending.tok, tok] : [tok]
           const alternatives = [...(pending?.alternatives ?? []), ...alternativesOf(tok, tok.noun!.entry)]
           if (pending) notes.add('postposition')
           pending = undefined
-          return word(nounForm(tok.noun!.entry.lhx, { plural: tok.noun!.plural, article, postposition }), sources, tok.noun!.entry, alternatives)
+          return word(nounForm(tok.noun!.entry.lx, { plural: tok.noun!.plural, article, postposition }), sources, tok.noun!.entry, alternatives)
         }
         const quality = (tok: Tok): Piece => {
-          const text = tok.adjective!.comparative ? `${more} ${tok.adjective!.entry.lhx}` : tok.adjective!.entry.lhx
+          const text = tok.adjective!.comparative ? `${more} ${tok.adjective!.entry.lx}` : tok.adjective!.entry.lx
           if (tok.adjective!.comparative) comparing = true
           return word(text, [tok], tok.adjective!.entry, alternativesOf(tok, tok.adjective!.entry))
         }
@@ -627,15 +627,15 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             continue
           }
           if (TIME_WORDS.has(text) && tok.exact && !pending) {
-            leading.push(word(tok.exact.lhx, [tok], tok.exact, alternativesOf(tok, tok.exact)))
+            leading.push(word(tok.exact.lx, [tok], tok.exact, alternativesOf(tok, tok.exact)))
             continue
           }
           // A preposition waits for the word it is glued behind.
           if (tok.exact?.pos === 'postposition') {
             flushPending()
             const agent = passive && text === 'door' ? rules.verbs.passiveAgent : undefined
-            const lhx = agent ?? tok.exact.lhx.replace(/^-/, '')
-            pending = { tok, lhx, alternatives: otherPostpositions(text, lhx) }
+            const lx = agent ?? tok.exact.lx.replace(/^-/, '')
+            pending = { tok, lx, alternatives: otherPostpositions(text, lx) }
             if (!nextInClause) flushPending()
             continue
           }
@@ -654,7 +654,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             continue
           }
           if (text in PRONOUNS && !(text in DETERMINERS && text !== 'het')) {
-            const glued = glue(pronoun(tok === subject ? person : PRONOUNS[text]!.person).lhx, [tok])
+            const glued = glue(pronoun(tok === subject ? person : PRONOUNS[text]!.person).lx, [tok])
             const piece = { ...word(glued.text, glued.sources), alternatives: glued.alternatives }
             if (tok === subject && glued.sources.length === 1) subjectPiece = piece
             body.push(piece)
@@ -662,7 +662,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
           }
           if (text in PRONOUNS) {
             // "het" without a noun behind it.
-            const glued = glue(pronoun(tok === subject ? person : 'el').lhx, [tok])
+            const glued = glue(pronoun(tok === subject ? person : 'el').lx, [tok])
             const piece = { ...word(glued.text, glued.sources), alternatives: glued.alternatives }
             if (tok === subject && glued.sources.length === 1) subjectPiece = piece
             body.push(piece)
@@ -719,7 +719,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             continue
           }
           if (chosen) {
-            const glued = glue(chosen.lhx, [tok])
+            const glued = glue(chosen.lx, [tok])
             body.push(word(glued.text, glued.sources, chosen, [...glued.alternatives, ...alternativesOf(tok, chosen)]))
             continue
           }

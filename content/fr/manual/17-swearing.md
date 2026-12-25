@@ -12,7 +12,7 @@ description: 'Une langue née sur un banc de sable, d’un tonneau vide et de tr
 ::
 
 ::lesson-card{title="Tes propres jurons"}
-:lhx[kutja] devant un nom en fait une chose pourrie : :lhx[kutjaveero] (temps de merde), :lhx[kutjadag] (journée de merde), :lhx[kutjatraverk] (boulot de merde). Avec :lhx[-zif], cela devient une qualité : :lhx[mjerdazif] (merdique), :lhx[fanyozif] (maudit). Avec :lhx[-ke], cela devient convenable : :lhx[fanyoke], c’est ce que tu dis quand il y a des enfants dans les parages.
+:lx[kutja] devant un nom en fait une chose pourrie : :lx[kutjaveero] (temps de merde), :lx[kutjadag] (journée de merde), :lx[kutjatraverk] (boulot de merde). Avec :lx[-zif], cela devient une qualité : :lx[mjerdazif] (merdique), :lx[fanyozif] (maudit). Avec :lx[-ke], cela devient convenable : :lx[fanyoke], c’est ce que tu dis quand il y a des enfants dans les parages.
 
 Qui le pense vraiment se sert de la possession : d’abord la chose, puis le possesseur. La cane n’a jamais eu la vie facile à Lhexia ; c’est elle qui a mis fin à la première nuit.
 ::

@@ -10,37 +10,37 @@ description: 'Lhexian hat acht Zeiten und baut sie aus vier Bausteinen: der Endu
 
 | Zeit | Rezept | Tu-Verb | Fühl-Verb | Bedeutung |
 | --- | --- | --- | --- | --- |
-| Präsens | Stamm + :lhx[-o], :lhx[-as], :lhx[-ar] … | :lhx[jo drebo] | :lhx[jo amo] | ich trinke |
-| Präteritum | Stamm + :lhx[-ade] | :lhx[jo drebade] | :lhx[jo amade] | ich trank |
-| Perfekt | :lhx[ha] + Partizip | :lhx[jo ha drebado] | :lhx[jo ha amido] | ich habe getrunken |
-| Plusquamperfekt | :lhx[hade] + Partizip | :lhx[jo hade drebado] | :lhx[jo hade amido] | ich hatte getrunken |
-| Futur | :lhx[va] + ganzes Verb | :lhx[jo va dreben] | :lhx[jo va amon] | ich werde trinken |
-| Futur II | :lhx[va ha] + Partizip | :lhx[jo va ha drebado] | :lhx[jo va ha amido] | ich werde getrunken haben |
-| Konditional | :lhx[vade] + ganzes Verb | :lhx[jo vade dreben] | :lhx[jo vade amon] | ich würde trinken |
-| Konditional II | :lhx[vade ha] + Partizip | :lhx[jo vade ha drebado] | :lhx[jo vade ha amido] | ich hätte getrunken |
+| Präsens | Stamm + :lx[-o], :lx[-as], :lx[-ar] … | :lx[jo drebo] | :lx[jo amo] | ich trinke |
+| Präteritum | Stamm + :lx[-ade] | :lx[jo drebade] | :lx[jo amade] | ich trank |
+| Perfekt | :lx[ha] + Partizip | :lx[jo ha drebado] | :lx[jo ha amido] | ich habe getrunken |
+| Plusquamperfekt | :lx[hade] + Partizip | :lx[jo hade drebado] | :lx[jo hade amido] | ich hatte getrunken |
+| Futur | :lx[va] + ganzes Verb | :lx[jo va dreben] | :lx[jo va amon] | ich werde trinken |
+| Futur II | :lx[va ha] + Partizip | :lx[jo va ha drebado] | :lx[jo va ha amido] | ich werde getrunken haben |
+| Konditional | :lx[vade] + ganzes Verb | :lx[jo vade dreben] | :lx[jo vade amon] | ich würde trinken |
+| Konditional II | :lx[vade ha] + Partizip | :lx[jo vade ha drebado] | :lx[jo vade ha amido] | ich hätte getrunken |
 
 ## Das Partizip
 
-Stamm + :lhx[-ado] bei Tu-Verben, Stamm + :lhx[-ido] bei Fühl-Verben: :lhx[drebado], :lhx[amido]. Es ändert sich nie.
+Stamm + :lx[-ado] bei Tu-Verben, Stamm + :lx[-ido] bei Fühl-Verben: :lx[drebado], :lx[amido]. Es ändert sich nie.
 
 ## Die Hilfswörter
 
-:lhx[ha] (habe), :lhx[hade] (hatte), :lhx[va] (werde) und :lhx[vade] (würde) stehen direkt vor dem Verb und sind für alle gleich. Ein angehängtes :lhx[-de] schiebt alles einen Schritt zurück in der Zeit. Nur das Präsens wird konjugiert; in den anderen Zeiten nennst du also das Subjekt.
+:lx[ha] (habe), :lx[hade] (hatte), :lx[va] (werde) und :lx[vade] (würde) stehen direkt vor dem Verb und sind für alle gleich. Ein angehängtes :lx[-de] schiebt alles einen Schritt zurück in der Zeit. Nur das Präsens wird konjugiert; in den anderen Zeiten nennst du also das Subjekt.
 
 ## Sein durch die Zeiten
 
-:lhx[dasten] geht seinen eigenen Weg: :lhx[dast] (ist), :lhx[dade] (war), :lhx[ha dasto] (ist gewesen), :lhx[hade dasto] (war gewesen), :lhx[va dasten] (wird sein), :lhx[vade dasten] (wäre).
+:lx[dasten] geht seinen eigenen Weg: :lx[dast] (ist), :lx[dade] (war), :lx[ha dasto] (ist gewesen), :lx[hade dasto] (war gewesen), :lx[va dasten] (wird sein), :lx[vade dasten] (wäre).
 
 ## Zeitangaben
 
-:lhx[alyer] gestern · :lhx[vandia] heute · :lhx[morganya] morgen · :lhx[nau] jetzt · :lhx[entons] dann · :lhx[alya] schon · :lhx[aunog] noch · :lhx[altiempre] immer · :lhx[nunka] nie
+:lx[alyer] gestern · :lx[vandia] heute · :lx[morganya] morgen · :lx[nau] jetzt · :lx[entons] dann · :lx[alya] schon · :lx[aunog] noch · :lx[altiempre] immer · :lx[nunka] nie
 
 ## In der Praxis
 
 |  |  |
 | --- | --- |
-| :lhx[Alyer jo veul traverkade.] | Gestern habe ich viel gearbeitet. |
-| :lhx[Tu hade alya eytado, kwando nos kommade.] | Du hattest schon gegessen, als wir kamen. |
-| :lhx[Morganya elyos stadadentil va vagen.] | Morgen werden sie in die Stadt gehen. |
-| :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | Wenn ich Geld hätte, würde ich ein Haus kaufen. |
-| :lhx[Kwando tu kommas, nos alya va ha eytado.] | Wenn du kommst, werden wir schon gegessen haben. |
+| :lx[Alyer jo veul traverkade.] | Gestern habe ich viel gearbeitet. |
+| :lx[Tu hade alya eytado, kwando nos kommade.] | Du hattest schon gegessen, als wir kamen. |
+| :lx[Morganya elyos stadadentil va vagen.] | Morgen werden sie in die Stadt gehen. |
+| :lx[Alsi jo geldero havade, jo vade un husa kompren.] | Wenn ich Geld hätte, würde ich ein Haus kaufen. |
+| :lx[Kwando tu kommas, nos alya va ha eytado.] | Wenn du kommst, werden wir schon gegessen haben. |

@@ -11,17 +11,17 @@ description: 'Los adjetivos son las palabras más fáciles del lhexian: nunca ca
 
 |  |  |
 | --- | --- |
-| :lhx[un grandot husa] | una casa grande |
-| :lhx[grandot husalen] | la casa grande |
-| :lhx[kleynyo kinyosen] | los niños pequeños |
+| :lx[un grandot husa] | una casa grande |
+| :lx[grandot husalen] | la casa grande |
+| :lx[kleynyo kinyosen] | los niños pequeños |
 
 ## Comparar
 
-El comparativo lleva una palabrita propia (:lhx[mas]), el superlativo una terminación (:lhx[-ste]). «Que» es :lhx[ke].
+El comparativo lleva una palabrita propia (:lx[mas]), el superlativo una terminación (:lx[-ste]). «Que» es :lx[ke].
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["kalio", "frío"]
   - ["mas kalio", "más frío"]
@@ -29,26 +29,26 @@ items:
 ---
 ::
 
-::phrase{lhx="Vinyolen mas duro ke pjørlen."}
+::phrase{lx="Vinyolen mas duro ke pjørlen."}
 El vino es más caro que la cerveza.
 ::
 
 ## Hacer cualidades con -zif
 
-Con :lhx[-zif] conviertes un sustantivo en una cualidad, como con *-ado* o *-izo*.
+Con :lx[-zif] conviertes un sustantivo en una cualidad, como con *-ado* o *-izo*.
 
 | Sustantivo | Con -zif | Significado |
 | --- | --- | --- |
-| :lhx[sol] | :lhx[solzif] | soleado |
-| :lhx[snieve] | :lhx[snievezif] | nevado |
-| :lhx[kaarmor] | :lhx[kaarmorzif] | enamorado |
-| :lhx[pjør] | :lhx[pjørzif] | achispado |
+| :lx[sol] | :lx[solzif] | soleado |
+| :lx[snieve] | :lx[snievezif] | nevado |
+| :lx[kaarmor] | :lx[kaarmorzif] | enamorado |
+| :lx[pjør] | :lx[pjørzif] | achispado |
 
-## Colores (:lhx[kleuro] = color)
+## Colores (:lx[kleuro] = color)
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["blazul", "azul"]
   - ["gelyo", "amarillo"]
@@ -79,16 +79,16 @@ items:
 ---
 ::
 
-Seguir contando es aritmética: 11 es :lhx[tiez-eno], 20 :lhx[tvostiez], 21 :lhx[tvostiez-eno]. Cien es :lhx[hondro], mil :lhx[dusil]. El numeral es :lhx[eno], el artículo :lhx[un].
+Seguir contando es aritmética: 11 es :lx[tiez-eno], 20 :lx[tvostiez], 21 :lx[tvostiez-eno]. Cien es :lx[hondro], mil :lx[dusil]. El numeral es :lx[eno], el artículo :lx[un].
 
 ## Días, meses, estaciones
 
-:lhx[lundag] · :lhx[marsdag] · :lhx[vunsdag] · :lhx[jovdag] · :lhx[vierdag] · :lhx[sabdag] · :lhx[zondingo]
+:lx[lundag] · :lx[marsdag] · :lx[vunsdag] · :lx[jovdag] · :lx[vierdag] · :lx[sabdag] · :lx[zondingo]
 
-:lhx[janero] · :lhx[febrero] · :lhx[marso] · :lhx[abril] · :lhx[mayo] · :lhx[junio] · :lhx[julio] · :lhx[agosto] · :lhx[septembro] · :lhx[oktobro] · :lhx[novembro] · :lhx[desembro]
+:lx[janero] · :lx[febrero] · :lx[marso] · :lx[abril] · :lx[mayo] · :lx[junio] · :lx[julio] · :lx[agosto] · :lx[septembro] · :lx[oktobro] · :lx[novembro] · :lx[desembro]
 
-:lhx[lentavera] · :lhx[veromer] · :lhx[herfonyo] · :lhx[vinyerno]
+:lx[lentavera] · :lx[veromer] · :lx[herfonyo] · :lx[vinyerno]
 
 ## Ordinales y el reloj
 
-Un ordinal es el número con :lhx[-to]: :lhx[trieto] (tercero); solo «primero» es :lhx[primo]. El reloj: :lhx[¿Kwa ura.] (¿Qué hora es?) :lhx[Trie uras.] (Las tres.) :lhx[Trie i halvo.] (Las tres y media.)
+Un ordinal es el número con :lx[-to]: :lx[trieto] (tercero); solo «primero» es :lx[primo]. El reloj: :lx[¿Kwa ura.] (¿Qué hora es?) :lx[Trie uras.] (Las tres.) :lx[Trie i halvo.] (Las tres y media.)

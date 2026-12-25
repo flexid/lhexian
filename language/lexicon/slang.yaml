@@ -2,83 +2,83 @@
 # words: dictionary entries. expressions: what the site shows on the slang pages.
 # strength: 1 (polite) to 4 (unforgivable); 0 = not rated.
 words:
-  - {lhx: kutja, nl: [kut], pos: noun}
-  - {lhx: kutjabrol, nl: [kutzooi], pos: noun}
-  - {lhx: kutjaveero, nl: [kutweer], pos: noun}
-  - {lhx: kutjadag, nl: [kutdag], pos: noun}
-  - {lhx: mjerda, nl: [shit, stront, kak], pos: interjection}
-  - {lhx: mjerdazif, nl: [klote], pos: adj}
-  - {lhx: fanyo, nl: [verdomme], pos: interjection}
-  - {lhx: diosfanyo, nl: [godverdomme], pos: interjection}
-  - {lhx: fanyoke, nl: [verdorie, potverdorie], pos: interjection}
-  - {lhx: helverno, nl: [hel], pos: noun}
-  - {lhx: klotudo, nl: [klootzak], pos: noun}
-  - {lhx: luludo, nl: [lul], pos: noun}
-  - {lhx: mjerdaboto, nl: [hufter, rotzak, smeerlap, schoft], pos: noun}
-  - {lhx: dumbobo, nl: [sukkel, sufferd, domoor, sufkop], pos: noun}
-  - {lhx: zeverario, nl: [zeveraar, kletsmajoor, kletskous], pos: noun}
-  - {lhx: zagare, nl: [zeurpiet, zeikerd], pos: noun}
-  - {lhx: zeveren, nl: [zeveren], pos: verb}
-  - {lhx: noyken, nl: [neuken], pos: verb}
-  - {lhx: ankato, nl: [eend], pos: noun}
-  - {lhx: furt, nl: [foert], pos: interjection}
-  - {lhx: dalee, nl: [komaan], pos: interjection}
-  - {lhx: tje, nl: [hé], pos: interjection}
+  - {lx: kutja, nl: [kut], pos: noun}
+  - {lx: kutjabrol, nl: [kutzooi], pos: noun}
+  - {lx: kutjaveero, nl: [kutweer], pos: noun}
+  - {lx: kutjadag, nl: [kutdag], pos: noun}
+  - {lx: mjerda, nl: [shit, stront, kak], pos: interjection}
+  - {lx: mjerdazif, nl: [klote], pos: adj}
+  - {lx: fanyo, nl: [verdomme], pos: interjection}
+  - {lx: diosfanyo, nl: [godverdomme], pos: interjection}
+  - {lx: fanyoke, nl: [verdorie, potverdorie], pos: interjection}
+  - {lx: helverno, nl: [hel], pos: noun}
+  - {lx: klotudo, nl: [klootzak], pos: noun}
+  - {lx: luludo, nl: [lul], pos: noun}
+  - {lx: mjerdaboto, nl: [hufter, rotzak, smeerlap, schoft], pos: noun}
+  - {lx: dumbobo, nl: [sukkel, sufferd, domoor, sufkop], pos: noun}
+  - {lx: zeverario, nl: [zeveraar, kletsmajoor, kletskous], pos: noun}
+  - {lx: zagare, nl: [zeurpiet, zeikerd], pos: noun}
+  - {lx: zeveren, nl: [zeveren], pos: verb}
+  - {lx: noyken, nl: [neuken], pos: verb}
+  - {lx: ankato, nl: [eend], pos: noun}
+  - {lx: furt, nl: [foert], pos: interjection}
+  - {lx: dalee, nl: [komaan], pos: interjection}
+  - {lx: tje, nl: [hé], pos: interjection}
 expressions:
   expletives:
-    - {lhx: ¡Fanyoke., pron_nl: fan-JO-ke, nl: verdorie, literal_nl: verdommetje, strength: 1}
-    - {lhx: ¡Verdommelik., pron_nl: ver-dom-ME-lik, nl: verdomd nog aan toe, strength: 1}
-    - {lhx: ¡Trie somatos., pron_nl: trie so-MA-tos, nl: lieve hemel, literal_nl: drie hoeden, strength: 1}
-    - {lhx: ¡Pjørsin., pron_nl: PJEUR-sin, nl: wat een ramp, literal_nl: zonder bier, strength: 1}
-    - {lhx: ¡Fanyo., pron_nl: FAN-jo, nl: verdomme, strength: 2}
-    - {lhx: ¡Mjerda., pron_nl: MJER-da, nl: shit, literal_nl: stront, strength: 2}
-    - {lhx: ¡Helvernotil., pron_nl: hel-ver-NO-til, nl: krijg nou wat, literal_nl: naar de hel, strength: 2}
-    - {lhx: ¡Kutja., pron_nl: KOET-ja, nl: kut, strength: 3}
-    - {lhx: ¡Kutjabrol., pron_nl: koet-JA-brol, nl: kutzooi, literal_nl: kut + rommel, strength: 3}
-    - {lhx: ¡Diosfanyo., pron_nl: di-os-FAN-jo, nl: godverdomme, strength: 3}
-    - {lhx: ¡Kutjalen ankatolen., pron_nl: koet-JA-len an-ka-TO-len, nl: niet te vertalen, literal_nl: de kut van de eend, strength: 4}
+    - {lx: ¡Fanyoke., pron_nl: fan-JO-ke, nl: verdorie, literal_nl: verdommetje, strength: 1}
+    - {lx: ¡Verdommelik., pron_nl: ver-dom-ME-lik, nl: verdomd nog aan toe, strength: 1}
+    - {lx: ¡Trie somatos., pron_nl: trie so-MA-tos, nl: lieve hemel, literal_nl: drie hoeden, strength: 1}
+    - {lx: ¡Pjørsin., pron_nl: PJEUR-sin, nl: wat een ramp, literal_nl: zonder bier, strength: 1}
+    - {lx: ¡Fanyo., pron_nl: FAN-jo, nl: verdomme, strength: 2}
+    - {lx: ¡Mjerda., pron_nl: MJER-da, nl: shit, literal_nl: stront, strength: 2}
+    - {lx: ¡Helvernotil., pron_nl: hel-ver-NO-til, nl: krijg nou wat, literal_nl: naar de hel, strength: 2}
+    - {lx: ¡Kutja., pron_nl: KOET-ja, nl: kut, strength: 3}
+    - {lx: ¡Kutjabrol., pron_nl: koet-JA-brol, nl: kutzooi, literal_nl: kut + rommel, strength: 3}
+    - {lx: ¡Diosfanyo., pron_nl: di-os-FAN-jo, nl: godverdomme, strength: 3}
+    - {lx: ¡Kutjalen ankatolen., pron_nl: koet-JA-len an-ka-TO-len, nl: niet te vertalen, literal_nl: de kut van de eend, strength: 4}
   insults:
-    - {lhx: tu kieke, pron_nl: toe KIE-ke, nl: jij sufferd, literal_nl: jij kip}
-    - {lhx: dumbobo, pron_nl: doem-BO-bo, nl: 'sukkel, domoor'}
-    - {lhx: pagadder, pron_nl: pa-GAD-der, nl: deugniet}
-    - {lhx: stufero, pron_nl: stoe-FE-ro, nl: 'opschepper, dikke nek'}
-    - {lhx: zeverario, pron_nl: ze-ve-RA-rjo, nl: 'zeveraar, kletsmajoor'}
-    - {lhx: zagare, pron_nl: za-GA-re, nl: zeurpiet, literal_nl: zager}
-    - {lhx: nafkenzif tunat, pron_nl: naf-KEN-zif TOE-nat, nl: nietsnut, literal_nl: leeg vat}
-    - {lhx: luludo, pron_nl: loe-LOE-do, nl: 'lul, eikel'}
-    - {lhx: klotudo, pron_nl: klo-TOE-do, nl: klootzak}
-    - {lhx: mjerdaboto, pron_nl: mjer-da-BO-to, nl: 'hufter, rotzak', literal_nl: strontlaars}
+    - {lx: tu kieke, pron_nl: toe KIE-ke, nl: jij sufferd, literal_nl: jij kip}
+    - {lx: dumbobo, pron_nl: doem-BO-bo, nl: 'sukkel, domoor'}
+    - {lx: pagadder, pron_nl: pa-GAD-der, nl: deugniet}
+    - {lx: stufero, pron_nl: stoe-FE-ro, nl: 'opschepper, dikke nek'}
+    - {lx: zeverario, pron_nl: ze-ve-RA-rjo, nl: 'zeveraar, kletsmajoor'}
+    - {lx: zagare, pron_nl: za-GA-re, nl: zeurpiet, literal_nl: zager}
+    - {lx: nafkenzif tunat, pron_nl: naf-KEN-zif TOE-nat, nl: nietsnut, literal_nl: leeg vat}
+    - {lx: luludo, pron_nl: loe-LOE-do, nl: 'lul, eikel'}
+    - {lx: klotudo, pron_nl: klo-TOE-do, nl: klootzak}
+    - {lx: mjerdaboto, pron_nl: mjer-da-BO-to, nl: 'hufter, rotzak', literal_nl: strontlaars}
   curses:
-    - {lhx: ¡Vag veg., pron_nl: vag veg, nl: hoepel op, literal_nl: ga weg}
-    - {lhx: ¡Serrar deyn smul., pron_nl: SER-rar dein smoel, nl: hou je smoel, literal_nl: sluit je smoel}
-    - {lhx: ¡Vag misieblalenken., pron_nl: vag mi-si-e-bla-LEN-ken, nl: loop naar de maan, literal_nl: ga de mist in}
-    - {lhx: ¡Kaer marzeelenken., pron_nl: KA-er mar-ZEE-len-ken, nl: stik, literal_nl: val in de zee}
+    - {lx: ¡Vag veg., pron_nl: vag veg, nl: hoepel op, literal_nl: ga weg}
+    - {lx: ¡Serrar deyn smul., pron_nl: SER-rar dein smoel, nl: hou je smoel, literal_nl: sluit je smoel}
+    - {lx: ¡Vag misieblalenken., pron_nl: vag mi-si-e-bla-LEN-ken, nl: loop naar de maan, literal_nl: ga de mist in}
+    - {lx: ¡Kaer marzeelenken., pron_nl: KA-er mar-ZEE-len-ken, nl: stik, literal_nl: val in de zee}
   shrugs:
-    - {lhx: ¡Furt., pron_nl: foert, nl: bekijk het maar}
-    - {lhx: Mjerda mismo., pron_nl: MJER-da MIS-mo, nl: boeit me geen reet, literal_nl: stront hetzelfde}
-    - {lhx: Inta meyn ankato., pron_nl: IN-ta mein an-KA-to, nl: niet mijn probleem, literal_nl: niet mijn eend}
-    - {lhx: Alya dade., pron_nl: AL-ja DA-de, nl: 'gedane zaken, laat maar', literal_nl: het was al}
-    - {lhx: Ningidee., pron_nl: nin-gi-DEE, nl: 'geen idee, weet ik veel'}
-    - {lhx: Ningo gusting., pron_nl: NIN-go GOES-ting, nl: geen zin, literal_nl: geen goesting}
-    - {lhx: ¡Veul gustingkon., pron_nl: veul goes-TING-kon, nl: heel graag, literal_nl: met veel goesting}
-    - {lhx: 'Seffens, seffens.', pron_nl: SEF-fens, nl: 'komt wel, ooit', literal_nl: 'straks, straks'}
-    - {lhx: 'Joa, joa.', pron_nl: joa joa, nl: het zal wel, literal_nl: 'ja, ja'}
-    - {lhx: ¡Lugilo., pron_nl: loe-GIE-lo, nl: 'rustig aan, chill', literal_nl: kalm}
-    - {lhx: ¡Inta zever., pron_nl: IN-ta ZE-ver, nl: klets niet, literal_nl: zever niet}
-    - {lhx: ¡Amai meyn foties., pron_nl: a-MAJ mein fo-TIES, nl: dat meen je niet, literal_nl: 'tjonge, mijn voeten'}
-    - {lhx: El dast helvernotil., pron_nl: el dast hel-ver-NO-til, nl: het is naar de knoppen, literal_nl: het is naar de hel}
-    - {lhx: Kwa pelikastrum., pron_nl: kwa pe-lie-KAS-troem, nl: wat een zootje, literal_nl: wat een puinhoop}
+    - {lx: ¡Furt., pron_nl: foert, nl: bekijk het maar}
+    - {lx: Mjerda mismo., pron_nl: MJER-da MIS-mo, nl: boeit me geen reet, literal_nl: stront hetzelfde}
+    - {lx: Inta meyn ankato., pron_nl: IN-ta mein an-KA-to, nl: niet mijn probleem, literal_nl: niet mijn eend}
+    - {lx: Alya dade., pron_nl: AL-ja DA-de, nl: 'gedane zaken, laat maar', literal_nl: het was al}
+    - {lx: Ningidee., pron_nl: nin-gi-DEE, nl: 'geen idee, weet ik veel'}
+    - {lx: Ningo gusting., pron_nl: NIN-go GOES-ting, nl: geen zin, literal_nl: geen goesting}
+    - {lx: ¡Veul gustingkon., pron_nl: veul goes-TING-kon, nl: heel graag, literal_nl: met veel goesting}
+    - {lx: 'Seffens, seffens.', pron_nl: SEF-fens, nl: 'komt wel, ooit', literal_nl: 'straks, straks'}
+    - {lx: 'Joa, joa.', pron_nl: joa joa, nl: het zal wel, literal_nl: 'ja, ja'}
+    - {lx: ¡Lugilo., pron_nl: loe-GIE-lo, nl: 'rustig aan, chill', literal_nl: kalm}
+    - {lx: ¡Inta zever., pron_nl: IN-ta ZE-ver, nl: klets niet, literal_nl: zever niet}
+    - {lx: ¡Amai meyn foties., pron_nl: a-MAJ mein fo-TIES, nl: dat meen je niet, literal_nl: 'tjonge, mijn voeten'}
+    - {lx: El dast helvernotil., pron_nl: el dast hel-ver-NO-til, nl: het is naar de knoppen, literal_nl: het is naar de hel}
+    - {lx: Kwa pelikastrum., pron_nl: kwa pe-lie-KAS-troem, nl: wat een zootje, literal_nl: wat een puinhoop}
   fillers:
-    - {lhx: ¡Tje., pron_nl: tje, nl: 'hé, zeg'}
-    - {lhx: ¡Dalee., pron_nl: da-LEE, nl: 'oké, doe maar'}
-    - {lhx: ¡Allee., pron_nl: al-LEE, nl: 'vooruit, kom op'}
-    - {lhx: Awel., pron_nl: A-wel, nl: 'welnu, tja'}
-    - {lhx: ¡Amai., pron_nl: a-MAJ, nl: tjonge}
-    - {lhx: ¡Basta., pron_nl: BAS-ta, nl: nu is het genoeg, literal_nl: genoeg}
+    - {lx: ¡Tje., pron_nl: tje, nl: 'hé, zeg'}
+    - {lx: ¡Dalee., pron_nl: da-LEE, nl: 'oké, doe maar'}
+    - {lx: ¡Allee., pron_nl: al-LEE, nl: 'vooruit, kom op'}
+    - {lx: Awel., pron_nl: A-wel, nl: 'welnu, tja'}
+    - {lx: ¡Amai., pron_nl: a-MAJ, nl: tjonge}
+    - {lx: ¡Basta., pron_nl: BAS-ta, nl: nu is het genoeg, literal_nl: genoeg}
 dialogue:
-  - {who: Mateo, lhx: ¡Tje. Pjørlen nafkenzif., nl: Hé! Het bier is op.}
-  - {who: Fenna, lhx: ¡Kutjabrol. ¿Alya., nl: 'Kutzooi! Nu al?'}
-  - {who: Mateo, lhx: Joa. Inta meyn ankato., nl: Ja. Niet mijn probleem.}
-  - {who: Fenna, lhx: ¡Tu klotudo. Tu zhoom ha drebado., nl: Klootzak! Jij hebt alles opgedronken.}
-  - {who: Mateo, lhx: Alya dade. ¡Lugilo. Morganya hay pjør., nl: Gedane zaken. Rustig maar! Morgen is er bier.}
-  - {who: Fenna, lhx: 'Mjerda mismo. ¡Dalee, vagenpifp.', nl: 'Boeit me niet. Vooruit, we gaan!'}
+  - {who: Mateo, lx: ¡Tje. Pjørlen nafkenzif., nl: Hé! Het bier is op.}
+  - {who: Fenna, lx: ¡Kutjabrol. ¿Alya., nl: 'Kutzooi! Nu al?'}
+  - {who: Mateo, lx: Joa. Inta meyn ankato., nl: Ja. Niet mijn probleem.}
+  - {who: Fenna, lx: ¡Tu klotudo. Tu zhoom ha drebado., nl: Klootzak! Jij hebt alles opgedronken.}
+  - {who: Mateo, lx: Alya dade. ¡Lugilo. Morganya hay pjør., nl: Gedane zaken. Rustig maar! Morgen is er bier.}
+  - {who: Fenna, lx: 'Mjerda mismo. ¡Dalee, vagenpifp.', nl: 'Boeit me niet. Vooruit, we gaan!'}

@@ -79,15 +79,15 @@ describe('the built lexicon', () => {
     const index = await lexicon.index()
     for (const shard of index.shards.nl) {
       const values = JSON.parse(readFileSync(join(directory, shard.file), 'utf8')) as [string, string][]
-      for (const [nl, lhx] of [values[0]!, values[values.length - 1]!]) {
-        expect((await lexicon.entry(nl))?.lhx, nl).toBe(lhx)
+      for (const [nl, lx] of [values[0]!, values[values.length - 1]!]) {
+        expect((await lexicon.entry(nl))?.lx, nl).toBe(lx)
       }
     }
   })
 
   it('returns a hand-made word with its details', async () => {
-    expect(await lexicon.entry('aardappel')).toMatchObject({ lhx: 'errepel', pos: 'noun', kind: 'core', source: 'core' })
-    expect(await lexicon.entry('aardbei')).toMatchObject({ lhx: 'eirbizzem', source: 'regional', group: 'eten' })
+    expect(await lexicon.entry('aardappel')).toMatchObject({ lx: 'errepel', pos: 'noun', kind: 'core', source: 'core' })
+    expect(await lexicon.entry('aardbei')).toMatchObject({ lx: 'eirbizzem', source: 'regional', group: 'eten' })
     expect(await lexicon.entry('this-is-no-word')).toBeUndefined()
   })
 
@@ -97,19 +97,19 @@ describe('the built lexicon', () => {
 
   it('puts the exact match first when searching in Dutch', async () => {
     const { hits } = await lexicon.search('aardappel', { language: 'nl' })
-    expect(hits[0]).toMatchObject({ nl: 'aardappel', lhx: 'errepel', match: 'exact', via: 'nl' })
+    expect(hits[0]).toMatchObject({ nl: 'aardappel', lx: 'errepel', match: 'exact', via: 'nl' })
     expect(hits.slice(1).every(hit => hit.match === 'prefix')).toBe(true)
   })
 
   it('searches Lhexian at the same time', async () => {
     const { hits } = await lexicon.search('errepel', { language: 'nl' })
-    expect(hits[0]).toMatchObject({ nl: 'aardappel', lhx: 'errepel', match: 'exact', via: 'lhx' })
+    expect(hits[0]).toMatchObject({ nl: 'aardappel', lx: 'errepel', match: 'exact', via: 'lx' })
   })
 
   it('finds pjør when the visitor types a plain o or eu', async () => {
     for (const query of ['pjor', 'pjeur', 'pjør']) {
       const { hits } = await lexicon.search(query, { language: 'nl' })
-      expect(hits[0], query).toMatchObject({ lhx: 'pjør', match: 'exact' })
+      expect(hits[0], query).toMatchObject({ lx: 'pjør', match: 'exact' })
     }
   })
 
@@ -158,7 +158,7 @@ describe('the built lexicon', () => {
     const date = new Date(2027, 0, 12)
     const word = await lexicon.daily(date)
     const expected = wordOfTheDay(await lexicon.featured(), date)!
-    expect(word).toMatchObject({ nl: expected.nl, lhx: expected.lhx, pos: expected.pos })
+    expect(word).toMatchObject({ nl: expected.nl, lx: expected.lx, pos: expected.pos })
     // The card says what the word means without loading the dictionary: its usual meaning travels with it.
     expect(word!.tr.en).toBe(expected.tr!.en![0])
     expect(Object.keys(word!.tr)).toEqual(['de', 'en', 'es', 'fr'])

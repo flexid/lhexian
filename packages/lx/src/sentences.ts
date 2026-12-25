@@ -83,7 +83,7 @@ function plain(text: string): SentenceWord {
 
 function postposition(rules: Rules, name: string): string {
   const wanted = name.replace(/^-/, '').toLowerCase()
-  if (!rules.postpositions.some(candidate => candidate.lhx === wanted)) throw new Error(`Lhexian has no postposition -${wanted}`)
+  if (!rules.postpositions.some(candidate => candidate.lx === wanted)) throw new Error(`Lhexian has no postposition -${wanted}`)
   return wanted
 }
 
@@ -93,7 +93,7 @@ function pronoun(rules: Rules, person: Person) {
 
 function phraseWords(rules: Rules, phrase: Phrase): SentenceWord[] {
   if (phrase.kind === 'pronoun') {
-    const word = pronoun(rules, phrase.person).lhx
+    const word = pronoun(rules, phrase.person).lx
     if (!phrase.postposition) return [plain(word)]
     const glued = postposition(rules, phrase.postposition)
     return [{ text: word + glued, parts: [{ role: 'word', text: word }, { role: 'postposition', text: glued, value: glued }] }]

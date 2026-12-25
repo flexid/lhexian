@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { PERSONS } from '#lhx'
+import { PERSONS } from '#lx'
 
 /** The conjugator: every tense and mood of a verb, worked out from the rules. */
 const { t } = useI18n()
@@ -11,7 +11,7 @@ const EXAMPLES = ['dreben', 'amon', 'kwilyon', 'dasten']
 
 const verb = useQueryField('verb', EXAMPLES[0]!)
 const conjugation = computed(() => grammar.conjugate(verb.value))
-const pronouns = Object.fromEntries(grammar.rules.pronouns.map(pronoun => [pronoun.person, pronoun.lhx]))
+const pronouns = Object.fromEntries(grammar.rules.pronouns.map(pronoun => [pronoun.person, pronoun.lx]))
 
 /** What the verb means, looked up in the browser. The forms do not wait for it. */
 const { data: meanings } = useLazyAsyncData(
@@ -65,7 +65,7 @@ const moods = computed(() => {
         v-model="verb"
         size="xl"
         class="w-full"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         autocapitalize="off"
         autocomplete="off"
         spellcheck="false"
@@ -79,7 +79,7 @@ const moods = computed(() => {
         size="xs"
         color="neutral"
         variant="outline"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         :label="example"
         @click="verb = example"
       />
@@ -99,12 +99,12 @@ const moods = computed(() => {
           {{ t(`grammar.class.${conjugation.class}`) }}
         </p>
         <h2 class="mt-1 text-4xl">
-          <LhxText>{{ conjugation.infinitive }}</LhxText>
+          <LxText>{{ conjugation.infinitive }}</LxText>
         </h2>
         <p class="mt-2 text-toned">
-          {{ t('grammar.role.stem') }}: <LhxText class="font-semibold text-highlighted">
+          {{ t('grammar.role.stem') }}: <LxText class="font-semibold text-highlighted">
             {{ conjugation.stem }}
-          </LhxText>
+          </LxText>
         </p>
         <p
           v-if="meanings?.length"
@@ -177,15 +177,15 @@ const moods = computed(() => {
                 scope="row"
                 class="py-2 pe-4 font-normal"
               >
-                <LhxText class="font-semibold">
+                <LxText class="font-semibold">
                   {{ pronouns[person] }}
-                </LhxText>
+                </LxText>
                 <span class="ms-2 text-sm text-muted">{{ t(`grammar.person.${person}`) }}</span>
               </th>
               <td class="pe-4">
-                <LhxText>{{ conjugation.present[person] }}</LhxText>
+                <LxText>{{ conjugation.present[person] }}</LxText>
               </td>
-              <td><LhxText>{{ conjugation.progressive[person] }}</LhxText></td>
+              <td><LxText>{{ conjugation.progressive[person] }}</LxText></td>
             </tr>
           </tbody>
         </table>
@@ -217,7 +217,7 @@ const moods = computed(() => {
               >
                 {{ t(`grammar.tense.${tense.id}`) }}
               </th>
-              <td><LhxText>{{ tense.form }}</LhxText></td>
+              <td><LxText>{{ tense.form }}</LxText></td>
             </tr>
           </tbody>
         </table>
@@ -246,7 +246,7 @@ const moods = computed(() => {
               >
                 {{ t(`grammar.mood.${mood.id}`) }}
               </th>
-              <td><LhxText>{{ mood.form }}</LhxText></td>
+              <td><LxText>{{ mood.form }}</LxText></td>
             </tr>
           </tbody>
         </table>

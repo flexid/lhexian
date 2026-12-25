@@ -82,7 +82,7 @@ describe('pronounce', () => {
   })
 })
 
-interface Respelled { lhx: string, pron_nl: string }
+interface Respelled { lx: string, pron_nl: string }
 
 /** Every hand-written respelling in the phrasebook and the slang file. */
 function handWritten(): Respelled[] {
@@ -91,7 +91,7 @@ function handWritten(): Respelled[] {
     if (Array.isArray(value)) return value.forEach(walk)
     if (value && typeof value === 'object') {
       const record = value as Record<string, unknown>
-      if (typeof record.lhx === 'string' && typeof record.pron_nl === 'string') found.push({ lhx: record.lhx, pron_nl: record.pron_nl })
+      if (typeof record.lx === 'string' && typeof record.pron_nl === 'string') found.push({ lx: record.lx, pron_nl: record.pron_nl })
       Object.values(record).forEach(walk)
     }
   }
@@ -105,8 +105,8 @@ const words = (text: string) => text.split(/[^\p{L}-]+/u).filter(word => /\p{L}/
 describe('the hand-written respellings', () => {
   it('differ from the rules only in the places we know about', () => {
     const differences = new Map<string, { word: string, written: string, rules: string }>()
-    for (const { lhx, pron_nl } of handWritten()) {
-      const spoken = words(lhx)
+    for (const { lx, pron_nl } of handWritten()) {
+      const spoken = words(lx)
       const written = words(pron_nl)
       // A respelling that skips words cannot be lined up word by word: look for each written word instead.
       const byRules = spoken.map(word => grammar.pronounce(word).respelling)

@@ -10,49 +10,49 @@ description: Die ganze Grammatik auf einer Seite, für die Innentasche.
 :::lesson-card{title="Nomen"}
 |  |  |
 | --- | --- |
-| :lhx[un badjor] | ein Glas |
-| :lhx[badjorlen] | das Glas |
-| :lhx[badjorlin] | dieses Glas |
-| :lhx[badjorlan] | jenes Glas |
-| :lhx[diros · husas] | Plural |
+| :lx[un badjor] | ein Glas |
+| :lx[badjorlen] | das Glas |
+| :lx[badjorlin] | dieses Glas |
+| :lx[badjorlan] | jenes Glas |
+| :lx[diros · husas] | Plural |
 
-Ein l dazwischen nach Vokal oder r, sonst nicht: :lhx[kweken].
+Ein l dazwischen nach Vokal oder r, sonst nicht: :lx[kweken].
 :::
 
 :::lesson-card{title="Postpositionen"}
 |  |  |
 | --- | --- |
-| :lhx[-ken · -til] | in · zu |
-| :lhx[-van · -kon] | von · mit |
-| :lhx[-sin · -por] | ohne · für |
-| :lhx[-ton] | während |
-| :lhx[-keers] | noch ein |
+| :lx[-ken · -til] | in · zu |
+| :lx[-van · -kon] | von · mit |
+| :lx[-sin · -por] | ohne · für |
+| :lx[-ton] | während |
+| :lx[-keers] | noch ein |
 
-Stamm + Plural + Artikel + Postposition: :lhx[dir·os·en·kon].
+Stamm + Plural + Artikel + Postposition: :lx[dir·os·en·kon].
 :::
 
 :::lesson-card{title="Wer und wessen"}
 |  |  |
 | --- | --- |
-| :lhx[jo · meyn] | ich, mich · mein |
-| :lhx[tu · deyn] | du · dein |
-| :lhx[el · heyn] | er/sie/es |
-| :lhx[nos · noseyn] | wir |
-| :lhx[jullos · julleyn] | ihr |
-| :lhx[elyos · elyeyn] | sie (mehrere) |
+| :lx[jo · meyn] | ich, mich · mein |
+| :lx[tu · deyn] | du · dein |
+| :lx[el · heyn] | er/sie/es |
+| :lx[nos · noseyn] | wir |
+| :lx[jullos · julleyn] | ihr |
+| :lx[elyos · elyeyn] | sie (mehrere) |
 
-Besitz ohne „von“: :lhx[badjorlen dirlen].
+Besitz ohne „von“: :lx[badjorlen dirlen].
 :::
 
 :::lesson-card{title="Verb jetzt"}
 |  |  |
 | --- | --- |
-| :lhx[drebo] | ich trinke |
-| :lhx[drebas] | du trinkst |
-| :lhx[drebar] | er/sie trinkt |
-| :lhx[drebamos] | wir trinken |
-| :lhx[drebays] | ihr trinkt |
-| :lhx[drebane] | sie trinken |
+| :lx[drebo] | ich trinke |
+| :lx[drebas] | du trinkst |
+| :lx[drebar] | er/sie trinkt |
+| :lx[drebamos] | wir trinken |
+| :lx[drebays] | ihr trinkt |
+| :lx[drebane] | sie trinken |
 
 Das Subjekt darf wegbleiben.
 :::
@@ -60,18 +60,18 @@ Das Subjekt darf wegbleiben.
 :::lesson-card{title="Andere Formen"}
 |  |  |
 | --- | --- |
-| :lhx[drebade] | Präteritum |
-| :lhx[ha drebado] | Perfekt |
-| :lhx[hade drebado] | Plusquamperfekt |
-| :lhx[va dreben] | Futur |
-| :lhx[vade dreben] | würde |
-| :lhx[sto drebando] | bin gerade dabei |
-| :lhx[se drebar] | wird getrunken |
-| :lhx[¡Dreb.] | Befehl |
-| :lhx[dreba] | Wunsch |
-| :lhx[drebenpifp] | lass uns … |
+| :lx[drebade] | Präteritum |
+| :lx[ha drebado] | Perfekt |
+| :lx[hade drebado] | Plusquamperfekt |
+| :lx[va dreben] | Futur |
+| :lx[vade dreben] | würde |
+| :lx[sto drebando] | bin gerade dabei |
+| :lx[se drebar] | wird getrunken |
+| :lx[¡Dreb.] | Befehl |
+| :lx[dreba] | Wunsch |
+| :lx[drebenpifp] | lass uns … |
 
-Fühl-Verben: :lhx[ha amido].
+Fühl-Verben: :lx[ha amido].
 :::
 
 :::lesson-card{title="Satz"}
@@ -79,33 +79,33 @@ Fühl-Verben: :lhx[ha amido].
 
 |  |  |
 | --- | --- |
-| :lhx[dast] | ist, darf wegbleiben |
-| :lhx[inta] + Verb | nicht |
-| :lhx[… sprut] | überhaupt nicht |
-| :lhx[¿ … , nay.] | Ja-Nein-Frage |
-| :lhx[Hay …] | es gibt … |
+| :lx[dast] | ist, darf wegbleiben |
+| :lx[inta] + Verb | nicht |
+| :lx[… sprut] | überhaupt nicht |
+| :lx[¿ … , nay.] | Ja-Nein-Frage |
+| :lx[Hay …] | es gibt … |
 :::
 
 :::lesson-card{title="Fragen"}
 |  |  |
 | --- | --- |
-| :lhx[kwa] | was |
-| :lhx[kwen] | wer |
-| :lhx[kwar] | wo |
-| :lhx[kwando] | wann |
-| :lhx[kwomo] | wie |
-| :lhx[kwanto] | wie viel |
-| :lhx[porkwa] | warum |
+| :lx[kwa] | was |
+| :lx[kwen] | wer |
+| :lx[kwar] | wo |
+| :lx[kwando] | wann |
+| :lx[kwomo] | wie |
+| :lx[kwanto] | wie viel |
+| :lx[porkwa] | warum |
 :::
 
 :::lesson-card{title="Eigenschaft"}
 |  |  |
 | --- | --- |
-| :lhx[kalio] | kalt |
-| :lhx[mas kalio] | kälter |
-| :lhx[kalioste] | am kältesten |
-| :lhx[mas … ke] | mehr … als |
-| :lhx[sol] + :lhx[zif]{piece} | sonnig |
+| :lx[kalio] | kalt |
+| :lx[mas kalio] | kälter |
+| :lx[kalioste] | am kältesten |
+| :lx[mas … ke] | mehr … als |
+| :lx[sol] + :lx[zif]{piece} | sonnig |
 
 Immer vor dem Nomen, immer unverändert.
 :::
@@ -113,15 +113,15 @@ Immer vor dem Nomen, immer unverändert.
 :::lesson-card{title="Überleben"}
 |  |  |
 | --- | --- |
-| :lhx[hallo] | hallo |
-| :lhx[dankas] | danke |
-| :lhx[alsjevor] | bitte |
-| :lhx[perdona] | Entschuldigung |
-| :lhx[joa · nay] | ja · nein |
-| :lhx[konavenpifp] | prost |
-| :lhx[aduy] | auf Wiedersehen |
+| :lx[hallo] | hallo |
+| :lx[dankas] | danke |
+| :lx[alsjevor] | bitte |
+| :lx[perdona] | Entschuldigung |
+| :lx[joa · nay] | ja · nein |
+| :lx[konavenpifp] | prost |
+| :lx[aduy] | auf Wiedersehen |
 
-::::phrase{lhx="¡Dankas muko i aduy."}
+::::phrase{lx="¡Dankas muko i aduy."}
 Vielen Dank und auf Wiedersehen.
 ::::
 :::

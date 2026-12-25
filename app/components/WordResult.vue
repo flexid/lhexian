@@ -11,7 +11,7 @@ const localePath = useLocalePath()
 const { languageName } = useLanguageNames()
 
 /** A lookup word in another language than Dutch led to this hit. */
-const viaLookupWord = computed(() => props.hit.via !== 'nl' && props.hit.via !== 'lhx')
+const viaLookupWord = computed(() => props.hit.via !== 'nl' && props.hit.via !== 'lx')
 </script>
 
 <template>
@@ -19,7 +19,7 @@ const viaLookupWord = computed(() => props.hit.via !== 'nl' && props.hit.via !==
     :to="localePath(wordPath(hit.nl))"
     class="group flex flex-wrap items-baseline gap-x-4 gap-y-1 border-b border-default px-1 py-3 hover:bg-elevated focus-visible:bg-elevated focus-visible:outline-2 focus-visible:outline-primary"
   >
-    <LhxText class="text-xl">{{ hit.lhx }}</LhxText>
+    <LxText class="text-xl">{{ hit.lx }}</LxText>
     <span class="text-default">
       <template v-if="viaLookupWord">
         <span :lang="hit.via">{{ hit.matched }}</span>

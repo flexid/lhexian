@@ -11,15 +11,15 @@ description: Treize chapitres, une liste de mots fondamentaux, des mots du coin,
 
 ::card-grid{columns="3"}
 :::lesson-card{title="Du nord" corner="north"}
-L’article qui se colle à l’arrière du mot (:lhx[badjorlen]), la mélodie chantante de la phrase, le :lhx[ø]{piece} de :lhx[pjør] et le passé en :lhx[-ade].
+L’article qui se colle à l’arrière du mot (:lx[badjorlen]), la mélodie chantante de la phrase, le :lx[ø]{piece} de :lx[pjør] et le passé en :lx[-ade].
 :::
 
 :::lesson-card{title="Du sud" corner="south"}
-Les terminaisons du verbe (:lhx[-o], :lhx[-as], :lhx[-amos]), le sujet qu’on peut omettre, les signes ¿ et ¡ et des mots comme :lhx[tamien] et :lhx[alyer].
+Les terminaisons du verbe (:lx[-o], :lx[-as], :lx[-amos]), le sujet qu’on peut omettre, les signes ¿ et ¡ et des mots comme :lx[tamien] et :lx[alyer].
 :::
 
 :::lesson-card{title="De tout près" corner="near"}
-Les longues voyelles doubles (:lhx[kaar], :lhx[zhoom]), le diminutif en :lhx[-ke], le :lhx[eir]{piece} de :lhx[eirbizzem], le e muet, le verbe à la fin et un panier de mots de la fête foraine.
+Les longues voyelles doubles (:lx[kaar], :lx[zhoom]), le diminutif en :lx[-ke], le :lx[eir]{piece} de :lx[eirbizzem], le e muet, le verbe à la fin et un panier de mots de la fête foraine.
 :::
 ::
 
@@ -33,30 +33,30 @@ Les longues voyelles doubles (:lhx[kaar], :lhx[zhoom]), le diminutif en :lhx[-ke
 
 ## Comment lire ce guide
 
-L’explication est en français. Tout ce qui est imprimé [comme ceci]{.lhx-look} est du lhexian. La prononciation est notée :pron[comme ceci], avec la syllabe accentuée en CAPITALES. Elle suit l’orthographe néerlandaise, comme le dictionnaire ; le chapitre 1 t’explique comment la lire.
+L’explication est en français. Tout ce qui est imprimé [comme ceci]{.lx-look} est du lhexian. La prononciation est notée :pron[comme ceci], avec la syllabe accentuée en CAPITALES. Elle suit l’orthographe néerlandaise, comme le dictionnaire ; le chapitre 1 t’explique comment la lire.
 
 ::lesson-card{title="Voici comment ça sonne"}
-:::phrase{lhx="¡Hallo. ¿Kwomo stas."}
+:::phrase{lx="¡Hallo. ¿Kwomo stas."}
 Salut ! Comment ça va ?
 :::
 
-:::phrase{lhx="Jo pokje Lhexian sprablo."}
+:::phrase{lx="Jo pokje Lhexian sprablo."}
 Je parle un peu lhexian.
 :::
 
-:::phrase{lhx="Vandia solzif, mero kalio."}
+:::phrase{lx="Vandia solzif, mero kalio."}
 Aujourd’hui, il y a du soleil, mais il fait froid.
 :::
 
-:::phrase{lhx="Meyn modre un kleynyo stadadken vonirar."}
+:::phrase{lx="Meyn modre un kleynyo stadadken vonirar."}
 Ma mère habite dans une petite ville.
 :::
 
-:::phrase{lhx="¿Tu kofe kwilyas, nay."}
+:::phrase{lx="¿Tu kofe kwilyas, nay."}
 Tu veux du café ?
 :::
 
-:::phrase{lhx="¡Morganyatil."}
+:::phrase{lx="¡Morganyatil."}
 À demain !
 :::
 ::

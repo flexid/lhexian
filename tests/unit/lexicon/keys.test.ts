@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { compareHeadwords, lhxKeys, normalizeKey } from '../../../shared/lexicon/keys.ts'
+import { compareHeadwords, lxKeys, normalizeKey } from '../../../shared/lexicon/keys.ts'
 
 describe('normalizeKey', () => {
   it('lower-cases and removes diacritics, hyphens and punctuation', () => {
@@ -15,13 +15,13 @@ describe('normalizeKey', () => {
   })
 })
 
-describe('lhxKeys', () => {
+describe('lxKeys', () => {
   it('indexes a word with ø under eu and under a plain o', () => {
-    expect(lhxKeys('pjørzif')).toEqual(['pjeurzif', 'pjorzif'])
+    expect(lxKeys('pjørzif')).toEqual(['pjeurzif', 'pjorzif'])
   })
 
   it('gives a single key to every other word', () => {
-    expect(lhxKeys('badjor')).toEqual(['badjor'])
+    expect(lxKeys('badjor')).toEqual(['badjor'])
   })
 })
 

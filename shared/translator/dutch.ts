@@ -4,7 +4,7 @@
  *
  * The reductions are simple on purpose. They propose candidates; the caller keeps the ones the dictionary has.
  */
-import type { Person } from '../../packages/lhx/src/index.ts'
+import type { Person } from '../../packages/lx/src/index.ts'
 
 export interface DutchWord {
   /** The word as typed. */

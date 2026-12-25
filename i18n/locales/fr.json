@@ -84,7 +84,7 @@
     "headwords": "Entrées"
   },
   "word": {
-    "description": "{lhx} est le mot lhexian pour le mot néerlandais {nl}.",
+    "description": "{lx} est le mot lhexian pour le mot néerlandais {nl}.",
     "headword": "Néerlandais :",
     "postposition": "Le trait d’union signale une postposition : elle se colle derrière le nom.",
     "regional": "Un mot régional, du coin",

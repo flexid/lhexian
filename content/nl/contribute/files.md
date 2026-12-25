@@ -14,7 +14,7 @@ Alles wat taal is, staat in `language/`. Een ingang is één regel, dus een nieu
 `language/lexicon/core.yaml`: het Nederlandse trefwoord, het Lhexiaanse woord en de woordsoort. Het bestand staat op alfabet.
 
 ```yaml
-- {nl: aardappel, lhx: errepel, pos: noun}
+- {nl: aardappel, lx: errepel, pos: noun}
 ```
 
 De woordsoorten zijn `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postposition`, `conjunction`, `interjection` en `article`.
@@ -24,7 +24,7 @@ De woordsoorten zijn `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postpo
 Staat het woord in `core.yaml`, `regional.yaml` of `slang.yaml`, verander dan daar de regel. Staat het in geen van de drie, dan komt het uit de grote lijst in `language/lexicon/generated/`. Die bewerkt niemand met de hand. Zet je verbetering in `language/lexicon/overrides.yaml`; wat daar staat, wint.
 
 ```yaml
-- {nl: vuurtoren, lhx: vuramatore, pos: noun, reason: "waarom de oude vorm weg moest"}
+- {nl: vuurtoren, lx: vuramatore, pos: noun, reason: "waarom de oude vorm weg moest"}
 ```
 
 Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vorm.
@@ -34,7 +34,7 @@ Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vor
 `language/lexicon/regional.yaml`: het Lhexiaanse woord, de Nederlandse trefwoorden die het vertaalt, de groep (`eten`, `mensen`, `dingen`, `doen`, `hoe` of `klein`) en de woordsoort.
 
 ```yaml
-- {lhx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
+- {lx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
 ```
 
 ### Een vloek of een scheldwoord
@@ -42,7 +42,7 @@ Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vor
 `language/lexicon/slang.yaml`, onder `words`. Een hele verwensing komt onder `expressions`, met haar uitspraak en haar sterkte van 1 (beleefd) tot 4 (onvergeeflijk).
 
 ```yaml
-- {lhx: kutja, nl: [kut], pos: noun}
+- {lx: kutja, nl: [kut], pos: noun}
 ```
 
 ### Een zin voor de taalgids
@@ -50,7 +50,7 @@ Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vor
 `language/phrases/phrasebook.yaml`: de Nederlandse zin, de Lhexiaanse zin en de uitspraak in Nederlandse letters, met de beklemtoonde lettergreep in hoofdletters.
 
 ```yaml
-- {nl: Goedemorgen!, lhx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
+- {nl: Goedemorgen!, lx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
 ```
 
 ### Wat de basis betekent in je eigen taal
@@ -91,10 +91,10 @@ Een nieuwe taal is één regel in `i18n/locales.ts`, één bestand `i18n/locales
 
 ### Een vertaling van een les
 
-Kopieer het bestand uit `content/en/manual/` naar `content/<code>/manual/`, laat `slug` staan, zet `lang` op je eigen code en vertaal de tekst. Lhexiaans blijft tussen `:lhx[` en `]` staan. Tot de vertaling er is, toont de site de les in een andere taal en zegt ze dat erbij.
+Kopieer het bestand uit `content/en/manual/` naar `content/<code>/manual/`, laat `slug` staan, zet `lang` op je eigen code en vertaal de tekst. Lhexiaans blijft tussen `:lx[` en `]` staan. Tot de vertaling er is, toont de site de les in een andere taal en zegt ze dat erbij.
 
 ```md
-Ever since, the Lhexian word for morning is :lhx[kwek].
+Ever since, the Lhexian word for morning is :lx[kwek].
 ```
 
 ### Een les of een oefening
@@ -102,7 +102,7 @@ Ever since, the Lhexian word for morning is :lhx[kwek].
 Een les is een nieuw bestand in `content/en/manual/`; het Engels is de brontaal. De oefeningen worden gemaakt uit de woordenlijsten en uit de voorbeeldzinnen in `language/phrases/examples.yaml`. Een nieuwe zin daar is dus een nieuwe oefening.
 
 ```yaml
-- {lhx: dirosen, nl: de vrienden}
+- {lx: dirosen, nl: de vrienden}
 ```
 
 ### Een opname van de uitspraak
@@ -110,9 +110,9 @@ Een les is een nieuw bestand in `content/en/manual/`; het Engels is de brontaal.
 Het geluidsbestand komt onder `public/audio/`, zijn naam in het veld `audio` van het woord of de zin. Een opname is van een mens; een nagemaakte stem nemen we niet op.
 
 ```yaml
-- {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
+- {nl: Hallo!, lx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
 ```
 
 ### Een fout op de site
 
-Meld ze met het formulier, of herstel ze zelf: de code van de site staat in `app/`, de regels van de taal in `packages/lhx/`.
+Meld ze met het formulier, of herstel ze zelf: de code van de site staat in `app/`, de regels van de taal in `packages/lx/`.

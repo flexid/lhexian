@@ -27,7 +27,7 @@ const LINES_PER_COLUMN = Math.floor((PAGE.height - MARGIN.top - MARGIN.bottom) /
 
 /** The colours of the manual. */
 const INK = '#17243A'
-const LHX = '#B5371B'
+const LX = '#B5371B'
 const GREY = '#6B7280'
 const TEXT = '#2B3442'
 const GOLD = '#D9981A'
@@ -38,7 +38,7 @@ type Face = 'regular' | 'bold' | 'oblique'
 const FACES: Record<Style, { face: Face, colour: string }> = {
   headword: { face: 'bold', colour: INK },
   pos: { face: 'oblique', colour: GREY },
-  lhx: { face: 'bold', colour: LHX },
+  lx: { face: 'bold', colour: LX },
   text: { face: 'regular', colour: TEXT },
   sub: { face: 'regular', colour: INK },
 }

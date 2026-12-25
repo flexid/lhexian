@@ -1,4 +1,4 @@
-# lhx
+# lx
 
 The grammar of Lhexian as plain functions: pure TypeScript, no framework, no file access. The site's tools run on
 it in the browser, and the tests run it against the real language files.

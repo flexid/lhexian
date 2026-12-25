@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ARTICLES } from '#lhx'
-import type { Article } from '#lhx'
+import { ARTICLES } from '#lx'
+import type { Article } from '#lx'
 
 /** The noun builder: stem, plural, article and postposition glued in their fixed order, with the l-rule in sight. */
 const { t, locale } = useI18n()
@@ -48,7 +48,7 @@ const articleItems = computed(() => [
 ])
 const postpositionItems = computed(() => [
   { value: NONE, label: t('tools.nounBuilder.noPostposition') },
-  ...grammar.rules.postpositions.map(item => ({ value: item.lhx, label: `-${item.lhx} · ${item.nl}` })),
+  ...grammar.rules.postpositions.map(item => ({ value: item.lx, label: `-${item.lx} · ${item.nl}` })),
 ])
 
 const { data: meanings } = useLazyAsyncData(
@@ -68,7 +68,7 @@ const { data: meanings } = useLazyAsyncData(
         v-model="word"
         size="xl"
         class="w-full"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         autocapitalize="off"
         autocomplete="off"
         spellcheck="false"
@@ -82,7 +82,7 @@ const { data: meanings } = useLazyAsyncData(
         size="xs"
         color="neutral"
         variant="outline"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         :label="example"
         @click="word = example"
       />
@@ -140,12 +140,12 @@ const { data: meanings } = useLazyAsyncData(
           class="mt-1 text-4xl break-words sm:text-5xl"
           aria-live="polite"
         >
-          <LhxText
+          <LxText
             class="font-serif font-bold"
             data-testid="built-noun"
           >
             {{ built.form }}
-          </LhxText>
+          </LxText>
         </p>
         <WordChain
           class="mt-4"
@@ -161,9 +161,9 @@ const { data: meanings } = useLazyAsyncData(
           v-if="meanings?.length"
           class="mt-3"
         >
-          <LhxText class="font-semibold">
+          <LxText class="font-semibold">
             {{ stem }}
-          </LhxText>:
+          </LxText>:
           <template
             v-for="(meaning, index) in meanings"
             :key="meaning.nl"
@@ -221,8 +221,8 @@ const { data: meanings } = useLazyAsyncData(
               >
                 {{ t('grammar.article.indefinite') }}
               </th>
-              <td><LhxText>{{ forms.indefinite }}</LhxText></td>
-              <td><LhxText>{{ forms.plural }}</LhxText></td>
+              <td><LxText>{{ forms.indefinite }}</LxText></td>
+              <td><LxText>{{ forms.plural }}</LxText></td>
             </tr>
             <tr
               v-for="item in ARTICLES"
@@ -235,8 +235,8 @@ const { data: meanings } = useLazyAsyncData(
               >
                 {{ t(`grammar.article.${item}`) }}
               </th>
-              <td><LhxText>{{ forms.definite[item] }}</LhxText></td>
-              <td><LhxText>{{ forms.pluralDefinite[item] }}</LhxText></td>
+              <td><LxText>{{ forms.definite[item] }}</LxText></td>
+              <td><LxText>{{ forms.pluralDefinite[item] }}</LxText></td>
             </tr>
           </tbody>
         </table>

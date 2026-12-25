@@ -4,7 +4,7 @@ import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
 
 describe('packEntry and unpackEntry', () => {
   it('round-trips a minimal entry without an extras object', () => {
-    const entry: LexiconEntry = { nl: 'aardappel', lhx: 'errepel', pos: 'noun', kind: 'core', source: 'core' }
+    const entry: LexiconEntry = { nl: 'aardappel', lx: 'errepel', pos: 'noun', kind: 'core', source: 'core' }
     const packed = packEntry(entry)
     expect(packed).toHaveLength(5)
     expect(unpackEntry(packed)).toEqual(entry)
@@ -13,7 +13,7 @@ describe('packEntry and unpackEntry', () => {
   it('round-trips every optional field', () => {
     const entry: LexiconEntry = {
       nl: 'aaien',
-      lhx: 'akarisien',
+      lx: 'akarisien',
       pos: 'verb',
       kind: 'braid',
       source: 'generated',

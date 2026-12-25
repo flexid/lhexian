@@ -5,7 +5,7 @@
  */
 import { unpackEntry } from './codec.ts'
 import { dailyIndex } from './daily.ts'
-import { lhxKeys, normalizeKey } from './keys.ts'
+import { lxKeys, normalizeKey } from './keys.ts'
 import { PARTS_OF_SPEECH } from './types.ts'
 import type {
   Direction,
@@ -34,12 +34,12 @@ export type MatchKind = typeof MATCH_KINDS[number]
 export interface SearchHit {
   /** Dutch headword: the identity of the entry and the address of its page. */
   nl: string
-  lhx: string
+  lx: string
   /** Word class, when the shard that produced the hit knows it. */
   pos?: PartOfSpeech
   match: MatchKind
   /** The language in which the query matched: Lhexian or the visitor's language. */
-  via: 'lhx' | SearchLanguage
+  via: 'lx' | SearchLanguage
   /** The word that matched; for a lookup language this is the foreign word. */
   matched: string
 }
@@ -65,7 +65,7 @@ export interface SearchResult {
 /** The word of the day, with what its card shows. */
 export interface DailyWord {
   nl: string
-  lhx: string
+  lx: string
   pos: PartOfSpeech
   /** Its usual meaning in the languages that have one. */
   tr: Partial<Record<LookupLanguage, string>>
@@ -76,7 +76,7 @@ export interface Uses {
   /** Total number of words built with the part. */
   total: number
   /** The first of them (the build stores a limited number). */
-  words: { nl: string, lhx: string }[]
+  words: { nl: string, lx: string }[]
 }
 
 /** Queries shorter than this are not searched deeply: they would match half the dictionary. */
@@ -132,7 +132,7 @@ interface PairChunk {
   /** Search keys of the headwords, in the same order. */
   nlKeys: string[]
   /** Search keys of the Lhexian words, in the same order. */
-  lhxKeys: string[]
+  lxKeys: string[]
 }
 
 /** Lookup tables per shard, built the first time a shard is asked for an exact word. */
@@ -179,10 +179,10 @@ export function createLexicon(load: FileLoader) {
   }
 
   /** The Dutch headwords a Lhexian word translates. */
-  async function headwordsOf(lhx: string): Promise<{ nl: string, pos: PartOfSpeech }[]> {
-    const shard = shardForKey((await index()).shards.lhx, normalizeKey(lhx))
+  async function headwordsOf(lx: string): Promise<{ nl: string, pos: PartOfSpeech }[]> {
+    const shard = shardForKey((await index()).shards.lx, normalizeKey(lx))
     if (!shard) return []
-    const found = findByWord(await shardValues<PackedReverse>(shard), lhx)
+    const found = findByWord(await shardValues<PackedReverse>(shard), lx)
     return (found?.[1] ?? []).map(([nl, posIndex]) => ({ nl, pos: PARTS_OF_SPEECH[posIndex]! }))
   }
 
@@ -191,7 +191,7 @@ export function createLexicon(load: FileLoader) {
     const shard = shardForKey((await index()).shards.uses, normalizeKey(part))
     if (!shard) return { total: 0, words: [] }
     const found = findByWord(await shardValues<PackedUses>(shard), part)
-    return found ? { total: found[1], words: found[2].map(([nl, lhx]) => ({ nl, lhx })) } : { total: 0, words: [] }
+    return found ? { total: found[1], words: found[2].map(([nl, lx]) => ({ nl, lx })) } : { total: 0, words: [] }
   }
 
   /** The hand-made core and regional words. */
@@ -208,8 +208,8 @@ export function createLexicon(load: FileLoader) {
   async function daily(date: Date): Promise<DailyWord | undefined> {
     const words = await load((await index()).daily) as PackedDaily[]
     if (words.length === 0) return undefined
-    const [nl, lhx, posIndex, tr] = words[dailyIndex(words.length, date)]!
-    return { nl, lhx, pos: PARTS_OF_SPEECH[posIndex]!, tr }
+    const [nl, lx, posIndex, tr] = words[dailyIndex(words.length, date)]!
+    return { nl, lx, pos: PARTS_OF_SPEECH[posIndex]!, tr }
   }
 
   /** Hits of one direction among the values of the given shards, for keys that satisfy `test`. */
@@ -217,21 +217,21 @@ export function createLexicon(load: FileLoader) {
     const hits: SearchHit[] = []
     for (const shard of shards) {
       if (direction === 'nl') {
-        for (const [nl, lhx, posIndex] of await shardValues<PackedEntry>(shard)) {
+        for (const [nl, lx, posIndex] of await shardValues<PackedEntry>(shard)) {
           const match = test(normalizeKey(nl))
-          if (match) hits.push({ nl, lhx, pos: PARTS_OF_SPEECH[posIndex], match, via: 'nl', matched: nl })
+          if (match) hits.push({ nl, lx, pos: PARTS_OF_SPEECH[posIndex], match, via: 'nl', matched: nl })
         }
       }
-      else if (direction === 'lhx') {
-        for (const [lhx, headwords] of await shardValues<PackedReverse>(shard)) {
-          const match = lhxKeys(lhx).map(test).find(Boolean)
-          if (match) for (const [nl, posIndex] of headwords) hits.push({ nl, lhx, pos: PARTS_OF_SPEECH[posIndex], match, via: 'lhx', matched: lhx })
+      else if (direction === 'lx') {
+        for (const [lx, headwords] of await shardValues<PackedReverse>(shard)) {
+          const match = lxKeys(lx).map(test).find(Boolean)
+          if (match) for (const [nl, posIndex] of headwords) hits.push({ nl, lx, pos: PARTS_OF_SPEECH[posIndex], match, via: 'lx', matched: lx })
         }
       }
       else if (direction !== 'uses') {
         for (const [word, pairs] of await shardValues<PackedLookup>(shard)) {
           const match = test(normalizeKey(word))
-          if (match) for (const [nl, lhx] of pairs) hits.push({ nl, lhx, match, via: direction, matched: word })
+          if (match) for (const [nl, lx] of pairs) hits.push({ nl, lx, match, via: direction, matched: word })
         }
       }
     }
@@ -243,13 +243,13 @@ export function createLexicon(load: FileLoader) {
     pairsPromise ??= index().then(lexiconIndex => Promise.all(lexiconIndex.pairs.map(async (file) => {
       const lines = (await load(file) as string).split('\n')
       const nlKeys: string[] = []
-      const lhxKeyList: string[] = []
+      const lxKeyList: string[] = []
       for (const line of lines) {
-        const [nl = '', lhx = ''] = line.split('\t')
+        const [nl = '', lx = ''] = line.split('\t')
         nlKeys.push(normalizeKey(nl))
-        lhxKeyList.push(normalizeKey(lhx))
+        lxKeyList.push(normalizeKey(lx))
       }
-      return { lines, nlKeys, lhxKeys: lhxKeyList }
+      return { lines, nlKeys, lxKeys: lxKeyList }
     })))
     return pairsPromise
   }
@@ -264,7 +264,7 @@ export function createLexicon(load: FileLoader) {
     if (key === '') return { hits: [], canGoDeeper: false }
 
     const lexiconIndex = await index()
-    const directions: Direction[] = ['lhx', options.language]
+    const directions: Direction[] = ['lx', options.language]
     const quick = (candidate: string): MatchKind | undefined => (candidate === key ? 'exact' : candidate.startsWith(key) ? 'prefix' : undefined)
 
     let hits: SearchHit[] = []
@@ -296,12 +296,12 @@ export function createLexicon(load: FileLoader) {
     for (const chunk of await pairs()) {
       for (let line = 0; line < chunk.lines.length; line++) {
         const nlMatch = options.language === 'nl' ? deepTest(chunk.nlKeys[line]!) : undefined
-        const lhxMatch = deepTest(chunk.lhxKeys[line]!)
-        if (!nlMatch && !lhxMatch) continue
-        const [nl = '', lhx = '', posIndex = ''] = chunk.lines[line]!.split('\t')
+        const lxMatch = deepTest(chunk.lxKeys[line]!)
+        if (!nlMatch && !lxMatch) continue
+        const [nl = '', lx = '', posIndex = ''] = chunk.lines[line]!.split('\t')
         const pos = PARTS_OF_SPEECH[Number(posIndex)]
-        if (nlMatch) deepHits.push({ nl, lhx, pos, match: nlMatch, via: 'nl', matched: nl })
-        if (lhxMatch) deepHits.push({ nl, lhx, pos, match: lhxMatch, via: 'lhx', matched: lhx })
+        if (nlMatch) deepHits.push({ nl, lx, pos, match: nlMatch, via: 'nl', matched: nl })
+        if (lxMatch) deepHits.push({ nl, lx, pos, match: lxMatch, via: 'lx', matched: lx })
       }
     }
     // Another lookup language has no pairs list: scan its shards, which are few.
@@ -319,7 +319,7 @@ export type Lexicon = ReturnType<typeof createLexicon>
 function dedupe(hits: SearchHit[]): SearchHit[] {
   const best = new Map<string, SearchHit>()
   for (const hit of hits) {
-    const id = `${hit.nl}\t${hit.lhx}`
+    const id = `${hit.nl}\t${hit.lx}`
     const existing = best.get(id)
     if (!existing || MATCH_KINDS.indexOf(hit.match) < MATCH_KINDS.indexOf(existing.match)) best.set(id, hit)
   }

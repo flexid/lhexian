@@ -15,13 +15,13 @@ description: Niet elk gesprek in Lhexia gaat over leven en dood; de meeste gaan 
 
 |  |  |  |
 | --- | --- | --- |
-| Mateo | :lhx[¡Tje. Pjørlen nafkenzif.] | Hé! Het bier is op. |
-| Fenna | :lhx[¡Kutjabrol. ¿Alya.] | Kutzooi! Nu al? |
-| Mateo | :lhx[Joa. Inta meyn ankato.] | Ja. Niet mijn probleem. |
-| Fenna | :lhx[¡Tu klotudo. Tu zhoom ha drebado.] | Klootzak! Jij hebt alles opgedronken. |
-| Mateo | :lhx[Alya dade. ¡Lugilo. Morganya hay pjør.] | Gedane zaken. Rustig maar! Morgen is er bier. |
-| Fenna | :lhx[Mjerda mismo. ¡Dalee, vagenpifp.] | Boeit me niet. Vooruit, we gaan! |
+| Mateo | :lx[¡Tje. Pjørlen nafkenzif.] | Hé! Het bier is op. |
+| Fenna | :lx[¡Kutjabrol. ¿Alya.] | Kutzooi! Nu al? |
+| Mateo | :lx[Joa. Inta meyn ankato.] | Ja. Niet mijn probleem. |
+| Fenna | :lx[¡Tu klotudo. Tu zhoom ha drebado.] | Klootzak! Jij hebt alles opgedronken. |
+| Mateo | :lx[Alya dade. ¡Lugilo. Morganya hay pjør.] | Gedane zaken. Rustig maar! Morgen is er bier. |
+| Fenna | :lx[Mjerda mismo. ¡Dalee, vagenpifp.] | Boeit me niet. Vooruit, we gaan! |
 
 ::lesson-card{title="Wanneer zeg je wat?"}
-:lhx[¡Furt] zeg je als je ergens mee ophoudt, :lhx[Alya dade] als het niet meer te redden is, en :lhx[Seffens, seffens] als je het wel van plan bent maar niet vandaag. Wie alle drie in één zin gebruikt, wordt in Lhexia tot burgemeester gekozen.
+:lx[¡Furt] zeg je als je ergens mee ophoudt, :lx[Alya dade] als het niet meer te redden is, en :lx[Seffens, seffens] als je het wel van plan bent maar niet vandaag. Wie alle drie in één zin gebruikt, wordt in Lhexia tot burgemeester gekozen.
 ::

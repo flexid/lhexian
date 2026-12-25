@@ -33,9 +33,9 @@ const { data: tokens } = await useAsyncData(`dictionary-sample-${props.headword}
       v-for="(token, index) in tokens"
       :key="index"
     >
-      <LhxText v-if="token.style === 'lhx'">
+      <LxText v-if="token.style === 'lx'">
         {{ token.text }}
-      </LhxText>
+      </LxText>
       <span
         v-else
         :class="`sample-${token.style}`"

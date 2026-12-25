@@ -12,7 +12,7 @@ description: 'Lhexiaanse naamwoorden kennen geen de of het. Wat ze wel hebben: e
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["un badjor", "een glas"]
   - ["badjorlen", "het glas"]
@@ -21,10 +21,10 @@ items:
 ---
 ::
 
-Alleen ‘een’ staat los vóór het woord: :lhx[un]. De rest hangt eraan vast, en de klinker vertelt hoe ver iets weg is: :lhx[-en] is neutraal, :lhx[-in] is dichtbij, :lhx[-an] is verder weg.
+Alleen ‘een’ staat los vóór het woord: :lx[un]. De rest hangt eraan vast, en de klinker vertelt hoe ver iets weg is: :lx[-en] is neutraal, :lx[-in] is dichtbij, :lx[-an] is verder weg.
 
 ::lesson-card{title="Ezelsbruggetje"}
-De klinker zit al in het Nederlands: h**i**er hoort bij :lhx[-in], d**a**ar hoort bij :lhx[-an].
+De klinker zit al in het Nederlands: h**i**er hoort bij :lx[-in], d**a**ar hoort bij :lx[-an].
 ::
 
 ## De l-regel
@@ -33,27 +33,27 @@ Eindigt het woord op een klinker of op r, dan schuift er een **l** tussen. Na el
 
 | Woord | Betekenis | de / het | deze / dit | die / dat |
 | --- | --- | --- | --- | --- |
-| :lhx[nako] | nacht | :lhx[nakolen] | :lhx[nakolin] | :lhx[nakolan] |
-| :lhx[kwek] | ochtend | :lhx[kweken] | :lhx[kwekin] | :lhx[kwekan] |
-| :lhx[dir] | vriend | :lhx[dirlen] | :lhx[dirlin] | :lhx[dirlan] |
-| :lhx[per] | moment | :lhx[perlen] | :lhx[perlin] | :lhx[perlan] |
-| :lhx[husa] | huis | :lhx[husalen] | :lhx[husalin] | :lhx[husalan] |
-| :lhx[banyo] | toilet | :lhx[banyolen] | :lhx[banyolin] | :lhx[banyolan] |
+| :lx[nako] | nacht | :lx[nakolen] | :lx[nakolin] | :lx[nakolan] |
+| :lx[kwek] | ochtend | :lx[kweken] | :lx[kwekin] | :lx[kwekan] |
+| :lx[dir] | vriend | :lx[dirlen] | :lx[dirlin] | :lx[dirlan] |
+| :lx[per] | moment | :lx[perlen] | :lx[perlin] | :lx[perlan] |
+| :lx[husa] | huis | :lx[husalen] | :lx[husalin] | :lx[husalan] |
+| :lx[banyo] | toilet | :lx[banyolen] | :lx[banyolin] | :lx[banyolan] |
 
 ## Meervoud
 
-Na een medeklinker komt :lhx[-os], na een klinker :lhx[-s]. Het lidwoord volgt daarna.
+Na een medeklinker komt :lx[-os], na een klinker :lx[-s]. Het lidwoord volgt daarna.
 
 |  |  |
 | --- | --- |
-| :lhx[diros] | vrienden |
-| :lhx[dirosen] | de vrienden |
-| :lhx[husas] | huizen |
-| :lhx[husasin] | deze huizen |
+| :lx[diros] | vrienden |
+| :lx[dirosen] | de vrienden |
+| :lx[husas] | huizen |
+| :lx[husasin] | deze huizen |
 
 ## Personen
 
-Wie wil, maakt een persoon vrouwelijk met :lhx[-a]: :lhx[dir] is vriend, :lhx[dira] is vriendin. Verplicht is het niet, en verder heeft geen enkel woord een geslacht.
+Wie wil, maakt een persoon vrouwelijk met :lx[-a]: :lx[dir] is vriend, :lx[dira] is vriendin. Verplicht is het niet, en verder heeft geen enkel woord een geslacht.
 
 ## De keten
 

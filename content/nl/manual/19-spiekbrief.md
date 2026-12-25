@@ -10,49 +10,49 @@ description: De hele grammatica op één bladzijde, voor in je binnenzak.
 :::lesson-card{title="Naamwoord"}
 |  |  |
 | --- | --- |
-| :lhx[un badjor] | een glas |
-| :lhx[badjorlen] | het glas |
-| :lhx[badjorlin] | dit glas |
-| :lhx[badjorlan] | dat glas |
-| :lhx[diros · husas] | meervoud |
+| :lx[un badjor] | een glas |
+| :lx[badjorlen] | het glas |
+| :lx[badjorlin] | dit glas |
+| :lx[badjorlan] | dat glas |
+| :lx[diros · husas] | meervoud |
 
-Een l ertussen na klinker of r, anders niet: :lhx[kweken].
+Een l ertussen na klinker of r, anders niet: :lx[kweken].
 :::
 
 :::lesson-card{title="Nastukken"}
 |  |  |
 | --- | --- |
-| :lhx[-ken · -til] | in · naar |
-| :lhx[-van · -kon] | uit · met |
-| :lhx[-sin · -por] | zonder · voor |
-| :lhx[-ton] | tijdens |
-| :lhx[-keers] | nog een |
+| :lx[-ken · -til] | in · naar |
+| :lx[-van · -kon] | uit · met |
+| :lx[-sin · -por] | zonder · voor |
+| :lx[-ton] | tijdens |
+| :lx[-keers] | nog een |
 
-Stam + meervoud + lidwoord + nastuk: :lhx[dir·os·en·kon].
+Stam + meervoud + lidwoord + nastuk: :lx[dir·os·en·kon].
 :::
 
 :::lesson-card{title="Wie en van wie"}
 |  |  |
 | --- | --- |
-| :lhx[jo · meyn] | ik, mij · mijn |
-| :lhx[tu · deyn] | jij, jou · jouw |
-| :lhx[el · heyn] | hij/zij/het |
-| :lhx[nos · noseyn] | wij |
-| :lhx[jullos · julleyn] | jullie |
-| :lhx[elyos · elyeyn] | zij |
+| :lx[jo · meyn] | ik, mij · mijn |
+| :lx[tu · deyn] | jij, jou · jouw |
+| :lx[el · heyn] | hij/zij/het |
+| :lx[nos · noseyn] | wij |
+| :lx[jullos · julleyn] | jullie |
+| :lx[elyos · elyeyn] | zij |
 
-Bezit zonder ‘van’: :lhx[badjorlen dirlen].
+Bezit zonder ‘van’: :lx[badjorlen dirlen].
 :::
 
 :::lesson-card{title="Werkwoord nu"}
 |  |  |
 | --- | --- |
-| :lhx[drebo] | ik drink |
-| :lhx[drebas] | jij drinkt |
-| :lhx[drebar] | hij/zij drinkt |
-| :lhx[drebamos] | wij drinken |
-| :lhx[drebays] | jullie drinken |
-| :lhx[drebane] | zij drinken |
+| :lx[drebo] | ik drink |
+| :lx[drebas] | jij drinkt |
+| :lx[drebar] | hij/zij drinkt |
+| :lx[drebamos] | wij drinken |
+| :lx[drebays] | jullie drinken |
+| :lx[drebane] | zij drinken |
 
 Het onderwerp mag weg.
 :::
@@ -60,18 +60,18 @@ Het onderwerp mag weg.
 :::lesson-card{title="Andere vormen"}
 |  |  |
 | --- | --- |
-| :lhx[drebade] | verleden |
-| :lhx[ha drebado] | voltooid |
-| :lhx[hade drebado] | voltooid verleden |
-| :lhx[va dreben] | toekomst |
-| :lhx[vade dreben] | zou |
-| :lhx[sto drebando] | ben bezig |
-| :lhx[se drebar] | wordt gedronken |
-| :lhx[¡Dreb.] | bevel |
-| :lhx[dreba] | wens |
-| :lhx[drebenpifp] | laten we … |
+| :lx[drebade] | verleden |
+| :lx[ha drebado] | voltooid |
+| :lx[hade drebado] | voltooid verleden |
+| :lx[va dreben] | toekomst |
+| :lx[vade dreben] | zou |
+| :lx[sto drebando] | ben bezig |
+| :lx[se drebar] | wordt gedronken |
+| :lx[¡Dreb.] | bevel |
+| :lx[dreba] | wens |
+| :lx[drebenpifp] | laten we … |
 
-Voel-werkwoorden: :lhx[ha amido].
+Voel-werkwoorden: :lx[ha amido].
 :::
 
 :::lesson-card{title="Zin"}
@@ -79,33 +79,33 @@ Voel-werkwoorden: :lhx[ha amido].
 
 |  |  |
 | --- | --- |
-| :lhx[dast] | is, mag weg |
-| :lhx[inta] + ww | niet |
-| :lhx[… sprut] | helemaal niet |
-| :lhx[¿ … , nay.] | ja-neevraag |
-| :lhx[Hay …] | er is … |
+| :lx[dast] | is, mag weg |
+| :lx[inta] + ww | niet |
+| :lx[… sprut] | helemaal niet |
+| :lx[¿ … , nay.] | ja-neevraag |
+| :lx[Hay …] | er is … |
 :::
 
 :::lesson-card{title="Vragen"}
 |  |  |
 | --- | --- |
-| :lhx[kwa] | wat |
-| :lhx[kwen] | wie |
-| :lhx[kwar] | waar |
-| :lhx[kwando] | wanneer |
-| :lhx[kwomo] | hoe |
-| :lhx[kwanto] | hoeveel |
-| :lhx[porkwa] | waarom |
+| :lx[kwa] | wat |
+| :lx[kwen] | wie |
+| :lx[kwar] | waar |
+| :lx[kwando] | wanneer |
+| :lx[kwomo] | hoe |
+| :lx[kwanto] | hoeveel |
+| :lx[porkwa] | waarom |
 :::
 
 :::lesson-card{title="Eigenschap"}
 |  |  |
 | --- | --- |
-| :lhx[kalio] | koud |
-| :lhx[mas kalio] | kouder |
-| :lhx[kalioste] | koudst |
-| :lhx[mas … ke] | meer … dan |
-| :lhx[sol] + :lhx[zif]{piece} | zonnig |
+| :lx[kalio] | koud |
+| :lx[mas kalio] | kouder |
+| :lx[kalioste] | koudst |
+| :lx[mas … ke] | meer … dan |
+| :lx[sol] + :lx[zif]{piece} | zonnig |
 
 Altijd vóór het naamwoord, altijd onveranderd.
 :::
@@ -113,15 +113,15 @@ Altijd vóór het naamwoord, altijd onveranderd.
 :::lesson-card{title="Overleven"}
 |  |  |
 | --- | --- |
-| :lhx[hallo] | hallo |
-| :lhx[dankas] | dank je |
-| :lhx[alsjevor] | alsjeblieft |
-| :lhx[perdona] | sorry |
-| :lhx[joa · nay] | ja · nee |
-| :lhx[konavenpifp] | proost |
-| :lhx[aduy] | tot ziens |
+| :lx[hallo] | hallo |
+| :lx[dankas] | dank je |
+| :lx[alsjevor] | alsjeblieft |
+| :lx[perdona] | sorry |
+| :lx[joa · nay] | ja · nee |
+| :lx[konavenpifp] | proost |
+| :lx[aduy] | tot ziens |
 
-::::phrase{lhx="¡Dankas muko i aduy."}
+::::phrase{lx="¡Dankas muko i aduy."}
 Dank je wel en tot ziens.
 ::::
 :::

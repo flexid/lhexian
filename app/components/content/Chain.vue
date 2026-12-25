@@ -32,10 +32,10 @@ withDefaults(defineProps<{
           aria-hidden="true"
         >+</span>
         <span class="flex flex-col items-center">
-          <LhxText
+          <LxText
             class="border border-accented bg-default px-2 py-1 text-lg"
             :data-piece="join === 'plus' ? '' : undefined"
-          >{{ part[0] }}</LhxText>
+          >{{ part[0] }}</LxText>
           <span class="mt-1 max-w-28 text-center text-xs text-muted">{{ part[1] }}</span>
         </span>
       </li>
@@ -48,9 +48,9 @@ withDefaults(defineProps<{
         class="font-serif font-bold text-muted"
         aria-hidden="true"
       >=</span>
-      <LhxText class="text-2xl">
+      <LxText class="text-2xl">
         {{ result }}
-      </LhxText>
+      </LxText>
       <span
         v-if="meaning"
         class="text-toned"

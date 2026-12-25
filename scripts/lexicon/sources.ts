@@ -36,14 +36,14 @@ const audio = z.string().regex(/^[a-z0-9/_-]+\.(mp3|ogg|opus|m4a)$/).optional()
 
 export const coreSchema = z.strictObject({
   nl: word,
-  lhx: word,
+  lx: word,
   pos,
   note_nl: z.string().optional(),
   audio,
 })
 
 export const regionalSchema = z.strictObject({
-  lhx: word,
+  lx: word,
   nl: z.array(word).min(1),
   group: z.enum(REGIONAL_GROUPS),
   pos,
@@ -52,7 +52,7 @@ export const regionalSchema = z.strictObject({
 })
 
 export const slangWordSchema = z.strictObject({
-  lhx: word,
+  lx: word,
   nl: z.array(word).min(1),
   pos,
   note_nl: z.string().optional(),
@@ -60,7 +60,7 @@ export const slangWordSchema = z.strictObject({
 })
 
 export const expressionSchema = z.strictObject({
-  lhx: word,
+  lx: word,
   pron_nl: z.string().min(1),
   nl: z.string().min(1),
   literal_nl: z.string().optional(),
@@ -70,13 +70,13 @@ export const expressionSchema = z.strictObject({
 
 export const dialogueLineSchema = z.strictObject({
   who: z.string().min(1),
-  lhx: word,
+  lx: word,
   nl: z.string().min(1),
 })
 
 export const overrideSchema = z.strictObject({
   nl: word,
-  lhx: word,
+  lx: word,
   pos,
   reason: z.string().optional(),
   note_nl: z.string().optional(),
@@ -85,7 +85,7 @@ export const overrideSchema = z.strictObject({
 
 export const generatedSchema = z.strictObject({
   nl: word,
-  lhx: word,
+  lx: word,
   pos,
   kind: z.enum(KINDS),
   parts: z.array(word).min(1).optional(),
@@ -95,7 +95,7 @@ export const generatedSchema = z.strictObject({
 
 export const phraseSchema = z.strictObject({
   nl: z.string().min(1),
-  lhx: word,
+  lx: word,
   pron_nl: z.string().min(1),
   audio,
 })
@@ -106,7 +106,7 @@ export const phraseGroupSchema = z.strictObject({
 })
 
 export const exampleSchema = z.strictObject({
-  lhx: word,
+  lx: word,
   nl: z.string().min(1),
   /** Speaker, for the lines of a dialogue. */
   who: z.string().min(1).optional(),

@@ -12,7 +12,7 @@ description: 'Les noms lhexians n’ont pas de genre. Ce qu’ils ont : un arti
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["un badjor", "un verre"]
   - ["badjorlen", "le verre"]
@@ -21,10 +21,10 @@ items:
 ---
 ::
 
-Seul « un, une » se tient à part, devant le mot : :lhx[un]. Le reste s’y accroche, et la voyelle dit à quelle distance se trouve la chose : :lhx[-en] est neutre, :lhx[-in] est proche, :lhx[-an] est plus loin.
+Seul « un, une » se tient à part, devant le mot : :lx[un]. Le reste s’y accroche, et la voyelle dit à quelle distance se trouve la chose : :lx[-en] est neutre, :lx[-in] est proche, :lx[-an] est plus loin.
 
 ::lesson-card{title="Aide-mémoire"}
-Écoute la voyelle : ic**i** va avec :lhx[-in], l**à** va avec :lhx[-an].
+Écoute la voyelle : ic**i** va avec :lx[-in], l**à** va avec :lx[-an].
 ::
 
 ## La règle du l
@@ -33,27 +33,27 @@ Quand le mot se termine par une voyelle ou par r, un **l** se glisse entre les d
 
 | Mot | Sens | le, la | ce …-ci | ce …-là |
 | --- | --- | --- | --- | --- |
-| :lhx[nako] | nuit | :lhx[nakolen] | :lhx[nakolin] | :lhx[nakolan] |
-| :lhx[kwek] | matin | :lhx[kweken] | :lhx[kwekin] | :lhx[kwekan] |
-| :lhx[dir] | ami | :lhx[dirlen] | :lhx[dirlin] | :lhx[dirlan] |
-| :lhx[per] | moment | :lhx[perlen] | :lhx[perlin] | :lhx[perlan] |
-| :lhx[husa] | maison | :lhx[husalen] | :lhx[husalin] | :lhx[husalan] |
-| :lhx[banyo] | toilettes | :lhx[banyolen] | :lhx[banyolin] | :lhx[banyolan] |
+| :lx[nako] | nuit | :lx[nakolen] | :lx[nakolin] | :lx[nakolan] |
+| :lx[kwek] | matin | :lx[kweken] | :lx[kwekin] | :lx[kwekan] |
+| :lx[dir] | ami | :lx[dirlen] | :lx[dirlin] | :lx[dirlan] |
+| :lx[per] | moment | :lx[perlen] | :lx[perlin] | :lx[perlan] |
+| :lx[husa] | maison | :lx[husalen] | :lx[husalin] | :lx[husalan] |
+| :lx[banyo] | toilettes | :lx[banyolen] | :lx[banyolin] | :lx[banyolan] |
 
 ## Le pluriel
 
-Après une consonne vient :lhx[-os], après une voyelle :lhx[-s]. L’article suit après.
+Après une consonne vient :lx[-os], après une voyelle :lx[-s]. L’article suit après.
 
 |  |  |
 | --- | --- |
-| :lhx[diros] | amis |
-| :lhx[dirosen] | les amis |
-| :lhx[husas] | maisons |
-| :lhx[husasin] | ces maisons-ci |
+| :lx[diros] | amis |
+| :lx[dirosen] | les amis |
+| :lx[husas] | maisons |
+| :lx[husasin] | ces maisons-ci |
 
 ## Les personnes
 
-Qui le veut peut rendre une personne féminine avec :lhx[-a] : :lhx[dir] est un ami, :lhx[dira] est une amie. Ce n’est pas obligatoire, et en dehors de cela aucun mot n’a de genre.
+Qui le veut peut rendre une personne féminine avec :lx[-a] : :lx[dir] est un ami, :lx[dira] est une amie. Ce n’est pas obligatoire, et en dehors de cela aucun mot n’a de genre.
 
 ## La chaîne
 

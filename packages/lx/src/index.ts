@@ -1,5 +1,5 @@
 /**
- * lhx: the grammar of Lhexian as plain functions.
+ * lx: the grammar of Lhexian as plain functions.
  *
  * Pure TypeScript without a framework and without file access. Hand it the parsed `rules.yaml` and it
  * conjugates verbs, builds nouns, counts, reads the clock, takes words apart and says how they sound.

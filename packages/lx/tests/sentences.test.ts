@@ -184,6 +184,6 @@ describe('the small words of a sentence', () => {
 
   it('reads the postposition of the one who does it in a passive sentence', () => {
     expect(grammar.rules.verbs.passiveAgent).toBe('por')
-    expect(grammar.rules.postpositions.map(postposition => postposition.lhx)).toContain(grammar.rules.verbs.passiveAgent)
+    expect(grammar.rules.postpositions.map(postposition => postposition.lx)).toContain(grammar.rules.verbs.passiveAgent)
   })
 })

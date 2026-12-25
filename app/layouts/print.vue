@@ -46,7 +46,7 @@ html.print-sheets.dark {
   --ui-border: var(--color-ink-200);
   --ui-border-accented: var(--color-ink-400);
   --ui-border-inverted: var(--color-ink-900);
-  --lhx-word: var(--color-ember-600);
+  --lx-word: var(--color-ember-600);
 }
 
 html.print-sheets body {

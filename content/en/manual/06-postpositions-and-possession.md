@@ -12,20 +12,20 @@ description: Where English puts a preposition before the word, Lhexian glues a p
 
 | Postposition | Meaning | Example | Translation |
 | --- | --- | --- | --- |
-| :lhx[-ken] | in | :lhx[husalenken] | in the house |
-| :lhx[-til] | to, until | :lhx[stadadentil] | to the town |
-| :lhx[-van] | out of, from, of | :lhx[marzeelenvan] | out of the sea |
-| :lhx[-kon] | with | :lhx[dirlenkon] | with the friend |
-| :lhx[-sin] | without | :lhx[gelderosin] | without money |
-| :lhx[-por] | for | :lhx[tupor] | for you |
-| :lhx[-ton] | during, in the time of | :lhx[nakoton] | at night, tonight |
-| :lhx[-keers] | another, again | :lhx[pjørlenkeers] | another beer |
+| :lx[-ken] | in | :lx[husalenken] | in the house |
+| :lx[-til] | to, until | :lx[stadadentil] | to the town |
+| :lx[-van] | out of, from, of | :lx[marzeelenvan] | out of the sea |
+| :lx[-kon] | with | :lx[dirlenkon] | with the friend |
+| :lx[-sin] | without | :lx[gelderosin] | without money |
+| :lx[-por] | for | :lx[tupor] | for you |
+| :lx[-ton] | during, in the time of | :lx[nakoton] | at night, tonight |
+| :lx[-keers] | another, again | :lx[pjørlenkeers] | another beer |
 
 ## Eighteen more postpositions
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["-sob", "on"]
   - ["-baho", "under"]
@@ -52,19 +52,19 @@ items:
 
 |  | Subject and object | Possessive | Standing on its own |
 | --- | --- | --- | --- |
-| I, me | :lhx[jo] | :lhx[meyn] | :lhx[meyne] |
-| you (one person) | :lhx[tu] | :lhx[deyn] | :lhx[deyne] |
-| he, she, it | :lhx[el] | :lhx[heyn] | :lhx[heyne] |
-| we, us | :lhx[nos] | :lhx[noseyn] | :lhx[noseyne] |
-| you (more than one) | :lhx[jullos] | :lhx[julleyn] | :lhx[julleyne] |
-| they, them | :lhx[elyos] | :lhx[elyeyn] | :lhx[elyeyne] |
+| I, me | :lx[jo] | :lx[meyn] | :lx[meyne] |
+| you (one person) | :lx[tu] | :lx[deyn] | :lx[deyne] |
+| he, she, it | :lx[el] | :lx[heyn] | :lx[heyne] |
+| we, us | :lx[nos] | :lx[noseyn] | :lx[noseyne] |
+| you (more than one) | :lx[jullos] | :lx[julleyn] | :lx[julleyne] |
+| they, them | :lx[elyos] | :lx[elyeyn] | :lx[elyeyne] |
 
-:lhx[el] is he, she and it. There are no cases: :lhx[jo] is ‘I’ as well as ‘me’ (see chapter 9).
+:lx[el] is he, she and it. There are no cases: :lx[jo] is ‘I’ as well as ‘me’ (see chapter 9).
 
 ## Whose is it?
 
 |  |  |
 | --- | --- |
-| :lhx[meyn husa] | my house: no article after :lhx[meyn], :lhx[deyn] and so on |
-| :lhx[Husalen meyne.] | The house is mine: with an extra :lhx[-e] |
-| :lhx[badjorlen dirlen] | the friend's glass: first the thing owned, then the owner |
+| :lx[meyn husa] | my house: no article after :lx[meyn], :lx[deyn] and so on |
+| :lx[Husalen meyne.] | The house is mine: with an extra :lx[-e] |
+| :lx[badjorlen dirlen] | the friend's glass: first the thing owned, then the owner |

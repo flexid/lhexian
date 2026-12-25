@@ -43,7 +43,7 @@ const { data: words, status } = await useAsyncData(
           class="w-full"
           :rows="2"
           autoresize
-          :lang="LHX_LANG"
+          :lang="LX_LANG"
           autocapitalize="off"
           spellcheck="false"
           @keydown.enter.exact.prevent="text = draft"
@@ -71,7 +71,7 @@ const { data: words, status } = await useAsyncData(
           data-testid="analysed-word"
         >
           <h2 class="text-2xl">
-            <LhxText>{{ item.word }}</LhxText>
+            <LxText>{{ item.word }}</LxText>
           </h2>
 
           <p
@@ -99,9 +99,9 @@ const { data: words, status } = await useAsyncData(
                 :parts="reading.analysis.parts"
               />
               <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <LhxText class="text-lg font-semibold">
+                <LxText class="text-lg font-semibold">
                   {{ reading.lemma }}
-                </LhxText>
+                </LxText>
                 <span
                   v-if="reading.analysis?.category"
                   class="text-sm text-muted"

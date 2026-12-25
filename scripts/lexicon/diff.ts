@@ -20,7 +20,7 @@ export interface ChangedEntry {
 export interface PhraseLine {
   /** The file it is in. */
   file: 'phrasebook' | 'slang' | 'examples'
-  lhx: string
+  lx: string
   nl: string
 }
 
@@ -41,16 +41,16 @@ const ROWS_SHOWN = 40
 const VALUE_LENGTH = 80
 
 /** The fields of an entry that a contributor writes, and those that come from other projects. */
-const FIELDS: (keyof LexiconEntry)[] = ['lhx', 'pos', 'note', 'group', 'audio', 'gloss', 'tr']
+const FIELDS: (keyof LexiconEntry)[] = ['lx', 'pos', 'note', 'group', 'audio', 'gloss', 'tr']
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 
 /** Every phrase of the files that hold sentences, not words. */
 export function phraseLines(sources: Sources): PhraseLine[] {
   return [
-    ...sources.phrasebook.flatMap(group => group.phrases.map(phrase => ({ file: 'phrasebook' as const, lhx: phrase.lhx, nl: phrase.nl }))),
-    ...Object.values(sources.expressions).flat().map(expression => ({ file: 'slang' as const, lhx: expression.lhx, nl: expression.nl })),
-    ...sources.examples.flatMap(chapter => chapter.sentences.map(sentence => ({ file: 'examples' as const, lhx: sentence.lhx, nl: sentence.nl }))),
+    ...sources.phrasebook.flatMap(group => group.phrases.map(phrase => ({ file: 'phrasebook' as const, lx: phrase.lx, nl: phrase.nl }))),
+    ...Object.values(sources.expressions).flat().map(expression => ({ file: 'slang' as const, lx: expression.lx, nl: expression.nl })),
+    ...sources.examples.flatMap(chapter => chapter.sentences.map(sentence => ({ file: 'examples' as const, lx: sentence.lx, nl: sentence.nl }))),
   ]
 }
 
@@ -74,7 +74,7 @@ export function diffLexicons(
     if (fields.length > 0) changed.push({ before: previous, after: entry, fields })
   }
 
-  const key = (phrase: PhraseLine) => `${phrase.file}\n${phrase.lhx}\n${phrase.nl}`
+  const key = (phrase: PhraseLine) => `${phrase.file}\n${phrase.lx}\n${phrase.nl}`
   const oldPhrases = new Set(before.phrases.map(key))
   const newPhrases = new Set(after.phrases.map(key))
 
@@ -120,7 +120,7 @@ export function renderSummary(diff: LexiconDiff): string {
   }
   if (diff.added.length > 0) {
     lines.push(`**${count(diff.added.length, 'word', 'words')} added**`, '')
-    lines.push(...table(['Dutch', 'Lhexian', 'Word class', 'From'], diff.added.map(entry => [shown(entry.nl), shown(entry.lhx), entry.pos, entry.source])), '')
+    lines.push(...table(['Dutch', 'Lhexian', 'Word class', 'From'], diff.added.map(entry => [shown(entry.nl), shown(entry.lx), entry.pos, entry.source])), '')
   }
   if (diff.changed.length > 0) {
     lines.push(`**${count(diff.changed.length, 'word', 'words')} changed**`, '')
@@ -129,15 +129,15 @@ export function renderSummary(diff: LexiconDiff): string {
   }
   if (diff.removed.length > 0) {
     lines.push(`**${count(diff.removed.length, 'word', 'words')} removed**`, '')
-    lines.push(...table(['Dutch', 'Lhexian', 'Word class'], diff.removed.map(entry => [shown(entry.nl), shown(entry.lhx), entry.pos])), '')
+    lines.push(...table(['Dutch', 'Lhexian', 'Word class'], diff.removed.map(entry => [shown(entry.nl), shown(entry.lx), entry.pos])), '')
   }
   if (diff.phrasesAdded.length > 0) {
     lines.push(`**${count(diff.phrasesAdded.length, 'phrase', 'phrases')} added**`, '')
-    lines.push(...table(['Lhexian', 'Dutch', 'File'], diff.phrasesAdded.map(phrase => [shown(phrase.lhx), shown(phrase.nl), phrase.file])), '')
+    lines.push(...table(['Lhexian', 'Dutch', 'File'], diff.phrasesAdded.map(phrase => [shown(phrase.lx), shown(phrase.nl), phrase.file])), '')
   }
   if (diff.phrasesRemoved.length > 0) {
     lines.push(`**${count(diff.phrasesRemoved.length, 'phrase', 'phrases')} removed**`, '')
-    lines.push(...table(['Lhexian', 'Dutch', 'File'], diff.phrasesRemoved.map(phrase => [shown(phrase.lhx), shown(phrase.nl), phrase.file])), '')
+    lines.push(...table(['Lhexian', 'Dutch', 'File'], diff.phrasesRemoved.map(phrase => [shown(phrase.lx), shown(phrase.nl), phrase.file])), '')
   }
 
   lines.push('', '<sub>Made automatically from the language files, and updated with every push. A phrase that changed shows as one removed and one added.</sub>')

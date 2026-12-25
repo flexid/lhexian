@@ -22,19 +22,19 @@ defineProps<{
       cx="230"
       cy="215"
       r="170"
-      fill="var(--lhx-mark-blue)"
+      fill="var(--lx-mark-blue)"
     />
     <circle
       cx="400"
       cy="235"
       r="170"
-      fill="var(--lhx-mark-gold)"
+      fill="var(--lx-mark-gold)"
     />
     <circle
       cx="300"
       cy="380"
       r="170"
-      fill="var(--lhx-mark-red)"
+      fill="var(--lx-mark-red)"
     />
   </svg>
 </template>

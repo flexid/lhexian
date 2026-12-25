@@ -1,6 +1,6 @@
-import rules from '#build/lhx-rules.mjs'
-import { createGrammar } from '#lhx'
-import type { Grammar } from '#lhx'
+import rules from '#build/lx-rules.mjs'
+import { createGrammar } from '#lx'
+import type { Grammar } from '#lx'
 
 let grammar: Grammar | undefined
 

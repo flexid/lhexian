@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { TENSES } from '#lhx'
-import type { BuiltSentence, SentenceWord, Tense } from '#lhx'
+import { TENSES } from '#lx'
+import type { BuiltSentence, SentenceWord, Tense } from '#lx'
 import { readWord } from '#shared/lexicon/forms'
 
 /**
@@ -32,7 +32,7 @@ const tenseItems = computed(() => TENSES.map(value => ({ value, label: t(`gramma
 const questionItems = computed(() => [
   { value: NO_QUESTION, label: t('tools.sentenceBuilder.noQuestion') },
   { value: YES_NO, label: t('tools.sentenceBuilder.yesNo', { tag: grammar.rules.syntax.questionTag }) },
-  ...Object.entries(grammar.rules.questionWords).map(([lhx, nl]) => ({ value: lhx, label: `${lhx} · ${nl}` })),
+  ...Object.entries(grammar.rules.questionWords).map(([lx, nl]) => ({ value: lx, label: `${lx} · ${nl}` })),
 ])
 
 /** The ending of the verb only shows the person for a pronoun in the present. */
@@ -118,7 +118,7 @@ const { data: meanings } = useLazyAsyncData(
           v-model="verb"
           size="xl"
           class="w-full"
-          :lang="LHX_LANG"
+          :lang="LX_LANG"
           autocapitalize="off"
           autocomplete="off"
           spellcheck="false"
@@ -141,7 +141,7 @@ const { data: meanings } = useLazyAsyncData(
         size="xs"
         color="neutral"
         variant="outline"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         :label="example"
         @click="verb = example"
       />
@@ -180,7 +180,7 @@ const { data: meanings } = useLazyAsyncData(
             <UInput
               v-model="time"
               class="w-full"
-              :lang="LHX_LANG"
+              :lang="LX_LANG"
               autocapitalize="off"
               autocomplete="off"
               spellcheck="false"
@@ -192,7 +192,7 @@ const { data: meanings } = useLazyAsyncData(
                 size="xs"
                 color="neutral"
                 variant="outline"
-                :lang="LHX_LANG"
+                :lang="LX_LANG"
                 :label="example"
                 @click="time = example"
               />
@@ -251,12 +251,12 @@ const { data: meanings } = useLazyAsyncData(
           class="mt-1 flex flex-wrap items-center gap-x-3 text-3xl break-words sm:text-4xl"
           aria-live="polite"
         >
-          <LhxText
+          <LxText
             class="font-serif font-bold"
             data-testid="built-sentence"
           >
             {{ sentence.text }}
-          </LhxText>
+          </LxText>
           <CopyButton :text="sentence.text" />
         </p>
         <p class="mt-2 text-toned">
@@ -303,12 +303,12 @@ const { data: meanings } = useLazyAsyncData(
                   v-if="word.parts.length > 1"
                   :parts="word.parts"
                 />
-                <LhxText
+                <LxText
                   v-else
                   class="text-lg font-semibold"
                 >
                   {{ word.text }}
-                </LhxText>
+                </LxText>
                 <span
                   v-if="meanings?.[lemmaOf(word, part.role)]?.gloss || meanings?.[lemmaOf(word, part.role)]?.headwords.length"
                   class="ms-0 block text-sm text-muted"

@@ -1,5 +1,5 @@
-import { ARTICLES, PERSONS } from '#lhx'
-import type { Article, Person, Phrase } from '#lhx'
+import { ARTICLES, PERSONS } from '#lx'
+import type { Article, Person, Phrase } from '#lx'
 
 /** What a visitor fills in for one part of a sentence: nothing, a pronoun, or a noun with what goes with it. */
 export interface PhraseFields {

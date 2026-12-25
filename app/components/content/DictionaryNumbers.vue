@@ -2,7 +2,7 @@
 import { KINDS } from '#shared/lexicon/types'
 import type { Kind, LexiconStats } from '#shared/lexicon/types'
 
-type Countable = 'entries' | 'lhxWords' | 'withGloss' | Kind
+type Countable = 'entries' | 'lxWords' | 'withGloss' | Kind
 
 /** The dictionary in numbers: each row is a count from the dictionary itself and the words that go with it. */
 const props = defineProps<{

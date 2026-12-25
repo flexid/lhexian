@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { parse } from 'yaml'
-import { createGrammar, readRules } from '../../../packages/lhx/src/index.ts'
+import { createGrammar, readRules } from '../../../packages/lx/src/index.ts'
 import { createLexicon } from '../../../shared/lexicon/search.ts'
 import { createTranslator } from '../../../shared/translator/translate.ts'
 import type { TranslateOptions, Translator } from '../../../shared/translator/translate.ts'
@@ -22,7 +22,7 @@ beforeAll(() => {
     const content = readFileSync(join(directory, file), 'utf8')
     return file.endsWith('.json') ? JSON.parse(content) : content
   })
-  const phrasebook = readYaml<{ phrases: { nl: string, lhx: string }[] }[]>('language/phrases/phrasebook.yaml')
+  const phrasebook = readYaml<{ phrases: { nl: string, lx: string }[] }[]>('language/phrases/phrasebook.yaml')
   translator = createTranslator(lexicon, grammar, phrasebook.flatMap(group => group.phrases))
 }, 120_000)
 
@@ -80,8 +80,8 @@ const MANUAL: [string, string, TranslateOptions?][] = [
 ]
 
 describe('translate: the sentences of the manual', () => {
-  it.each(MANUAL)('%s → %s', async (nl, lhx, options) => {
-    expect(await say(nl, options)).toBe(lhx)
+  it.each(MANUAL)('%s → %s', async (nl, lx, options) => {
+    expect(await say(nl, options)).toBe(lx)
   })
 })
 
@@ -178,7 +178,7 @@ describe('translate: what it shows besides the sentence', () => {
     const [sentence] = (await translator.translate('Ik werk voor de vriend.')).sentences
     const piece = sentence!.pieces.find(candidate => candidate.source.includes('voor'))!
     expect(piece.text).toBe('dirlenpor')
-    expect(piece.alternatives.map(alternative => alternative.lhx)).toContain('-ante')
+    expect(piece.alternatives.map(alternative => alternative.lx)).toContain('-ante')
   })
 
   it('says which Dutch words it left out and why', async () => {

@@ -3,7 +3,7 @@ import { diffLexicons, renderFailure, renderSummary, shown, SUMMARY_MARKER } fro
 import type { PhraseLine } from '../../../scripts/lexicon/diff.ts'
 import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
 
-const word = (nl: string, lhx: string, extra: Partial<LexiconEntry> = {}): LexiconEntry => ({ nl, lhx, pos: 'noun', kind: 'core', source: 'core', ...extra })
+const word = (nl: string, lx: string, extra: Partial<LexiconEntry> = {}): LexiconEntry => ({ nl, lx, pos: 'noun', kind: 'core', source: 'core', ...extra })
 const state = (entries: LexiconEntry[], phrases: PhraseLine[] = []) => ({ entries, phrases })
 
 describe('the difference between two states of the language', () => {
@@ -14,7 +14,7 @@ describe('the difference between two states of the language', () => {
     )
     expect(diff.added.map(entry => entry.nl)).toEqual(['huis'])
     expect(diff.removed.map(entry => entry.nl)).toEqual(['bier'])
-    expect(diff.changed).toEqual([{ before: word('glas', 'badjor'), after: word('glas', 'badjoro'), fields: ['lhx'] }])
+    expect(diff.changed).toEqual([{ before: word('glas', 'badjor'), after: word('glas', 'badjoro'), fields: ['lx'] }])
   })
 
   it('names every field that differs, lookup words included', () => {
@@ -31,7 +31,7 @@ describe('the difference between two states of the language', () => {
   })
 
   it('compares the phrases too', () => {
-    const hello: PhraseLine = { file: 'phrasebook', lhx: '¡Hallo.', nl: 'Hallo!' }
+    const hello: PhraseLine = { file: 'phrasebook', lx: '¡Hallo.', nl: 'Hallo!' }
     const diff = diffLexicons(state([], [hello]), state([], [{ ...hello, nl: 'Hoi!' }]))
     expect(diff.phrasesAdded).toEqual([{ ...hello, nl: 'Hoi!' }])
     expect(diff.phrasesRemoved).toEqual([hello])
@@ -76,7 +76,7 @@ describe('the summary of a pull request', () => {
     expect(summary).toContain('**2 words added**')
     expect(summary).toContain('| `huis` | `husa` | noun | core |')
     expect(summary).toContain('**1 word changed**')
-    expect(summary).toContain('| `glas` | lhx | `badjor` | `badjoro` |')
+    expect(summary).toContain('| `glas` | lx | `badjor` | `badjoro` |')
     expect(summary).toContain('**1 word removed**')
     expect(summary).toContain('| `bier` | `pjør` | noun |')
   })

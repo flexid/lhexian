@@ -3,7 +3,7 @@
  * dictionary, a small word of the rules, or a form the grammar engine can take apart into one of those.
  * A page marks what is only a piece of a word (a letter, a beginning, an ending); pieces are not checked.
  */
-import type { Grammar } from '../../packages/lhx/src/index.ts'
+import type { Grammar } from '../../packages/lx/src/index.ts'
 import { readWord } from '../../shared/lexicon/forms.ts'
 import type { Lexicon } from '../../shared/lexicon/search.ts'
 

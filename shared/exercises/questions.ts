@@ -3,8 +3,8 @@
  * lists give the vocabulary and the example sentences give the translations. Nothing is written by hand,
  * so an exercise can never disagree with the rules.
  */
-import type { Article, Grammar, Person, Postposition, Tense } from '../../packages/lhx/src/index.ts'
-import { ARTICLES, LARGEST_REGULAR_NUMBER, PERSONS, TENSES } from '../../packages/lhx/src/index.ts'
+import type { Article, Grammar, Person, Postposition, Tense } from '../../packages/lx/src/index.ts'
+import { ARTICLES, LARGEST_REGULAR_NUMBER, PERSONS, TENSES } from '../../packages/lx/src/index.ts'
 import type { LexiconEntry } from '../lexicon/types.ts'
 
 export const QUESTION_KINDS = ['present', 'tense', 'mood', 'article', 'chain', 'number', 'word', 'sentence'] as const
@@ -27,7 +27,7 @@ export type Prompt
     /** From Dutch to Lhexian. */
     | { type: 'word', nl: string }
     /** From Lhexian to Dutch. */
-    | { type: 'meaning', lhx: string }
+    | { type: 'meaning', lx: string }
     | { type: 'sentence', nl: string }
 
 export interface Question {
@@ -35,7 +35,7 @@ export interface Question {
   prompt: Prompt
   answer: string
   /** What the answer is written in. */
-  answerLang: 'lhx' | 'nl' | 'digits'
+  answerLang: 'lx' | 'nl' | 'digits'
   /** For a question with choices: the choices in the order to show them, the answer among them. */
   choices?: string[]
 }
@@ -43,7 +43,7 @@ export interface Question {
 export interface Sentence {
   /** Dutch. */
   nl: string
-  lhx: string
+  lx: string
 }
 
 /** What the questions are drawn from. */
@@ -108,9 +108,9 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
     return shuffled
   }
 
-  const verbs = pools.words.filter(word => word.pos === 'verb' && isOneWord(word.lhx) && grammar.conjugate(word.lhx))
-  const nouns = pools.words.filter(word => word.pos === 'noun' && isOneWord(word.lhx))
-  const vocabulary = pools.words.filter(word => !word.lhx.startsWith('-'))
+  const verbs = pools.words.filter(word => word.pos === 'verb' && isOneWord(word.lx) && grammar.conjugate(word.lx))
+  const nouns = pools.words.filter(word => word.pos === 'noun' && isOneWord(word.lx))
+  const vocabulary = pools.words.filter(word => !word.lx.startsWith('-'))
   const postpositions = grammar.rules.postpositions.filter(postposition => postposition.main)
 
   /** One question of a kind, or nothing when the data has nothing to ask. */
@@ -121,9 +121,9 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       const person = pick(PERSONS)
       return {
         kind: 'present',
-        prompt: { type: 'present', verb: verb.lhx, meaning: verb.nl, person },
-        answer: grammar.conjugate(verb.lhx)!.present[person],
-        answerLang: 'lhx',
+        prompt: { type: 'present', verb: verb.lx, meaning: verb.nl, person },
+        answer: grammar.conjugate(verb.lx)!.present[person],
+        answerLang: 'lx',
       }
     },
     tense: () => {
@@ -132,9 +132,9 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       const tense = pick(OTHER_TENSES)
       return {
         kind: 'tense',
-        prompt: { type: 'tense', verb: verb.lhx, meaning: verb.nl, tense },
-        answer: grammar.conjugate(verb.lhx)![TENSE_FORM[tense]],
-        answerLang: 'lhx',
+        prompt: { type: 'tense', verb: verb.lx, meaning: verb.nl, tense },
+        answer: grammar.conjugate(verb.lx)![TENSE_FORM[tense]],
+        answerLang: 'lx',
       }
     },
     mood: () => {
@@ -143,9 +143,9 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       const mood = pick(MOODS)
       return {
         kind: 'mood',
-        prompt: { type: 'mood', verb: verb.lhx, meaning: verb.nl, mood },
-        answer: grammar.conjugate(verb.lhx)![mood],
-        answerLang: 'lhx',
+        prompt: { type: 'mood', verb: verb.lx, meaning: verb.nl, mood },
+        answer: grammar.conjugate(verb.lx)![mood],
+        answerLang: 'lx',
       }
     },
     article: () => {
@@ -156,9 +156,9 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       const article = plural && random() < 0.34 ? undefined : pick(ARTICLES)
       return {
         kind: 'article',
-        prompt: { type: 'noun', stem: noun.lhx, meaning: noun.nl, plural, ...(article ? { article } : {}) },
-        answer: grammar.buildNoun({ stem: noun.lhx, plural, article }).form,
-        answerLang: 'lhx',
+        prompt: { type: 'noun', stem: noun.lx, meaning: noun.nl, plural, ...(article ? { article } : {}) },
+        answer: grammar.buildNoun({ stem: noun.lx, plural, article }).form,
+        answerLang: 'lx',
       }
     },
     chain: () => {
@@ -169,9 +169,9 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       const postposition = pick(postpositions)
       return {
         kind: 'chain',
-        prompt: { type: 'noun', stem: noun.lhx, meaning: noun.nl, plural, article, postposition },
-        answer: grammar.buildNoun({ stem: noun.lhx, plural, article, postposition: postposition.lhx }).form,
-        answerLang: 'lhx',
+        prompt: { type: 'noun', stem: noun.lx, meaning: noun.nl, plural, article, postposition },
+        answer: grammar.buildNoun({ stem: noun.lx, plural, article, postposition: postposition.lx }).form,
+        answerLang: 'lx',
       }
     },
     number: () => {
@@ -179,28 +179,28 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       const words = grammar.numberToWords(value)
       if (words === undefined) return undefined
       return random() < 0.5
-        ? { kind: 'number', prompt: { type: 'number', value }, answer: words, answerLang: 'lhx' }
+        ? { kind: 'number', prompt: { type: 'number', value }, answer: words, answerLang: 'lx' }
         : { kind: 'number', prompt: { type: 'digits', words }, answer: String(value), answerLang: 'digits' }
     },
     word: () => {
       if (vocabulary.length < CHOICES) return undefined
       const word = pick(vocabulary)
       const toLhexian = random() < 0.5
-      const side = (entry: LexiconEntry) => (toLhexian ? entry.lhx : entry.nl)
+      const side = (entry: LexiconEntry) => (toLhexian ? entry.lx : entry.nl)
       // Words of the same kind make the best wrong answers; other words fill up what is missing.
       const others = [...shuffle(vocabulary.filter(other => other.pos === word.pos)), ...shuffle(vocabulary.filter(other => other.pos !== word.pos))]
       const choices = [side(word)]
       for (const other of others) {
         if (choices.length === CHOICES) break
         // A word that means the same, or reads the same, is not a wrong answer.
-        if (other.nl !== word.nl && other.lhx !== word.lhx && !choices.includes(side(other))) choices.push(side(other))
+        if (other.nl !== word.nl && other.lx !== word.lx && !choices.includes(side(other))) choices.push(side(other))
       }
       if (choices.length < CHOICES) return undefined
       return {
         kind: 'word',
-        prompt: toLhexian ? { type: 'word', nl: word.nl } : { type: 'meaning', lhx: word.lhx },
+        prompt: toLhexian ? { type: 'word', nl: word.nl } : { type: 'meaning', lx: word.lx },
         answer: side(word),
-        answerLang: toLhexian ? 'lhx' : 'nl',
+        answerLang: toLhexian ? 'lx' : 'nl',
         choices: shuffle(choices),
       }
     },
@@ -210,8 +210,8 @@ export function makeQuestions({ kinds, count, pools, grammar, random }: Question
       return {
         kind: 'sentence',
         prompt: { type: 'sentence', nl: withoutNote(sentence.nl) },
-        answer: sentence.lhx,
-        answerLang: 'lhx',
+        answer: sentence.lx,
+        answerLang: 'lx',
       }
     },
   }

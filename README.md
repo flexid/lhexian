@@ -41,7 +41,7 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/meanings/`](language/meanings/) | What the basics mean in other languages than Dutch, one file per language, written by hand |
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
 | [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/`; the pages that only exist in the PDFs in `content/<language>/print/`; the page about contributing, with the guidelines, in `content/<language>/contribute/` |
-| [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
+| [`packages/lx/`](packages/lx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
 | [`shared/`](shared/) | Dictionary lookup and search, the exercises, the flashcards, the rough translator and the layout of a printed dictionary entry: logic shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
 | [`i18n/`](i18n/) | The interface languages and their messages: Dutch, English, French, German, Lhexian itself and Spanish. English is the reference; a test holds every other file against it, and every word of the Lhexian one against the language |
@@ -107,7 +107,7 @@ is meant is recorded with `pnpm build:pdf --force --accept-pages`; commit the ch
 explains it.
 
 A lesson that shows a piece of a word on its own (a letter, a beginning, an ending) marks it as
-`:lhx[ø]{piece}`; it looks the same, and the check does not take it for a word.
+`:lx[ø]{piece}`; it looks the same, and the check does not take it for a word.
 
 When nothing it reads has changed, the build keeps the files it made last time. There is an edition of the PDFs for
 every language that has the pages for it in `content/<code>/print/`: English and Dutch for now. The dictionary in
@@ -142,7 +142,7 @@ words in your own language, a translation of the interface or a lesson, a record
 - **With git.** A word is one line in a YAML file:
 
   ```yaml
-  - {nl: aardappel, lhx: errepel, pos: noun}
+  - {nl: aardappel, lx: errepel, pos: noun}
   ```
 
   [`CONTRIBUTING.md`](CONTRIBUTING.md) says which file is for what, how to run the checks and what happens to a

@@ -32,7 +32,7 @@ const aboutLocales = localesWith('about')
 // The pages the PDFs are printed from. `pnpm build:pdf` builds only these, into a folder of its own.
 const printRoutes = printLocales.flatMap(code => [`/${code}/print/manual`, `/${code}/print/dictionary`])
 const isPrintRoute = /^\/[^/]+\/print(\/|$)/
-const printOnly = process.env.LHX_PRINT_ONLY === '1'
+const printOnly = process.env.LX_PRINT_ONLY === '1'
 
 export default defineNuxtConfig({
   modules: ['@nuxt/eslint', '@nuxt/ui', '@nuxtjs/i18n', '@nuxt/content'],
@@ -70,13 +70,13 @@ export default defineNuxtConfig({
       contributeLocales,
       aboutLocales,
       // The day of the build, shown in the colophon of the PDFs.
-      buildDate: process.env.LHX_BUILD_DATE || new Date().toISOString().slice(0, 10),
+      buildDate: process.env.LX_BUILD_DATE || new Date().toISOString().slice(0, 10),
     },
   },
 
   alias: {
     // The grammar engine: pure TypeScript that the site shares with the scripts and the tests.
-    '#lhx': fileURLToPath(new URL('./packages/lhx/src/index.ts', import.meta.url)),
+    '#lx': fileURLToPath(new URL('./packages/lx/src/index.ts', import.meta.url)),
   },
 
   compatibilityDate: '2026-12-01',

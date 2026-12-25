@@ -11,15 +11,15 @@ description: Dreizehn Kapitel, eine Liste der Kernwörter, Wörter aus der Nähe
 
 ::card-grid{columns="3"}
 :::lesson-card{title="Aus dem Norden" corner="north"}
-Der Artikel, der hinten am Wort klebt (:lhx[badjorlen]), die singende Satzmelodie, das :lhx[ø]{piece} von :lhx[pjør] und die Vergangenheit auf :lhx[-ade].
+Der Artikel, der hinten am Wort klebt (:lx[badjorlen]), die singende Satzmelodie, das :lx[ø]{piece} von :lx[pjør] und die Vergangenheit auf :lx[-ade].
 :::
 
 :::lesson-card{title="Aus dem Süden" corner="south"}
-Die Verbendungen (:lhx[-o], :lhx[-as], :lhx[-amos]), das Subjekt, das wegbleiben darf, die Zeichen ¿ und ¡ und Wörter wie :lhx[tamien] und :lhx[alyer].
+Die Verbendungen (:lx[-o], :lx[-as], :lx[-amos]), das Subjekt, das wegbleiben darf, die Zeichen ¿ und ¡ und Wörter wie :lx[tamien] und :lx[alyer].
 :::
 
 :::lesson-card{title="Aus der Nähe" corner="near"}
-Die langen Doppelvokale (:lhx[kaar], :lhx[zhoom]), die Verkleinerung auf :lhx[-ke], das :lhx[eir]{piece} von :lhx[eirbizzem], das stumme e, das Verb am Ende und ein Korb Wörter vom Jahrmarkt.
+Die langen Doppelvokale (:lx[kaar], :lx[zhoom]), die Verkleinerung auf :lx[-ke], das :lx[eir]{piece} von :lx[eirbizzem], das stumme e, das Verb am Ende und ein Korb Wörter vom Jahrmarkt.
 :::
 ::
 
@@ -33,30 +33,30 @@ Die langen Doppelvokale (:lhx[kaar], :lhx[zhoom]), die Verkleinerung auf :lhx[-k
 
 ## Wie du diesen Leitfaden liest
 
-Die Erklärung ist auf Deutsch. Alles, was [so]{.lhx-look} gedruckt ist, ist Lhexian. Die Aussprache wird :pron[so] geschrieben, mit der betonten Silbe in GROSSBUCHSTABEN. Sie folgt der niederländischen Schreibweise, wie das Wörterbuch; Kapitel 1 sagt dir, wie du sie liest.
+Die Erklärung ist auf Deutsch. Alles, was [so]{.lx-look} gedruckt ist, ist Lhexian. Die Aussprache wird :pron[so] geschrieben, mit der betonten Silbe in GROSSBUCHSTABEN. Sie folgt der niederländischen Schreibweise, wie das Wörterbuch; Kapitel 1 sagt dir, wie du sie liest.
 
 ::lesson-card{title="So klingt es"}
-:::phrase{lhx="¡Hallo. ¿Kwomo stas."}
+:::phrase{lx="¡Hallo. ¿Kwomo stas."}
 Hallo! Wie geht's?
 :::
 
-:::phrase{lhx="Jo pokje Lhexian sprablo."}
+:::phrase{lx="Jo pokje Lhexian sprablo."}
 Ich spreche ein bisschen Lhexian.
 :::
 
-:::phrase{lhx="Vandia solzif, mero kalio."}
+:::phrase{lx="Vandia solzif, mero kalio."}
 Heute ist es sonnig, aber kalt.
 :::
 
-:::phrase{lhx="Meyn modre un kleynyo stadadken vonirar."}
+:::phrase{lx="Meyn modre un kleynyo stadadken vonirar."}
 Meine Mutter wohnt in einer kleinen Stadt.
 :::
 
-:::phrase{lhx="¿Tu kofe kwilyas, nay."}
+:::phrase{lx="¿Tu kofe kwilyas, nay."}
 Willst du Kaffee?
 :::
 
-:::phrase{lhx="¡Morganyatil."}
+:::phrase{lx="¡Morganyatil."}
 Bis morgen!
 :::
 ::

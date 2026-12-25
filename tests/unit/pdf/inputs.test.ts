@@ -4,7 +4,7 @@ import { join } from 'node:path'
 import { afterAll, describe, expect, it } from 'vitest'
 import { hashInputs } from '../../../tools/pdf/inputs.ts'
 
-const root = mkdtempSync(join(tmpdir(), 'lhx-inputs-'))
+const root = mkdtempSync(join(tmpdir(), 'lx-inputs-'))
 mkdirSync(join(root, 'a/deep'), { recursive: true })
 writeFileSync(join(root, 'a/one.txt'), 'one')
 writeFileSync(join(root, 'a/deep/two.txt'), 'two')

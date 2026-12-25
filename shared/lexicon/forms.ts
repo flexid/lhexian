@@ -2,7 +2,7 @@
  * Reads an inflected Lhexian word with the grammar engine and the dictionary together: the engine says how the
  * word may be taken apart, the dictionary says which of those readings leave a word that exists.
  */
-import type { Analysis, Grammar, LemmaKind } from '../../packages/lhx/src/index.ts'
+import type { Analysis, Grammar, LemmaKind } from '../../packages/lx/src/index.ts'
 import type { Lexicon } from './search.ts'
 import type { PartOfSpeech } from './types.ts'
 
@@ -39,9 +39,9 @@ export async function readWord(lexicon: Lexicon, grammar: Grammar, input: string
   if (!word) return []
 
   const lookups = new Map<string, Promise<Headword[]>>()
-  const headwordsOf = (lhx: string) => {
-    if (!lookups.has(lhx)) lookups.set(lhx, lexicon.headwordsOf(lhx))
-    return lookups.get(lhx)!
+  const headwordsOf = (lx: string) => {
+    if (!lookups.has(lx)) lookups.set(lx, lexicon.headwordsOf(lx))
+    return lookups.get(lx)!
   }
 
   const readings: Reading[] = []

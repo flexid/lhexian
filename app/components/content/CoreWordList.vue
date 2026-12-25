@@ -12,7 +12,7 @@ const { data: letters } = await useAsyncData(`core-word-list-${locale.value}`, a
     .filter(entry => entry.source === 'core')
     .map((entry) => {
       const { value, lang } = meaningOf(entry)
-      return { key: `${entry.nl} ${entry.lhx}`, meaning: value.join(', '), lang, lhx: entry.lhx }
+      return { key: `${entry.nl} ${entry.lx}`, meaning: value.join(', '), lang, lx: entry.lx }
     })
     .sort((a, b) => compareHeadwords(a.meaning, b.meaning))
   const groups: { letter: string, words: typeof words }[] = []
@@ -44,7 +44,7 @@ const { data: letters } = await useAsyncData(`core-word-list-${locale.value}`, a
         class="word-list-entry"
       >
         <span :lang="word.lang">{{ word.meaning }}</span>
-        <LhxText>{{ word.lhx }}</LhxText>
+        <LxText>{{ word.lx }}</LxText>
       </p>
     </template>
   </div>

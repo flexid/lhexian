@@ -32,7 +32,7 @@ const { data: themes } = await useAsyncData('travel-words', () => lexicon.travel
             :to="localePath(wordPath(word.nl))"
             class="hover:underline"
           >
-            <LhxText class="text-lg">{{ word.lhx }}</LhxText>
+            <LxText class="text-lg">{{ word.lx }}</LxText>
           </NuxtLink>
           <span
             class="text-right text-toned"

@@ -37,17 +37,17 @@ const STRONGEST = 4
       <ul>
         <li
           v-for="expression in slang.expressions[section]"
-          :key="expression.lhx"
+          :key="expression.lx"
           class="grid gap-x-4 border-b border-default py-2 print:py-1 sm:grid-cols-[2fr_3fr]"
         >
           <span class="flex flex-col">
-            <LhxText class="text-lg print:text-base">{{ expression.lhx }}</LhxText>
+            <LxText class="text-lg print:text-base">{{ expression.lx }}</LxText>
             <span class="flex items-center gap-1 text-sm italic text-muted">
               {{ expression.pron }}
               <ListenButton
                 v-if="expression.audio"
                 :file="expression.audio"
-                :text="expression.lhx"
+                :text="expression.lx"
               />
             </span>
           </span>

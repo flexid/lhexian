@@ -14,10 +14,10 @@ Everything you do with hands, feet or mouth.
 
 |  |  |
 | --- | --- |
-| :lhx[dreben] | to drink |
-| :lhx[vagen] | to go |
-| :lhx[zanten] | to sing |
-| :lhx[baylansen] | to dance |
+| :lx[dreben] | to drink |
+| :lx[vagen] | to go |
+| :lx[zanten] | to sing |
+| :lx[baylansen] | to dance |
 :::
 
 :::lesson-card{title="Feel-verbs in -on"}
@@ -25,40 +25,40 @@ Everything that goes on in the head or the heart.
 
 |  |  |
 | --- | --- |
-| :lhx[amon] | to love |
-| :lhx[penkon] | to think |
-| :lhx[davelon] | to remember |
-| :lhx[nessesiton] | to need |
+| :lx[amon] | to love |
+| :lx[penkon] | to think |
+| :lx[davelon] | to remember |
+| :lx[nessesiton] | to need |
 :::
 ::
 
 ## Present tense
 
-Take off :lhx[-en] or :lhx[-on] and put the ending on the stem. The endings are the same for both kinds.
+Take off :lx[-en] or :lx[-on] and put the ending on the stem. The endings are the same for both kinds.
 
 |  |  | Ending | dreben | amon |
 | --- | --- | --- | --- | --- |
-| I | :lhx[jo] | :lhx[-o] | :lhx[drebo] | :lhx[amo] |
-| you (one person) | :lhx[tu] | :lhx[-as] | :lhx[drebas] | :lhx[amas] |
-| he, she, it | :lhx[el] | :lhx[-ar] | :lhx[drebar] | :lhx[amar] |
-| we | :lhx[nos] | :lhx[-amos] | :lhx[drebamos] | :lhx[amamos] |
-| you (more than one) | :lhx[jullos] | :lhx[-ays] | :lhx[drebays] | :lhx[amays] |
-| they | :lhx[elyos] | :lhx[-ane] | :lhx[drebane] | :lhx[amane] |
+| I | :lx[jo] | :lx[-o] | :lx[drebo] | :lx[amo] |
+| you (one person) | :lx[tu] | :lx[-as] | :lx[drebas] | :lx[amas] |
+| he, she, it | :lx[el] | :lx[-ar] | :lx[drebar] | :lx[amar] |
+| we | :lx[nos] | :lx[-amos] | :lx[drebamos] | :lx[amamos] |
+| you (more than one) | :lx[jullos] | :lx[-ays] | :lx[drebays] | :lx[amays] |
+| they | :lx[elyos] | :lx[-ane] | :lx[drebane] | :lx[amane] |
 
 ## The subject may be left out
 
-The ending already says who is doing it, so you usually leave the subject out. :lhx[Drebo] is ‘I drink’ all by itself. Add :lhx[jo] and you stress it: *I* drink.
+The ending already says who is doing it, so you usually leave the subject out. :lx[Drebo] is ‘I drink’ all by itself. Add :lx[jo] and you stress it: *I* drink.
 
 ## To be and to have
 
-:lhx[dasten] (to be) has one form for everyone in the present tense: :lhx[dast]. Usually you leave even that out; see chapter 8. :lhx[haven] (to have) is simply regular: :lhx[havo], :lhx[havas], :lhx[havar].
+:lx[dasten] (to be) has one form for everyone in the present tense: :lx[dast]. Usually you leave even that out; see chapter 8. :lx[haven] (to have) is simply regular: :lx[havo], :lx[havas], :lx[havar].
 
 ## In practice
 
 |  |  |
 | --- | --- |
-| :lhx[Kofe drebo.] | I drink coffee. |
-| :lhx[Vinyo kwilyamos.] | We want wine. |
-| :lhx[Elyos muzika amane.] | They love music. |
-| :lhx[El un hondero havar.] | He (or she) has a dog. |
-| :lhx[Pjørlenkeers nessesitamos.] | We need another beer. |
+| :lx[Kofe drebo.] | I drink coffee. |
+| :lx[Vinyo kwilyamos.] | We want wine. |
+| :lx[Elyos muzika amane.] | They love music. |
+| :lx[El un hondero havar.] | He (or she) has a dog. |
+| :lx[Pjørlenkeers nessesitamos.] | We need another beer. |

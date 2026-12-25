@@ -62,10 +62,10 @@ export default defineNuxtModule({
             ...translated(all, file => file.groups[group.group_nl]),
             phrases: group.phrases.map(phrase => ({
               nl: phrase.nl,
-              lhx: phrase.lhx,
+              lx: phrase.lx,
               pron: phrase.pron_nl,
               ...(phrase.audio ? { audio: phrase.audio } : {}),
-              ...translated(all, file => file.phrases[phrase.lhx]),
+              ...translated(all, file => file.phrases[phrase.lx]),
             })),
           }))
         },
@@ -82,7 +82,7 @@ export default defineNuxtModule({
             return {
               chapter: chapter.chapter_nl,
               slug,
-              sentences: chapter.sentences.map(sentence => ({ ...sentence, ...translated(all, file => file.phrases[sentence.lhx]) })),
+              sentences: chapter.sentences.map(sentence => ({ ...sentence, ...translated(all, file => file.phrases[sentence.lx]) })),
             }
           })
         },
@@ -99,16 +99,16 @@ export default defineNuxtModule({
           const all = meanings()
           return {
             expressions: Object.fromEntries(EXPRESSION_SECTIONS.map(section => [section, slang.expressions[section].map(expression => ({
-              lhx: expression.lhx,
+              lx: expression.lx,
               pron: expression.pron_nl,
               nl: expression.nl,
               ...(expression.literal_nl ? { literal: expression.literal_nl } : {}),
               ...(expression.strength ? { strength: expression.strength } : {}),
               ...(expression.audio ? { audio: expression.audio } : {}),
-              ...translated(all, file => file.phrases[expression.lhx]),
-              ...(expression.literal_nl ? { literalTr: translated(all, file => file.literal?.[expression.lhx]).tr ?? {} } : {}),
+              ...translated(all, file => file.phrases[expression.lx]),
+              ...(expression.literal_nl ? { literalTr: translated(all, file => file.literal?.[expression.lx]).tr ?? {} } : {}),
             }))])) as Slang['expressions'],
-            dialogue: slang.dialogue.map(line => ({ ...line, ...translated(all, file => file.phrases[line.lhx]) })),
+            dialogue: slang.dialogue.map(line => ({ ...line, ...translated(all, file => file.phrases[line.lx]) })),
           }
         },
       },
@@ -123,7 +123,7 @@ export default defineNuxtModule({
               const words = [...new Set(word.nl.flatMap(nl => file.words[nl]?.slice(0, 1) ?? []))]
               return words.length > 0 ? [[code, words]] : []
             }))
-            return { lhx: word.lhx, nl: word.nl, group: word.group, pos: word.pos, ...(Object.keys(tr).length > 0 ? { tr } : {}) }
+            return { lx: word.lx, nl: word.nl, group: word.group, pos: word.pos, ...(Object.keys(tr).length > 0 ? { tr } : {}) }
           })
         },
       },

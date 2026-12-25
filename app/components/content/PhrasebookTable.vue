@@ -22,7 +22,7 @@ const { phrase: meaning } = useMeanings()
       <ul>
         <li
           v-for="phrase in group.phrases"
-          :key="phrase.lhx"
+          :key="phrase.lx"
           class="grid grid-cols-[1fr_auto] items-center gap-x-3 border-b border-default py-2 print:py-1 sm:grid-cols-[2fr_3fr_auto]"
         >
           <span
@@ -30,7 +30,7 @@ const { phrase: meaning } = useMeanings()
             :lang="meaning(phrase.nl, phrase.tr).lang"
           >{{ meaning(phrase.nl, phrase.tr).value }}</span>
           <span class="flex flex-col">
-            <LhxText class="text-lg print:text-base">{{ phrase.lhx }}</LhxText>
+            <LxText class="text-lg print:text-base">{{ phrase.lx }}</LxText>
             <span class="text-sm italic text-muted">
               <span class="sr-only">{{ t('phrasebook.pronunciation') }}: </span>{{ phrase.pron }}
             </span>
@@ -39,9 +39,9 @@ const { phrase: meaning } = useMeanings()
             <ListenButton
               v-if="phrase.audio"
               :file="phrase.audio"
-              :text="phrase.lhx"
+              :text="phrase.lx"
             />
-            <CopyButton :text="phrase.lhx" />
+            <CopyButton :text="phrase.lx" />
           </span>
         </li>
       </ul>

@@ -12,7 +12,7 @@ description: 'Lhexianische Nomen haben kein Geschlecht. Was sie haben: einen Art
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["un badjor", "ein Glas"]
   - ["badjorlen", "das Glas"]
@@ -21,10 +21,10 @@ items:
 ---
 ::
 
-Nur „ein“ steht für sich vor dem Wort: :lhx[un]. Der Rest hängt sich hinten an, und der Vokal sagt, wie weit etwas weg ist: :lhx[-en] ist neutral, :lhx[-in] ist nah, :lhx[-an] ist weiter weg.
+Nur „ein“ steht für sich vor dem Wort: :lx[un]. Der Rest hängt sich hinten an, und der Vokal sagt, wie weit etwas weg ist: :lx[-en] ist neutral, :lx[-in] ist nah, :lx[-an] ist weiter weg.
 
 ::lesson-card{title="Eselsbrücke"}
-Hör auf den Vokal: h**i**er gehört zu :lhx[-in], d**a** gehört zu :lhx[-an].
+Hör auf den Vokal: h**i**er gehört zu :lx[-in], d**a** gehört zu :lx[-an].
 ::
 
 ## Die l-Regel
@@ -33,27 +33,27 @@ Endet das Wort auf einen Vokal oder auf r, schiebt sich ein **l** dazwischen. Na
 
 | Wort | Bedeutung | der, die, das | dieser, diese, dieses | jener, jene, jenes |
 | --- | --- | --- | --- | --- |
-| :lhx[nako] | Nacht | :lhx[nakolen] | :lhx[nakolin] | :lhx[nakolan] |
-| :lhx[kwek] | Morgen | :lhx[kweken] | :lhx[kwekin] | :lhx[kwekan] |
-| :lhx[dir] | Freund | :lhx[dirlen] | :lhx[dirlin] | :lhx[dirlan] |
-| :lhx[per] | Moment | :lhx[perlen] | :lhx[perlin] | :lhx[perlan] |
-| :lhx[husa] | Haus | :lhx[husalen] | :lhx[husalin] | :lhx[husalan] |
-| :lhx[banyo] | Toilette | :lhx[banyolen] | :lhx[banyolin] | :lhx[banyolan] |
+| :lx[nako] | Nacht | :lx[nakolen] | :lx[nakolin] | :lx[nakolan] |
+| :lx[kwek] | Morgen | :lx[kweken] | :lx[kwekin] | :lx[kwekan] |
+| :lx[dir] | Freund | :lx[dirlen] | :lx[dirlin] | :lx[dirlan] |
+| :lx[per] | Moment | :lx[perlen] | :lx[perlin] | :lx[perlan] |
+| :lx[husa] | Haus | :lx[husalen] | :lx[husalin] | :lx[husalan] |
+| :lx[banyo] | Toilette | :lx[banyolen] | :lx[banyolin] | :lx[banyolan] |
 
 ## Plural
 
-Nach einem Konsonanten kommt :lhx[-os], nach einem Vokal :lhx[-s]. Der Artikel folgt danach.
+Nach einem Konsonanten kommt :lx[-os], nach einem Vokal :lx[-s]. Der Artikel folgt danach.
 
 |  |  |
 | --- | --- |
-| :lhx[diros] | Freunde |
-| :lhx[dirosen] | die Freunde |
-| :lhx[husas] | Häuser |
-| :lhx[husasin] | diese Häuser |
+| :lx[diros] | Freunde |
+| :lx[dirosen] | die Freunde |
+| :lx[husas] | Häuser |
+| :lx[husasin] | diese Häuser |
 
 ## Personen
 
-Wer will, kann eine Person mit :lhx[-a] weiblich machen: :lhx[dir] ist ein Freund, :lhx[dira] ist eine Freundin. Pflicht ist das nicht, und darüber hinaus hat kein Wort ein Geschlecht.
+Wer will, kann eine Person mit :lx[-a] weiblich machen: :lx[dir] ist ein Freund, :lx[dira] ist eine Freundin. Pflicht ist das nicht, und darüber hinaus hat kein Wort ein Geschlecht.
 
 ## Die Kette
 

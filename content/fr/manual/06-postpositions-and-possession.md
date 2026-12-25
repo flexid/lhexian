@@ -12,20 +12,20 @@ description: Là où le français met une préposition devant le mot, le lhexian
 
 | Postposition | Sens | Exemple | Traduction |
 | --- | --- | --- | --- |
-| :lhx[-ken] | dans | :lhx[husalenken] | dans la maison |
-| :lhx[-til] | à, vers, jusqu’à | :lhx[stadadentil] | vers la ville |
-| :lhx[-van] | hors de, de | :lhx[marzeelenvan] | hors de la mer |
-| :lhx[-kon] | avec | :lhx[dirlenkon] | avec l’ami |
-| :lhx[-sin] | sans | :lhx[gelderosin] | sans argent |
-| :lhx[-por] | pour | :lhx[tupor] | pour toi |
-| :lhx[-ton] | pendant, au temps de | :lhx[nakoton] | la nuit, cette nuit |
-| :lhx[-keers] | encore un, de nouveau | :lhx[pjørlenkeers] | encore une bière |
+| :lx[-ken] | dans | :lx[husalenken] | dans la maison |
+| :lx[-til] | à, vers, jusqu’à | :lx[stadadentil] | vers la ville |
+| :lx[-van] | hors de, de | :lx[marzeelenvan] | hors de la mer |
+| :lx[-kon] | avec | :lx[dirlenkon] | avec l’ami |
+| :lx[-sin] | sans | :lx[gelderosin] | sans argent |
+| :lx[-por] | pour | :lx[tupor] | pour toi |
+| :lx[-ton] | pendant, au temps de | :lx[nakoton] | la nuit, cette nuit |
+| :lx[-keers] | encore un, de nouveau | :lx[pjørlenkeers] | encore une bière |
 
 ## Dix-huit autres postpositions
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["-sob", "sur"]
   - ["-baho", "sous"]
@@ -52,19 +52,19 @@ items:
 
 |  | Sujet et objet | Possessif | Employé seul |
 | --- | --- | --- | --- |
-| je, me, moi | :lhx[jo] | :lhx[meyn] | :lhx[meyne] |
-| tu, te, toi | :lhx[tu] | :lhx[deyn] | :lhx[deyne] |
-| il, elle, cela | :lhx[el] | :lhx[heyn] | :lhx[heyne] |
-| nous | :lhx[nos] | :lhx[noseyn] | :lhx[noseyne] |
-| vous (plusieurs personnes) | :lhx[jullos] | :lhx[julleyn] | :lhx[julleyne] |
-| ils, elles, eux | :lhx[elyos] | :lhx[elyeyn] | :lhx[elyeyne] |
+| je, me, moi | :lx[jo] | :lx[meyn] | :lx[meyne] |
+| tu, te, toi | :lx[tu] | :lx[deyn] | :lx[deyne] |
+| il, elle, cela | :lx[el] | :lx[heyn] | :lx[heyne] |
+| nous | :lx[nos] | :lx[noseyn] | :lx[noseyne] |
+| vous (plusieurs personnes) | :lx[jullos] | :lx[julleyn] | :lx[julleyne] |
+| ils, elles, eux | :lx[elyos] | :lx[elyeyn] | :lx[elyeyne] |
 
-:lhx[el], c’est il, elle et cela. Il n’y a pas de cas : :lhx[jo], c’est « je » aussi bien que « me » (voir le chapitre 9).
+:lx[el], c’est il, elle et cela. Il n’y a pas de cas : :lx[jo], c’est « je » aussi bien que « me » (voir le chapitre 9).
 
 ## À qui est-ce ?
 
 |  |  |
 | --- | --- |
-| :lhx[meyn husa] | ma maison : pas d’article après :lhx[meyn], :lhx[deyn] et les autres |
-| :lhx[Husalen meyne.] | La maison est à moi : avec un :lhx[-e] en plus |
-| :lhx[badjorlen dirlen] | le verre de l’ami : d’abord la chose possédée, puis le possesseur |
+| :lx[meyn husa] | ma maison : pas d’article après :lx[meyn], :lx[deyn] et les autres |
+| :lx[Husalen meyne.] | La maison est à moi : avec un :lx[-e] en plus |
+| :lx[badjorlen dirlen] | le verre de l’ami : d’abord la chose possédée, puis le possesseur |

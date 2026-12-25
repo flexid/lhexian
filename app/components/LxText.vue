@@ -14,7 +14,7 @@ withDefaults(defineProps<{
 <template>
   <component
     :is="as"
-    :lang="LHX_LANG"
+    :lang="LX_LANG"
   >
     <slot />
   </component>

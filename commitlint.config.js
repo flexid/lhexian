@@ -12,7 +12,7 @@ export default {
         'language', // language data: lexicon, grammar rules, phrases
         'content', // lessons and fixed pages
         'lexicon', // the lexicon pipeline and its validation
-        'lhx', // the grammar engine in packages/lhx
+        'lx', // the grammar engine in packages/lx
         'site', // pages, components, composables
         'theme', // design tokens and styling
         'i18n', // interface languages and messages

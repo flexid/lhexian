@@ -10,37 +10,37 @@ description: 'Lhexian has eight tenses and builds them from four building blocks
 
 | Tense | Recipe | Do-verb | Feel-verb | Meaning |
 | --- | --- | --- | --- | --- |
-| Present | stem + :lhx[-o], :lhx[-as], :lhx[-ar] … | :lhx[jo drebo] | :lhx[jo amo] | I drink |
-| Past | stem + :lhx[-ade] | :lhx[jo drebade] | :lhx[jo amade] | I drank |
-| Perfect | :lhx[ha] + participle | :lhx[jo ha drebado] | :lhx[jo ha amido] | I have drunk |
-| Pluperfect | :lhx[hade] + participle | :lhx[jo hade drebado] | :lhx[jo hade amido] | I had drunk |
-| Future | :lhx[va] + whole verb | :lhx[jo va dreben] | :lhx[jo va amon] | I will drink |
-| Future perfect | :lhx[va ha] + participle | :lhx[jo va ha drebado] | :lhx[jo va ha amido] | I will have drunk |
-| Conditional | :lhx[vade] + whole verb | :lhx[jo vade dreben] | :lhx[jo vade amon] | I would drink |
-| Conditional perfect | :lhx[vade ha] + participle | :lhx[jo vade ha drebado] | :lhx[jo vade ha amido] | I would have drunk |
+| Present | stem + :lx[-o], :lx[-as], :lx[-ar] … | :lx[jo drebo] | :lx[jo amo] | I drink |
+| Past | stem + :lx[-ade] | :lx[jo drebade] | :lx[jo amade] | I drank |
+| Perfect | :lx[ha] + participle | :lx[jo ha drebado] | :lx[jo ha amido] | I have drunk |
+| Pluperfect | :lx[hade] + participle | :lx[jo hade drebado] | :lx[jo hade amido] | I had drunk |
+| Future | :lx[va] + whole verb | :lx[jo va dreben] | :lx[jo va amon] | I will drink |
+| Future perfect | :lx[va ha] + participle | :lx[jo va ha drebado] | :lx[jo va ha amido] | I will have drunk |
+| Conditional | :lx[vade] + whole verb | :lx[jo vade dreben] | :lx[jo vade amon] | I would drink |
+| Conditional perfect | :lx[vade ha] + participle | :lx[jo vade ha drebado] | :lx[jo vade ha amido] | I would have drunk |
 
 ## The participle
 
-Stem + :lhx[-ado] for do-verbs, stem + :lhx[-ido] for feel-verbs: :lhx[drebado], :lhx[amido]. It never changes.
+Stem + :lx[-ado] for do-verbs, stem + :lx[-ido] for feel-verbs: :lx[drebado], :lx[amido]. It never changes.
 
 ## The helper words
 
-:lhx[ha] (have), :lhx[hade] (had), :lhx[va] (will) and :lhx[vade] (would) stand right before the verb and are the same for everyone. One added :lhx[-de] moves everything a step back in time. Only the present tense conjugates; so in the other tenses, name the subject.
+:lx[ha] (have), :lx[hade] (had), :lx[va] (will) and :lx[vade] (would) stand right before the verb and are the same for everyone. One added :lx[-de] moves everything a step back in time. Only the present tense conjugates; so in the other tenses, name the subject.
 
 ## To be through the tenses
 
-:lhx[dasten] goes its own way: :lhx[dast] (is), :lhx[dade] (was), :lhx[ha dasto] (has been), :lhx[hade dasto] (had been), :lhx[va dasten] (will be), :lhx[vade dasten] (would be).
+:lx[dasten] goes its own way: :lx[dast] (is), :lx[dade] (was), :lx[ha dasto] (has been), :lx[hade dasto] (had been), :lx[va dasten] (will be), :lx[vade dasten] (would be).
 
 ## Time words
 
-:lhx[alyer] yesterday · :lhx[vandia] today · :lhx[morganya] tomorrow · :lhx[nau] now · :lhx[entons] then · :lhx[alya] already · :lhx[aunog] still · :lhx[altiempre] always · :lhx[nunka] never
+:lx[alyer] yesterday · :lx[vandia] today · :lx[morganya] tomorrow · :lx[nau] now · :lx[entons] then · :lx[alya] already · :lx[aunog] still · :lx[altiempre] always · :lx[nunka] never
 
 ## In practice
 
 |  |  |
 | --- | --- |
-| :lhx[Alyer jo veul traverkade.] | Yesterday I worked a lot. |
-| :lhx[Tu hade alya eytado, kwando nos kommade.] | You had already eaten when we came. |
-| :lhx[Morganya elyos stadadentil va vagen.] | Tomorrow they will go to town. |
-| :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | If I had money, I would buy a house. |
-| :lhx[Kwando tu kommas, nos alya va ha eytado.] | When you come, we will already have eaten. |
+| :lx[Alyer jo veul traverkade.] | Yesterday I worked a lot. |
+| :lx[Tu hade alya eytado, kwando nos kommade.] | You had already eaten when we came. |
+| :lx[Morganya elyos stadadentil va vagen.] | Tomorrow they will go to town. |
+| :lx[Alsi jo geldero havade, jo vade un husa kompren.] | If I had money, I would buy a house. |
+| :lx[Kwando tu kommas, nos alya va ha eytado.] | When you come, we will already have eaten. |

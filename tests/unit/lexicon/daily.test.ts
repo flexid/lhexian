@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest'
 import { wordOfTheDay } from '../../../shared/lexicon/daily.ts'
 import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
 
-const entry = (lhx: string, source: LexiconEntry['source'] = 'core'): LexiconEntry => ({ nl: `nl-${lhx}`, lhx, pos: 'noun', kind: 'core', source })
+const entry = (lx: string, source: LexiconEntry['source'] = 'core'): LexiconEntry => ({ nl: `nl-${lx}`, lx, pos: 'noun', kind: 'core', source })
 
-const WORDS = ['dir', 'husa', 'kwek', 'nako', 'renger', 'vinyo', 'kofe'].map(lhx => entry(lhx))
+const WORDS = ['dir', 'husa', 'kwek', 'nako', 'renger', 'vinyo', 'kofe'].map(lx => entry(lx))
 
 describe('word of the day', () => {
   it('gives the same word all day', () => {
@@ -16,14 +16,14 @@ describe('word of the day', () => {
 
   it('moves on over the days and reaches every word', () => {
     const seen = new Set<string>()
-    for (let day = 1; day <= 60; day++) seen.add(wordOfTheDay(WORDS, new Date(2027, 0, day))!.lhx)
+    for (let day = 1; day <= 60; day++) seen.add(wordOfTheDay(WORDS, new Date(2027, 0, day))!.lx)
     expect(seen.size).toBe(WORDS.length)
   })
 
   it('never picks a rude word or a loose ending', () => {
     const mixed = [entry('mjerda', 'slang'), entry('-ken'), entry('dir')]
     for (let day = 1; day <= 30; day++) {
-      expect(wordOfTheDay(mixed, new Date(2027, 0, day))!.lhx).toBe('dir')
+      expect(wordOfTheDay(mixed, new Date(2027, 0, day))!.lx).toBe('dir')
     }
   })
 

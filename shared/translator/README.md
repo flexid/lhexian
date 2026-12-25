@@ -12,7 +12,7 @@ rules, not what a sentence means, and the site always shows its result with the 
    comparative, a form of a verb. [`dutch.ts`](dutch.ts) proposes the bases; the dictionary decides which exist.
 3. The sentence is split into clauses. In every clause the verb goes last, with the helper of its tense directly
    before it; articles and prepositions are glued behind their noun; the link verb falls away in the present.
-4. Every Lhexian form is built by the grammar engine in [`packages/lhx`](../../packages/lhx/). No Lhexian word or
+4. Every Lhexian form is built by the grammar engine in [`packages/lx`](../../packages/lx/). No Lhexian word or
    ending is written in this folder: the small words come from `language/grammar/rules.yaml`, the rest from the
    dictionary.
 

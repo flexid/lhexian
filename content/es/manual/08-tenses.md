@@ -9,37 +9,37 @@ description: 'El lhexian tiene ocho tiempos y los construye con cuatro piezas: l
 
 | Tiempo | Receta | Verbo de hacer | Verbo de sentir | Significado |
 | --- | --- | --- | --- | --- |
-| Presente | raíz + :lhx[-o], :lhx[-as], :lhx[-ar] … | :lhx[jo drebo] | :lhx[jo amo] | bebo |
-| Pasado | raíz + :lhx[-ade] | :lhx[jo drebade] | :lhx[jo amade] | bebí |
-| Perfecto | :lhx[ha] + participio | :lhx[jo ha drebado] | :lhx[jo ha amido] | he bebido |
-| Pluscuamperfecto | :lhx[hade] + participio | :lhx[jo hade drebado] | :lhx[jo hade amido] | había bebido |
-| Futuro | :lhx[va] + verbo entero | :lhx[jo va dreben] | :lhx[jo va amon] | beberé |
-| Futuro perfecto | :lhx[va ha] + participio | :lhx[jo va ha drebado] | :lhx[jo va ha amido] | habré bebido |
-| Condicional | :lhx[vade] + verbo entero | :lhx[jo vade dreben] | :lhx[jo vade amon] | bebería |
-| Condicional perfecto | :lhx[vade ha] + participio | :lhx[jo vade ha drebado] | :lhx[jo vade ha amido] | habría bebido |
+| Presente | raíz + :lx[-o], :lx[-as], :lx[-ar] … | :lx[jo drebo] | :lx[jo amo] | bebo |
+| Pasado | raíz + :lx[-ade] | :lx[jo drebade] | :lx[jo amade] | bebí |
+| Perfecto | :lx[ha] + participio | :lx[jo ha drebado] | :lx[jo ha amido] | he bebido |
+| Pluscuamperfecto | :lx[hade] + participio | :lx[jo hade drebado] | :lx[jo hade amido] | había bebido |
+| Futuro | :lx[va] + verbo entero | :lx[jo va dreben] | :lx[jo va amon] | beberé |
+| Futuro perfecto | :lx[va ha] + participio | :lx[jo va ha drebado] | :lx[jo va ha amido] | habré bebido |
+| Condicional | :lx[vade] + verbo entero | :lx[jo vade dreben] | :lx[jo vade amon] | bebería |
+| Condicional perfecto | :lx[vade ha] + participio | :lx[jo vade ha drebado] | :lx[jo vade ha amido] | habría bebido |
 
 ## El participio
 
-Raíz + :lhx[-ado] para los verbos de hacer, raíz + :lhx[-ido] para los verbos de sentir: :lhx[drebado], :lhx[amido]. Nunca cambia.
+Raíz + :lx[-ado] para los verbos de hacer, raíz + :lx[-ido] para los verbos de sentir: :lx[drebado], :lx[amido]. Nunca cambia.
 
 ## Las palabras auxiliares
 
-:lhx[ha] (he), :lhx[hade] (había), :lhx[va] (voy a) y :lhx[vade] (iría a) van justo delante del verbo y son las mismas para todos. Un :lhx[-de] añadido lo mueve todo un paso atrás en el tiempo. Solo el presente se conjuga; así que en los demás tiempos, nombra el sujeto.
+:lx[ha] (he), :lx[hade] (había), :lx[va] (voy a) y :lx[vade] (iría a) van justo delante del verbo y son las mismas para todos. Un :lx[-de] añadido lo mueve todo un paso atrás en el tiempo. Solo el presente se conjuga; así que en los demás tiempos, nombra el sujeto.
 
 ## Ser a través de los tiempos
 
-:lhx[dasten] va por su cuenta: :lhx[dast] (es), :lhx[dade] (era), :lhx[ha dasto] (ha sido), :lhx[hade dasto] (había sido), :lhx[va dasten] (será), :lhx[vade dasten] (sería).
+:lx[dasten] va por su cuenta: :lx[dast] (es), :lx[dade] (era), :lx[ha dasto] (ha sido), :lx[hade dasto] (había sido), :lx[va dasten] (será), :lx[vade dasten] (sería).
 
 ## Palabras de tiempo
 
-:lhx[alyer] ayer · :lhx[vandia] hoy · :lhx[morganya] mañana · :lhx[nau] ahora · :lhx[entons] entonces · :lhx[alya] ya · :lhx[aunog] todavía · :lhx[altiempre] siempre · :lhx[nunka] nunca
+:lx[alyer] ayer · :lx[vandia] hoy · :lx[morganya] mañana · :lx[nau] ahora · :lx[entons] entonces · :lx[alya] ya · :lx[aunog] todavía · :lx[altiempre] siempre · :lx[nunka] nunca
 
 ## En la práctica
 
 |  |  |
 | --- | --- |
-| :lhx[Alyer jo veul traverkade.] | Ayer trabajé mucho. |
-| :lhx[Tu hade alya eytado, kwando nos kommade.] | Ya habías comido cuando llegamos. |
-| :lhx[Morganya elyos stadadentil va vagen.] | Mañana irán a la ciudad. |
-| :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | Si tuviera dinero, compraría una casa. |
-| :lhx[Kwando tu kommas, nos alya va ha eytado.] | Cuando vengas, ya habremos comido. |
+| :lx[Alyer jo veul traverkade.] | Ayer trabajé mucho. |
+| :lx[Tu hade alya eytado, kwando nos kommade.] | Ya habías comido cuando llegamos. |
+| :lx[Morganya elyos stadadentil va vagen.] | Mañana irán a la ciudad. |
+| :lx[Alsi jo geldero havade, jo vade un husa kompren.] | Si tuviera dinero, compraría una casa. |
+| :lx[Kwando tu kommas, nos alya va ha eytado.] | Cuando vengas, ya habremos comido. |

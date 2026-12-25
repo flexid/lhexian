@@ -30,22 +30,22 @@ describe('the basics in every interface language', () => {
 
   it('English, the fallback language, also says what the examples and the expressions of the lessons mean', () => {
     const english = read('en')
-    const examples = parse(readFileSync(join(root, PATHS.examples), 'utf8')) as { sentences: { lhx: string }[] }[]
+    const examples = parse(readFileSync(join(root, PATHS.examples), 'utf8')) as { sentences: { lx: string }[] }[]
     const slang = parse(readFileSync(join(root, PATHS.slang), 'utf8')) as {
-      expressions: Record<string, { lhx: string, literal_nl?: string }[]>
-      dialogue: { lhx: string }[]
+      expressions: Record<string, { lx: string, literal_nl?: string }[]>
+      dialogue: { lx: string }[]
     }
     const expressions = Object.values(slang.expressions).flat()
     const sentences = [...examples.flatMap(chapter => chapter.sentences), ...expressions, ...slang.dialogue]
-    expect(sentences.filter(sentence => !english.phrases[sentence.lhx]).map(sentence => sentence.lhx)).toEqual([])
-    expect(expressions.filter(expression => expression.literal_nl && !english.literal?.[expression.lhx]).map(expression => expression.lhx)).toEqual([])
+    expect(sentences.filter(sentence => !english.phrases[sentence.lx]).map(sentence => sentence.lx)).toEqual([])
+    expect(expressions.filter(expression => expression.literal_nl && !english.literal?.[expression.lx]).map(expression => expression.lx)).toEqual([])
   })
 
   it.each(languages)('%s keeps the marks of a phrase that leaves something open or offers a choice', (code) => {
     const { phrases } = read(code)
-    for (const [lhx, text] of Object.entries(phrases)) {
+    for (const [lx, text] of Object.entries(phrases)) {
       for (const mark of ['…', ' / ', ' · ']) {
-        if (lhx.includes(mark)) expect(text, `${code}: ${lhx}`).toContain(mark.trim())
+        if (lx.includes(mark)) expect(text, `${code}: ${lx}`).toContain(mark.trim())
       }
     }
   })

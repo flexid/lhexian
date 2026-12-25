@@ -32,7 +32,7 @@ const sounds = Object.entries(grammar.rules.graphemes).map(([letters, sound]) =>
         v-model="text"
         size="xl"
         class="w-full"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         autocapitalize="off"
         autocomplete="off"
         spellcheck="false"
@@ -46,7 +46,7 @@ const sounds = Object.entries(grammar.rules.graphemes).map(([letters, sound]) =>
         size="xs"
         color="neutral"
         variant="outline"
-        :lang="LHX_LANG"
+        :lang="LX_LANG"
         :label="example"
         @click="text = example"
       />
@@ -64,7 +64,7 @@ const sounds = Object.entries(grammar.rules.graphemes).map(([letters, sound]) =>
           class="border-t-4 border-inverted bg-elevated px-6 py-5"
         >
           <p class="text-3xl">
-            <LhxText class="font-serif font-bold">
+            <LxText class="font-serif font-bold">
               <template
                 v-for="(syllable, position) in item.syllables"
                 :key="position"
@@ -75,7 +75,7 @@ const sounds = Object.entries(grammar.rules.graphemes).map(([letters, sound]) =>
                   aria-hidden="true"
                 >·</span><span :class="position === item.stress && item.syllables.length > 1 ? 'text-secondary underline decoration-4 underline-offset-8' : ''">{{ syllable }}</span>
               </template>
-            </LhxText>
+            </LxText>
           </p>
           <dl class="mt-4 grid gap-x-6 gap-y-1 sm:grid-cols-[auto_1fr]">
             <dt class="text-muted">
@@ -117,9 +117,9 @@ const sounds = Object.entries(grammar.rules.graphemes).map(([letters, sound]) =>
         <li>
           <i18n-t keypath="tools.pronunciation.stress1">
             <template #suffix>
-              <LhxText class="font-semibold">
+              <LxText class="font-semibold">
                 -pifp
-              </LhxText>
+              </LxText>
             </template>
           </i18n-t>
         </li>
@@ -174,7 +174,7 @@ const sounds = Object.entries(grammar.rules.graphemes).map(([letters, sound]) =>
               scope="row"
               class="py-2 pe-4"
             >
-              <LhxText>{{ sound.letters }}</LhxText>
+              <LxText>{{ sound.letters }}</LxText>
             </th>
             <td class="pe-4">
               /{{ sound.ipa }}/

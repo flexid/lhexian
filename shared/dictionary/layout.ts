@@ -6,7 +6,7 @@ import { compareHeadwords } from '../lexicon/keys.ts'
 import type { Corner, LexiconEntry, PartOfSpeech } from '../lexicon/types.ts'
 
 /** How a piece of an entry is printed. */
-export type Style = 'headword' | 'pos' | 'lhx' | 'text' | 'sub'
+export type Style = 'headword' | 'pos' | 'lx' | 'text' | 'sub'
 
 export interface Token {
   style: Style
@@ -61,7 +61,7 @@ export function nestCompounds(entries: readonly LexiconEntry[]): Nesting {
   for (const entry of entries) {
     const first = entry.kind === 'compound' ? entry.parts?.[0] : undefined
     const base = first === undefined ? undefined : byHeadword.get(first)
-    if (first !== undefined && base && first !== entry.nl && entry.nl.startsWith(first) && entry.nl.length > first.length + 1 && !base.lhx.startsWith('-')) {
+    if (first !== undefined && base && first !== entry.nl && entry.nl.startsWith(first) && entry.nl.length > first.length + 1 && !base.lx.startsWith('-')) {
       const list = nested.get(first) ?? []
       list.push(entry)
       nested.set(first, list)
@@ -92,7 +92,7 @@ export function entryTokens(entry: LexiconEntry, nested: Nesting['nested']): Tok
   const tokens: Token[] = [
     { style: 'headword', text: entry.nl },
     { style: 'pos', text: POS_LABELS[entry.pos] },
-    ...words(entry.lhx, 'lhx'),
+    ...words(entry.lx, 'lx'),
   ]
   if (entry.gloss) {
     tokens.push(...words(entry.gloss, 'text'))
@@ -108,8 +108,8 @@ export function entryTokens(entry: LexiconEntry, nested: Nesting['nested']): Tok
     tokens.push({ style: 'pos', text: SQUARE })
     for (const compound of compounds) {
       tokens.push({ style: 'sub', text: `-${compound.nl.slice(entry.nl.length)}` })
-      const shortened = compound.lhx.startsWith(entry.lhx) && compound.lhx.length > entry.lhx.length
-      tokens.push(...words(shortened ? TILDE + compound.lhx.slice(entry.lhx.length) : compound.lhx, 'lhx'))
+      const shortened = compound.lx.startsWith(entry.lx) && compound.lx.length > entry.lx.length
+      tokens.push(...words(shortened ? TILDE + compound.lx.slice(entry.lx.length) : compound.lx, 'lx'))
       if (compound.gloss) {
         const gloss = words(compound.gloss, 'text')
         gloss[0]!.text = `(${gloss[0]!.text}`

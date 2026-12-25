@@ -2,7 +2,7 @@
  * Lhexian → Dutch, word for word. The grammar engine takes every word apart and the dictionary says what the
  * base word means; nothing here orders the words into a Dutch sentence.
  */
-import type { Analysis, AnalysisPart, Grammar } from '../../packages/lhx/src/index.ts'
+import type { Analysis, AnalysisPart, Grammar } from '../../packages/lx/src/index.ts'
 import { readWord } from '../lexicon/forms.ts'
 import type { Lexicon } from '../lexicon/search.ts'
 

@@ -13,4 +13,4 @@ export const ENDONYM = 'Lhexian'
  * screen readers do not read it as another language, and it is the address of the site in Lhexian (`/lx`).
  * No registry lists it.
  */
-export const LHX_LANG = 'lx'
+export const LX_LANG = 'lx'

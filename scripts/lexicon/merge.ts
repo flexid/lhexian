@@ -46,7 +46,7 @@ export function mergeLexicon(sources: Sources): MergeResult {
   for (const record of sources.core) {
     add({
       nl: record.nl,
-      lhx: record.lhx,
+      lx: record.lx,
       pos: record.pos,
       kind: 'core',
       source: 'core',
@@ -59,7 +59,7 @@ export function mergeLexicon(sources: Sources): MergeResult {
     for (const nl of record.nl) {
       add({
         nl,
-        lhx: record.lhx,
+        lx: record.lx,
         pos: record.pos,
         kind: 'core',
         source: 'regional',
@@ -74,7 +74,7 @@ export function mergeLexicon(sources: Sources): MergeResult {
     for (const nl of record.nl) {
       add({
         nl,
-        lhx: record.lhx,
+        lx: record.lx,
         pos: record.pos,
         kind: 'core',
         source: 'slang',
@@ -89,7 +89,7 @@ export function mergeLexicon(sources: Sources): MergeResult {
     const generated = generatedByHeadword.get(record.nl)
     add({
       nl: record.nl,
-      lhx: record.lhx,
+      lx: record.lx,
       pos: record.pos,
       kind: generated?.kind ?? 'core',
       source: 'override',
@@ -102,7 +102,7 @@ export function mergeLexicon(sources: Sources): MergeResult {
   for (const record of sources.generated) {
     add({
       nl: record.nl,
-      lhx: record.lhx,
+      lx: record.lx,
       pos: record.pos,
       kind: record.kind,
       source: 'generated',

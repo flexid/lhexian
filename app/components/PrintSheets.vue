@@ -48,9 +48,9 @@ function makeSheet(pageNumber: number, cover: boolean) {
   // The language counts to ninety-nine; a higher number is written in digits only.
   const words = grammar.numberToWords(pageNumber)
   if (words) {
-    const lhx = element('span', '', words)
-    lhx.lang = LHX_LANG
-    number.append(lhx, ' · ')
+    const lx = element('span', '', words)
+    lx.lang = LX_LANG
+    number.append(lx, ' · ')
   }
   number.append(element('b', '', String(pageNumber)))
   foot.append(line, number)

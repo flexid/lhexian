@@ -10,49 +10,49 @@ description: The whole grammar on one page, for your inside pocket.
 :::lesson-card{title="Noun"}
 |  |  |
 | --- | --- |
-| :lhx[un badjor] | a glass |
-| :lhx[badjorlen] | the glass |
-| :lhx[badjorlin] | this glass |
-| :lhx[badjorlan] | that glass |
-| :lhx[diros · husas] | plural |
+| :lx[un badjor] | a glass |
+| :lx[badjorlen] | the glass |
+| :lx[badjorlin] | this glass |
+| :lx[badjorlan] | that glass |
+| :lx[diros · husas] | plural |
 
-An l in between after a vowel or r, otherwise not: :lhx[kweken].
+An l in between after a vowel or r, otherwise not: :lx[kweken].
 :::
 
 :::lesson-card{title="Postpositions"}
 |  |  |
 | --- | --- |
-| :lhx[-ken · -til] | in · to |
-| :lhx[-van · -kon] | from · with |
-| :lhx[-sin · -por] | without · for |
-| :lhx[-ton] | during |
-| :lhx[-keers] | another |
+| :lx[-ken · -til] | in · to |
+| :lx[-van · -kon] | from · with |
+| :lx[-sin · -por] | without · for |
+| :lx[-ton] | during |
+| :lx[-keers] | another |
 
-Stem + plural + article + postposition: :lhx[dir·os·en·kon].
+Stem + plural + article + postposition: :lx[dir·os·en·kon].
 :::
 
 :::lesson-card{title="Who and whose"}
 |  |  |
 | --- | --- |
-| :lhx[jo · meyn] | I, me · my |
-| :lhx[tu · deyn] | you · your |
-| :lhx[el · heyn] | he/she/it |
-| :lhx[nos · noseyn] | we |
-| :lhx[jullos · julleyn] | you (plural) |
-| :lhx[elyos · elyeyn] | they |
+| :lx[jo · meyn] | I, me · my |
+| :lx[tu · deyn] | you · your |
+| :lx[el · heyn] | he/she/it |
+| :lx[nos · noseyn] | we |
+| :lx[jullos · julleyn] | you (plural) |
+| :lx[elyos · elyeyn] | they |
 
-Possession without ‘of’: :lhx[badjorlen dirlen].
+Possession without ‘of’: :lx[badjorlen dirlen].
 :::
 
 :::lesson-card{title="Verb now"}
 |  |  |
 | --- | --- |
-| :lhx[drebo] | I drink |
-| :lhx[drebas] | you drink |
-| :lhx[drebar] | he/she drinks |
-| :lhx[drebamos] | we drink |
-| :lhx[drebays] | you (plural) drink |
-| :lhx[drebane] | they drink |
+| :lx[drebo] | I drink |
+| :lx[drebas] | you drink |
+| :lx[drebar] | he/she drinks |
+| :lx[drebamos] | we drink |
+| :lx[drebays] | you (plural) drink |
+| :lx[drebane] | they drink |
 
 The subject may be left out.
 :::
@@ -60,18 +60,18 @@ The subject may be left out.
 :::lesson-card{title="Other forms"}
 |  |  |
 | --- | --- |
-| :lhx[drebade] | past |
-| :lhx[ha drebado] | perfect |
-| :lhx[hade drebado] | pluperfect |
-| :lhx[va dreben] | future |
-| :lhx[vade dreben] | would |
-| :lhx[sto drebando] | am busy |
-| :lhx[se drebar] | is being drunk |
-| :lhx[¡Dreb.] | command |
-| :lhx[dreba] | wish |
-| :lhx[drebenpifp] | let's … |
+| :lx[drebade] | past |
+| :lx[ha drebado] | perfect |
+| :lx[hade drebado] | pluperfect |
+| :lx[va dreben] | future |
+| :lx[vade dreben] | would |
+| :lx[sto drebando] | am busy |
+| :lx[se drebar] | is being drunk |
+| :lx[¡Dreb.] | command |
+| :lx[dreba] | wish |
+| :lx[drebenpifp] | let's … |
 
-Feel-verbs: :lhx[ha amido].
+Feel-verbs: :lx[ha amido].
 :::
 
 :::lesson-card{title="Sentence"}
@@ -79,33 +79,33 @@ Feel-verbs: :lhx[ha amido].
 
 |  |  |
 | --- | --- |
-| :lhx[dast] | is, may be left out |
-| :lhx[inta] + verb | not |
-| :lhx[… sprut] | not at all |
-| :lhx[¿ … , nay.] | yes-no question |
-| :lhx[Hay …] | there is … |
+| :lx[dast] | is, may be left out |
+| :lx[inta] + verb | not |
+| :lx[… sprut] | not at all |
+| :lx[¿ … , nay.] | yes-no question |
+| :lx[Hay …] | there is … |
 :::
 
 :::lesson-card{title="Questions"}
 |  |  |
 | --- | --- |
-| :lhx[kwa] | what |
-| :lhx[kwen] | who |
-| :lhx[kwar] | where |
-| :lhx[kwando] | when |
-| :lhx[kwomo] | how |
-| :lhx[kwanto] | how much |
-| :lhx[porkwa] | why |
+| :lx[kwa] | what |
+| :lx[kwen] | who |
+| :lx[kwar] | where |
+| :lx[kwando] | when |
+| :lx[kwomo] | how |
+| :lx[kwanto] | how much |
+| :lx[porkwa] | why |
 :::
 
 :::lesson-card{title="Quality"}
 |  |  |
 | --- | --- |
-| :lhx[kalio] | cold |
-| :lhx[mas kalio] | colder |
-| :lhx[kalioste] | coldest |
-| :lhx[mas … ke] | more … than |
-| :lhx[sol] + :lhx[zif]{piece} | sunny |
+| :lx[kalio] | cold |
+| :lx[mas kalio] | colder |
+| :lx[kalioste] | coldest |
+| :lx[mas … ke] | more … than |
+| :lx[sol] + :lx[zif]{piece} | sunny |
 
 Always before the noun, always unchanged.
 :::
@@ -113,15 +113,15 @@ Always before the noun, always unchanged.
 :::lesson-card{title="Survival"}
 |  |  |
 | --- | --- |
-| :lhx[hallo] | hello |
-| :lhx[dankas] | thank you |
-| :lhx[alsjevor] | please |
-| :lhx[perdona] | sorry |
-| :lhx[joa · nay] | yes · no |
-| :lhx[konavenpifp] | cheers |
-| :lhx[aduy] | goodbye |
+| :lx[hallo] | hello |
+| :lx[dankas] | thank you |
+| :lx[alsjevor] | please |
+| :lx[perdona] | sorry |
+| :lx[joa · nay] | yes · no |
+| :lx[konavenpifp] | cheers |
+| :lx[aduy] | goodbye |
 
-::::phrase{lhx="¡Dankas muko i aduy."}
+::::phrase{lx="¡Dankas muko i aduy."}
 Thank you very much and goodbye.
 ::::
 :::

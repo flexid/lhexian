@@ -12,12 +12,12 @@ description: 'Besides strawberries the third ship had words on board. They never
 
 | Headword | Lhexian | Example |
 | --- | --- | --- |
-| aa | :lhx[oa]{piece} | klaar (ready) → :lhx[kloar], raar (odd) → :lhx[roar] |
-| aar before d, t, s | :lhx[eir]{piece} | gevaarte (colossus) → :lhx[geveirte], naarstig (diligent) → :lhx[neirstig] |
-| d between vowels | drops out | weiden (to graze) → :lhx[veyen], geleden (ago) → :lhx[gelejen] |
-| voor-, door- | :lhx[veur-, deur-]{piece} | voorbij (past) → :lhx[veurbey], doorgaan (to go on) → :lhx[deurvagen] |
-| mee-, terug- | :lhx[mey-, trug-]{piece} | meedoen (to join in) → :lhx[meymasen], terugkomen (to come back) → :lhx[trugkommen] |
-| -je, -jes | :lhx[-ke, -kes]{piece} | prijsje (small price) → :lhx[presioke], stilletjes (quietly) → :lhx[stillekes] |
+| aa | :lx[oa]{piece} | klaar (ready) → :lx[kloar], raar (odd) → :lx[roar] |
+| aar before d, t, s | :lx[eir]{piece} | gevaarte (colossus) → :lx[geveirte], naarstig (diligent) → :lx[neirstig] |
+| d between vowels | drops out | weiden (to graze) → :lx[veyen], geleden (ago) → :lx[gelejen] |
+| voor-, door- | :lx[veur-, deur-]{piece} | voorbij (past) → :lx[veurbey], doorgaan (to go on) → :lx[deurvagen] |
+| mee-, terug- | :lx[mey-, trug-]{piece} | meedoen (to join in) → :lx[meymasen], terugkomen (to come back) → :lx[trugkommen] |
+| -je, -jes | :lx[-ke, -kes]{piece} | prijsje (small price) → :lx[presioke], stilletjes (quietly) → :lx[stillekes] |
 
 ## Words from nearby
 

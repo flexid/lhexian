@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { PERSONS } from '#lhx'
+import { PERSONS } from '#lx'
 
 /**
  * The fields of one part of a sentence in the sentence builder: who or what it is, and for a noun its
@@ -24,7 +24,7 @@ const kindItems = computed(() => [
   ...(props.optional ? [{ value: NO_PHRASE, label: t('tools.sentenceBuilder.none') }] : []),
   ...PERSONS.map((person) => {
     const pronoun = grammar.rules.pronouns.find(candidate => candidate.person === person)!
-    return { value: person, label: `${pronoun.lhx} · ${t(`grammar.person.${person}`)}` }
+    return { value: person, label: `${pronoun.lx} · ${t(`grammar.person.${person}`)}` }
   }),
   { value: NOUN_PHRASE, label: t('tools.sentenceBuilder.aNoun') },
 ])
@@ -38,7 +38,7 @@ const determinerItems = computed(() => DETERMINERS.map(value => ({
 })))
 const postpositionItems = computed(() => [
   { value: NO_POSTPOSITION, label: t('tools.nounBuilder.noPostposition') },
-  ...grammar.rules.postpositions.map(item => ({ value: item.lhx, label: `-${item.lhx} · ${item.nl}` })),
+  ...grammar.rules.postpositions.map(item => ({ value: item.lx, label: `-${item.lx} · ${item.nl}` })),
 ])
 </script>
 
@@ -80,7 +80,7 @@ const postpositionItems = computed(() => [
           <UInput
             v-model="fields.stem"
             class="w-full"
-            :lang="LHX_LANG"
+            :lang="LX_LANG"
             autocapitalize="off"
             autocomplete="off"
             spellcheck="false"
@@ -90,7 +90,7 @@ const postpositionItems = computed(() => [
           <UInput
             v-model="fields.adjective"
             class="w-full"
-            :lang="LHX_LANG"
+            :lang="LX_LANG"
             autocapitalize="off"
             autocomplete="off"
             spellcheck="false"

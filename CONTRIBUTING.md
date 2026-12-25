@@ -79,7 +79,7 @@ Everything that is language lives in `language/`. An entry is one line, so a new
 `language/lexicon/core.yaml`: the Dutch headword, the Lhexian word and the word class. The file is in alphabetical order.
 
 ```yaml
-- {nl: aardappel, lhx: errepel, pos: noun}
+- {nl: aardappel, lx: errepel, pos: noun}
 ```
 
 The word classes are `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postposition`, `conjunction`, `interjection` and `article`.
@@ -89,7 +89,7 @@ The word classes are `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postpo
 If the word is in `core.yaml`, `regional.yaml` or `slang.yaml`, change its line there. If it is in none of the three, it comes from the large list in `language/lexicon/generated/`. Nobody edits that by hand. Put your improvement in `language/lexicon/overrides.yaml`; what is there wins.
 
 ```yaml
-- {nl: vuurtoren, lhx: vuramatore, pos: noun, reason: "why the old form had to go"}
+- {nl: vuurtoren, lx: vuramatore, pos: noun, reason: "why the old form had to go"}
 ```
 
 The example shows the word as it is now. Your line has the new form.
@@ -99,7 +99,7 @@ The example shows the word as it is now. Your line has the new form.
 `language/lexicon/regional.yaml`: the Lhexian word, the Dutch headwords it translates, the group (`eten`, `mensen`, `dingen`, `doen`, `hoe` or `klein`) and the word class.
 
 ```yaml
-- {lhx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
+- {lx: eirbizzem, nl: [aardbei], group: eten, pos: noun}
 ```
 
 ### A swear word or an insult
@@ -107,7 +107,7 @@ The example shows the word as it is now. Your line has the new form.
 `language/lexicon/slang.yaml`, under `words`. A whole curse goes under `expressions`, with its pronunciation and its strength from 1 (polite) to 4 (unforgivable).
 
 ```yaml
-- {lhx: kutja, nl: [kut], pos: noun}
+- {lx: kutja, nl: [kut], pos: noun}
 ```
 
 ### A phrase for the phrasebook
@@ -115,7 +115,7 @@ The example shows the word as it is now. Your line has the new form.
 `language/phrases/phrasebook.yaml`: the Dutch phrase, the Lhexian phrase and the pronunciation in Dutch spelling, with the stressed syllable in capitals.
 
 ```yaml
-- {nl: Goedemorgen!, lhx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
+- {nl: Goedemorgen!, lx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
 ```
 
 ### What the basics mean in your own language
@@ -156,10 +156,10 @@ A new language is one line in `i18n/locales.ts`, one file `i18n/locales/<code>.j
 
 ### A translation of a lesson
 
-Copy the file from `content/en/manual/` to `content/<code>/manual/`, leave `slug` as it is, set `lang` to your own code and translate the text. Lhexian stays between `:lhx[` and `]`. Until the translation exists, the site shows the lesson in another language and says so.
+Copy the file from `content/en/manual/` to `content/<code>/manual/`, leave `slug` as it is, set `lang` to your own code and translate the text. Lhexian stays between `:lx[` and `]`. Until the translation exists, the site shows the lesson in another language and says so.
 
 ```md
-Ever since, the Lhexian word for morning is :lhx[kwek].
+Ever since, the Lhexian word for morning is :lx[kwek].
 ```
 
 ### A lesson or an exercise
@@ -167,7 +167,7 @@ Ever since, the Lhexian word for morning is :lhx[kwek].
 A lesson is a new file in `content/en/manual/`; English is the source language. The exercises are made from the word lists and from the example sentences in `language/phrases/examples.yaml`. A new sentence there is a new exercise.
 
 ```yaml
-- {lhx: dirosen, nl: de vrienden}
+- {lx: dirosen, nl: de vrienden}
 ```
 
 ### A recording of the pronunciation
@@ -175,12 +175,12 @@ A lesson is a new file in `content/en/manual/`; English is the source language. 
 The sound file goes below `public/audio/`, its name in the field `audio` of the word or the phrase. A recording is of a person; we do not take a synthetic voice.
 
 ```yaml
-- {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
+- {nl: Hallo!, lx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
 ```
 
 ### A bug on the site
 
-Report it with the form, or fix it yourself: the code of the site is in `app/`, the rules of the language in `packages/lhx/`.
+Report it with the form, or fix it yourself: the code of the site is in `app/`, the rules of the language in `packages/lx/`.
 <!-- /include -->
 
 <!-- include: content/en/contribute/guidelines.md -->
@@ -266,7 +266,7 @@ A change to the grammar or the spelling touches three places, and the tests hold
 - the expected results in [`tests/fixtures/grammar.json`](tests/fixtures/grammar.json);
 - the lesson that explains the rule, in [`content/en/manual/`](content/en/manual/) and its translations.
 
-The code that applies the rules is the grammar engine in [`packages/lhx/`](packages/lhx/). If you cannot change it
+The code that applies the rules is the grammar engine in [`packages/lx/`](packages/lx/). If you cannot change it
 yourself, say so in the pull request: it gets the label `waiting for engine` and someone else may finish it in a
 later pull request.
 

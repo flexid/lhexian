@@ -9,7 +9,7 @@ description: 'The Lhexian sentence has one main rule: the verb comes last.'
 
 ## 1 · The verb comes last
 
-English says ‘today we drink cold beer’. Lhexian keeps the verb for the end: today we cold beer *drink*. Every sentence is built that way. Only a command or a wish starts with the verb: :lhx[¡Dreb vagva.] :lhx[¡Leva pjørlen.]
+English says ‘today we drink cold beer’. Lhexian keeps the verb for the end: today we cold beer *drink*. Every sentence is built that way. Only a command or a wish starts with the verb: :lx[¡Dreb vagva.] :lx[¡Leva pjørlen.]
 
 ::chain
 ---
@@ -27,43 +27,43 @@ meaning: Today we drink cold beer.
 
 |  |  |
 | --- | --- |
-| :lhx[Pjørlen kalio.] | The beer is cold. |
-| :lhx[Pjørlen kalio dast.] | The beer *is* cold. |
-| :lhx[Pjørlen kalio dade.] | The beer was cold. |
+| :lx[Pjørlen kalio.] | The beer is cold. |
+| :lx[Pjørlen kalio dast.] | The beer *is* cold. |
+| :lx[Pjørlen kalio dade.] | The beer was cold. |
 
-::phrase{lhx="Alyer zhoom pelikastrum."}
+::phrase{lx="Alyer zhoom pelikastrum."}
 Yesterday everything was a glorious mess.
 ::
 
-In the last sentence the time word makes :lhx[dade] unnecessary. And mind the order: :lhx[kalio pjørlen] is ‘the cold beer’, :lhx[pjørlen kalio] is ‘the beer is cold’.
+In the last sentence the time word makes :lx[dade] unnecessary. And mind the order: :lx[kalio pjørlen] is ‘the cold beer’, :lx[pjørlen kalio] is ‘the beer is cold’.
 
 ## 3 · Saying no
 
-:lhx[inta] stands directly before the verb, or before what is said about the subject when there is no verb. Whoever really means it closes the sentence with :lhx[sprut] (a splash): not a splash, not at all.
+:lx[inta] stands directly before the verb, or before what is said about the subject when there is no verb. Whoever really means it closes the sentence with :lx[sprut] (a splash): not a splash, not at all.
 
 |  |  |
 | --- | --- |
-| :lhx[Jo inta traverko.] | I do not work. |
-| :lhx[Pjørlen inta kalio.] | The beer is not cold. |
-| :lhx[Jo inta traverko sprut.] | I do not work at all. |
+| :lx[Jo inta traverko.] | I do not work. |
+| :lx[Pjørlen inta kalio.] | The beer is not cold. |
+| :lx[Jo inta traverko sprut.] | I do not work at all. |
 
 ## 4 · Asking
 
-A question starts with ¿. In a yes-no question the sentence stays as it is and :lhx[nay] is added at the end. A question word comes first.
+A question starts with ¿. In a yes-no question the sentence stays as it is and :lx[nay] is added at the end. A question word comes first.
 
 |  |  |
 | --- | --- |
-| :lhx[¿Tu kofe kwilyas, nay.] | Do you want coffee? |
-| :lhx[¿Kwa drebas.] | What are you drinking? |
+| :lx[¿Tu kofe kwilyas, nay.] | Do you want coffee? |
+| :lx[¿Kwa drebas.] | What are you drinking? |
 
 |  |  |
 | --- | --- |
-| :lhx[¿Kwar trenen.] | Where is the train? |
-| :lhx[¿Porkwa risakas.] | Why are you laughing? |
+| :lx[¿Kwar trenen.] | Where is the train? |
+| :lx[¿Porkwa risakas.] | Why are you laughing? |
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["kwa", "what"]
   - ["kwen", "who"]
@@ -77,17 +77,17 @@ items:
 
 ## 5 · There is
 
-:lhx[hay] always comes first and never changes. The past tense is :lhx[hayde].
+:lx[hay] always comes first and never changes. The past tense is :lx[hayde].
 
 |  |  |
 | --- | --- |
-| :lhx[Hay pjør.] | There is beer. |
-| :lhx[Inta hay pjør.] | There is no beer. |
+| :lx[Hay pjør.] | There is beer. |
+| :lx[Inta hay pjør.] | There is no beer. |
 
 ## 6 · Joining sentences
 
-:lhx[i] (and), :lhx[mero] (but), :lhx[ofo] (or), :lhx[porke] (because), :lhx[alsi] (if).
+:lx[i] (and), :lx[mero] (but), :lx[ofo] (or), :lx[porke] (because), :lx[alsi] (if).
 
-::phrase{lhx="Inta vago, porke jo musado."}
+::phrase{lx="Inta vago, porke jo musado."}
 I am not going, because I am tired.
 ::

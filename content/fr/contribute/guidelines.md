@@ -12,11 +12,11 @@ Voici tout ce à quoi une contribution se mesure. Il n’y a pas de seconde list
 ### 1. Un mot suit l’orthographe
 
 - Le lhexian n’emploie pas les lettres c, q et x.
-- Un w ne vient qu’après un k (:lhx[kwek]) et dans une poignée de mots du coin (:lhx[awel]).
-- Le :lhx[ø]{piece} ne vit que dans :lhx[pjør]. Ailleurs, tu écris eu : :lhx[pyeur].
-- Un y se trouve dans une diphtongue (:lhx[nay], :lhx[deyne]) et après l, n et p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). Partout ailleurs, c’est un j : :lhx[jo], :lhx[badjor].
-- Devant un r, tu écris ei et non ey : :lhx[eirbizzem].
-- Une question ou une exclamation reçoit un seul signe, devant et à l’envers, et se termine par un simple point : :lhx[¿Kwomo stas.] :lhx[¡Hallo.]
+- Un w ne vient qu’après un k (:lx[kwek]) et dans une poignée de mots du coin (:lx[awel]).
+- Le :lx[ø]{piece} ne vit que dans :lx[pjør]. Ailleurs, tu écris eu : :lx[pyeur].
+- Un y se trouve dans une diphtongue (:lx[nay], :lx[deyne]) et après l, n et p (:lx[alyer], :lx[banyo], :lx[pyeur]). Partout ailleurs, c’est un j : :lx[jo], :lx[badjor].
+- Devant un r, tu écris ei et non ey : :lx[eirbizzem].
+- Une question ou une exclamation reçoit un seul signe, devant et à l’envers, et se termine par un simple point : :lx[¿Kwomo stas.] :lx[¡Hallo.]
 
 L’explication complète se trouve dans [Son et orthographe](/learn/sound-and-spelling). La vérification automatique connaît ces règles aussi, et elle pardonne moins que la leçon.
 
@@ -24,9 +24,9 @@ L’explication complète se trouve dans [Son et orthographe](/learn/sound-and-s
 
 Trois règles pratiques :
 
-1. **Tu peux le lire à voix haute.** Qui connaît [Son et orthographe](/learn/sound-and-spelling) prononce ton mot sans que tu sois à côté : :lhx[badjor] se dit :pron[BA-djor] et :lhx[badjorlen] se dit :pron[ba-DJOR-len]. Un mot qui a besoin d’un mode d’emploi n’est pas fini.
-2. **Il prend les terminaisons.** Un nom porte un pluriel et un article : :lhx[diros], :lhx[badjorlen]. Un verbe se termine par :lhx[-en]{piece} quand c’est quelque chose que tu fais (:lhx[traverken]) et par :lhx[-on]{piece} quand cela se passe dans la tête ou dans le cœur (:lhx[penkon]).
-3. **Ce que tu peux construire, tu le construis.** Quand les parties existent, colle-les ensemble et n’invente pas une nouvelle racine : :lhx[pjørbadjor], c’est :lhx[pjør] plus :lhx[badjor], :lhx[husake], c’est :lhx[husa] avec :lhx[-ke]{piece} derrière, et :lhx[diransa], c’est ce que tu as avec un :lhx[dir]. Comment cela marche, c’est dans [La formation des mots](/learn/word-formation).
+1. **Tu peux le lire à voix haute.** Qui connaît [Son et orthographe](/learn/sound-and-spelling) prononce ton mot sans que tu sois à côté : :lx[badjor] se dit :pron[BA-djor] et :lx[badjorlen] se dit :pron[ba-DJOR-len]. Un mot qui a besoin d’un mode d’emploi n’est pas fini.
+2. **Il prend les terminaisons.** Un nom porte un pluriel et un article : :lx[diros], :lx[badjorlen]. Un verbe se termine par :lx[-en]{piece} quand c’est quelque chose que tu fais (:lx[traverken]) et par :lx[-on]{piece} quand cela se passe dans la tête ou dans le cœur (:lx[penkon]).
+3. **Ce que tu peux construire, tu le construis.** Quand les parties existent, colle-les ensemble et n’invente pas une nouvelle racine : :lx[pjørbadjor], c’est :lx[pjør] plus :lx[badjor], :lx[husake], c’est :lx[husa] avec :lx[-ke]{piece} derrière, et :lx[diransa], c’est ce que tu as avec un :lx[dir]. Comment cela marche, c’est dans [La formation des mots](/learn/word-formation).
 
 ### 3. Il n’est pas repris tel quel
 

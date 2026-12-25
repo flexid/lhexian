@@ -31,17 +31,17 @@ function sources(overrides: Partial<Sources> = {}): Sources {
 describe('mergeLexicon', () => {
   it('lets core win over regional, overrides and generated words', () => {
     const { entries, issues } = mergeLexicon(sources({
-      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }],
-      regional: [{ nl: ['huis', 'tuin'], lhx: 'hof', group: 'eten', pos: 'noun', origin }],
-      overrides: [{ nl: 'tuin', lhx: 'tuno', pos: 'noun', origin }, { nl: 'boom', lhx: 'bomo', pos: 'noun', origin }],
+      core: [{ nl: 'huis', lx: 'husa', pos: 'noun', origin }],
+      regional: [{ nl: ['huis', 'tuin'], lx: 'hof', group: 'eten', pos: 'noun', origin }],
+      overrides: [{ nl: 'tuin', lx: 'tuno', pos: 'noun', origin }, { nl: 'boom', lx: 'bomo', pos: 'noun', origin }],
       generated: [
-        { nl: 'boom', lhx: 'bom', pos: 'noun', kind: 'braid', corners: ['north', 'south'], origin },
-        { nl: 'huis', lhx: 'hus', pos: 'noun', kind: 'accent', accent: 'north', origin },
-        { nl: 'zee', lhx: 'see', pos: 'noun', kind: 'accent', accent: 'north', origin },
+        { nl: 'boom', lx: 'bom', pos: 'noun', kind: 'braid', corners: ['north', 'south'], origin },
+        { nl: 'huis', lx: 'hus', pos: 'noun', kind: 'accent', accent: 'north', origin },
+        { nl: 'zee', lx: 'see', pos: 'noun', kind: 'accent', accent: 'north', origin },
       ],
     }))
     expect(issues).toEqual([])
-    expect(entries.map(entry => [entry.nl, entry.lhx, entry.source])).toEqual([
+    expect(entries.map(entry => [entry.nl, entry.lx, entry.source])).toEqual([
       ['boom', 'bomo', 'override'],
       ['huis', 'husa', 'core'],
       ['tuin', 'hof', 'regional'],
@@ -51,15 +51,15 @@ describe('mergeLexicon', () => {
 
   it('keeps the kind of the generated word an override corrects', () => {
     const { entries } = mergeLexicon(sources({
-      overrides: [{ nl: 'boomhut', lhx: 'bomohut', pos: 'noun', origin }],
-      generated: [{ nl: 'boomhut', lhx: 'bomhut', pos: 'noun', kind: 'compound', parts: ['boom', 'hut'], origin }],
+      overrides: [{ nl: 'boomhut', lx: 'bomohut', pos: 'noun', origin }],
+      generated: [{ nl: 'boomhut', lx: 'bomhut', pos: 'noun', kind: 'compound', parts: ['boom', 'hut'], origin }],
     }))
     expect(entries[0]).toMatchObject({ kind: 'compound', parts: ['boom', 'hut'], source: 'override' })
   })
 
   it('joins definitions and lookup words on the headword', () => {
     const { entries } = mergeLexicon(sources({
-      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }],
+      core: [{ nl: 'huis', lx: 'husa', pos: 'noun', origin }],
       gloss: new Map([['huis', 'gebouw om in te wonen']]),
       lookup: new Map([['huis', { en: ['house'] }]]),
     }))
@@ -68,7 +68,7 @@ describe('mergeLexicon', () => {
 
   it('lets a meaning written by hand take the place of what was matched automatically, per language', () => {
     const { entries } = mergeLexicon(sources({
-      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }],
+      core: [{ nl: 'huis', lx: 'husa', pos: 'noun', origin }],
       lookup: new Map([['huis', { en: ['domicile', 'house'], it: ['casa'] }]]),
       meanings: { en: { ...noMeanings, words: { huis: ['house', 'home'] } }, de: { ...noMeanings, file: 'de.yaml', words: { huis: ['Haus'] } } },
     }))
@@ -77,8 +77,8 @@ describe('mergeLexicon', () => {
 
   it('reports a headword that regional and slang both define', () => {
     const { issues } = mergeLexicon(sources({
-      regional: [{ nl: ['kip'], lhx: 'kieke', group: 'eten', pos: 'noun', origin }],
-      slangWords: [{ nl: ['kip'], lhx: 'kiko', pos: 'noun', origin }],
+      regional: [{ nl: ['kip'], lx: 'kieke', group: 'eten', pos: 'noun', origin }],
+      slangWords: [{ nl: ['kip'], lx: 'kiko', pos: 'noun', origin }],
     }))
     expect(issues.map(issue => issue.rule)).toEqual(['duplicate-headword'])
   })
@@ -92,51 +92,51 @@ describe('validateSources', () => {
     validateSources(sources(input)).issues.filter(issue => issue.level === level).map(issue => issue.rule)
 
   it('accepts correct entries', () => {
-    expect(rulesOf({ core: [{ nl: 'glas', lhx: 'badjor', pos: 'noun', origin }, { nl: 'huis', lhx: 'husa', pos: 'noun', origin }] })).toEqual([])
+    expect(rulesOf({ core: [{ nl: 'glas', lx: 'badjor', pos: 'noun', origin }, { nl: 'huis', lx: 'husa', pos: 'noun', origin }] })).toEqual([])
   })
 
   it('reports spelling mistakes in hand-made words', () => {
-    expect(rulesOf({ core: [{ nl: 'taxi', lhx: 'taxi', pos: 'noun', origin }] })).toEqual(['letters-not-used'])
+    expect(rulesOf({ core: [{ nl: 'taxi', lx: 'taxi', pos: 'noun', origin }] })).toEqual(['letters-not-used'])
   })
 
   it('downgrades a known issue to a note', () => {
     const result = validateSources(
-      sources({ core: [{ nl: 'heer', lhx: 'sinjor', pos: 'noun', origin }] }),
-      [{ file: 'test.yaml', rule: 'j-not-after-l-n-p', lhx: 'sinjor' }],
+      sources({ core: [{ nl: 'heer', lx: 'sinjor', pos: 'noun', origin }] }),
+      [{ file: 'test.yaml', rule: 'j-not-after-l-n-p', lx: 'sinjor' }],
     )
     expect(result.issues.map(issue => issue.level)).toEqual(['note'])
   })
 
   it('reports a closing question mark in a phrase', () => {
-    expect(rulesOf({ phrasebook: [{ group: 'x', phrases: [{ nl: 'Hoe gaat het?', lhx: '¿Kwomo stas?', pron_nl: 'x', origin }] }] })).toEqual(['no-closing-mark', 'opening-mark-needs-full-stop'])
+    expect(rulesOf({ phrasebook: [{ group: 'x', phrases: [{ nl: 'Hoe gaat het?', lx: '¿Kwomo stas?', pron_nl: 'x', origin }] }] })).toEqual(['no-closing-mark', 'opening-mark-needs-full-stop'])
   })
 
   it('reports duplicates, wrong order and overrides without a target', () => {
-    expect(rulesOf({ core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }, { nl: 'huis', lhx: 'husa', pos: 'noun', origin }] })).toEqual(['duplicate-headword'])
-    expect(rulesOf({ core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }, { nl: 'glas', lhx: 'badjor', pos: 'noun', origin }] })).toEqual(['order'])
-    expect(rulesOf({ overrides: [{ nl: 'nieuw', lhx: 'nuvo', pos: 'adj', origin }] })).toEqual(['override-target'])
+    expect(rulesOf({ core: [{ nl: 'huis', lx: 'husa', pos: 'noun', origin }, { nl: 'huis', lx: 'husa', pos: 'noun', origin }] })).toEqual(['duplicate-headword'])
+    expect(rulesOf({ core: [{ nl: 'huis', lx: 'husa', pos: 'noun', origin }, { nl: 'glas', lx: 'badjor', pos: 'noun', origin }] })).toEqual(['order'])
+    expect(rulesOf({ overrides: [{ nl: 'nieuw', lx: 'nuvo', pos: 'adj', origin }] })).toEqual(['override-target'])
   })
 
   it('warns when a hand-made form already stands for another word', () => {
     expect(rulesOf({
-      core: [{ nl: 'alleen', lhx: 'solo', pos: 'adv', origin }],
-      generated: [{ nl: 'solo', lhx: 'solo', pos: 'noun', kind: 'accent', accent: 'south', origin }],
+      core: [{ nl: 'alleen', lx: 'solo', pos: 'adv', origin }],
+      generated: [{ nl: 'solo', lx: 'solo', pos: 'noun', kind: 'accent', accent: 'south', origin }],
     }, 'warning')).toEqual(['shared-form'])
   })
 
   it('counts spelling mistakes in generated words without failing', () => {
-    const result = validateSources(sources({ generated: [{ nl: 'eirond', lhx: 'eyrond', pos: 'adj', kind: 'accent', accent: 'near', origin }] }))
+    const result = validateSources(sources({ generated: [{ nl: 'eirond', lx: 'eyrond', pos: 'adj', kind: 'accent', accent: 'near', origin }] }))
     expect(result.issues).toEqual([])
     expect(result.generatedSpelling).toEqual({ 'ei-before-r': 1 })
   })
 
   it('wants every file of meanings to cover the basics: the hand-made words, the words for on the way and the phrasebook', () => {
     const basics = {
-      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun' as const, origin }],
-      regional: [{ nl: ['tuin', 'hof'], lhx: 'hof', group: 'eten' as const, pos: 'noun' as const, origin }],
-      generated: [{ nl: 'station', lhx: 'estasion', pos: 'noun' as const, kind: 'braid' as const, origin }],
+      core: [{ nl: 'huis', lx: 'husa', pos: 'noun' as const, origin }],
+      regional: [{ nl: ['tuin', 'hof'], lx: 'hof', group: 'eten' as const, pos: 'noun' as const, origin }],
+      generated: [{ nl: 'station', lx: 'estasion', pos: 'noun' as const, kind: 'braid' as const, origin }],
       travel: [{ theme: 'way' as const, words: ['station'], origin }],
-      phrasebook: [{ group: 'Begroeten', phrases: [{ nl: 'Hallo!', lhx: '¡Hallo.', pron_nl: 'hoi', origin }] }],
+      phrasebook: [{ group: 'Begroeten', phrases: [{ nl: 'Hallo!', lx: '¡Hallo.', pron_nl: 'hoi', origin }] }],
     }
     const complete = { ...noMeanings, words: { huis: ['house'], tuin: ['garden'], hof: ['garden'], station: ['station'] }, groups: { Begroeten: 'Greetings' }, phrases: { '¡Hallo.': 'Hello!' } }
     expect(rulesOf({ ...basics, meanings: { en: complete } })).toEqual([])
@@ -147,14 +147,14 @@ describe('validateSources', () => {
     expect(rulesOf({ meanings: { en: { ...noMeanings, words: { spook: ['ghost'] } } } })).toEqual(['unknown-headword'])
     expect(rulesOf({ meanings: { en: { ...noMeanings, groups: { Spoken: 'Ghosts' }, phrases: { '¡Bu.': 'Boo!' }, literal: { '¡Bu.': 'boo' } } } })).toEqual(['unknown-phrase', 'unknown-phrase', 'unknown-phrase'])
     expect(rulesOf({
-      core: [{ nl: 'huis', lhx: 'husa', pos: 'noun', origin }],
+      core: [{ nl: 'huis', lx: 'husa', pos: 'noun', origin }],
       meanings: { en: { ...noMeanings, words: { huis: ['house', 'house'] } } },
     })).toEqual(['duplicate-meaning'])
   })
 
   it('wants the words for on the way to be headwords, each named once', () => {
     expect(rulesOf({
-      core: [{ nl: 'trein', lhx: 'tren', pos: 'noun', origin }],
+      core: [{ nl: 'trein', lx: 'tren', pos: 'noun', origin }],
       travel: [{ theme: 'way', words: ['trein', 'zeppelin'], origin }, { theme: 'stay', words: ['trein'], origin }],
     })).toEqual(['unknown-headword', 'duplicate-headword'])
   })
@@ -166,12 +166,12 @@ describe('validateSources', () => {
 
 describe('sortEntryLines', () => {
   it('sorts the entries and keeps the comments on top', () => {
-    const text = '# header\n- {nl: huis, lhx: husa, pos: noun}\n- {nl: \'café\', lhx: kafe, pos: noun}\n- {nl: cafe, lhx: kafe, pos: noun}\n'
-    expect(sortEntryLines(text)).toBe('# header\n- {nl: cafe, lhx: kafe, pos: noun}\n- {nl: \'café\', lhx: kafe, pos: noun}\n- {nl: huis, lhx: husa, pos: noun}\n')
+    const text = '# header\n- {nl: huis, lx: husa, pos: noun}\n- {nl: \'café\', lx: kafe, pos: noun}\n- {nl: cafe, lx: kafe, pos: noun}\n'
+    expect(sortEntryLines(text)).toBe('# header\n- {nl: cafe, lx: kafe, pos: noun}\n- {nl: \'café\', lx: kafe, pos: noun}\n- {nl: huis, lx: husa, pos: noun}\n')
   })
 
   it('leaves a sorted file unchanged', () => {
-    const text = '# header\n- {nl: aan, lhx: -til, pos: postposition}\n- {nl: acht, lhx: okto, pos: numeral}\n'
+    const text = '# header\n- {nl: aan, lx: -til, pos: postposition}\n- {nl: acht, lx: okto, pos: numeral}\n'
     expect(sortEntryLines(text)).toBe(text)
   })
 })

@@ -10,7 +10,7 @@ export type Translations = Partial<Record<LookupLanguage, string>>
 export interface Phrase {
   /** Dutch. */
   nl: string
-  lhx: string
+  lx: string
   /** Respelling in Dutch letters, written by hand. */
   pron: string
   /** Path of a recording below `public/audio/`, when one exists. */
@@ -26,7 +26,7 @@ export interface PhraseGroup {
 }
 
 export interface Example {
-  lhx: string
+  lx: string
   /** Dutch. */
   nl: string
   /** Speaker, for a line of a dialogue. */
@@ -43,7 +43,7 @@ export interface ExampleChapter {
 }
 
 export interface Expression {
-  lhx: string
+  lx: string
   pron: string
   /** What a Dutch speaker would say. */
   nl: string
@@ -67,7 +67,7 @@ export interface Slang {
 }
 
 export interface RegionalWord {
-  lhx: string
+  lx: string
   /** Every Dutch headword it translates. */
   nl: string[]
   /** What it means in other languages. */

@@ -84,7 +84,7 @@
     "headwords": "Stichwörter"
   },
   "word": {
-    "description": "{lhx} ist Lhexian für das niederländische Wort {nl}.",
+    "description": "{lx} ist Lhexian für das niederländische Wort {nl}.",
     "headword": "Niederländisch:",
     "postposition": "Der Bindestrich kennzeichnet eine Postposition: Sie wird hinten an das Nomen geklebt.",
     "regional": "Ein regionales Wort, aus der Nähe",

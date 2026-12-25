@@ -44,7 +44,7 @@ function readLessons(code: string): Map<string, Lesson> {
 
 /** Every piece of Lhexian a lesson shows, in the order it shows it. */
 function lhexianOf(body: string): string[] {
-  const pattern = /:lhx\[([^\]]*)\](\{piece\})?|lhx="([^"]*)"|^\s*- \["([^"]*)",|^result: (.+)$/gmu
+  const pattern = /:lx\[([^\]]*)\](\{piece\})?|lx="([^"]*)"|^\s*- \["([^"]*)",|^result: (.+)$/gmu
   return [...body.matchAll(pattern)].map(match => match[1] !== undefined
     ? `${match[1]}${match[2] ?? ''}`
     : (match[3] ?? match[4] ?? match[5])!)
@@ -114,6 +114,6 @@ describe.each(translations)('the lessons in %s', (code) => {
   })
 
   it.each([...lessons.keys()])('%s has no space that breaks a mark of the language', (slug) => {
-    expect(lessons.get(slug)!.body).not.toMatch(/\u00A0:(lhx|pron)\[/u)
+    expect(lessons.get(slug)!.body).not.toMatch(/\u00A0:(lx|pron)\[/u)
   })
 })

@@ -44,8 +44,8 @@ const groups = computed<CommandPaletteGroup<HitItem>[]>(() => {
       id: 'words',
       label: t('search.results'),
       items: hits.value.map(hit => ({
-        label: hit.lhx,
-        suffix: hit.via === 'nl' || hit.via === 'lhx' ? hit.nl : `${hit.matched} · ${hit.nl}`,
+        label: hit.lx,
+        suffix: hit.via === 'nl' || hit.via === 'lx' ? hit.nl : `${hit.matched} · ${hit.nl}`,
         hit,
         onSelect: () => go(wordPath(hit.nl)),
       })),
@@ -86,7 +86,7 @@ watch(open, (isOpen) => {
       >
         <template #item-label="{ item }">
           <template v-if="item.hit">
-            <LhxText>{{ item.label }}</LhxText>
+            <LxText>{{ item.label }}</LxText>
             <span class="ms-3 text-muted">{{ item.suffix }}</span>
           </template>
           <span v-else>{{ item.label }}</span>

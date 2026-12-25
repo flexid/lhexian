@@ -13,7 +13,7 @@ description: "Dit woordenboek telt {entries} trefwoorden. Ter vergelijking: de v
 ---
 rows:
   - [entries, trefwoorden]
-  - [lhxWords, verschillende Lhexiaanse woorden]
+  - [lxWords, verschillende Lhexiaanse woorden]
   - [withGloss, trefwoorden met een korte uitleg]
   - [core, "kernwoorden, met de hand gemaakt"]
   - [braid, vlechtwoorden uit twee windstreken]

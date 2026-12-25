@@ -12,12 +12,12 @@ description: 'Außer Erdbeeren hatte das dritte Schiff Wörter an Bord. Sie sind
 
 | Stichwort | Lhexian | Beispiel |
 | --- | --- | --- |
-| aa | :lhx[oa]{piece} | klaar (fertig) → :lhx[kloar], raar (seltsam) → :lhx[roar] |
-| aar vor d, t, s | :lhx[eir]{piece} | gevaarte (Koloss) → :lhx[geveirte], naarstig (fleißig) → :lhx[neirstig] |
-| d zwischen Vokalen | fällt weg | weiden (grasen) → :lhx[veyen], geleden (her) → :lhx[gelejen] |
-| voor-, door- | :lhx[veur-, deur-]{piece} | voorbij (vorbei) → :lhx[veurbey], doorgaan (weitermachen) → :lhx[deurvagen] |
-| mee-, terug- | :lhx[mey-, trug-]{piece} | meedoen (mitmachen) → :lhx[meymasen], terugkomen (zurückkommen) → :lhx[trugkommen] |
-| -je, -jes | :lhx[-ke, -kes]{piece} | prijsje (kleiner Preis) → :lhx[presioke], stilletjes (leise) → :lhx[stillekes] |
+| aa | :lx[oa]{piece} | klaar (fertig) → :lx[kloar], raar (seltsam) → :lx[roar] |
+| aar vor d, t, s | :lx[eir]{piece} | gevaarte (Koloss) → :lx[geveirte], naarstig (fleißig) → :lx[neirstig] |
+| d zwischen Vokalen | fällt weg | weiden (grasen) → :lx[veyen], geleden (her) → :lx[gelejen] |
+| voor-, door- | :lx[veur-, deur-]{piece} | voorbij (vorbei) → :lx[veurbey], doorgaan (weitermachen) → :lx[deurvagen] |
+| mee-, terug- | :lx[mey-, trug-]{piece} | meedoen (mitmachen) → :lx[meymasen], terugkomen (zurückkommen) → :lx[trugkommen] |
+| -je, -jes | :lx[-ke, -kes]{piece} | prijsje (kleiner Preis) → :lx[presioke], stilletjes (leise) → :lx[stillekes] |
 
 ## Wörter aus der Nähe
 

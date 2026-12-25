@@ -12,17 +12,17 @@ description: 'Bijvoeglijke naamwoorden zijn de makkelijkste woorden van het Lhex
 
 |  |  |
 | --- | --- |
-| :lhx[un grandot husa] | een groot huis |
-| :lhx[grandot husalen] | het grote huis |
-| :lhx[kleynyo kinyosen] | de kleine kinderen |
+| :lx[un grandot husa] | een groot huis |
+| :lx[grandot husalen] | het grote huis |
+| :lx[kleynyo kinyosen] | de kleine kinderen |
 
 ## Vergelijken
 
-De vergrotende trap krijgt een los woordje (:lhx[mas]), de overtreffende een uitgang die je bekend voorkomt (:lhx[-ste]). ‘Dan’ is :lhx[ke].
+De vergrotende trap krijgt een los woordje (:lx[mas]), de overtreffende een uitgang die je bekend voorkomt (:lx[-ste]). ‘Dan’ is :lx[ke].
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["kalio", "koud"]
   - ["mas kalio", "kouder"]
@@ -30,26 +30,26 @@ items:
 ---
 ::
 
-::phrase{lhx="Vinyolen mas duro ke pjørlen."}
+::phrase{lx="Vinyolen mas duro ke pjørlen."}
 De wijn is duurder dan het bier.
 ::
 
 ## Eigenschappen maken met -zif
 
-Met :lhx[-zif] maak je van een naamwoord een eigenschap, zoals met *-ig* of *-achtig*.
+Met :lx[-zif] maak je van een naamwoord een eigenschap, zoals met *-ig* of *-achtig*.
 
 | Naamwoord | Met -zif | Betekenis |
 | --- | --- | --- |
-| :lhx[sol] | :lhx[solzif] | zonnig |
-| :lhx[snieve] | :lhx[snievezif] | besneeuwd |
-| :lhx[kaarmor] | :lhx[kaarmorzif] | verliefd |
-| :lhx[pjør] | :lhx[pjørzif] | aangeschoten |
+| :lx[sol] | :lx[solzif] | zonnig |
+| :lx[snieve] | :lx[snievezif] | besneeuwd |
+| :lx[kaarmor] | :lx[kaarmorzif] | verliefd |
+| :lx[pjør] | :lx[pjørzif] | aangeschoten |
 
-## Kleuren (:lhx[kleuro] = kleur)
+## Kleuren (:lx[kleuro] = kleur)
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["blazul", "blauw"]
   - ["gelyo", "geel"]
@@ -80,16 +80,16 @@ items:
 ---
 ::
 
-Verder tellen is rekenen: 11 is :lhx[tiez-eno], 20 :lhx[tvostiez], 21 :lhx[tvostiez-eno]. Honderd is :lhx[hondro], duizend :lhx[dusil]. Het telwoord is :lhx[eno], het lidwoord :lhx[un].
+Verder tellen is rekenen: 11 is :lx[tiez-eno], 20 :lx[tvostiez], 21 :lx[tvostiez-eno]. Honderd is :lx[hondro], duizend :lx[dusil]. Het telwoord is :lx[eno], het lidwoord :lx[un].
 
 ## Dagen, maanden, seizoenen
 
-:lhx[lundag] · :lhx[marsdag] · :lhx[vunsdag] · :lhx[jovdag] · :lhx[vierdag] · :lhx[sabdag] · :lhx[zondingo]
+:lx[lundag] · :lx[marsdag] · :lx[vunsdag] · :lx[jovdag] · :lx[vierdag] · :lx[sabdag] · :lx[zondingo]
 
-:lhx[janero] · :lhx[febrero] · :lhx[marso] · :lhx[abril] · :lhx[mayo] · :lhx[junio] · :lhx[julio] · :lhx[agosto] · :lhx[septembro] · :lhx[oktobro] · :lhx[novembro] · :lhx[desembro]
+:lx[janero] · :lx[febrero] · :lx[marso] · :lx[abril] · :lx[mayo] · :lx[junio] · :lx[julio] · :lx[agosto] · :lx[septembro] · :lx[oktobro] · :lx[novembro] · :lx[desembro]
 
-:lhx[lentavera] · :lhx[veromer] · :lhx[herfonyo] · :lhx[vinyerno]
+:lx[lentavera] · :lx[veromer] · :lx[herfonyo] · :lx[vinyerno]
 
 ## Rangtelwoorden en klok
 
-Een rangtelwoord is het getal met :lhx[-to]: :lhx[trieto] (derde); alleen ‘eerste’ is :lhx[primo]. De klok: :lhx[¿Kwa ura.] (Hoe laat is het?) :lhx[Trie uras.] (Drie uur.) :lhx[Trie i halvo.] (Half vier.)
+Een rangtelwoord is het getal met :lx[-to]: :lx[trieto] (derde); alleen ‘eerste’ is :lx[primo]. De klok: :lx[¿Kwa ura.] (Hoe laat is het?) :lx[Trie uras.] (Drie uur.) :lx[Trie i halvo.] (Half vier.)

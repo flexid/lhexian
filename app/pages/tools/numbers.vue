@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { LARGEST_REGULAR_NUMBER } from '#lhx'
+import { LARGEST_REGULAR_NUMBER } from '#lx'
 
 /** Numbers: from digits to Lhexian and back, ordinals and the clock. */
 const { t } = useI18n()
@@ -55,20 +55,20 @@ const time = computed(() => grammar.clock(hour.value, half.value ? 30 : 0))
       >
         <template v-if="words">
           <p class="text-4xl break-words">
-            <LhxText
+            <LxText
               class="font-serif font-bold"
               data-testid="number-words"
             >
               {{ words }}
-            </LhxText>
+            </LxText>
           </p>
           <p
             v-if="ordinal"
             class="mt-2 text-toned"
           >
-            {{ t('grammar.role.ordinal') }}: <LhxText class="font-semibold text-highlighted">
+            {{ t('grammar.role.ordinal') }}: <LxText class="font-semibold text-highlighted">
               {{ ordinal }}
-            </LhxText>
+            </LxText>
           </p>
         </template>
         <p v-else-if="value === undefined">
@@ -98,7 +98,7 @@ const time = computed(() => grammar.clock(hour.value, half.value ? 30 : 0))
           v-model="spelled"
           size="xl"
           class="w-full"
-          :lang="LHX_LANG"
+          :lang="LX_LANG"
           autocapitalize="off"
           autocomplete="off"
           spellcheck="false"
@@ -152,12 +152,12 @@ const time = computed(() => grammar.clock(hour.value, half.value ? 30 : 0))
         class="mt-4 border-t-4 border-inverted bg-elevated px-6 py-5 text-3xl"
         aria-live="polite"
       >
-        <LhxText
+        <LxText
           class="font-serif font-bold"
           data-testid="clock-time"
         >
           {{ time }}
-        </LhxText>
+        </LxText>
       </p>
       <p class="mt-2 text-sm text-muted">
         {{ t('tools.numbers.clockNote') }}

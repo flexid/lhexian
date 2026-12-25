@@ -28,7 +28,7 @@ export function packEntry(entry: LexiconEntry): PackedEntry {
 
   const packed: PackedEntry = [
     entry.nl,
-    entry.lhx,
+    entry.lx,
     PARTS_OF_SPEECH.indexOf(entry.pos),
     KINDS.indexOf(entry.kind),
     SOURCES.indexOf(entry.source),
@@ -39,13 +39,13 @@ export function packEntry(entry: LexiconEntry): PackedEntry {
 
 /** Restores an entry from its packed tuple. */
 export function unpackEntry(packed: PackedEntry): LexiconEntry {
-  const [nl, lhx, posIndex, kindIndex, sourceIndex, extras] = packed
+  const [nl, lx, posIndex, kindIndex, sourceIndex, extras] = packed
   const pos = PARTS_OF_SPEECH[posIndex]
   const kind = KINDS[kindIndex]
   const source = SOURCES[sourceIndex]
   if (!pos || !kind || !source) throw new Error(`Corrupt lexicon entry for "${nl}"`)
 
-  const entry: LexiconEntry = { nl, lhx, pos, kind, source }
+  const entry: LexiconEntry = { nl, lx, pos, kind, source }
   if (!extras) return entry
   if (extras.p) entry.parts = extras.p
   if (extras.c) entry.corners = [letterToCorner(extras.c.charAt(0)), letterToCorner(extras.c.charAt(1))]

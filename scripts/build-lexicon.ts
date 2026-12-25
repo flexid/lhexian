@@ -6,7 +6,7 @@
  * Output (all files but index.json carry a content hash in their name):
  *   index.json       version, shard ranges per direction, statistics
  *   nl-*.json        Dutch headword → the full entry
- *   lhx-*.json       Lhexian word → the headwords it translates
+ *   lx-*.json       Lhexian word → the headwords it translates
  *   <lang>-*.json    lookup word in another language → headwords
  *   uses-*.json      a word or suffix → the words built with it
  *   pairs-*.txt      every headword with its Lhexian word, for "contains" and approximate search
@@ -22,7 +22,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, wri
 import { join, resolve } from 'node:path'
 import { packEntry } from '../shared/lexicon/codec.ts'
 import { isDailyWord } from '../shared/lexicon/daily.ts'
-import { compareHeadwords, lhxKeys, normalizeKey } from '../shared/lexicon/keys.ts'
+import { compareHeadwords, lxKeys, normalizeKey } from '../shared/lexicon/keys.ts'
 import { KINDS, LOOKUP_LANGUAGES, PARTS_OF_SPEECH, SOURCES } from '../shared/lexicon/types.ts'
 import type { Direction, LexiconEntry, LexiconIndex, LexiconStats, PackedDaily, PackedEntry, PackedLookup, PackedReverse, PackedTravel, PackedUses, ShardInfo } from '../shared/lexicon/types.ts'
 import { mergeLexicon } from './lexicon/merge.ts'
@@ -107,12 +107,12 @@ const nlItems: Keyed<PackedEntry>[] = entries.map(entry => ({ key: normalizeKey(
 // Lhexian word → headwords.
 const reverse = new Map<string, [string, number][]>()
 for (const entry of entries) {
-  const list = reverse.get(entry.lhx) ?? []
+  const list = reverse.get(entry.lx) ?? []
   list.push([entry.nl, PARTS_OF_SPEECH.indexOf(entry.pos)])
-  reverse.set(entry.lhx, list)
+  reverse.set(entry.lx, list)
 }
-const lhxItems: Keyed<PackedReverse>[] = [...reverse]
-  .flatMap(([lhx, headwords]) => lhxKeys(lhx).map(key => ({ key, value: [lhx, headwords] as PackedReverse })))
+const lxItems: Keyed<PackedReverse>[] = [...reverse]
+  .flatMap(([lx, headwords]) => lxKeys(lx).map(key => ({ key, value: [lx, headwords] as PackedReverse })))
   .sort(byKey)
 
 // Lookup word in another language → [headword, Lhexian word] pairs.
@@ -122,7 +122,7 @@ for (const entry of entries) {
     for (const word of entry.tr?.[language] ?? []) {
       const map = lookupItems[language]!
       const list = map.get(word) ?? []
-      list.push([entry.nl, entry.lhx])
+      list.push([entry.nl, entry.lx])
       map.set(word, list)
     }
   }
@@ -140,13 +140,13 @@ for (const entry of entries) {
 const usesItems: Keyed<PackedUses>[] = [...uses]
   .map(([part, built]) => ({
     key: normalizeKey(part),
-    value: [part, built.length, built.slice(0, MAX_USES).map(entry => [entry.nl, entry.lhx] as [string, string])] as PackedUses,
+    value: [part, built.length, built.slice(0, MAX_USES).map(entry => [entry.nl, entry.lx] as [string, string])] as PackedUses,
   }))
   .sort(byKey)
 
 const shards = {
   nl: writeShards('nl', nlItems),
-  lhx: writeShards('lhx', lhxItems),
+  lx: writeShards('lx', lxItems),
   uses: writeShards('uses', usesItems),
   ...Object.fromEntries(LOOKUP_LANGUAGES.map((language) => {
     const items: Keyed<PackedLookup>[] = [...lookupItems[language]!]
@@ -158,7 +158,7 @@ const shards = {
 } as Record<Direction, ShardInfo[]>
 
 // Every headword with its Lhexian word, as plain text.
-const pairChunks = chunkLines(entries.map(entry => `${entry.nl}\t${entry.lhx}\t${PARTS_OF_SPEECH.indexOf(entry.pos)}`))
+const pairChunks = chunkLines(entries.map(entry => `${entry.nl}\t${entry.lx}\t${PARTS_OF_SPEECH.indexOf(entry.pos)}`))
 const pairs = pairChunks.map((text, index) => {
   const file = `pairs-${String(index).padStart(3, '0')}.${contentHash(text)}.txt`
   writeFileSync(join(outDir, file), text)
@@ -178,7 +178,7 @@ const dailyJson = JSON.stringify(entries
   .filter(entry => (entry.source === 'core' || entry.source === 'regional') && isDailyWord(entry))
   .map((entry): PackedDaily => [
     entry.nl,
-    entry.lhx,
+    entry.lx,
     PARTS_OF_SPEECH.indexOf(entry.pos),
     Object.fromEntries(Object.entries(sources.meanings).flatMap(([language, meanings]) => {
       const first = meanings.words[entry.nl]?.[0]
@@ -222,7 +222,7 @@ const count = <K extends string>(keys: readonly K[], of: (entry: LexiconEntry) =
 }
 const stats: LexiconStats = {
   entries: entries.length,
-  lhxWords: reverse.size,
+  lxWords: reverse.size,
   sources: count(SOURCES, entry => entry.source),
   kinds: count(KINDS, entry => entry.kind),
   withGloss: entries.filter(entry => entry.gloss).length,

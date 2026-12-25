@@ -14,16 +14,16 @@ Un mot racine prend son début à un vent et sa fin à un autre. Le plus souvent
 
 | Sens | Début | Fin | Lhexian |
 | --- | --- | --- | --- |
-| cheval | :lhx[peir]{piece}d tout près | kab:lhx[alyo]{piece} sud | :lhx[peiralyo] |
-| art | :lhx[kon]{piece}st nord | :lhx[arte]{piece} sud | :lhx[konarte] |
-| fleur | :lhx[bl]{piece}um tout près | fl:lhx[or]{piece} sud | :lhx[blor] |
-| travail | :lhx[arb]{piece}ete nord | trab:lhx[aho]{piece} sud | :lhx[arbaho] |
-| bois | :lhx[tre]{piece} nord | ma:lhx[dera]{piece} sud | :lhx[tredera] |
-| or | :lhx[gaud]{piece} tout près | :lhx[oro]{piece} sud | :lhx[gaudoro] |
-| pont | :lhx[brug]{piece} tout près | p:lhx[uente]{piece} sud | :lhx[bruguente] |
-| île | :lhx[eyl]{piece}and tout près | :lhx[isla]{piece} sud | :lhx[eylisla] |
+| cheval | :lx[peir]{piece}d tout près | kab:lx[alyo]{piece} sud | :lx[peiralyo] |
+| art | :lx[kon]{piece}st nord | :lx[arte]{piece} sud | :lx[konarte] |
+| fleur | :lx[bl]{piece}um tout près | fl:lx[or]{piece} sud | :lx[blor] |
+| travail | :lx[arb]{piece}ete nord | trab:lx[aho]{piece} sud | :lx[arbaho] |
+| bois | :lx[tre]{piece} nord | ma:lx[dera]{piece} sud | :lx[tredera] |
+| or | :lx[gaud]{piece} tout près | :lx[oro]{piece} sud | :lx[gaudoro] |
+| pont | :lx[brug]{piece} tout près | p:lx[uente]{piece} sud | :lx[bruguente] |
+| île | :lx[eyl]{piece}and tout près | :lx[isla]{piece} sud | :lx[eylisla] |
 
-Quand deux vents disent presque la même chose, le mot est pris tel que le second le dit : musée devient :lhx[museo], fenêtre :lhx[ventana], forme :lhx[forma]. De temps en temps, le sud donne le mot entier : toit se dit :lhx[tetjo], voleur :lhx[ladron].
+Quand deux vents disent presque la même chose, le mot est pris tel que le second le dit : musée devient :lx[museo], fenêtre :lx[ventana], forme :lx[forma]. De temps en temps, le sud donne le mot entier : toit se dit :lx[tetjo], voleur :lx[ladron].
 
 ## 2 · Une source, trois accents
 
@@ -31,40 +31,40 @@ Quand on ne connaît qu’une seule forme d’un mot rare, il reçoit un accent,
 
 | Accent | Exemple |
 | --- | --- |
-| nord | braaf (sage) → :lhx[brof], poel (mare) → :lhx[pol] |
-| sud | plaag (fléau) → :lhx[ploago], schuit (péniche) → :lhx[eskuyta] |
-| tout près | sloep (chaloupe) → :lhx[slup], raar (bizarre) → :lhx[roar] |
+| nord | braaf (sage) → :lx[brof], poel (mare) → :lx[pol] |
+| sud | plaag (fléau) → :lx[ploago], schuit (péniche) → :lx[eskuyta] |
+| tout près | sloep (chaloupe) → :lx[slup], raar (bizarre) → :lx[roar] |
 
 ## 3 · Préfixes et suffixes
 
 | Sens | Lhexian | Exemple |
 | --- | --- | --- |
-| -té | :lhx[-dad] | liberté → :lhx[vreyidad] |
-| -al, -el (d’une qualité) | :lhx[-il] | amical → :lhx[diril] |
-| sans | :lhx[-sin] | sans travail → :lhx[traverksin] |
-| -âtre | :lhx[-zif] | rougeâtre → :lhx[rodjozif] |
-| -able | :lhx[-able] | buvable → :lhx[drebable] |
-| le lien, l’état | :lhx[-ansa] | amitié → :lhx[diransa] |
-| -ure, -age (l’action) | :lhx[-mento] | lecture → :lhx[leermento] |
-| -eur, -ain (une personne) | :lhx[-ero] | écrivain → :lhx[skrivero] |
-| -euse (une femme) | :lhx[-era] | travailleuse → :lhx[traverkera] |
-| petit | :lhx[-ke] | maisonnette → :lhx[husake] |
-| -tion | :lhx[-sion] | nation → :lhx[nasion] |
-| -ité | :lhx[-tet] | qualité → :lhx[kwalitet] |
-| -ique | :lhx[-iko] | logique → :lhx[logiko] |
-| in-, non | :lhx[o-] | non libre → :lhx[ovreyi] |
-| au loin, défait | :lhx[des-] | s’échapper → :lhx[deskommen] |
-| re- | :lhx[re-] | relire → :lhx[releeron] |
-| au loin, jusqu’au bout | :lhx[fer-] | se noyer → :lhx[ferdreben] |
+| -té | :lx[-dad] | liberté → :lx[vreyidad] |
+| -al, -el (d’une qualité) | :lx[-il] | amical → :lx[diril] |
+| sans | :lx[-sin] | sans travail → :lx[traverksin] |
+| -âtre | :lx[-zif] | rougeâtre → :lx[rodjozif] |
+| -able | :lx[-able] | buvable → :lx[drebable] |
+| le lien, l’état | :lx[-ansa] | amitié → :lx[diransa] |
+| -ure, -age (l’action) | :lx[-mento] | lecture → :lx[leermento] |
+| -eur, -ain (une personne) | :lx[-ero] | écrivain → :lx[skrivero] |
+| -euse (une femme) | :lx[-era] | travailleuse → :lx[traverkera] |
+| petit | :lx[-ke] | maisonnette → :lx[husake] |
+| -tion | :lx[-sion] | nation → :lx[nasion] |
+| -ité | :lx[-tet] | qualité → :lx[kwalitet] |
+| -ique | :lx[-iko] | logique → :lx[logiko] |
+| in-, non | :lx[o-] | non libre → :lx[ovreyi] |
+| au loin, défait | :lx[des-] | s’échapper → :lx[deskommen] |
+| re- | :lx[re-] | relire → :lx[releeron] |
+| au loin, jusqu’au bout | :lx[fer-] | se noyer → :lx[ferdreben] |
 
 ## 4 · Les mots composés
 
-Colle les parties ensemble, celle qui décrit en premier : bière + verre devient :lhx[pjørbadjor], pluie + manteau :lhx[rengerfrak], maison + porte :lhx[husapyeur].
+Colle les parties ensemble, celle qui décrit en premier : bière + verre devient :lx[pjørbadjor], pluie + manteau :lx[rengerfrak], maison + porte :lx[husapyeur].
 
 ## 5 · Rendre les choses petites
 
-:lhx[-ke] après une voyelle et la plupart des consonnes (:lhx[husake], :lhx[brivke]), :lhx[-ske] après k, g et ng (:lhx[libokske]), :lhx[-eke] après t et d (:lhx[stadadeke]).
+:lx[-ke] après une voyelle et la plupart des consonnes (:lx[husake], :lx[brivke]), :lx[-ske] après k, g et ng (:lx[libokske]), :lx[-eke] après t et d (:lx[stadadeke]).
 
 ## 6 · Les verbes
 
-Ce que tu fais se termine par :lhx[-en] : :lhx[traverken], :lhx[bauruen]. Ce qui se passe dans la tête ou dans le cœur se termine par :lhx[-on] : :lhx[penkon], :lhx[dromon].
+Ce que tu fais se termine par :lx[-en] : :lx[traverken], :lx[bauruen]. Ce qui se passe dans la tête ou dans le cœur se termine par :lx[-on] : :lx[penkon], :lx[dromon].

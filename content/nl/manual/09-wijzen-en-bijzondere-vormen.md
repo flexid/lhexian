@@ -10,52 +10,52 @@ description: 'Bevelen, wensen, voorstellen, bezig zijn en ondergaan: zeven korte
 
 | Vorm | Recept | Voorbeeld | Betekenis |
 | --- | --- | --- | --- |
-| Gebiedende wijs | de kale stam | :lhx[¡Dreb.] | Drink! |
-| Verbod | :lhx[inta] + stam | :lhx[¡Inta dreb.] | Drink niet! |
-| Wensvorm | stam + :lhx[-a] | :lhx[¡Leva pjørlen.] | Leve het bier! |
-| Aansporing | heel werkwoord + :lhx[-pifp] | :lhx[¡Drebenpifp.] | Laten we drinken! |
-| Duurvorm | :lhx[sten] + stam + :lhx[-ando] (voel: :lhx[-iendo]) | :lhx[Jo sto drebando.] | Ik ben aan het drinken. |
-| Lijdende vorm | :lhx[se] + werkwoord | :lhx[Pjørlen se drebar.] | Het bier wordt gedronken. |
-| Als eigenschap | deelwoord of duurvorm vóór het naamwoord | :lhx[un dormapando kinyo] | een slapend kind |
+| Gebiedende wijs | de kale stam | :lx[¡Dreb.] | Drink! |
+| Verbod | :lx[inta] + stam | :lx[¡Inta dreb.] | Drink niet! |
+| Wensvorm | stam + :lx[-a] | :lx[¡Leva pjørlen.] | Leve het bier! |
+| Aansporing | heel werkwoord + :lx[-pifp] | :lx[¡Drebenpifp.] | Laten we drinken! |
+| Duurvorm | :lx[sten] + stam + :lx[-ando] (voel: :lx[-iendo]) | :lx[Jo sto drebando.] | Ik ben aan het drinken. |
+| Lijdende vorm | :lx[se] + werkwoord | :lx[Pjørlen se drebar.] | Het bier wordt gedronken. |
+| Als eigenschap | deelwoord of duurvorm vóór het naamwoord | :lx[un dormapando kinyo] | een slapend kind |
 
 ## Lijdend en wederkerend: se
 
-Zet :lhx[se] vooraan in de werkwoordsgroep en het onderwerp ondergaat de handeling. Wie het doet, krijgt het nastuk :lhx[-por]. Hetzelfde :lhx[se] betekent ‘zich’, voor alle personen.
+Zet :lx[se] vooraan in de werkwoordsgroep en het onderwerp ondergaat de handeling. Wie het doet, krijgt het nastuk :lx[-por]. Hetzelfde :lx[se] betekent ‘zich’, voor alle personen.
 
-::phrase{lhx="Pjørlen dirlenpor se drebade."}
+::phrase{lx="Pjørlen dirlenpor se drebade."}
 Het bier werd door de vriend gedronken.
 ::
 
-::phrase{lhx="¿Tu se sentas brueno, nay."}
+::phrase{lx="¿Tu se sentas brueno, nay."}
 Voel je je goed?
 ::
 
 ## Kunnen, moeten, willen, mogen
 
-:lhx[kunon], :lhx[debon], :lhx[kwilyon] en :lhx[podon] zijn gewone voel-werkwoorden. Ze sluiten de zin af; het andere werkwoord staat er als heel werkwoord vlak voor.
+:lx[kunon], :lx[debon], :lx[kwilyon] en :lx[podon] zijn gewone voel-werkwoorden. Ze sluiten de zin af; het andere werkwoord staat er als heel werkwoord vlak voor.
 
-::phrase{lhx="Jo kofe dreben kwilyo."}
+::phrase{lx="Jo kofe dreben kwilyo."}
 Ik wil koffie drinken.
 ::
 
-::phrase{lhx="Tu inta vagen debas."}
+::phrase{lx="Tu inta vagen debas."}
 Je moet niet gaan.
 ::
 
-::phrase{lhx="¿Nos entren podamos, nay."}
+::phrase{lx="¿Nos entren podamos, nay."}
 Mogen we binnenkomen?
 ::
 
 ::lesson-card{title="Waar komt -pifp vandaan?"}
-Het achtervoegsel bootst het geluid na van een fles die opengaat. Het maakt van elk werkwoord een voorstel waar niemand nee tegen zegt: :lhx[vagenpifp] (laten we gaan), :lhx[eytenpifp] (laten we eten) en :lhx[konavenpifp] (laten we klinken), het gewone woord voor proost.
+Het achtervoegsel bootst het geluid na van een fles die opengaat. Het maakt van elk werkwoord een voorstel waar niemand nee tegen zegt: :lx[vagenpifp] (laten we gaan), :lx[eytenpifp] (laten we eten) en :lx[konavenpifp] (laten we klinken), het gewone woord voor proost.
 ::
 
 ## In de praktijk: de ochtend erna
 
 |  |  |  |
 | --- | --- | --- |
-| Fenna | :lhx[¡Hallo, Mateo. ¿Kwomo stas.] | Hallo Mateo! Hoe gaat het? |
-| Mateo | :lhx[Malo. Alyer jo veul drebade.] | Slecht. Gisteren dronk ik veel. |
-| Fenna | :lhx[¿Resakater havas, nay.] | Heb je een kater? |
-| Mateo | :lhx[Joa. Jo zhoom ha vergidido.] | Ja. Ik ben alles vergeten. |
-| Fenna | :lhx[¡Krogalentil vagenpifp.] | Laten we naar de kroeg gaan! |
+| Fenna | :lx[¡Hallo, Mateo. ¿Kwomo stas.] | Hallo Mateo! Hoe gaat het? |
+| Mateo | :lx[Malo. Alyer jo veul drebade.] | Slecht. Gisteren dronk ik veel. |
+| Fenna | :lx[¿Resakater havas, nay.] | Heb je een kater? |
+| Mateo | :lx[Joa. Jo zhoom ha vergidido.] | Ja. Ik ben alles vergeten. |
+| Fenna | :lx[¡Krogalentil vagenpifp.] | Laten we naar de kroeg gaan! |

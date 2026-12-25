@@ -4,9 +4,9 @@ withDefaults(defineProps<{
   /** The words, each as `[Lhexian, meaning]`. */
   items: [string, string][]
   /** Which of the two leads the tile. Numbers read better with the digit first. */
-  first?: 'lhx' | 'meaning'
+  first?: 'lx' | 'meaning'
 }>(), {
-  first: 'lhx',
+  first: 'lx',
 })
 </script>
 
@@ -18,9 +18,9 @@ withDefaults(defineProps<{
       class="flex flex-col bg-elevated px-3 py-2"
       :class="first === 'meaning' ? 'flex-col-reverse' : ''"
     >
-      <LhxText class="text-lg">
+      <LxText class="text-lg">
         {{ item[0] }}
-      </LhxText>
+      </LxText>
       <span
         class="text-sm text-toned"
         :class="first === 'meaning' ? 'label-caps text-muted' : ''"

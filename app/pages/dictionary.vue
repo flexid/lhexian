@@ -157,7 +157,7 @@ usePageHead(() => t('dictionary.title'), () => t('dictionary.description'))
         <ul>
           <li
             v-for="hit in hits"
-            :key="`${hit.nl}|${hit.lhx}`"
+            :key="`${hit.nl}|${hit.lx}`"
           >
             <WordResult :hit="hit" />
           </li>
@@ -200,7 +200,7 @@ usePageHead(() => t('dictionary.title'), () => t('dictionary.description'))
               variant="outline"
               @click="query = example"
             >
-              <LhxText>{{ example }}</LhxText>
+              <LxText>{{ example }}</LxText>
             </UButton>
           </li>
         </ul>

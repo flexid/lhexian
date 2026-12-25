@@ -133,7 +133,7 @@ test.describe('word page', () => {
       template: 'improvement.yml',
       title: 'Improve: aardappel (errepel)',
       headword: 'aardappel',
-      lhx: 'errepel',
+      lx: 'errepel',
     })
 
     await page.getByRole('link', { name: 'Lees eerst de richtlijnen.' }).click()

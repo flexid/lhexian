@@ -3,7 +3,7 @@ import type { LexiconEntry } from '../../../shared/lexicon/types.ts'
 import { entryTokens, nestCompounds, wrapTokens } from '../../../shared/dictionary/layout.ts'
 import type { Token } from '../../../shared/dictionary/layout.ts'
 
-const entry = (nl: string, lhx: string, extra: Partial<LexiconEntry> = {}): LexiconEntry => ({ nl, lhx, pos: 'noun', kind: 'core', source: 'core', ...extra })
+const entry = (nl: string, lx: string, extra: Partial<LexiconEntry> = {}): LexiconEntry => ({ nl, lx, pos: 'noun', kind: 'core', source: 'core', ...extra })
 
 /** Real entries of the dictionary, as the merge gives them. */
 const ENTRIES = [
@@ -48,21 +48,21 @@ describe('the tokens of an entry', () => {
   const tokensOf = (nl: string) => entryTokens(ENTRIES.find(candidate => candidate.nl === nl)!, nested)
 
   it('gives headword, word class, Lhexian and gloss', () => {
-    expect(text(tokensOf('fietsen'))).toBe('headword:fietsen pos:ww. lhx:fietalen text:op text:de text:fiets text:rijden')
+    expect(text(tokensOf('fietsen'))).toBe('headword:fietsen pos:ww. lx:fietalen text:op text:de text:fiets text:rijden')
   })
 
   it('lists the compounds behind a small square, shortened with a hyphen and a tilde', () => {
     expect(text(tokensOf('fiets'))).toBe(
-      'headword:fiets pos:zn. lhx:fikleta text:tweewielig text:voertuig pos:▪ '
-      + 'sub:-band lhx:~banierta sub:-pad lhx:~padero text:(pad text:voor text:fietsers)',
+      'headword:fiets pos:zn. lx:fikleta text:tweewielig text:voertuig pos:▪ '
+      + 'sub:-band lx:~banierta sub:-pad lx:~padero text:(pad text:voor text:fietsers)',
     )
   })
 
   it('shows how a word is built when it has no gloss', () => {
-    expect(text(tokensOf('aai'))).toBe('headword:aai pos:zn. lhx:suray text:‹Z×D›')
-    expect(text(tokensOf('aad'))).toBe('headword:aad pos:zn. lhx:oado text:‹Z›')
-    expect(text(tokensOf('aaibaar'))).toBe('headword:aaibaar pos:bn. lhx:akarisable text:‹aaien -baar›')
-    expect(text(tokensOf('aartsabdij'))).toBe('headword:aartsabdij pos:zn. lhx:arkiklosadia text:‹aarts+abdij›')
+    expect(text(tokensOf('aai'))).toBe('headword:aai pos:zn. lx:suray text:‹Z×D›')
+    expect(text(tokensOf('aad'))).toBe('headword:aad pos:zn. lx:oado text:‹Z›')
+    expect(text(tokensOf('aaibaar'))).toBe('headword:aaibaar pos:bn. lx:akarisable text:‹aaien -baar›')
+    expect(text(tokensOf('aartsabdij'))).toBe('headword:aartsabdij pos:zn. lx:arkiklosadia text:‹aarts+abdij›')
   })
 })
 
@@ -71,7 +71,7 @@ describe('wrapping', () => {
   const measure = (_style: string, word: string) => word.length
 
   it('fills a line and indents what follows', () => {
-    const tokens: Token[] = [{ style: 'headword', text: 'fiets' }, { style: 'pos', text: 'zn.' }, { style: 'lhx', text: 'fikleta' }, { style: 'text', text: 'voertuig' }]
+    const tokens: Token[] = [{ style: 'headword', text: 'fiets' }, { style: 'pos', text: 'zn.' }, { style: 'lx', text: 'fikleta' }, { style: 'text', text: 'voertuig' }]
     const lines = wrapTokens(tokens, measure, { width: 12, indent: 2 })
     expect(lines.map(line => line.map(run => `${run.x}:${run.text}`))).toEqual([
       ['0:fiets', '6:zn.'],
@@ -81,10 +81,10 @@ describe('wrapping', () => {
   })
 
   it('joins neighbours of the same style into one run', () => {
-    const tokens: Token[] = [{ style: 'text', text: 'pad' }, { style: 'text', text: 'voor' }, { style: 'lhx', text: 'dir' }]
+    const tokens: Token[] = [{ style: 'text', text: 'pad' }, { style: 'text', text: 'voor' }, { style: 'lx', text: 'dir' }]
     expect(wrapTokens(tokens, measure, { width: 40, indent: 2 })).toEqual([[
       { style: 'text', text: 'pad voor', x: 0 },
-      { style: 'lhx', text: 'dir', x: 9 },
+      { style: 'lx', text: 'dir', x: 9 },
     ]])
   })
 

@@ -14,10 +14,10 @@ Tout ce que tu fais avec les mains, les pieds ou la bouche.
 
 |  |  |
 | --- | --- |
-| :lhx[dreben] | boire |
-| :lhx[vagen] | aller |
-| :lhx[zanten] | chanter |
-| :lhx[baylansen] | danser |
+| :lx[dreben] | boire |
+| :lx[vagen] | aller |
+| :lx[zanten] | chanter |
+| :lx[baylansen] | danser |
 :::
 
 :::lesson-card{title="Verbes de sentir en -on"}
@@ -25,40 +25,40 @@ Tout ce qui se passe dans la tête ou dans le cœur.
 
 |  |  |
 | --- | --- |
-| :lhx[amon] | aimer |
-| :lhx[penkon] | penser |
-| :lhx[davelon] | se souvenir |
-| :lhx[nessesiton] | avoir besoin de |
+| :lx[amon] | aimer |
+| :lx[penkon] | penser |
+| :lx[davelon] | se souvenir |
+| :lx[nessesiton] | avoir besoin de |
 :::
 ::
 
 ## Le présent
 
-Enlève :lhx[-en] ou :lhx[-on] et pose la terminaison sur le radical. Les terminaisons sont les mêmes pour les deux sortes.
+Enlève :lx[-en] ou :lx[-on] et pose la terminaison sur le radical. Les terminaisons sont les mêmes pour les deux sortes.
 
 |  |  | Terminaison | dreben | amon |
 | --- | --- | --- | --- | --- |
-| je | :lhx[jo] | :lhx[-o] | :lhx[drebo] | :lhx[amo] |
-| tu | :lhx[tu] | :lhx[-as] | :lhx[drebas] | :lhx[amas] |
-| il, elle, cela | :lhx[el] | :lhx[-ar] | :lhx[drebar] | :lhx[amar] |
-| nous | :lhx[nos] | :lhx[-amos] | :lhx[drebamos] | :lhx[amamos] |
-| vous (plusieurs personnes) | :lhx[jullos] | :lhx[-ays] | :lhx[drebays] | :lhx[amays] |
-| ils, elles | :lhx[elyos] | :lhx[-ane] | :lhx[drebane] | :lhx[amane] |
+| je | :lx[jo] | :lx[-o] | :lx[drebo] | :lx[amo] |
+| tu | :lx[tu] | :lx[-as] | :lx[drebas] | :lx[amas] |
+| il, elle, cela | :lx[el] | :lx[-ar] | :lx[drebar] | :lx[amar] |
+| nous | :lx[nos] | :lx[-amos] | :lx[drebamos] | :lx[amamos] |
+| vous (plusieurs personnes) | :lx[jullos] | :lx[-ays] | :lx[drebays] | :lx[amays] |
+| ils, elles | :lx[elyos] | :lx[-ane] | :lx[drebane] | :lx[amane] |
 
 ## Le sujet peut être omis
 
-La terminaison dit déjà qui agit, si bien que tu omets le plus souvent le sujet. :lhx[Drebo] veut dire « je bois » à lui tout seul. Ajoute :lhx[jo] et tu insistes : *moi*, je bois.
+La terminaison dit déjà qui agit, si bien que tu omets le plus souvent le sujet. :lx[Drebo] veut dire « je bois » à lui tout seul. Ajoute :lx[jo] et tu insistes : *moi*, je bois.
 
 ## Être et avoir
 
-:lhx[dasten] (être) a une seule forme pour tout le monde au présent : :lhx[dast]. Le plus souvent, tu omets même celle-là ; voir le chapitre 8. :lhx[haven] (avoir) est tout simplement régulier : :lhx[havo], :lhx[havas], :lhx[havar].
+:lx[dasten] (être) a une seule forme pour tout le monde au présent : :lx[dast]. Le plus souvent, tu omets même celle-là ; voir le chapitre 8. :lx[haven] (avoir) est tout simplement régulier : :lx[havo], :lx[havas], :lx[havar].
 
 ## En pratique
 
 |  |  |
 | --- | --- |
-| :lhx[Kofe drebo.] | Je bois du café. |
-| :lhx[Vinyo kwilyamos.] | Nous voulons du vin. |
-| :lhx[Elyos muzika amane.] | Ils aiment la musique. |
-| :lhx[El un hondero havar.] | Il (ou elle) a un chien. |
-| :lhx[Pjørlenkeers nessesitamos.] | Il nous faut encore une bière. |
+| :lx[Kofe drebo.] | Je bois du café. |
+| :lx[Vinyo kwilyamos.] | Nous voulons du vin. |
+| :lx[Elyos muzika amane.] | Ils aiment la musique. |
+| :lx[El un hondero havar.] | Il (ou elle) a un chien. |
+| :lx[Pjørlenkeers nessesitamos.] | Il nous faut encore une bière. |

@@ -24,7 +24,7 @@ import { PDFDocument } from 'pdf-lib'
 import { parse } from 'yaml'
 import { z } from 'zod'
 import { fallbackLocale } from '../../i18n/locales.ts'
-import { createGrammar, readRules } from '../../packages/lhx/src/index.ts'
+import { createGrammar, readRules } from '../../packages/lx/src/index.ts'
 import { mergeLexicon } from '../../scripts/lexicon/merge.ts'
 import { loadSources } from '../../scripts/lexicon/sources.ts'
 import { manifestFile } from '../../shared/downloads/types.ts'
@@ -141,7 +141,7 @@ interface Printed {
   /** The numbers of the sheets whose content does not fit. */
   overflowing: string
   /** Every piece of text that is printed as Lhexian. */
-  lhx: string[]
+  lx: string[]
 }
 
 /** Opens a print page, waits until it has laid itself out on sheets, and prints the sheets to a PDF. */
@@ -156,7 +156,7 @@ async function print(browser: Browser, url: string, path: string): Promise<Print
     sheets: Number(document.documentElement.dataset.sheets),
     overflowing: document.documentElement.dataset.overflowing ?? '',
     // A piece of a word (a letter, an ending) is marked as such and is not a word to check.
-    lhx: [...document.querySelectorAll('.sheet [lang="lx"]:not([data-piece])')].map(element => element.textContent ?? ''),
+    lx: [...document.querySelectorAll('.sheet [lang="lx"]:not([data-piece])')].map(element => element.textContent ?? ''),
   }))
   await page.pdf({ path, preferCSSPageSize: true, printBackground: true })
   await page.close()
@@ -164,7 +164,7 @@ async function print(browser: Browser, url: string, path: string): Promise<Print
   if (errors.length > 0) throw new Error(`${url} reported errors:\n  ${errors.join('\n  ')}`)
   const pages = (await PDFDocument.load(readFileSync(path))).getPageCount()
   if (pages !== state.sheets) throw new Error(`${url} has ${state.sheets} sheets but printed ${pages} pages: a sheet broke over two pages`)
-  return { pages, overflowing: state.overflowing, lhx: state.lhx }
+  return { pages, overflowing: state.overflowing, lx: state.lx }
 }
 
 /** Joins PDFs into one and says how many pages it has. */
@@ -201,7 +201,7 @@ async function build(hash: string): Promise<void> {
   execFileSync(process.execPath, [join(root, 'node_modules/nuxt/bin/nuxt.mjs'), 'generate'], {
     cwd: root,
     stdio: ['ignore', 'ignore', 'inherit'],
-    env: { ...process.env, LHX_PRINT_ONLY: '1', LHX_BUILD_DATE: day },
+    env: { ...process.env, LX_PRINT_ONLY: '1', LX_BUILD_DATE: day },
   })
   // The step above cleans its output folder.
   mkdirSync(work, { recursive: true })
@@ -240,8 +240,8 @@ async function build(hash: string): Promise<void> {
     ...sources.examples.flatMap(chapter => chapter.sentences),
     ...Object.values(sources.expressions).flat(),
     ...sources.dialogue,
-  ].map(record => record.lhx).concat(editions.names)
-  const words = await checkWords([...manual.lhx, ...front.lhx], lexicon, grammar, written)
+  ].map(record => record.lx).concat(editions.names)
+  const words = await checkWords([...manual.lx, ...front.lx], lexicon, grammar, written)
   log(`${words.checked} different words, ${words.unknown.length} unknown`)
   if (words.unknown.length > 0) problems.push(`these words are printed as Lhexian but are not in the language: ${words.unknown.join(', ')}`)
   // No need to set a dictionary that will not be published.

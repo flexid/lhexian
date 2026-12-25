@@ -103,7 +103,7 @@ export function toGitHubMarkdown(text: string, language: string, findLesson: Les
     if (fenced) return line
 
     const converted = outsideCode(line, text => text
-      .replace(/:lhx\[([^\]]*)\](?:\{piece\})?/g, (_, lhx: string) => `\`${lhx}\``)
+      .replace(/:lx\[([^\]]*)\](?:\{piece\})?/g, (_, lx: string) => `\`${lx}\``)
       .replace(/:pron\[([^\]]*)\]/g, (_, respelling: string) => `*${respelling}*`)
       .replace(/:repo-link\[([^\]]*)\]\{path="([^"]+)"\}/g, (_, label: string, path: string) => `[${label}](${path})`)
       // From a file in the root, as GitHub shows it, the pages of the repository are two levels up.

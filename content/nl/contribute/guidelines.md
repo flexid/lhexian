@@ -12,11 +12,11 @@ Dit is de hele maatstaf. Er is geen tweede lijst. Een bijdrage die de richtlijne
 ### 1. Een woord volgt de spelling
 
 - De letters c, q en x gebruikt het Lhexiaans niet.
-- Een w staat alleen na een k (:lhx[kwek]) en in een handvol woorden van dichtbij (:lhx[awel]).
-- De :lhx[ø]{piece} staat alleen in :lhx[pjør]. Elders schrijf je eu: :lhx[pyeur].
-- Een y staat in een tweeklank (:lhx[nay], :lhx[deyne]) en na l, n en p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). Overal elders staat een j: :lhx[jo], :lhx[badjor].
-- Vóór een r schrijf je ei en niet ey: :lhx[eirbizzem].
-- Een vraag of uitroep krijgt één leesteken, vooraan en ondersteboven, en eindigt met een gewone punt: :lhx[¿Kwomo stas.] :lhx[¡Hallo.]
+- Een w staat alleen na een k (:lx[kwek]) en in een handvol woorden van dichtbij (:lx[awel]).
+- De :lx[ø]{piece} staat alleen in :lx[pjør]. Elders schrijf je eu: :lx[pyeur].
+- Een y staat in een tweeklank (:lx[nay], :lx[deyne]) en na l, n en p (:lx[alyer], :lx[banyo], :lx[pyeur]). Overal elders staat een j: :lx[jo], :lx[badjor].
+- Vóór een r schrijf je ei en niet ey: :lx[eirbizzem].
+- Een vraag of uitroep krijgt één leesteken, vooraan en ondersteboven, en eindigt met een gewone punt: :lx[¿Kwomo stas.] :lx[¡Hallo.]
 
 De hele uitleg staat in [Klank en spelling](/learn/sound-and-spelling). De automatische controle kent deze regels ook, en ze is minder vergevingsgezind dan de les.
 
@@ -24,9 +24,9 @@ De hele uitleg staat in [Klank en spelling](/learn/sound-and-spelling). De autom
 
 Drie vuistregels:
 
-1. **Je kunt het hardop lezen.** Wie [Klank en spelling](/learn/sound-and-spelling) kent, spreekt je woord uit zonder dat jij erbij staat: :lhx[badjor] is :pron[BA-djor] en :lhx[badjorlen] is :pron[ba-DJOR-len]. Heeft je woord een gebruiksaanwijzing nodig, dan is het nog niet af.
-2. **Het neemt de uitgangen aan.** Een naamwoord draagt een meervoud en een lidwoord: :lhx[diros], :lhx[badjorlen]. Een werkwoord eindigt op :lhx[-en]{piece} als je het doet (:lhx[traverken]) en op :lhx[-on]{piece} als het zich in hoofd of hart afspeelt (:lhx[penkon]).
-3. **Wat je kunt bouwen, bouw je.** Bestaan de delen al, plak ze dan aan elkaar en verzin geen nieuw grondwoord: :lhx[pjørbadjor] is :lhx[pjør] plus :lhx[badjor], :lhx[husake] is :lhx[husa] met :lhx[-ke]{piece} erachter en :lhx[diransa] is wat je met een :lhx[dir] hebt. Hoe dat gaat, staat in [Woordvorming](/learn/word-formation).
+1. **Je kunt het hardop lezen.** Wie [Klank en spelling](/learn/sound-and-spelling) kent, spreekt je woord uit zonder dat jij erbij staat: :lx[badjor] is :pron[BA-djor] en :lx[badjorlen] is :pron[ba-DJOR-len]. Heeft je woord een gebruiksaanwijzing nodig, dan is het nog niet af.
+2. **Het neemt de uitgangen aan.** Een naamwoord draagt een meervoud en een lidwoord: :lx[diros], :lx[badjorlen]. Een werkwoord eindigt op :lx[-en]{piece} als je het doet (:lx[traverken]) en op :lx[-on]{piece} als het zich in hoofd of hart afspeelt (:lx[penkon]).
+3. **Wat je kunt bouwen, bouw je.** Bestaan de delen al, plak ze dan aan elkaar en verzin geen nieuw grondwoord: :lx[pjørbadjor] is :lx[pjør] plus :lx[badjor], :lx[husake] is :lx[husa] met :lx[-ke]{piece} erachter en :lx[diransa] is wat je met een :lx[dir] hebt. Hoe dat gaat, staat in [Woordvorming](/learn/word-formation).
 
 ### 3. Het is niet overgenomen
 

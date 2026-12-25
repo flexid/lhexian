@@ -51,7 +51,7 @@ export interface LexiconEntry {
   /** Dutch headword. */
   nl: string
   /** Lhexian word. A leading hyphen marks a postposition that is glued behind the noun. */
-  lhx: string
+  lx: string
   pos: PartOfSpeech
   kind: Kind
   source: Source
@@ -78,7 +78,7 @@ export interface LexiconEntry {
 
 /**
  * An entry as stored in a shard: a compact tuple.
- * [nl, lhx, pos index, kind index, source index, extras]
+ * [nl, lx, pos index, kind index, source index, extras]
  */
 export type PackedEntry = [string, string, number, number, number, PackedExtras?]
 
@@ -118,7 +118,7 @@ export type PackedLookup = [string, [string, string][]]
 export type PackedUses = [string, number, [string, string][]]
 
 /** The directions a shard set can have. */
-export type Direction = 'nl' | 'lhx' | 'uses' | LookupLanguage
+export type Direction = 'nl' | 'lx' | 'uses' | LookupLanguage
 
 /** One shard: a contiguous range of keys. */
 export interface ShardInfo {
@@ -158,7 +158,7 @@ export interface LexiconStats {
   /** Number of headwords. */
   entries: number
   /** Number of distinct Lhexian words. */
-  lhxWords: number
+  lxWords: number
   /** Headwords per source file. */
   sources: Record<Source, number>
   /** Headwords per kind. */

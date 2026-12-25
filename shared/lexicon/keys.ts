@@ -30,7 +30,7 @@ export function normalizeKey(text: string): string {
  * All keys under which a Lhexian word is indexed. A word with ø is also found when the visitor
  * types a plain o (`pjor`), next to the regular key with eu (`pjeur`).
  */
-export function lhxKeys(word: string): string[] {
+export function lxKeys(word: string): string[] {
   const key = normalizeKey(word)
   if (!/ø/i.test(word)) return [key]
   const withPlainO = normalizeKey(word.replace(/ø/gi, 'o'))

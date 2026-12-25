@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { parse } from 'yaml'
-import { createGrammar, readRules } from '../../../packages/lhx/src/index.ts'
+import { createGrammar, readRules } from '../../../packages/lx/src/index.ts'
 import { formsOf, readWord } from '../../../shared/lexicon/forms.ts'
 import { createLexicon } from '../../../shared/lexicon/search.ts'
 import type { Lexicon } from '../../../shared/lexicon/search.ts'
@@ -74,7 +74,7 @@ describe('formsOf', () => {
   })
 })
 
-interface Sentence { lhx: string }
+interface Sentence { lx: string }
 
 /** Every Lhexian sentence in the examples and the phrasebook. */
 function sentences(): string[] {
@@ -82,7 +82,7 @@ function sentences(): string[] {
   const walk = (value: unknown): void => {
     if (Array.isArray(value)) return value.forEach(walk)
     if (value && typeof value === 'object') {
-      if (typeof (value as Sentence).lhx === 'string') found.push((value as Sentence).lhx)
+      if (typeof (value as Sentence).lx === 'string') found.push((value as Sentence).lx)
       Object.values(value).forEach(walk)
     }
   }
@@ -111,9 +111,9 @@ describe('the analyser', () => {
 
 describe('the page about contributing', () => {
   /** The Lhexian of a text, as the lessons mark it. A piece of a word, code and examples of files are left out. */
-  function lhxOf(text: string): string[] {
+  function lxOf(text: string): string[] {
     const prose = text.replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '')
-    return [...prose.matchAll(/:lhx\[([^\]]*)\](?!\{piece\})/g)].map(match => match[1]!)
+    return [...prose.matchAll(/:lx\[([^\]]*)\](?!\{piece\})/g)].map(match => match[1]!)
   }
 
   it('shows no Lhexian that the language does not have', async () => {
@@ -121,10 +121,10 @@ describe('the page about contributing', () => {
       .map(language => join(root, 'content', language, 'contribute'))
       .filter(folder => existsSync(folder))
       .flatMap(folder => readdirSync(folder).map(file => readFileSync(join(folder, file), 'utf8')))
-    const lhx = texts.flatMap(lhxOf)
-    expect(lhx.length).toBeGreaterThan(40)
+    const lx = texts.flatMap(lxOf)
+    expect(lx.length).toBeGreaterThan(40)
 
-    const { unknown } = await checkWords(lhx, lexicon, grammar, sentences())
+    const { unknown } = await checkWords(lx, lexicon, grammar, sentences())
     expect(unknown).toEqual([])
   })
 })

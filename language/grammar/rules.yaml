@@ -58,44 +58,44 @@ nouns:
 
 postpositions:           # glued behind the noun (after plural and article); Dutch prepositions
   main:
-    - {lhx: -ken, nl: in}
-    - {lhx: -til, nl: "naar, tot; marks the receiver"}
-    - {lhx: -van, nl: "uit, van"}
-    - {lhx: -kon, nl: met}
-    - {lhx: -sin, nl: zonder}
-    - {lhx: -por, nl: "voor; door (agent of a passive)"}
-    - {lhx: -ton, nl: "tijdens, in de tijd van"}
-    - {lhx: -keers, nl: "nog een, opnieuw"}
+    - {lx: -ken, nl: in}
+    - {lx: -til, nl: "naar, tot; marks the receiver"}
+    - {lx: -van, nl: "uit, van"}
+    - {lx: -kon, nl: met}
+    - {lx: -sin, nl: zonder}
+    - {lx: -por, nl: "voor; door (agent of a passive)"}
+    - {lx: -ton, nl: "tijdens, in de tijd van"}
+    - {lx: -keers, nl: "nog een, opnieuw"}
   more:
-    - {lhx: -sob, nl: op}
-    - {lhx: -baho, nl: onder}
-    - {lhx: -ariba, nl: boven}
-    - {lhx: -tras, nl: achter}
-    - {lhx: -ante, nl: vóór}
-    - {lhx: -nast, nl: naast}
-    - {lhx: -entre, nl: tussen}
-    - {lhx: -bey, nl: bij}
-    - {lhx: -deur, nl: door}
-    - {lhx: -rond, nl: "rond, om"}
-    - {lhx: -langs, nl: langs}
-    - {lhx: -fronte, nl: tegenover}
-    - {lhx: -om, nl: over}
-    - {lhx: -kontra, nl: tegen}
-    - {lhx: -desde, nl: sinds}
-    - {lhx: -na, nl: na}
-    - {lhx: -salvo, nl: behalve}
-    - {lhx: -segun, nl: volgens}
-    - {lhx: -trots, nl: ondanks}
-    - {lhx: -dank, nl: dankzij}
-    - {lhx: -per, nl: per}
+    - {lx: -sob, nl: op}
+    - {lx: -baho, nl: onder}
+    - {lx: -ariba, nl: boven}
+    - {lx: -tras, nl: achter}
+    - {lx: -ante, nl: vóór}
+    - {lx: -nast, nl: naast}
+    - {lx: -entre, nl: tussen}
+    - {lx: -bey, nl: bij}
+    - {lx: -deur, nl: door}
+    - {lx: -rond, nl: "rond, om"}
+    - {lx: -langs, nl: langs}
+    - {lx: -fronte, nl: tegenover}
+    - {lx: -om, nl: over}
+    - {lx: -kontra, nl: tegen}
+    - {lx: -desde, nl: sinds}
+    - {lx: -na, nl: na}
+    - {lx: -salvo, nl: behalve}
+    - {lx: -segun, nl: volgens}
+    - {lx: -trots, nl: ondanks}
+    - {lx: -dank, nl: dankzij}
+    - {lx: -per, nl: per}
 
 pronouns:                # one form for subject and object
-  - {nl: "ik, mij", lhx: jo, possessive: meyn, independent: meyne}
-  - {nl: "jij, jou, u", lhx: tu, possessive: deyn, independent: deyne}
-  - {nl: "hij, zij, het", lhx: el, possessive: heyn, independent: heyne}
-  - {nl: "wij, ons", lhx: nos, possessive: noseyn, independent: noseyne}
-  - {nl: jullie, lhx: jullos, possessive: julleyn, independent: julleyne}
-  - {nl: "zij, hen (meervoud)", lhx: elyos, possessive: elyeyn, independent: elyeyne}
+  - {nl: "ik, mij", lx: jo, possessive: meyn, independent: meyne}
+  - {nl: "jij, jou, u", lx: tu, possessive: deyn, independent: deyne}
+  - {nl: "hij, zij, het", lx: el, possessive: heyn, independent: heyne}
+  - {nl: "wij, ons", lx: nos, possessive: noseyn, independent: noseyne}
+  - {nl: jullie, lx: jullos, possessive: julleyn, independent: julleyne}
+  - {nl: "zij, hen (meervoud)", lx: elyos, possessive: elyeyn, independent: elyeyne}
 reflexive: se
 demonstratives: {this: estin, that: estan}
 question_words: {wat: kwa, wie: kwen, waar: kwar, wanneer: kwando, hoe: kwomo, hoeveel: kwanto, waarom: porkwa, welk: kwal}
@@ -179,106 +179,106 @@ word_formation:
     near: D
   suffixes:
   - nl: -heid
-    lhx: -dad
+    lx: -dad
     base_must_be_verb: false
   - nl: -elijk
-    lhx: -il
+    lx: -il
     base_must_be_verb: false
   - nl: -lijk
-    lhx: -il
+    lx: -il
     base_must_be_verb: false
   - nl: -achtig
-    lhx: -zif
+    lx: -zif
     base_must_be_verb: false
   - nl: -loos
-    lhx: -sin
+    lx: -sin
     base_must_be_verb: false
   - nl: -baar
-    lhx: -able
+    lx: -able
     base_must_be_verb: true
   - nl: -schap
-    lhx: -ansa
+    lx: -ansa
     base_must_be_verb: false
   - nl: -ing
-    lhx: -mento
+    lx: -mento
     base_must_be_verb: true
   - nl: -erij
-    lhx: -eria
+    lx: -eria
     base_must_be_verb: false
   - nl: -ster
-    lhx: -era
+    lx: -era
     base_must_be_verb: true
   - nl: -aar
-    lhx: -ario
+    lx: -ario
     base_must_be_verb: true
   - nl: -er
-    lhx: -ero
+    lx: -ero
     base_must_be_verb: true
   - nl: -ig
-    lhx: -iko
+    lx: -iko
     base_must_be_verb: false
   - nl: -dom
-    lhx: -dom
+    lx: -dom
     base_must_be_verb: false
   - nl: -sel
-    lhx: -selo
+    lx: -selo
     base_must_be_verb: true
   latinate_endings:
   - nl: -iteit
-    lhx: -itet
+    lx: -itet
   - nl: -teit
-    lhx: -tet
+    lx: -tet
   - nl: -atie
-    lhx: -asion
+    lx: -asion
   - nl: -itie
-    lhx: -ision
+    lx: -ision
   - nl: -utie
-    lhx: -usion
+    lx: -usion
   - nl: -tie
-    lhx: -sion
+    lx: -sion
   - nl: -sie
-    lhx: -sion
+    lx: -sion
   - nl: -isme
-    lhx: -ismo
+    lx: -ismo
   - nl: -ist
-    lhx: -ista
+    lx: -ista
   - nl: -isch
-    lhx: -iko
+    lx: -iko
   - nl: -ief
-    lhx: -iv
+    lx: -iv
   - nl: -eus
-    lhx: -oso
+    lx: -oso
   - nl: -air
-    lhx: -ario
+    lx: -ario
   - nl: -iek
-    lhx: -ik
+    lx: -ik
   - nl: -logie
-    lhx: -logi
+    lx: -logi
   - nl: -grafie
-    lhx: -grafi
+    lx: -grafi
   - nl: -eur
-    lhx: -or
+    lx: -or
   - nl: -uur
-    lhx: -ura
+    lx: -ura
   - nl: -aal
-    lhx: -al
+    lx: -al
   - nl: -eel
-    lhx: -al
+    lx: -al
   prefixes:
   - nl: on-
-    lhx: o-
+    lx: o-
   - nl: ont-
-    lhx: des-
+    lx: des-
   - nl: her-
-    lhx: re-
+    lx: re-
   - nl: ver-
-    lhx: fer-
+    lx: fer-
   - nl: be-
-    lhx: be-
+    lx: be-
   - nl: ge-
-    lhx: ge-
+    lx: ge-
   - nl: on- (before a vowel)
-    lhx: on-
+    lx: on-
   first_parts:
     aan: an
     aarts: arki
@@ -332,12 +332,12 @@ word_formation:
     adverbs: Dutch -jes/-tjes/-pjes -> diminutive + s (stilletjes -> stillekes)
   regional_laws:
   - nl: aa
-    lhx: oa
+    lx: oa
     note: 'also long a in an open syllable: jagen -> joag-'
   - nl: aar before d, t, s
-    lhx: eir
+    lx: eir
   - nl: d between vowels (-ijden, -eiden, -eden)
-    lhx: dropped (-eyen, -ejen)
+    lx: dropped (-eyen, -ejen)
   accents:
     north: ij -> i, ui -> u, oe -> o, aa -> o, ee -> e, oo -> o, z -> s, initial v -> f, sch -> sk, cht -> kt
     south: final vowel -o or -a on nouns; es- before sp, st, sk; -er -> -ero, -el -> -elo, -en -> -ena, -e -> -a

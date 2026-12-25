@@ -84,7 +84,7 @@
     "headwords": "Headwords"
   },
   "word": {
-    "description": "{lhx} is Lhexian for the Dutch word {nl}.",
+    "description": "{lx} is Lhexian for the Dutch word {nl}.",
     "headword": "Dutch:",
     "postposition": "The hyphen marks a postposition: it is glued behind the noun.",
     "regional": "A regional word, from nearby",

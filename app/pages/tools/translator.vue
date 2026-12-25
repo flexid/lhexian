@@ -17,20 +17,20 @@ const dutch = useDutchLang()
 const { repoUrl } = useRuntimeConfig().public
 
 const EXAMPLE = 'Vandaag drinken wij koud bier.'
-const LHX_EXAMPLE = 'Vandia nos kalio pjør drebamos.'
+const LX_EXAMPLE = 'Vandia nos kalio pjør drebamos.'
 const EXAMPLES = ['Ik wil koffie drinken.', 'Morgen gaan wij naar de stad.', 'Waar is de trein?', 'Er is geen bier.']
 /** A few sentences, not a book: every word costs a few lookups. */
 const MAX_LENGTH = 400
 const MAX_WORDS = 40
 
 /** Where the translation goes: to Lhexian or to Dutch. */
-const direction = useQueryField('to', 'lhx')
+const direction = useQueryField('to', 'lx')
 const text = useQueryField('text', EXAMPLE)
 const dropSubject = ref(false)
 const toLhexian = computed(() => direction.value !== 'nl')
 
 /** The text that is translated; the other direction has an example of its own. */
-const input = computed(() => (!toLhexian.value && text.value === EXAMPLE ? LHX_EXAMPLE : text.value))
+const input = computed(() => (!toLhexian.value && text.value === EXAMPLE ? LX_EXAMPLE : text.value))
 const draft = ref(input.value)
 watch(input, (value) => {
   draft.value = value
@@ -64,7 +64,7 @@ function swap() {
     text.value = back || EXAMPLE
   }
   else {
-    direction.value = 'lhx'
+    direction.value = 'lx'
     text.value = EXAMPLE
   }
 }
@@ -129,7 +129,7 @@ const proposeUrl = (word: string) => issueFormUrl(repoUrl, 'newWord', { title: `
           :rows="2"
           autoresize
           :maxlength="MAX_LENGTH"
-          :lang="toLhexian ? 'nl' : LHX_LANG"
+          :lang="toLhexian ? 'nl' : LX_LANG"
           autocapitalize="off"
           spellcheck="false"
           @keydown.enter.exact.prevent="submit"
@@ -213,7 +213,7 @@ const proposeUrl = (word: string) => issueFormUrl(repoUrl, 'newWord', { title: `
                     lang="nl"
                     class="font-sans text-xl font-normal text-muted"
                   >{{ segment.text }}</span>
-                  <LhxText v-else>{{ segment.text }}</LhxText>
+                  <LxText v-else>{{ segment.text }}</LxText>
                 </template>
               </template>
             </span>
@@ -318,13 +318,13 @@ const proposeUrl = (word: string) => issueFormUrl(repoUrl, 'newWord', { title: `
                       v-else-if="piece.headword"
                       :to="localePath(wordPath(piece.headword))"
                       class="text-lg font-semibold underline decoration-primary underline-offset-4"
-                    ><LhxText>{{ piece.text }}</LhxText></NuxtLink>
-                    <LhxText
+                    ><LxText>{{ piece.text }}</LxText></NuxtLink>
+                    <LxText
                       v-else-if="piece.kind !== 'name'"
                       class="text-lg font-semibold"
                     >
                       {{ piece.text }}
-                    </LhxText>
+                    </LxText>
                     <span
                       v-else
                       class="text-lg font-semibold"
@@ -345,14 +345,14 @@ const proposeUrl = (word: string) => issueFormUrl(repoUrl, 'newWord', { title: `
                     {{ t('tools.translator.also') }}
                     <template
                       v-for="(alternative, alternativeIndex) in piece.alternatives"
-                      :key="alternative.lhx"
+                      :key="alternative.lx"
                     >
                       <template v-if="alternativeIndex > 0">
                         ,
                       </template>
-                      <LhxText class="font-semibold">
-                        {{ alternative.lhx }}
-                      </LhxText>
+                      <LxText class="font-semibold">
+                        {{ alternative.lx }}
+                      </LxText>
                       (<span lang="nl">{{ alternative.nl }}</span>)
                     </template>
                   </p>
@@ -427,9 +427,9 @@ const proposeUrl = (word: string) => issueFormUrl(repoUrl, 'newWord', { title: `
             class="flex flex-col"
             data-testid="glossed-word"
           >
-            <LhxText class="font-serif text-2xl font-bold">
+            <LxText class="font-serif text-2xl font-bold">
               {{ word.text }}
-            </LhxText>
+            </LxText>
             <NuxtLink
               v-if="word.headword"
               :to="localePath(wordPath(word.headword))"
@@ -448,7 +448,7 @@ const proposeUrl = (word: string) => issueFormUrl(repoUrl, 'newWord', { title: `
               v-if="word.parts.length > 1"
               class="text-sm text-muted"
             >
-              <LhxText>{{ word.parts.map(part => part.text).join(' + ') }}</LhxText>
+              <LxText>{{ word.parts.map(part => part.text).join(' + ') }}</LxText>
             </span>
           </li>
         </ol>

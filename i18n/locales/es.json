@@ -84,7 +84,7 @@
     "headwords": "Entradas"
   },
   "word": {
-    "description": "{lhx}: así se dice en lhexian la palabra neerlandesa {nl}.",
+    "description": "{lx}: así se dice en lhexian la palabra neerlandesa {nl}.",
     "headword": "Neerlandés:",
     "postposition": "El guion indica una posposición: va pegada detrás del sustantivo.",
     "regional": "Una palabra regional, de cerca",

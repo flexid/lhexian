@@ -12,12 +12,12 @@ description: 'Het derde schip had behalve aardbeien ook woorden aan boord. Ze zi
 
 | Nederlands | Lhexiaans | Voorbeeld |
 | --- | --- | --- |
-| aa | :lhx[oa]{piece} | klaar → :lhx[kloar], raar → :lhx[roar] |
-| aar vóór d, t, s | :lhx[eir]{piece} | gevaarte → :lhx[geveirte], naarstig → :lhx[neirstig] |
-| d tussen klinkers | valt weg | weiden → :lhx[veyen], geleden → :lhx[gelejen] |
-| voor-, door- | :lhx[veur-, deur-]{piece} | voorbij → :lhx[veurbey], doorgaan → :lhx[deurvagen] |
-| mee-, terug- | :lhx[mey-, trug-]{piece} | meedoen → :lhx[meymasen], terugkomen → :lhx[trugkommen] |
-| -je, -jes | :lhx[-ke, -kes]{piece} | prijsje → :lhx[presioke], stilletjes → :lhx[stillekes] |
+| aa | :lx[oa]{piece} | klaar → :lx[kloar], raar → :lx[roar] |
+| aar vóór d, t, s | :lx[eir]{piece} | gevaarte → :lx[geveirte], naarstig → :lx[neirstig] |
+| d tussen klinkers | valt weg | weiden → :lx[veyen], geleden → :lx[gelejen] |
+| voor-, door- | :lx[veur-, deur-]{piece} | voorbij → :lx[veurbey], doorgaan → :lx[deurvagen] |
+| mee-, terug- | :lx[mey-, trug-]{piece} | meedoen → :lx[meymasen], terugkomen → :lx[trugkommen] |
+| -je, -jes | :lx[-ke, -kes]{piece} | prijsje → :lx[presioke], stilletjes → :lx[stillekes] |
 
 ## Woorden van dichtbij
 

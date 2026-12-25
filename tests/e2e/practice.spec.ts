@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { parse } from 'yaml'
-import { createGrammar, readRules } from '../../packages/lhx/src/index.ts'
+import { createGrammar, readRules } from '../../packages/lx/src/index.ts'
 import { expect, expectAccessible, test } from './helpers'
 
 /** The engine itself, so a test can give the right answer to a question that is different every time. */

@@ -10,7 +10,7 @@ import { pdfFingerprint } from '../tools/pdf/inputs'
  * site is never published with PDFs of another state of the language.
  *
  * `pnpm build:pdf` writes the PDFs and a manifest per language to `public/downloads/` before the site is
- * generated. Without a manifest the page says that there is nothing to download yet. With LHX_REQUIRE_PDFS=1, as in
+ * generated. Without a manifest the page says that there is nothing to download yet. With LX_REQUIRE_PDFS=1, as in
  * the deploy, the build fails when the PDFs are missing or were built from other sources than the site.
  */
 export default defineNuxtModule({
@@ -21,7 +21,7 @@ export default defineNuxtModule({
     // The languages that have pages for the PDFs.
     const languages = (nuxt.options.runtimeConfig.public.printLocales as string[]) ?? []
     // The build of the print pages comes before the PDFs, so it cannot ask for them.
-    const required = process.env.LHX_REQUIRE_PDFS === '1' && process.env.LHX_PRINT_ONLY !== '1'
+    const required = process.env.LX_REQUIRE_PDFS === '1' && process.env.LX_PRINT_ONLY !== '1'
 
     /** The PDFs in one language, or nothing when they are missing or of an older state. */
     const loadOne = (language: string): DownloadsManifest | null => {

@@ -14,13 +14,13 @@ description: No todas las conversaciones en Lhexia tratan de la vida y la muerte
 
 |  |  |  |
 | --- | --- | --- |
-| Mateo | :lhx[¡Tje. Pjørlen nafkenzif.] | ¡Eh! La cerveza se ha acabado. |
-| Fenna | :lhx[¡Kutjabrol. ¿Alya.] | ¡Puto desastre! ¿Ya? |
-| Mateo | :lhx[Joa. Inta meyn ankato.] | Sí. No es mi problema. |
-| Fenna | :lhx[¡Tu klotudo. Tu zhoom ha drebado.] | ¡Cabrón! Te la has bebido toda. |
-| Mateo | :lhx[Alya dade. ¡Lugilo. Morganya hay pjør.] | Lo hecho, hecho está. ¡Tranquila! Mañana hay cerveza. |
-| Fenna | :lhx[Mjerda mismo. ¡Dalee, vagenpifp.] | Me da igual. ¡Venga, vámonos! |
+| Mateo | :lx[¡Tje. Pjørlen nafkenzif.] | ¡Eh! La cerveza se ha acabado. |
+| Fenna | :lx[¡Kutjabrol. ¿Alya.] | ¡Puto desastre! ¿Ya? |
+| Mateo | :lx[Joa. Inta meyn ankato.] | Sí. No es mi problema. |
+| Fenna | :lx[¡Tu klotudo. Tu zhoom ha drebado.] | ¡Cabrón! Te la has bebido toda. |
+| Mateo | :lx[Alya dade. ¡Lugilo. Morganya hay pjør.] | Lo hecho, hecho está. ¡Tranquila! Mañana hay cerveza. |
+| Fenna | :lx[Mjerda mismo. ¡Dalee, vagenpifp.] | Me da igual. ¡Venga, vámonos! |
 
 ::lesson-card{title="¿Cuándo se dice qué?"}
-:lhx[¡Furt] lo dices cuando renuncias a algo, :lhx[Alya dade] cuando ya no tiene arreglo, y :lhx[Seffens, seffens] cuando sí piensas hacerlo, solo que no hoy. Quien usa las tres en una sola frase sale elegido alcalde en Lhexia.
+:lx[¡Furt] lo dices cuando renuncias a algo, :lx[Alya dade] cuando ya no tiene arreglo, y :lx[Seffens, seffens] cuando sí piensas hacerlo, solo que no hoy. Quien usa las tres en una sola frase sale elegido alcalde en Lhexia.
 ::

@@ -12,11 +12,11 @@ Esta es toda la vara de medir. No hay una segunda lista. Una aportación que sig
 ### 1. Una palabra sigue la ortografía
 
 - El lhexian no usa las letras c, q y x.
-- Una w solo va detrás de una k (:lhx[kwek]) y en un puñado de palabras de cerca (:lhx[awel]).
-- La :lhx[ø]{piece} solo vive en :lhx[pjør]. En los demás sitios escribes eu: :lhx[pyeur].
-- Una y va en un diptongo (:lhx[nay], :lhx[deyne]) y detrás de l, n y p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). En todos los demás sitios es una j: :lhx[jo], :lhx[badjor].
-- Delante de una r escribes ei y no ey: :lhx[eirbizzem].
-- Una pregunta o una exclamación lleva un solo signo, delante y boca abajo, y termina con un simple punto: :lhx[¿Kwomo stas.] :lhx[¡Hallo.]
+- Una w solo va detrás de una k (:lx[kwek]) y en un puñado de palabras de cerca (:lx[awel]).
+- La :lx[ø]{piece} solo vive en :lx[pjør]. En los demás sitios escribes eu: :lx[pyeur].
+- Una y va en un diptongo (:lx[nay], :lx[deyne]) y detrás de l, n y p (:lx[alyer], :lx[banyo], :lx[pyeur]). En todos los demás sitios es una j: :lx[jo], :lx[badjor].
+- Delante de una r escribes ei y no ey: :lx[eirbizzem].
+- Una pregunta o una exclamación lleva un solo signo, delante y boca abajo, y termina con un simple punto: :lx[¿Kwomo stas.] :lx[¡Hallo.]
 
 La explicación completa está en [Sonido y ortografía](/learn/sound-and-spelling). La comprobación automática también conoce estas reglas, y perdona menos que la lección.
 
@@ -24,9 +24,9 @@ La explicación completa está en [Sonido y ortografía](/learn/sound-and-spelli
 
 Tres reglas prácticas:
 
-1. **Se puede leer en voz alta.** Quien conoce [Sonido y ortografía](/learn/sound-and-spelling) pronuncia tu palabra sin que tú estés al lado: :lhx[badjor] es :pron[BA-djor] y :lhx[badjorlen] es :pron[ba-DJOR-len]. Una palabra que necesita instrucciones no está terminada.
-2. **Admite las terminaciones.** Un sustantivo lleva plural y artículo: :lhx[diros], :lhx[badjorlen]. Un verbo termina en :lhx[-en]{piece} cuando es algo que haces (:lhx[traverken]) y en :lhx[-on]{piece} cuando pasa en la cabeza o en el corazón (:lhx[penkon]).
-3. **Lo que puedes construir, lo construyes.** Cuando las partes existen, pégalas y no inventes una raíz nueva: :lhx[pjørbadjor] es :lhx[pjør] más :lhx[badjor], :lhx[husake] es :lhx[husa] con :lhx[-ke]{piece} detrás y :lhx[diransa] es lo que tienes con un :lhx[dir]. Cómo funciona eso está en [Formación de palabras](/learn/word-formation).
+1. **Se puede leer en voz alta.** Quien conoce [Sonido y ortografía](/learn/sound-and-spelling) pronuncia tu palabra sin que tú estés al lado: :lx[badjor] es :pron[BA-djor] y :lx[badjorlen] es :pron[ba-DJOR-len]. Una palabra que necesita instrucciones no está terminada.
+2. **Admite las terminaciones.** Un sustantivo lleva plural y artículo: :lx[diros], :lx[badjorlen]. Un verbo termina en :lx[-en]{piece} cuando es algo que haces (:lx[traverken]) y en :lx[-on]{piece} cuando pasa en la cabeza o en el corazón (:lx[penkon]).
+3. **Lo que puedes construir, lo construyes.** Cuando las partes existen, pégalas y no inventes una raíz nueva: :lx[pjørbadjor] es :lx[pjør] más :lx[badjor], :lx[husake] es :lx[husa] con :lx[-ke]{piece} detrás y :lx[diransa] es lo que tienes con un :lx[dir]. Cómo funciona eso está en [Formación de palabras](/learn/word-formation).
 
 ### 3. No está tomada tal cual
 

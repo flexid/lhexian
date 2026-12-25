@@ -10,33 +10,33 @@ description: 'A subordinate clause is an ordinary sentence with a conjunction in
 
 ## 1 · That-clauses with ke
 
-::phrase{lhx="Jo sabeto, ke tu kommas."}
+::phrase{lx="Jo sabeto, ke tu kommas."}
 I know that you are coming.
 ::
 
-::phrase{lhx="El desirar, ke hay pjør."}
+::phrase{lx="El desirar, ke hay pjør."}
 He (or she) says that there is beer.
 ::
 
 ## 2 · Who and which
 
-The relative pronoun is :lhx[ke] as well, for people and things, singular and plural.
+The relative pronoun is :lx[ke] as well, for people and things, singular and plural.
 
-::phrase{lhx="Dirlen, ke aki vonirar, meyn brormano dast."}
+::phrase{lx="Dirlen, ke aki vonirar, meyn brormano dast."}
 The friend who lives here is my brother.
 ::
 
-::phrase{lhx="Libokin, ke tu leeras, mojito."}
+::phrase{lx="Libokin, ke tu leeras, mojito."}
 The book you are reading is beautiful.
 ::
 
 ## 3 · Questions inside a sentence
 
-::phrase{lhx="Jo inta sabeto, kwar el vonirar."}
+::phrase{lx="Jo inta sabeto, kwar el vonirar."}
 I do not know where he (or she) lives.
 ::
 
-::phrase{lhx="¿Sabetas, alsi trenen kommar."}
+::phrase{lx="¿Sabetas, alsi trenen kommar."}
 Do you know whether the train is coming?
 ::
 
@@ -44,37 +44,37 @@ Do you know whether the train is coming?
 
 |  |  |
 | --- | --- |
-| :lhx[ke] | that; who, which; than |
-| :lhx[porke] | because |
-| :lhx[alsi] | if, whether |
-| :lhx[kwando] | when |
-| :lhx[mentra] | while |
-| :lhx[anteke] | before |
-| :lhx[nake] | after |
-| :lhx[tilke] | until |
-| :lhx[soke] | so that |
-| :lhx[aunke] | although |
-| :lhx[komo] | as, like |
-| :lhx[pos] | for, since |
-| :lhx[dunke] | so |
-| :lhx[i · ofo · mero] | and · or · but |
+| :lx[ke] | that; who, which; than |
+| :lx[porke] | because |
+| :lx[alsi] | if, whether |
+| :lx[kwando] | when |
+| :lx[mentra] | while |
+| :lx[anteke] | before |
+| :lx[nake] | after |
+| :lx[tilke] | until |
+| :lx[soke] | so that |
+| :lx[aunke] | although |
+| :lx[komo] | as, like |
+| :lx[pos] | for, since |
+| :lx[dunke] | so |
+| :lx[i · ofo · mero] | and · or · but |
 
 ## 5 · Clauses in practice
 
 |  |  |
 | --- | --- |
-| :lhx[Alsi hay renger, inta vagamos.] | If it rains, we are not going. |
-| :lhx[Nos esperamos, tilke tu kommas.] | We will wait until you come. |
-| :lhx[Aunke el musado, el traverkar.] | Although he is tired, he works. |
-| :lhx[Anteke tu vagas, ¡dreb un kofe.] | Have a coffee before you go! |
+| :lx[Alsi hay renger, inta vagamos.] | If it rains, we are not going. |
+| :lx[Nos esperamos, tilke tu kommas.] | We will wait until you come. |
+| :lx[Aunke el musado, el traverkar.] | Although he is tired, he works. |
+| :lx[Anteke tu vagas, ¡dreb un kofe.] | Have a coffee before you go! |
 
 ::lesson-card{title="No cases"}
-A noun or a pronoun has one form in Lhexian, whatever it does in the sentence: :lhx[jo] is ‘I’ and ‘me’, :lhx[tu] is ‘you’ whether you do it or have it done to you. Who does what you read from the order (who, what, verb) and from the ending: :lhx[Tu amo] is ‘I love you’, :lhx[Jo amas] is ‘you love me’. The receiver takes the postposition :lhx[-til]: :lhx[Jo tutil libokin daro], I give you this book.
+A noun or a pronoun has one form in Lhexian, whatever it does in the sentence: :lx[jo] is ‘I’ and ‘me’, :lx[tu] is ‘you’ whether you do it or have it done to you. Who does what you read from the order (who, what, verb) and from the ending: :lx[Tu amo] is ‘I love you’, :lx[Jo amas] is ‘you love me’. The receiver takes the postposition :lx[-til]: :lx[Jo tutil libokin daro], I give you this book.
 ::
 
 ## 6 · Comparing
 
 |  |  |
 | --- | --- |
-| :lhx[El tan grandot komo jo.] | He (or she) is as tall as I am. |
-| :lhx[Vinyolen menos duro ke pjørlen.] | The wine is less expensive than the beer. |
+| :lx[El tan grandot komo jo.] | He (or she) is as tall as I am. |
+| :lx[Vinyolen menos duro ke pjørlen.] | The wine is less expensive than the beer. |

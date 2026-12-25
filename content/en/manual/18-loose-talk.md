@@ -15,13 +15,13 @@ description: Not every conversation in Lhexia is about life and death; most are 
 
 |  |  |  |
 | --- | --- | --- |
-| Mateo | :lhx[¡Tje. Pjørlen nafkenzif.] | Hey! The beer is gone. |
-| Fenna | :lhx[¡Kutjabrol. ¿Alya.] | What a shit mess! Already? |
-| Mateo | :lhx[Joa. Inta meyn ankato.] | Yes. Not my problem. |
-| Fenna | :lhx[¡Tu klotudo. Tu zhoom ha drebado.] | You bastard! You drank all of it. |
-| Mateo | :lhx[Alya dade. ¡Lugilo. Morganya hay pjør.] | What is done is done. Easy now! Tomorrow there is beer. |
-| Fenna | :lhx[Mjerda mismo. ¡Dalee, vagenpifp.] | I could not care less. Come on, let's go! |
+| Mateo | :lx[¡Tje. Pjørlen nafkenzif.] | Hey! The beer is gone. |
+| Fenna | :lx[¡Kutjabrol. ¿Alya.] | What a shit mess! Already? |
+| Mateo | :lx[Joa. Inta meyn ankato.] | Yes. Not my problem. |
+| Fenna | :lx[¡Tu klotudo. Tu zhoom ha drebado.] | You bastard! You drank all of it. |
+| Mateo | :lx[Alya dade. ¡Lugilo. Morganya hay pjør.] | What is done is done. Easy now! Tomorrow there is beer. |
+| Fenna | :lx[Mjerda mismo. ¡Dalee, vagenpifp.] | I could not care less. Come on, let's go! |
 
 ::lesson-card{title="When do you say what?"}
-:lhx[¡Furt] you say when you give something up, :lhx[Alya dade] when it is past saving, and :lhx[Seffens, seffens] when you do mean to, only not today. Whoever uses all three in one sentence is elected mayor in Lhexia.
+:lx[¡Furt] you say when you give something up, :lx[Alya dade] when it is past saving, and :lx[Seffens, seffens] when you do mean to, only not today. Whoever uses all three in one sentence is elected mayor in Lhexia.
 ::

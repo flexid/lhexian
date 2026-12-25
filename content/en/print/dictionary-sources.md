@@ -13,7 +13,7 @@ description: "This dictionary has {entries} headwords. The headwords and their d
 ---
 rows:
   - [entries, headwords]
-  - [lhxWords, different Lhexian words]
+  - [lxWords, different Lhexian words]
   - [withGloss, headwords with a short definition]
   - [core, "core words, made by hand"]
   - [braid, braided words from two corners]

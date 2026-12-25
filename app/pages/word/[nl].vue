@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ARTICLES, PERSONS } from '#lhx'
+import { ARTICLES, PERSONS } from '#lx'
 import { issueFormUrl } from '#shared/contribute/forms'
 import { LOOKUP_LANGUAGES } from '#shared/lexicon/types'
 import type { LexiconEntry, Source } from '#shared/lexicon/types'
@@ -26,7 +26,7 @@ const { data, status } = await useAsyncData(
   async () => {
     const entry = await lexicon.entry(headword.value)
     if (!entry) return null
-    const [uses, sameForm] = await Promise.all([lexicon.uses(entry.nl), lexicon.headwordsOf(entry.lhx)])
+    const [uses, sameForm] = await Promise.all([lexicon.uses(entry.nl), lexicon.headwordsOf(entry.lx)])
     return {
       entry,
       uses,
@@ -51,13 +51,13 @@ const translations = computed(() =>
 /** How the word sounds, worked out from the rules. */
 const spoken = computed(() => {
   if (!entry.value) return undefined
-  return { respelling: grammar.respell(entry.value.lhx), ipa: grammar.ipa(entry.value.lhx) }
+  return { respelling: grammar.respell(entry.value.lx), ipa: grammar.ipa(entry.value.lx) }
 })
 
 /** Forms are listed for a single word; an expression of several words has none of its own. */
-const isSingleWord = computed(() => /^\p{L}+$/u.test(entry.value?.lhx ?? ''))
-const nounForms = computed(() => (entry.value?.pos === 'noun' && isSingleWord.value ? grammar.nounForms(entry.value.lhx) : undefined))
-const conjugation = computed(() => (entry.value?.pos === 'verb' && isSingleWord.value ? grammar.conjugate(entry.value.lhx) : undefined))
+const isSingleWord = computed(() => /^\p{L}+$/u.test(entry.value?.lx ?? ''))
+const nounForms = computed(() => (entry.value?.pos === 'noun' && isSingleWord.value ? grammar.nounForms(entry.value.lx) : undefined))
+const conjugation = computed(() => (entry.value?.pos === 'verb' && isSingleWord.value ? grammar.conjugate(entry.value.lx) : undefined))
 
 /** The file a contributor edits to change this word. */
 const SOURCE_FILES: Record<Source, string> = {
@@ -75,9 +75,9 @@ const improve = computed(() => {
   return {
     file,
     formUrl: issueFormUrl(repoUrl, 'improvement', {
-      title: `Improve: ${entry.value.nl} (${entry.value.lhx})`,
+      title: `Improve: ${entry.value.nl} (${entry.value.lx})`,
       headword: entry.value.nl,
-      lhx: entry.value.lhx,
+      lx: entry.value.lx,
     }),
     editUrl: `${repoUrl}/edit/main/${file}`,
   }
@@ -87,8 +87,8 @@ const improve = computed(() => {
 const proposeUrl = computed(() => issueFormUrl(repoUrl, 'newWord', { title: `New word: ${headword.value}`, headword: headword.value }))
 
 usePageHead(
-  () => (entry.value ? `${entry.value.lhx} · ${entry.value.nl}` : headword.value),
-  () => (entry.value ? t('word.description', { lhx: entry.value.lhx, nl: entry.value.nl }) : t('word.notFoundTitle', { word: headword.value })),
+  () => (entry.value ? `${entry.value.lx} · ${entry.value.nl}` : headword.value),
+  () => (entry.value ? t('word.description', { lx: entry.value.lx, nl: entry.value.nl }) : t('word.notFoundTitle', { word: headword.value })),
 )
 </script>
 
@@ -117,9 +117,9 @@ usePageHead(
           {{ t(`pos.${entry.pos}`) }} · {{ t(`kind.${entry.kind}`) }}
         </p>
         <h1 class="mt-2 text-5xl sm:text-6xl">
-          <LhxText class="font-bold">
-            {{ entry.lhx }}
-          </LhxText>
+          <LxText class="font-bold">
+            {{ entry.lx }}
+          </LxText>
         </h1>
         <p class="mt-3 text-xl">
           <span class="text-muted">{{ t('word.headword') }}</span>
@@ -141,16 +141,16 @@ usePageHead(
           <ListenButton
             v-if="entry.audio"
             :file="entry.audio"
-            :text="entry.lhx"
+            :text="entry.lx"
             class="self-center"
           />
           <NuxtLink
-            :to="{ path: localePath('/tools/pronunciation'), query: { text: entry.lhx } }"
+            :to="{ path: localePath('/tools/pronunciation'), query: { text: entry.lx } }"
             class="text-sm underline decoration-primary underline-offset-4"
           >{{ t('word.pronunciationHow') }}</NuxtLink>
         </p>
         <p
-          v-if="entry.lhx.startsWith('-')"
+          v-if="entry.lx.startsWith('-')"
           class="mt-3 text-toned"
         >
           {{ t('word.postposition') }}
@@ -261,8 +261,8 @@ usePageHead(
               >
                 {{ t('grammar.article.indefinite') }}
               </th>
-              <td><LhxText>{{ nounForms.indefinite }}</LhxText></td>
-              <td><LhxText>{{ nounForms.plural }}</LhxText></td>
+              <td><LxText>{{ nounForms.indefinite }}</LxText></td>
+              <td><LxText>{{ nounForms.plural }}</LxText></td>
             </tr>
             <tr
               v-for="article in ARTICLES"
@@ -275,8 +275,8 @@ usePageHead(
               >
                 {{ t(`grammar.article.${article}`) }}
               </th>
-              <td><LhxText>{{ nounForms.definite[article] }}</LhxText></td>
-              <td><LhxText>{{ nounForms.pluralDefinite[article] }}</LhxText></td>
+              <td><LxText>{{ nounForms.definite[article] }}</LxText></td>
+              <td><LxText>{{ nounForms.pluralDefinite[article] }}</LxText></td>
             </tr>
           </tbody>
         </table>
@@ -285,7 +285,7 @@ usePageHead(
           color="neutral"
           variant="outline"
           icon="i-lucide-link"
-          :to="{ path: localePath('/tools/noun-builder'), query: { word: entry.lhx } }"
+          :to="{ path: localePath('/tools/noun-builder'), query: { word: entry.lx } }"
           :label="t('word.formsNounMore')"
         />
       </section>
@@ -317,7 +317,7 @@ usePageHead(
               >
                 {{ t(`grammar.person.${person}`) }}
               </th>
-              <td><LhxText>{{ conjugation.present[person] }}</LhxText></td>
+              <td><LxText>{{ conjugation.present[person] }}</LxText></td>
             </tr>
             <tr class="border-b border-default">
               <th
@@ -326,7 +326,7 @@ usePageHead(
               >
                 {{ t('grammar.tense.past') }}
               </th>
-              <td><LhxText>{{ conjugation.past }}</LhxText></td>
+              <td><LxText>{{ conjugation.past }}</LxText></td>
             </tr>
             <tr class="border-b border-default">
               <th
@@ -335,7 +335,7 @@ usePageHead(
               >
                 {{ t('grammar.tense.perfect') }}
               </th>
-              <td><LhxText>{{ conjugation.perfect }}</LhxText></td>
+              <td><LxText>{{ conjugation.perfect }}</LxText></td>
             </tr>
           </tbody>
         </table>
@@ -344,7 +344,7 @@ usePageHead(
           color="neutral"
           variant="outline"
           icon="i-lucide-table"
-          :to="{ path: localePath('/tools/conjugator'), query: { verb: entry.lhx } }"
+          :to="{ path: localePath('/tools/conjugator'), query: { verb: entry.lx } }"
           :label="t('word.formsVerbMore')"
         />
       </section>
@@ -462,7 +462,7 @@ usePageHead(
               class="flex items-baseline justify-between gap-3 py-1.5 hover:bg-elevated"
             >
               <span lang="nl">{{ word.nl }}</span>
-              <LhxText>{{ word.lhx }}</LhxText>
+              <LxText>{{ word.lx }}</LxText>
             </NuxtLink>
           </li>
         </ul>

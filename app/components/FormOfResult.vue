@@ -20,9 +20,9 @@ const localePath = useLocalePath()
       class="text-sm text-toned"
     >
       <template #form>
-        <LhxText class="font-semibold text-highlighted">
+        <LxText class="font-semibold text-highlighted">
           {{ form }}
-        </LhxText>
+        </LxText>
       </template>
     </i18n-t>
     <ul class="mt-1">
@@ -34,7 +34,7 @@ const localePath = useLocalePath()
           :to="localePath(wordPath(headword.nl))"
           class="flex flex-wrap items-baseline gap-x-4 gap-y-1 py-1 hover:underline focus-visible:outline-2 focus-visible:outline-primary"
         >
-          <LhxText class="text-xl">{{ reading.lemma }}</LhxText>
+          <LxText class="text-xl">{{ reading.lemma }}</LxText>
           <span lang="nl">{{ headword.nl }}</span>
           <span class="text-sm text-muted">{{ t(`pos.${headword.pos}`) }}</span>
         </NuxtLink>

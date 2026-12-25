@@ -12,11 +12,11 @@ This is the whole yardstick. There is no second list. A contribution that follow
 ### 1. A word follows the spelling
 
 - Lhexian does not use the letters c, q and x.
-- A w only comes after a k (:lhx[kwek]) and in a handful of words from nearby (:lhx[awel]).
-- The :lhx[ø]{piece} only lives in :lhx[pjør]. Elsewhere you write eu: :lhx[pyeur].
-- A y stands in a diphthong (:lhx[nay], :lhx[deyne]) and after l, n and p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). Everywhere else it is a j: :lhx[jo], :lhx[badjor].
-- Before an r you write ei and not ey: :lhx[eirbizzem].
-- A question or an exclamation gets one mark, in front and upside down, and ends with a plain full stop: :lhx[¿Kwomo stas.] :lhx[¡Hallo.]
+- A w only comes after a k (:lx[kwek]) and in a handful of words from nearby (:lx[awel]).
+- The :lx[ø]{piece} only lives in :lx[pjør]. Elsewhere you write eu: :lx[pyeur].
+- A y stands in a diphthong (:lx[nay], :lx[deyne]) and after l, n and p (:lx[alyer], :lx[banyo], :lx[pyeur]). Everywhere else it is a j: :lx[jo], :lx[badjor].
+- Before an r you write ei and not ey: :lx[eirbizzem].
+- A question or an exclamation gets one mark, in front and upside down, and ends with a plain full stop: :lx[¿Kwomo stas.] :lx[¡Hallo.]
 
 The full explanation is in [Sound and spelling](/learn/sound-and-spelling). The automatic check knows these rules too, and it is less forgiving than the lesson.
 
@@ -24,9 +24,9 @@ The full explanation is in [Sound and spelling](/learn/sound-and-spelling). The 
 
 Three rules of thumb:
 
-1. **You can read it aloud.** Whoever knows [Sound and spelling](/learn/sound-and-spelling) pronounces your word without you standing next to it: :lhx[badjor] is :pron[BA-djor] and :lhx[badjorlen] is :pron[ba-DJOR-len]. A word that needs instructions is not finished.
-2. **It takes the endings.** A noun carries a plural and an article: :lhx[diros], :lhx[badjorlen]. A verb ends in :lhx[-en]{piece} when it is something you do (:lhx[traverken]) and in :lhx[-on]{piece} when it happens in the head or the heart (:lhx[penkon]).
-3. **What you can build, you build.** When the parts exist, glue them together and do not make up a new root: :lhx[pjørbadjor] is :lhx[pjør] plus :lhx[badjor], :lhx[husake] is :lhx[husa] with :lhx[-ke]{piece} behind it and :lhx[diransa] is what you have with a :lhx[dir]. How that works is in [Word formation](/learn/word-formation).
+1. **You can read it aloud.** Whoever knows [Sound and spelling](/learn/sound-and-spelling) pronounces your word without you standing next to it: :lx[badjor] is :pron[BA-djor] and :lx[badjorlen] is :pron[ba-DJOR-len]. A word that needs instructions is not finished.
+2. **It takes the endings.** A noun carries a plural and an article: :lx[diros], :lx[badjorlen]. A verb ends in :lx[-en]{piece} when it is something you do (:lx[traverken]) and in :lx[-on]{piece} when it happens in the head or the heart (:lx[penkon]).
+3. **What you can build, you build.** When the parts exist, glue them together and do not make up a new root: :lx[pjørbadjor] is :lx[pjør] plus :lx[badjor], :lx[husake] is :lx[husa] with :lx[-ke]{piece} behind it and :lx[diransa] is what you have with a :lx[dir]. How that works is in [Word formation](/learn/word-formation).
 
 ### 3. It is not taken over
 

@@ -12,7 +12,7 @@ description: 'Lhexian nouns have no gender. What they do have: an article that s
 
 ::word-grid
 ---
-first: lhx
+first: lx
 items:
   - ["un badjor", "a glass"]
   - ["badjorlen", "the glass"]
@@ -21,10 +21,10 @@ items:
 ---
 ::
 
-Only ‘a’ stands on its own before the word: :lhx[un]. The rest hangs on to it, and the vowel tells how far away something is: :lhx[-en] is neutral, :lhx[-in] is close, :lhx[-an] is further off.
+Only ‘a’ stands on its own before the word: :lx[un]. The rest hangs on to it, and the vowel tells how far away something is: :lx[-en] is neutral, :lx[-in] is close, :lx[-an] is further off.
 
 ::lesson-card{title="Memory aid"}
-Listen to the vowel: th**i**s goes with :lhx[-in], th**a**t goes with :lhx[-an].
+Listen to the vowel: th**i**s goes with :lx[-in], th**a**t goes with :lx[-an].
 ::
 
 ## The l-rule
@@ -33,27 +33,27 @@ When the word ends in a vowel or in r, an **l** slides in between. After any oth
 
 | Word | Meaning | the | this | that |
 | --- | --- | --- | --- | --- |
-| :lhx[nako] | night | :lhx[nakolen] | :lhx[nakolin] | :lhx[nakolan] |
-| :lhx[kwek] | morning | :lhx[kweken] | :lhx[kwekin] | :lhx[kwekan] |
-| :lhx[dir] | friend | :lhx[dirlen] | :lhx[dirlin] | :lhx[dirlan] |
-| :lhx[per] | moment | :lhx[perlen] | :lhx[perlin] | :lhx[perlan] |
-| :lhx[husa] | house | :lhx[husalen] | :lhx[husalin] | :lhx[husalan] |
-| :lhx[banyo] | toilet | :lhx[banyolen] | :lhx[banyolin] | :lhx[banyolan] |
+| :lx[nako] | night | :lx[nakolen] | :lx[nakolin] | :lx[nakolan] |
+| :lx[kwek] | morning | :lx[kweken] | :lx[kwekin] | :lx[kwekan] |
+| :lx[dir] | friend | :lx[dirlen] | :lx[dirlin] | :lx[dirlan] |
+| :lx[per] | moment | :lx[perlen] | :lx[perlin] | :lx[perlan] |
+| :lx[husa] | house | :lx[husalen] | :lx[husalin] | :lx[husalan] |
+| :lx[banyo] | toilet | :lx[banyolen] | :lx[banyolin] | :lx[banyolan] |
 
 ## Plural
 
-After a consonant comes :lhx[-os], after a vowel :lhx[-s]. The article follows after that.
+After a consonant comes :lx[-os], after a vowel :lx[-s]. The article follows after that.
 
 |  |  |
 | --- | --- |
-| :lhx[diros] | friends |
-| :lhx[dirosen] | the friends |
-| :lhx[husas] | houses |
-| :lhx[husasin] | these houses |
+| :lx[diros] | friends |
+| :lx[dirosen] | the friends |
+| :lx[husas] | houses |
+| :lx[husasin] | these houses |
 
 ## People
 
-Whoever wants to can make a person female with :lhx[-a]: :lhx[dir] is a friend, :lhx[dira] is a friend who is a woman. It is not compulsory, and beyond that no word has a gender.
+Whoever wants to can make a person female with :lx[-a]: :lx[dir] is a friend, :lx[dira] is a friend who is a woman. It is not compulsory, and beyond that no word has a gender.
 
 ## The chain
 
