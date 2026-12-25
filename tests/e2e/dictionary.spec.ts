@@ -75,6 +75,10 @@ test.describe('dictionary', () => {
     await page.goto('/nl/dictionary?q=zzzqqqxxx')
     await expect(page.getByText('Niets gevonden')).toBeVisible()
     await expect(page.getByText(/dan mag je het toevoegen/)).toBeVisible()
+
+    // The form opens with the word that was not found as its headword.
+    const form = new URL((await page.getByRole('link', { name: 'Stel dit woord voor' }).getAttribute('href'))!)
+    expect(Object.fromEntries(form.searchParams)).toEqual({ template: 'new-word.yml', title: 'New word: zzzqqqxxx', headword: 'zzzqqqxxx' })
   })
 
   test('is accessible with results on screen', async ({ page }) => {

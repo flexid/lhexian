@@ -74,13 +74,27 @@ test.describe('word page', () => {
   test('offers a way to improve the word', async ({ page }) => {
     await page.goto('/nl/word/aardappel')
     await expect(page.getByRole('link', { name: 'Bewerk het bestand' })).toHaveAttribute('href', /\/edit\/main\/language\/lexicon\/core\.yaml$/)
-    await expect(page.getByRole('link', { name: 'Meld een probleem' })).toHaveAttribute('href', /issues\/new\?title=/)
+
+    // The form opens with the word filled in.
+    const form = new URL((await page.getByRole('link', { name: 'Stel een verbetering voor' }).getAttribute('href'))!)
+    expect(form.pathname).toMatch(/\/issues\/new$/)
+    expect(Object.fromEntries(form.searchParams)).toEqual({
+      template: 'improvement.yml',
+      title: 'Improve: aardappel (errepel)',
+      headword: 'aardappel',
+      lhx: 'errepel',
+    })
+
+    await page.getByRole('link', { name: 'Lees eerst de richtlijnen.' }).click()
+    await expect(page).toHaveURL(/\/nl\/contribute#guidelines$/)
+    await expect(page.getByRole('heading', { level: 2, name: 'De richtlijnen' })).toBeInViewport()
   })
 
   test('says so when a word does not exist and offers a search', async ({ page }) => {
     await page.goto('/nl/word/ditwoordbestaatniet')
     await expect(page.getByRole('heading', { level: 1 })).toContainText('staat niet in het woordenboek')
     await expect(page.getByRole('link', { name: /Zoek naar/ })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Stel dit woord voor' })).toHaveAttribute('href', /template=new-word\.yml.*headword=ditwoordbestaatniet/)
   })
 
   test('is accessible', async ({ page }) => {

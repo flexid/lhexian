@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { issueFormUrl } from '#shared/contribute/forms'
 import { SEARCH_LANGUAGES } from '#shared/lexicon/types'
 import type { LookupLanguage, SearchLanguage } from '#shared/lexicon/types'
 
@@ -11,6 +12,7 @@ const route = useRoute()
 const router = useRouter()
 const { languageName, sortByName } = useLanguageNames()
 const lexicon = useLexicon()
+const { repoUrl } = useRuntimeConfig().public
 
 const defaultLanguage = useDefaultSearchLanguage()
 
@@ -50,6 +52,11 @@ const coverage = computed(() => {
 })
 
 const hasQuery = computed(() => query.value.trim() !== '')
+
+/** The form that proposes a word, opened when a search finds nothing. A Dutch query is filled in as the headword. */
+const proposeUrl = computed(() => issueFormUrl(repoUrl, 'newWord', language.value === 'nl'
+  ? { title: `New word: ${query.value.trim()}`, headword: query.value.trim() }
+  : { title: `New word: ${query.value.trim()}`, meaning: query.value.trim() }))
 
 useHead({ title: () => t('dictionary.title') })
 useSeoMeta({ description: () => t('dictionary.description') })
@@ -168,6 +175,15 @@ useSeoMeta({ description: () => t('dictionary.description') })
         <p class="mt-1 text-toned">
           {{ t('dictionary.missingWord') }}
         </p>
+        <UButton
+          class="mt-3"
+          :to="proposeUrl"
+          target="_blank"
+          color="neutral"
+          variant="outline"
+          icon="i-lucide-plus"
+          :label="t('search.propose')"
+        />
       </div>
 
       <div

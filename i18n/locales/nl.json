@@ -61,7 +61,8 @@
     "count": "Geen resultaten | Eén resultaat | {count} resultaten",
     "formOf": "{form} is een vorm van",
     "baseWords": "Grondwoord",
-    "baseOf": "grondwoord van {form}"
+    "baseOf": "grondwoord van {form}",
+    "propose": "Stel dit woord voor"
   },
   "dictionary": {
     "kicker": "Opzoeken",
@@ -97,9 +98,10 @@
     "showMore": "Toon er nog {count}",
     "usesCapped": "Je ziet de eerste {shown} van {count}.",
     "improveTitle": "Verbeter dit woord",
-    "improveText": "Vind je dat het anders moet? Het woord staat in {file}. Pas de regel aan en open een pull request, of zeg gewoon wat er mis is.",
+    "improveText": "Vind je dat het anders moet? Zeg wat er mis is; een account bij GitHub volstaat. Wie git kent, past de regel zelf aan: het woord staat in {file}.",
+    "improveForm": "Stel een verbetering voor",
     "improveEdit": "Bewerk het bestand",
-    "improveIssue": "Meld een probleem",
+    "improveGuidelines": "Lees eerst de richtlijnen.",
     "notFoundTitle": "‘{word}’ staat niet in het woordenboek",
     "notFoundText": "Nog niet, tenminste. De taal is niet af: een ontbrekend woord is een uitnodiging.",
     "notFoundSearch": "Zoek naar ‘{word}’",

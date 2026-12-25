@@ -60,7 +60,8 @@
     "count": "No results | One result | {count} results",
     "formOf": "{form} is a form of",
     "baseWords": "Base word",
-    "baseOf": "base word of {form}"
+    "baseOf": "base word of {form}",
+    "propose": "Propose this word"
   },
   "dictionary": {
     "kicker": "Look up",
@@ -96,9 +97,10 @@
     "showMore": "Show {count} more",
     "usesCapped": "Showing the first {shown} of {count}.",
     "improveTitle": "Improve this word",
-    "improveText": "Think it should be different? The word lives in {file}. Change the line and open a pull request, or simply tell us what is wrong.",
+    "improveText": "Think it should be different? Say what is wrong; a GitHub account is all you need. If you know git, change the line yourself: the word lives in {file}.",
+    "improveForm": "Propose an improvement",
     "improveEdit": "Edit the file",
-    "improveIssue": "Report a problem",
+    "improveGuidelines": "Read the guidelines first.",
     "notFoundTitle": "“{word}” is not in the dictionary",
     "notFoundText": "Not yet, at least. The language is not finished: a missing word is an invitation.",
     "notFoundSearch": "Search for “{word}”",

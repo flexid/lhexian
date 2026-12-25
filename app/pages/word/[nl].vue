@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ARTICLES, PERSONS } from '#lhx'
+import { issueFormUrl } from '#shared/contribute/forms'
 import { LOOKUP_LANGUAGES } from '#shared/lexicon/types'
 import type { LexiconEntry, Source } from '#shared/lexicon/types'
 
@@ -67,25 +68,23 @@ const SOURCE_FILES: Record<Source, string> = {
   generated: 'language/lexicon/overrides.yaml',
 }
 
-/** "Improve this word": the file to edit on GitHub, and an issue with the word filled in for who prefers that. */
+/** "Improve this word": the form with the word filled in, and the file to edit on GitHub for who knows git. */
 const improve = computed(() => {
   if (!entry.value) return undefined
   const file = SOURCE_FILES[entry.value.source]
-  const title = `Improve: ${entry.value.nl} (${entry.value.lhx})`
-  const body = [
-    `Dutch headword: ${entry.value.nl}`,
-    `Lhexian now: ${entry.value.lhx}`,
-    `Word class: ${entry.value.pos}`,
-    '',
-    'What should change, and why?',
-    '',
-  ].join('\n')
   return {
     file,
+    formUrl: issueFormUrl(repoUrl, 'improvement', {
+      title: `Improve: ${entry.value.nl} (${entry.value.lhx})`,
+      headword: entry.value.nl,
+      lhx: entry.value.lhx,
+    }),
     editUrl: `${repoUrl}/edit/main/${file}`,
-    issueUrl: `${repoUrl}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
   }
 })
+
+/** The form that proposes a word, with the word that was not found filled in. */
+const proposeUrl = computed(() => issueFormUrl(repoUrl, 'newWord', { title: `New word: ${headword.value}`, headword: headword.value }))
 
 useHead({
   title: () => (entry.value ? `${entry.value.lhx} · ${entry.value.nl}` : headword.value),
@@ -484,21 +483,27 @@ useSeoMeta({
         </h2>
         <p class="mt-2 text-toned">
           {{ t('word.improveText', { file: improve.file }) }}
+          <ULink
+            :to="{ path: localePath('/contribute'), hash: '#guidelines' }"
+            class="font-medium text-highlighted underline"
+          >
+            {{ t('word.improveGuidelines') }}
+          </ULink>
         </p>
         <div class="mt-4 flex flex-wrap gap-3">
           <UButton
-            :to="improve.editUrl"
+            :to="improve.formUrl"
             target="_blank"
-            icon="i-lucide-pencil"
-            :label="t('word.improveEdit')"
+            icon="i-lucide-message-square"
+            :label="t('word.improveForm')"
           />
           <UButton
-            :to="improve.issueUrl"
+            :to="improve.editUrl"
             target="_blank"
             color="neutral"
             variant="outline"
-            icon="i-lucide-message-square"
-            :label="t('word.improveIssue')"
+            icon="i-lucide-pencil"
+            :label="t('word.improveEdit')"
           />
         </div>
       </section>
@@ -514,12 +519,21 @@ useSeoMeta({
       <p class="mt-2 text-toned">
         {{ t('word.notFoundText') }}
       </p>
-      <UButton
-        class="mt-4"
-        :to="{ path: localePath('/dictionary'), query: { q: headword } }"
-        icon="i-lucide-search"
-        :label="t('word.notFoundSearch', { word: headword })"
-      />
+      <div class="mt-4 flex flex-wrap gap-3">
+        <UButton
+          :to="{ path: localePath('/dictionary'), query: { q: headword } }"
+          icon="i-lucide-search"
+          :label="t('word.notFoundSearch', { word: headword })"
+        />
+        <UButton
+          :to="proposeUrl"
+          target="_blank"
+          color="neutral"
+          variant="outline"
+          icon="i-lucide-plus"
+          :label="t('search.propose')"
+        />
+      </div>
     </div>
   </UContainer>
 </template>
