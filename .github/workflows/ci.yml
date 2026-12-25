@@ -1,8 +1,7 @@
 name: CI
 
+# Checks every pull request. A merge to main runs the same checks as the first step of the deploy.
 on:
-  push:
-    branches: [main]
   pull_request:
 
 permissions:
@@ -15,7 +14,6 @@ concurrency:
 jobs:
   commits:
     name: Commit messages
-    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -46,12 +44,7 @@ jobs:
       - run: pnpm test
       - name: Validate the language files
         run: node scripts/validate-lexicon.ts
-      - name: Secrecy check
-        # Pull requests are checked by the separate "Secrecy" workflow, which can read the secret for forks too.
-        if: github.event_name == 'push'
-        run: pnpm check:secrecy --require
-        env:
-          SECRECY_PATTERNS: ${{ secrets.SECRECY_PATTERNS }}
+      # The secrecy check runs in the separate "Secrecy" workflow, which can read the secret for forks too.
       - name: Build the static site
         run: pnpm generate
       - name: Install the browser for the end-to-end tests

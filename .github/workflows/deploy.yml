@@ -1,0 +1,86 @@
+name: Deploy
+
+# Every merge to main builds the site and the PDFs from the same state of the language, in this order:
+# checks → lexicon → PDFs → static site → tests against that site → publication.
+# A failure anywhere stops the run, so a site never goes out with PDFs of another version.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Deploys never overlap; a newer merge waits for the one that is running.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Check, build the PDFs and the site
+    runs-on: ubuntu-latest
+    env:
+      # The address in the PDFs and in the links of the site. Without the variable the default is used.
+      NUXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      # 1. Checks
+      - run: pnpm lint
+      - run: pnpm typecheck
+      - run: pnpm test
+      - name: Validate the language files
+        run: node scripts/validate-lexicon.ts
+      - name: Secrecy check
+        run: pnpm check:secrecy --require
+        env:
+          SECRECY_PATTERNS: ${{ secrets.SECRECY_PATTERNS }}
+
+      # 2. Lexicon
+      - name: Build the search files of the dictionary
+        run: pnpm lexicon:build
+
+      # 3. PDFs. The build skips itself when nothing it reads has changed, so the files of the last
+      #    deploy are kept between runs; it checks their fingerprint itself before it trusts them.
+      - name: Restore the PDFs of the last deploy
+        uses: actions/cache@v6
+        with:
+          path: public/downloads
+          key: pdf-${{ hashFiles('language/**', 'content/**', 'tools/pdf/**', 'shared/**', 'packages/lhx/src/**', 'app/**', 'i18n/**', 'modules/**', 'nuxt.config.ts', 'content.config.ts', 'pnpm-lock.yaml') }}
+      - name: Install the browser that prints the manual and runs the tests
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Build the PDFs
+        run: pnpm build:pdf
+
+      # 4. Static site. The build fails when the PDFs are missing or older than the sources.
+      - name: Build the static site
+        run: pnpm generate
+        env:
+          LHX_REQUIRE_PDFS: '1'
+
+      # 5. Tests against exactly what will be published
+      - name: End-to-end tests against the static site
+        run: pnpm test:e2e
+      - name: Keep the test report when a test fails
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
+
+      # 6. Publication. The static site is kept as an artifact; the step that sends it to the host is
+      #    added here once the host is chosen.
+      - name: Keep the static site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: .output/public
+          retention-days: 14
