@@ -22,6 +22,8 @@ export default defineNuxtModule({
     execFileSync(process.execPath, ['scripts/build-lexicon.ts'], { cwd: rootDir, stdio: 'inherit' })
 
     if (nuxt.options.dev) return
+    // The PDF build renders the print pages and no word pages.
+    if (process.env.LHX_PRINT_ONLY === '1') return
 
     const listPath = join(rootDir, 'public/_lexicon/prerender.json')
     if (!existsSync(listPath)) return

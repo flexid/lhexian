@@ -10,10 +10,19 @@ const repoUrl = (process.env.NUXT_PUBLIC_REPO_URL || 'https://github.com/flexid/
 // The version of the language (not of the site), shown in the footer and in the PDFs.
 const languageVersion = readFileSync(new URL('./language/VERSION', import.meta.url), 'utf8').trim()
 
-// The interface languages that have a manual of their own, in `content/<code>/manual/`.
-const manualLocales = interfaceLocales
+/** The interface languages that have a folder of their own in `content/<code>/`. */
+const localesWith = (folder: string) => interfaceLocales
   .map(locale => locale.code)
-  .filter(code => existsSync(new URL(`./content/${code}/manual`, import.meta.url)))
+  .filter(code => existsSync(new URL(`./content/${code}/${folder}`, import.meta.url)))
+
+// The languages with a manual of their own, and those with the extra pages of the PDFs.
+const manualLocales = localesWith('manual')
+const printLocales = localesWith('print')
+
+// The pages the PDFs are printed from. `pnpm build:pdf` builds only these, into a folder of its own.
+const printRoutes = printLocales.flatMap(code => [`/${code}/print/manual`, `/${code}/print/dictionary`])
+const isPrintRoute = /^\/[^/]+\/print(\/|$)/
+const printOnly = process.env.LHX_PRINT_ONLY === '1'
 
 export default defineNuxtConfig({
   modules: ['@nuxt/eslint', '@nuxt/ui', '@nuxtjs/i18n', '@nuxt/content'],
@@ -40,6 +49,9 @@ export default defineNuxtConfig({
       repoUrl,
       languageVersion,
       manualLocales,
+      printLocales,
+      // The day of the build, shown in the colophon of the PDFs.
+      buildDate: process.env.LHX_BUILD_DATE || new Date().toISOString().slice(0, 10),
     },
   },
 
@@ -51,11 +63,12 @@ export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
 
   nitro: {
-    prerender: {
-      // Static first: every page is rendered at build time.
-      crawlLinks: true,
-      routes: ['/'],
-    },
+    // Static first: every page is rendered at build time, except the print pages: those are rendered by
+    // the PDF build, which renders nothing else.
+    prerender: printOnly
+      ? { crawlLinks: false, routes: printRoutes, ignore: [(route: string) => !isPrintRoute.test(route) && !route.startsWith('/_') && !route.startsWith('/__')] }
+      : { crawlLinks: true, routes: ['/'], ignore: [isPrintRoute] },
+    ...(printOnly ? { output: { dir: '.output-print' } } : {}),
   },
 
   typescript: {

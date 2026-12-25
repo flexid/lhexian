@@ -4,6 +4,22 @@ import { fallbackLocale } from '~~/i18n/locales'
 /** The language the manual was first written in: the last resort when a lesson has no translation. */
 const MANUAL_SOURCE_LOCALE = 'nl'
 
+/** The collections that hold a manual, one per language. */
+type ManualCollection = Extract<keyof Collections, `manual_${string}`>
+/** The collections that hold the pages of the PDFs that are not lessons. */
+type PrintCollection = Extract<keyof Collections, `print_${string}`>
+
+/** A page that only exists in the PDFs: a cover, the word list, the colophon. */
+export type PrintPage = Collections[PrintCollection]
+
+/**
+ * The languages to look in for a piece of content, in order: the language of the visitor, then the fallback
+ * language, then the language the manual was written in. Only languages that have the content are kept.
+ */
+function contentChain(locale: string, available: string[]): string[] {
+  return [...new Set([locale, fallbackLocale, MANUAL_SOURCE_LOCALE])].filter(code => available.includes(code))
+}
+
 /** What the overviews and the links between lessons need to know of a lesson. */
 export interface LessonSummary {
   slug: string
@@ -18,16 +34,11 @@ export interface LessonSummary {
 
 const SUMMARY_FIELDS = ['slug', 'title', 'description', 'order', 'lang', 'chapter', 'warning'] as const
 
-/**
- * The manuals to look in, in order: the language of the visitor, then the fallback language, then the
- * language the manual was written in. Only languages that have a manual are kept.
- */
-function useManualChain(): ComputedRef<(keyof Collections)[]> {
+/** The manuals to look in, in order. */
+function useManualChain(): ComputedRef<ManualCollection[]> {
   const { locale } = useI18n()
   const { manualLocales } = useRuntimeConfig().public
-  return computed(() => [...new Set([locale.value, fallbackLocale, MANUAL_SOURCE_LOCALE])]
-    .filter(code => manualLocales.includes(code))
-    .map(code => `manual_${code}` as keyof Collections))
+  return computed(() => contentChain(locale.value, manualLocales).map(code => `manual_${code}` as ManualCollection))
 }
 
 /**
@@ -62,4 +73,34 @@ export function useLesson(slug: MaybeRefOrGetter<string>) {
     }
     return null
   })
+}
+
+/** Every lesson in full, in order: the whole manual at once, for the PDF. */
+export function useManual() {
+  const { locale } = useI18n()
+  const chain = useManualChain()
+
+  return useAsyncData(() => `manual-${locale.value}`, async () => {
+    const bySlug = new Map<string, Collections[ManualCollection]>()
+    for (const collection of chain.value) {
+      for (const lesson of await queryCollection(collection).all()) {
+        if (!bySlug.has(lesson.slug)) bySlug.set(lesson.slug, lesson)
+      }
+    }
+    return [...bySlug.values()].sort((a, b) => a.order - b.order)
+  }, { default: () => [] })
+}
+
+/** The pages of the PDFs that are not lessons, by slug. */
+export function usePrintPages() {
+  const { locale } = useI18n()
+  const { printLocales } = useRuntimeConfig().public
+
+  return useAsyncData(() => `print-pages-${locale.value}`, async () => {
+    const bySlug: Record<string, PrintPage> = {}
+    for (const code of contentChain(locale.value, printLocales)) {
+      for (const page of await queryCollection(`print_${code}` as PrintCollection).all()) bySlug[page.slug] ??= page
+    }
+    return bySlug
+  }, { default: () => ({} as Record<string, PrintPage>) })
 }
