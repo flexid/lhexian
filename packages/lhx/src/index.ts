@@ -2,8 +2,9 @@
  * lhx: the grammar of Lhexian as plain functions.
  *
  * Pure TypeScript without a framework and without file access. Hand it the parsed `rules.yaml` and it
- * conjugates verbs, builds nouns, counts, reads the clock and says how words sound.
+ * conjugates verbs, builds nouns, counts, reads the clock, takes words apart and says how they sound.
  */
+import { analyse, tokenise } from './analyse.ts'
 import { buildNoun, needsLink, nounForms } from './nouns.ts'
 import type { NounOptions } from './nouns.ts'
 import { clock, numberToWords, ordinal, ordinalToNumber, wordsToNumber } from './numbers.ts'
@@ -16,6 +17,7 @@ export type { Article, Grapheme, Person, Postposition, Pronoun, Rules, Tense, Ve
 export type { Conjugation } from './verbs.ts'
 export type { BuiltNoun, NounForms, NounOptions, NounPart, NounPartRole } from './nouns.ts'
 export type { Pronunciation } from './pronunciation.ts'
+export type { Analysis, AnalysisPart, FunctionCategory, LemmaKind, PartRole, Token } from './analyse.ts'
 export { LARGEST_REGULAR_NUMBER } from './numbers.ts'
 
 /** Binds every function to one set of rules. */
@@ -36,6 +38,8 @@ export function createGrammar(rules: Rules) {
     pronounce: (word: string) => pronounce(rules, word),
     respell: (phrase: string) => respellPhrase(rules, phrase),
     ipa: (phrase: string) => ipaPhrase(rules, phrase),
+    analyse: (word: string) => analyse(rules, word),
+    tokenise,
   }
 }
 
