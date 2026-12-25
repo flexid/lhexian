@@ -103,7 +103,9 @@ explains it.
 A lesson that shows a piece of a word on its own (a letter, a beginning, an ending) marks it as
 `:lhx[ø]{piece}`; it looks the same, and the check does not take it for a word.
 
-When nothing it reads has changed, the build keeps the files it made last time. The PDFs are in Dutch for now.
+When nothing it reads has changed, the build keeps the files it made last time. There is an edition of the PDFs for
+every language that has the pages for it in `content/<code>/print/`: English and Dutch for now. The dictionary in
+them goes from Dutch to Lhexian in both.
 
 ## Deployment
 

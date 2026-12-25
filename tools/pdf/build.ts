@@ -4,27 +4,30 @@
  *   - the manual: the lessons, printed from the print pages of the site with a headless browser;
  *   - the dictionary: a few pages printed the same way, followed by every entry, drawn directly;
  *   - the two in one, with page numbers that run on;
- *   - manifest.json: version, date, pages and size of each file, for the downloads page.
+ *   - a manifest per language: version, date, pages and size of each file, for the downloads page.
  *
- * Usage: node tools/pdf/build.ts [--force] [--accept-pages] [--locale nl]
+ * Usage: node tools/pdf/build.ts [--force] [--accept-pages] [--locale en]   (without --locale: every language)
  *
  * The build is skipped when nothing it reads has changed since the last run (--force builds anyway).
  * It fails, and leaves the previous files alone, when a page overflows, when a Lhexian word in the pages
  * is unknown, or when the number of pages differs from `page-counts.json` (--accept-pages records the
  * new numbers; commit that file with the change that explains them).
  */
-import { execFileSync, spawn } from 'node:child_process'
-import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { execFileSync, spawn, spawnSync } from 'node:child_process'
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:net'
 import { join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { chromium } from '@playwright/test'
 import type { Browser } from '@playwright/test'
 import { PDFDocument } from 'pdf-lib'
 import { parse } from 'yaml'
 import { z } from 'zod'
+import { fallbackLocale } from '../../i18n/locales.ts'
 import { createGrammar, readRules } from '../../packages/lhx/src/index.ts'
 import { mergeLexicon } from '../../scripts/lexicon/merge.ts'
 import { loadSources } from '../../scripts/lexicon/sources.ts'
+import { manifestFile } from '../../shared/downloads/types.ts'
 import type { DownloadKind, DownloadsManifest } from '../../shared/downloads/types.ts'
 import { createLexicon } from '../../shared/lexicon/search.ts'
 import { writeDictionary } from './dictionary-pdf.ts'
@@ -49,12 +52,37 @@ const args = process.argv.slice(2)
 const option = (name: string, fallback: string) => (args.includes(name) ? args[args.indexOf(name) + 1] ?? fallback : fallback)
 const force = args.includes('--force')
 const acceptPages = args.includes('--accept-pages')
-const locale = option('--locale', 'nl')
+/** The languages that have pages for the PDFs: every folder `content/<code>/print/` with a list of editions. */
+const printLocales = readdirSync(join(root, 'content'))
+  .filter(code => existsSync(join(root, 'content', code, 'print/editions.yaml')))
+  .sort()
+
+// Without a language the build makes every edition, one after the other, each as a run of its own.
+if (!args.includes('--locale')) {
+  for (const code of printLocales) {
+    const run = spawnSync(process.execPath, [fileURLToPath(import.meta.url), ...args, '--locale', code], { cwd: root, stdio: 'inherit' })
+    if (run.status !== 0) process.exit(run.status ?? 1)
+  }
+  // What no edition names any more (a file under an older name) would otherwise be published for ever.
+  const folder = join(root, 'public/downloads')
+  const current = new Set(printLocales.flatMap((code) => {
+    const manifest = JSON.parse(readFileSync(join(folder, manifestFile(code)), 'utf8')) as DownloadsManifest
+    return [manifestFile(code), ...manifest.files.map(file => file.file)]
+  }))
+  for (const name of readdirSync(folder)) {
+    if (!current.has(name)) {
+      rmSync(join(folder, name), { recursive: true })
+      console.log(`[pdf] removed ${name}: no edition lists it`)
+    }
+  }
+  process.exit(0)
+}
+const locale = option('--locale', fallbackLocale)
 
 const downloads = join(root, 'public/downloads')
 const work = join(root, '.output-print/pdf')
 const baselinePath = join(root, PAGE_COUNTS)
-const manifestPath = join(downloads, 'manifest.json')
+const manifestPath = join(downloads, manifestFile(locale))
 
 const version = readFileSync(join(root, 'language/VERSION'), 'utf8').trim()
 const editions = editionsSchema.parse(parse(readFileSync(join(root, `content/${locale}/print/editions.yaml`), 'utf8')))

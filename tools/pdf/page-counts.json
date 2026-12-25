@@ -1,7 +1,12 @@
 {
   "nl": {
-    "lhexian-handleiding-nl.pdf": 41,
-    "lhexian-woordenboek-nl.pdf": 330,
-    "lhexian-handleiding-en-woordenboek-nl.pdf": 371
+    "lhexian-manual-nl.pdf": 41,
+    "lhexian-dictionary-nl.pdf": 330,
+    "lhexian-manual-and-dictionary-nl.pdf": 371
+  },
+  "en": {
+    "lhexian-manual-en.pdf": 41,
+    "lhexian-dictionary-en.pdf": 330,
+    "lhexian-manual-and-dictionary-en.pdf": 371
   }
 }

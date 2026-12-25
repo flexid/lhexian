@@ -525,7 +525,6 @@
     "title": "Downloads",
     "description": "Das Handbuch und das Wörterbuch als PDF: einzeln oder in einer Datei. Neu gebaut, sobald sich die Sprache ändert.",
     "lead": "Für alle, die lieber blättern als scrollen. Die PDFs werden bei jeder Änderung neu gebaut, aus denselben Quellen wie diese Website, also hinken sie nie hinterher.",
-    "dutchOnly": "Die PDFs sind auf Niederländisch.",
     "edition": "Version {version}, {date}",
     "pages": "{count} Seiten",
     "download": "Herunterladen",

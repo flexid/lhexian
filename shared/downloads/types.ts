@@ -1,4 +1,9 @@
-/** `public/downloads/manifest.json`: what `pnpm build:pdf` built, for the downloads page. */
+/** The name of the manifest of the PDFs in one language, inside `public/downloads/`. */
+export function manifestFile(language: string): string {
+  return `manifest.${language}.json`
+}
+
+/** A manifest: what `pnpm build:pdf` built in one language, for the downloads page. */
 export interface DownloadsManifest {
   /** The version of the language the files were built from. */
   version: string

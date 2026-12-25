@@ -525,7 +525,6 @@
     "title": "Téléchargements",
     "description": "Le manuel et le dictionnaire en PDF : séparés ou en un seul fichier. Reconstruits chaque fois que la langue change.",
     "lead": "Pour ceux qui préfèrent feuilleter plutôt que faire défiler. Les PDF sont reconstruits à chaque modification, à partir des mêmes sources que ce site, si bien qu’ils ne prennent jamais de retard.",
-    "dutchOnly": "Les PDF sont en néerlandais.",
     "edition": "Version {version}, {date}",
     "pages": "{count} pages",
     "download": "Télécharger",

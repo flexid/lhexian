@@ -5,19 +5,39 @@ import { expect, expectAccessible, test } from './helpers'
  * generated after that build; without PDFs the page says so and the tests about the files are skipped.
  */
 test.describe('downloads', () => {
-  test('lists the three PDFs with their size and says they are in Dutch', async ({ page }) => {
+  test('lists the PDFs in the language of the visitor first, then the other editions', async ({ page }) => {
     await page.goto('/en/downloads')
     await expect(page.getByRole('heading', { level: 1, name: 'Downloads' })).toBeVisible()
 
     const files = page.getByRole('link', { name: /^Download .+ \(PDF, [\d.,]+ MB\)$/ })
     test.skip(await files.count() === 0, 'the PDFs were not built before this site was generated')
 
-    await expect(files).toHaveCount(3)
-    await expect(page.getByText('The PDFs are in Dutch.')).toBeVisible()
+    await expect(files).toHaveCount(6)
     await expect(page.getByText(/Version \d+\.\d+, \w+ \d{4}/)).toBeVisible()
-    const both = page.getByRole('listitem').filter({ hasText: 'Handleiding en woordenboek' })
-    await expect(both).toContainText(/PDF · \d+ pages · [\d.]+ MB/)
-    await expect(both).toContainText('Dutch')
+    const titles = await page.getByRole('heading', { level: 2 }).allTextContents()
+    expect(titles.slice(0, 3).map(title => title.trim())).toEqual(['Lhexian manual', 'Dictionary Dutch–Lhexian', 'Manual and dictionary'])
+    const english = page.getByRole('listitem').filter({ hasText: 'Manual and dictionary' })
+    await expect(english).toContainText(/PDF · \d+ pages · [\d.]+ MB · English/)
+    const dutch = page.getByRole('listitem').filter({ hasText: 'Handleiding en woordenboek' })
+    await expect(dutch).toContainText('Dutch')
+    await expect(dutch.getByRole('heading')).toHaveAttribute('lang', 'nl')
+  })
+
+  test('gives a language without an edition of its own the English one first', async ({ page }) => {
+    await page.goto('/fr/downloads')
+    const titles = page.getByRole('heading', { level: 2 })
+    test.skip(await page.getByRole('link', { name: /\(PDF, / }).count() === 0, 'the PDFs were not built before this site was generated')
+    await expect(titles.first()).toHaveText('Lhexian manual')
+    await expect(titles.first()).toHaveAttribute('lang', 'en')
+  })
+
+  test('names the files in English, whatever their language', async ({ page }) => {
+    await page.goto('/nl/downloads')
+    const links = page.getByRole('link', { name: /^Download .+ \(PDF, / })
+    test.skip(await links.count() === 0, 'the PDFs were not built before this site was generated')
+    const names = await links.evaluateAll(all => all.map(link => link.getAttribute('href')))
+    expect(names.slice(0, 3)).toEqual(['/downloads/lhexian-manual-nl.pdf', '/downloads/lhexian-dictionary-nl.pdf', '/downloads/lhexian-manual-and-dictionary-nl.pdf'])
+    expect(names.slice(3)).toEqual(['/downloads/lhexian-manual-en.pdf', '/downloads/lhexian-dictionary-en.pdf', '/downloads/lhexian-manual-and-dictionary-en.pdf'])
   })
 
   test('every file it offers exists and is a PDF', async ({ page, request }) => {

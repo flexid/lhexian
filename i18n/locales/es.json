@@ -525,7 +525,6 @@
     "title": "Descargas",
     "description": "El manual y el diccionario en PDF: por separado o en un solo archivo. Se reconstruyen cada vez que cambia la lengua.",
     "lead": "Para quienes prefieren hojear a desplazarse. Los PDF se reconstruyen con cada cambio, a partir de las mismas fuentes que este sitio, así que nunca se quedan atrás.",
-    "dutchOnly": "Los PDF están en neerlandés.",
     "edition": "Versión {version}, {date}",
     "pages": "{count} páginas",
     "download": "Descargar",

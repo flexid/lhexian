@@ -525,7 +525,6 @@
     "title": "Downloads",
     "description": "The manual and the dictionary as PDF: apart or in one file. Rebuilt whenever the language changes.",
     "lead": "For those who would rather leaf than scroll. The PDFs are rebuilt with every change, from the same sources as this site, so they never fall behind.",
-    "dutchOnly": "The PDFs are in Dutch.",
     "edition": "Version {version}, {date}",
     "pages": "{count} pages",
     "download": "Download",

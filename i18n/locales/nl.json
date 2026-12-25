@@ -526,7 +526,6 @@
     "title": "Downloads",
     "description": "De handleiding en het woordenboek als PDF: los of in één bestand. Bij elke wijziging van de taal opnieuw gebouwd.",
     "lead": "Voor wie liever bladert dan scrolt. De PDF’s worden bij elke wijziging opnieuw gebouwd uit dezelfde bronnen als deze site, dus ze lopen nooit achter.",
-    "dutchOnly": "De PDF’s zijn Nederlandstalig.",
     "edition": "Versie {version}, {date}",
     "pages": "{count} bladzijden",
     "download": "Download",

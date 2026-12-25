@@ -1,0 +1,17 @@
+# The three PDFs that are built from this folder (`pnpm build:pdf`).
+# `file` is the name in public/downloads/, `title` is what the downloads page shows.
+manual:
+  file: lhexian-manual-en.pdf
+  title: Lhexian manual
+dictionary:
+  file: lhexian-dictionary-en.pdf
+  title: Dictionary Dutch–Lhexian
+  # The line in the head of every page of entries, and the credit at its foot.
+  running_head: Lhexian · Dictionary Dutch–Lhexian
+  credit: The Lhexian words belong to everyone (CC0). The definitions come from Open Dutch WordNet (CC BY-SA 4.0).
+combined:
+  file: lhexian-manual-and-dictionary-en.pdf
+  title: Manual and dictionary
+# Names in the lessons that the language files do not write themselves. The check of the Lhexian words
+# in the PDFs lets them pass.
+names: [Anna]
