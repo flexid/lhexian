@@ -2,6 +2,7 @@
 title: Woordvorming
 order: 13
 lang: nl
+slug: word-formation
 chapter: 11
 description: Lhexiaanse woorden hebben geen moedertaal. De grondwoorden zijn gevlochten
   uit de drie windstreken, en geen windstreek krijgt voorrang.
@@ -56,14 +57,14 @@ Is van een zeldzaam woord maar één vorm bekend, dan krijgt het om beurten een 
 | her- | :lhx[re-] | herlezen → :lhx[releeron] |
 | ver- | :lhx[fer-] | verdrinken → :lhx[ferdrikken] |
 
-4 · Samenstellingen
+## 4 · Samenstellingen
 
 Plak de delen aan elkaar, in dezelfde volgorde als in het Nederlands: bier + glas wordt :lhx[pjørbadjor], regen + jas :lhx[rengerfrak], huis + deur :lhx[husapyeur].
 
-5 · Verkleinen
+## 5 · Verkleinen
 
 :lhx[-ke] na een klinker en de meeste medeklinkers (:lhx[husake], :lhx[brivke]), :lhx[-ske] na k, g en ng (:lhx[libokske]), :lhx[-eke] na t en d (:lhx[kabesteke]).
 
-6 · Werkwoorden
+## 6 · Werkwoorden
 
 Wat je doet, eindigt op :lhx[-en]: :lhx[traverken], :lhx[bigauen]. Wat zich in hoofd of hart afspeelt, eindigt op :lhx[-on]: :lhx[penkon], :lhx[dromon].

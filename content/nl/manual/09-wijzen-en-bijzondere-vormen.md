@@ -2,6 +2,7 @@
 title: Wijzen en bijzondere vormen
 order: 9
 lang: nl
+slug: moods
 chapter: 7
 description: 'Bevelen, wensen, voorstellen, bezig zijn en ondergaan: zeven korte vormen,
   elk met één recept.'
@@ -21,33 +22,33 @@ description: 'Bevelen, wensen, voorstellen, bezig zijn en ondergaan: zeven korte
 
 Zet :lhx[se] vooraan in de werkwoordsgroep en het onderwerp ondergaat de handeling. Wie het doet, krijgt het nastuk :lhx[-por]. Hetzelfde :lhx[se] betekent ‘zich’, voor alle personen.
 
-:lhx[Pjørlen dirlenpor se drikkade.]
-
+::phrase{lhx="Pjørlen dirlenpor se drikkade."}
 Het bier werd door de vriend gedronken.
+::
 
-:lhx[¿Du se sentas brueno, noy.]
-
+::phrase{lhx="¿Du se sentas brueno, noy."}
 Voel je je goed?
+::
 
 ## Kunnen, moeten, willen, mogen
 
 :lhx[kunon], :lhx[debon], :lhx[kwilyon] en :lhx[podon] zijn gewone voel-werkwoorden. Ze sluiten de zin af; het andere werkwoord staat er als heel werkwoord vlak voor.
 
-:lhx[Jo kofe drikken kwilyo.]
-
+::phrase{lhx="Jo kofe drikken kwilyo."}
 Ik wil koffie drinken.
+::
 
-:lhx[Du inta vagen debas.]
-
+::phrase{lhx="Du inta vagen debas."}
 Je moet niet gaan.
+::
 
-:lhx[¿Nos entren podamos, noy.]
-
+::phrase{lhx="¿Nos entren podamos, noy."}
 Mogen we binnenkomen?
+::
 
-Waar komt -pifp vandaan?
-
+::lesson-card{title="Waar komt -pifp vandaan?"}
 Het achtervoegsel bootst het geluid na van een fles die opengaat. Het maakt van elk werkwoord een voorstel waar niemand nee tegen zegt: :lhx[vagenpifp] (laten we gaan), :lhx[kometenpifp] (laten we eten) en :lhx[konavenpifp] (laten we klinken), het gewone woord voor proost.
+::
 
 ## In de praktijk: de ochtend erna
 

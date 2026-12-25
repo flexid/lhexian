@@ -2,6 +2,7 @@
 title: Eigenschappen, kleuren en getallen
 order: 12
 lang: nl
+slug: qualities-colours-numbers
 chapter: 10
 description: 'Bijvoeglijke naamwoorden zijn de makkelijkste woorden van het Lhexiaans:
   ze veranderen nooit.'
@@ -19,21 +20,19 @@ description: 'Bijvoeglijke naamwoorden zijn de makkelijkste woorden van het Lhex
 
 De vergrotende trap krijgt een los woordje (:lhx[mas]), de overtreffende een uitgang die je bekend voorkomt (:lhx[-ste]). ‘Dan’ is :lhx[ke].
 
-:lhx[frikil]
+::word-grid
+---
+first: lhx
+items:
+  - ["frikil", "koud"]
+  - ["mas frikil", "kouder"]
+  - ["frikilste", "koudst"]
+---
+::
 
-koud
-
-:lhx[mas frikil]
-
-kouder
-
-:lhx[frikilste]
-
-koudst
-
-:lhx[Vinyolen mas duro ke pjørlen.]
-
+::phrase{lhx="Vinyolen mas duro ke pjørlen."}
 De wijn is duurder dan het bier.
+::
 
 ## Eigenschappen maken met -zif
 
@@ -48,41 +47,38 @@ Met :lhx[-zif] maak je van een naamwoord een eigenschap, zoals met *-ig* of *-ac
 
 ## Kleuren (:lhx[kleuro] = kleur)
 
-:lhx[blazul]blauw
-
-:lhx[gelyo]geel
-
-:lhx[rodjo]rood
-
-:lhx[grunde]groen
-
-:lhx[negart]zwart
-
-:lhx[blankit]wit
+::word-grid
+---
+first: lhx
+items:
+  - ["blazul", "blauw"]
+  - ["gelyo", "geel"]
+  - ["rodjo", "rood"]
+  - ["grunde", "groen"]
+  - ["negart", "zwart"]
+  - ["blankit", "wit"]
+---
+::
 
 ## Getallen
 
-**0**:lhx[nulo]
-
-**1**:lhx[eno]
-
-**2**:lhx[tvos]
-
-**3**:lhx[trie]
-
-**4**:lhx[kwier]
-
-**5**:lhx[vinko]
-
-**6**:lhx[zeis]
-
-**7**:lhx[sieven]
-
-**8**:lhx[okto]
-
-**9**:lhx[nyegen]
-
-**10**:lhx[tiez]
+::word-grid
+---
+first: meaning
+items:
+  - ["nulo", "0"]
+  - ["eno", "1"]
+  - ["tvos", "2"]
+  - ["trie", "3"]
+  - ["kwier", "4"]
+  - ["vinko", "5"]
+  - ["zeis", "6"]
+  - ["sieven", "7"]
+  - ["okto", "8"]
+  - ["nyegen", "9"]
+  - ["tiez", "10"]
+---
+::
 
 Verder tellen is rekenen: 11 is :lhx[tiez-eno], 20 :lhx[tvostiez], 21 :lhx[tvostiez-eno]. Honderd is :lhx[hondro], duizend :lhx[dusil]. Het telwoord is :lhx[eno], het lidwoord :lhx[un].
 

@@ -2,6 +2,7 @@
 title: Oefenen
 order: 15
 lang: nl
+slug: practice
 chapter: 13
 description: Drie rondes om te testen wat is blijven hangen. De woorden vind je in
   de woordenlijst, de oplossingen onderaan deze bladzijde.
@@ -48,10 +49,10 @@ Plak stam, meervoud, lidwoord en nastuk tot één woord.
 | :lhx[Kwen snapido drikkar, pokje davelar.] | Wie snel drinkt, herinnert zich weinig. | Haastige spoed is zelden goed. |
 | :lhx[Inta hay nak kweksin.] | Er is geen nacht zonder ochtend. | Na regen komt zonneschijn. |
 
-Oplossingen
-
+::answers{title="Oplossingen"}
 **A** *1* :lhx[Husalen grandot.] *2* :lhx[(Nos) frikil pjør drikkamos.] *3* :lhx[Renger inta amo.] *4* :lhx[¿Kwar badjorlen Anna.] *5* :lhx[¡Morganya baylansenpifp.] *6* :lhx[Badjorlan meyne.] *7* :lhx[Alyer nos krogalenken zantade.] *8* :lhx[Vagvasin inta hay pjør.]
 
 **B** *1* Wil je wijn of bier? *2* ’s Ochtends heb ik koffie nodig. *3* Dit kind is kleiner dan de hond. *4* Zij gaan naar de stad. *5* Ik vergeet je voor geen spat! *6* Vandaag is het zonnig, maar koud.
 
 **C** *1* :lhx[husalinken] *2* :lhx[kinyosenkon] *3* :lhx[honderolansin] *4* :lhx[sterelyasentil] *5* :lhx[tiendalenvan] *6* :lhx[modrelenpor]
+::

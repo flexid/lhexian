@@ -2,6 +2,7 @@
 title: Zinsbouw
 order: 10
 lang: nl
+slug: sentences
 chapter: 8
 description: 'De Lhexiaanse zin heeft één hoofdregel: het werkwoord komt achteraan.'
 ---
@@ -10,15 +11,17 @@ description: 'De Lhexiaanse zin heeft één hoofdregel: het werkwoord komt achte
 
 Je kent deze volgorde uit de Nederlandse bijzin: ‘(ik weet dat) wij vandaag koud bier *drinken*’. In het Lhexiaans is elke zin zo gebouwd. Alleen een bevel of een wens begint met het werkwoord: :lhx[¡Drikk vagva.] :lhx[¡Leva pjørlen.]
 
-**Vandia**tijd
-
-**nos**wie
-
-**frikil pjør**wat
-
-**drikkamos.**werkwoord
-
-Vandaag drinken wij koud bier.
+::chain
+---
+join: none
+parts:
+  - ["Vandia", "tijd"]
+  - ["nos", "wie"]
+  - ["frikil pjør", "wat"]
+  - ["drikkamos.", "werkwoord"]
+meaning: Vandaag drinken wij koud bier.
+---
+::
 
 ## 2 · Zijn zonder ‘zijn’
 
@@ -28,9 +31,9 @@ Vandaag drinken wij koud bier.
 | :lhx[Pjørlen frikil dast.] | Het bier *ís* koud. |
 | :lhx[Pjørlen frikil dade.] | Het bier was koud. |
 
-:lhx[Alyer zhoom pelikastrum.]
-
+::phrase{lhx="Alyer zhoom pelikastrum."}
 Gisteren was alles een heerlijke puinhoop.
+::
 
 In de laatste zin maakt het tijdwoord :lhx[dade] overbodig. En let op de volgorde: :lhx[frikil pjørlen] is ‘het koude bier’, :lhx[pjørlen frikil] is ‘het bier is koud’.
 
@@ -58,7 +61,19 @@ Een vraag begint met ¿. Bij een ja-neevraag blijft de zin staan zoals hij is en
 | :lhx[¿Kwar treynen.] | Waar is de trein? |
 | :lhx[¿Porkwa risakas.] | Waarom lach je? |
 
-:lhx[kwa] wat:lhx[kwen] wie:lhx[kwar] waar:lhx[kwando] wanneer:lhx[kwomo] hoe:lhx[kwanto] hoeveel:lhx[porkwa] waarom
+::word-grid
+---
+first: lhx
+items:
+  - ["kwa", "wat"]
+  - ["kwen", "wie"]
+  - ["kwar", "waar"]
+  - ["kwando", "wanneer"]
+  - ["kwomo", "hoe"]
+  - ["kwanto", "hoeveel"]
+  - ["porkwa", "waarom"]
+---
+::
 
 ## 5 · Er is
 
@@ -73,6 +88,6 @@ Een vraag begint met ¿. Bij een ja-neevraag blijft de zin staan zoals hij is en
 
 :lhx[i] (en), :lhx[mero] (maar), :lhx[ofo] (of), :lhx[porke] (omdat), :lhx[alsi] (als).
 
-:lhx[Inta vago, porke jo musado.]
-
+::phrase{lhx="Inta vago, porke jo musado."}
 Ik ga niet, omdat ik moe ben.
+::

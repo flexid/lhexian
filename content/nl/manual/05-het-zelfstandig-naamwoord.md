@@ -2,34 +2,30 @@
 title: Het zelfstandig naamwoord
 order: 5
 lang: nl
+slug: nouns
 chapter: 3
-description: 'Lhexiaanse naamwoorden kennen geen de of het . Wat ze wel hebben: een
+description: 'Lhexiaanse naamwoorden kennen geen de of het. Wat ze wel hebben: een
   lidwoord dat achter het woord plakt.'
 ---
 
 ## Het lidwoord verhuist
 
-:lhx[un badjor]
-
-een glas
-
-:lhx[badjorlen]
-
-het glas
-
-:lhx[badjorlin]
-
-dit glas
-
-:lhx[badjorlan]
-
-dat glas
+::word-grid
+---
+first: lhx
+items:
+  - ["un badjor", "een glas"]
+  - ["badjorlen", "het glas"]
+  - ["badjorlin", "dit glas"]
+  - ["badjorlan", "dat glas"]
+---
+::
 
 Alleen ‘een’ staat los vóór het woord: :lhx[un]. De rest hangt eraan vast, en de klinker vertelt hoe ver iets weg is: :lhx[-en] is neutraal, :lhx[-in] is dichtbij, :lhx[-an] is verder weg.
 
-Ezelsbruggetje
-
+::lesson-card{title="Ezelsbruggetje"}
 De klinker zit al in het Nederlands: h**i**er hoort bij :lhx[-in], d**a**ar hoort bij :lhx[-an].
+::
 
 ## De l-regel
 
@@ -63,20 +59,14 @@ Wie wil, maakt een persoon vrouwelijk met :lhx[-a]: :lhx[dir] is vriend, :lhx[di
 
 Alles wat bij een naamwoord hoort, plak je er in vaste volgorde achter. De nastukken uit het laatste vakje leer je in hoofdstuk 4.
 
-**dir**stam
-
-+
-
-**os**meervoud
-
-+
-
-**en**lidwoord
-
-+
-
-**kon**nastuk
-
-=
-
-:lhx[dirosenkon]met de vrienden
+::chain
+---
+parts:
+  - ["dir", "stam"]
+  - ["os", "meervoud"]
+  - ["en", "lidwoord"]
+  - ["kon", "nastuk"]
+result: dirosenkon
+meaning: met de vrienden
+---
+::

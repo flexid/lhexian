@@ -2,9 +2,10 @@
 title: Tijden
 order: 8
 lang: nl
+slug: tenses
 chapter: 6
 description: 'Het Lhexiaans heeft acht tijden en bouwt ze met vier bouwstenen: de
-  uitgang -ade , de hulpwoordjes ha en va , en het deelwoord.'
+  uitgang -ade, de hulpwoordjes ha en va, en het deelwoord.'
 ---
 
 | Tijd | Recept | Doe-werkwoord | Voel-werkwoord | Betekenis |

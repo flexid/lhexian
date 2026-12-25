@@ -2,11 +2,12 @@
 title: Spiekbrief
 order: 19
 lang: nl
+slug: cheat-sheet
 description: De hele grammatica op één bladzijde, voor in je binnenzak.
 ---
 
-Naamwoord
-
+::card-grid{columns="3"}
+:::lesson-card{title="Naamwoord"}
 |  |  |
 | --- | --- |
 | :lhx[un badjor] | een glas |
@@ -16,9 +17,9 @@ Naamwoord
 | :lhx[diros · husas] | meervoud |
 
 Een l ertussen na klinker of r, anders niet: :lhx[naken].
+:::
 
-Nastukken
-
+:::lesson-card{title="Nastukken"}
 |  |  |
 | --- | --- |
 | :lhx[-ken · -til] | in · naar |
@@ -28,9 +29,9 @@ Nastukken
 | :lhx[-keers] | nog een |
 
 Stam + meervoud + lidwoord + nastuk: :lhx[dir·os·en·kon].
+:::
 
-Wie en van wie
-
+:::lesson-card{title="Wie en van wie"}
 |  |  |
 | --- | --- |
 | :lhx[jo · meyn] | ik, mij · mijn |
@@ -41,9 +42,9 @@ Wie en van wie
 | :lhx[elyos · elyeyn] | zij |
 
 Bezit zonder ‘van’: :lhx[badjorlen dirlen].
+:::
 
-Werkwoord nu
-
+:::lesson-card{title="Werkwoord nu"}
 |  |  |
 | --- | --- |
 | :lhx[drikko] | ik drink |
@@ -54,9 +55,9 @@ Werkwoord nu
 | :lhx[drikkane] | zij drinken |
 
 Het onderwerp mag weg.
+:::
 
-Andere vormen
-
+:::lesson-card{title="Andere vormen"}
 |  |  |
 | --- | --- |
 | :lhx[drikkade] | verleden |
@@ -71,9 +72,9 @@ Andere vormen
 | :lhx[drikkenpifp] | laten we … |
 
 Voel-werkwoorden: :lhx[ha amido].
+:::
 
-Zin
-
+:::lesson-card{title="Zin"}
 (tijd) + wie + wat + **werkwoord**
 
 |  |  |
@@ -83,9 +84,9 @@ Zin
 | :lhx[… sprut] | helemaal niet |
 | :lhx[¿ … , noy.] | ja-neevraag |
 | :lhx[Hay …] | er is … |
+:::
 
-Vragen
-
+:::lesson-card{title="Vragen"}
 |  |  |
 | --- | --- |
 | :lhx[kwa] | wat |
@@ -95,9 +96,9 @@ Vragen
 | :lhx[kwomo] | hoe |
 | :lhx[kwanto] | hoeveel |
 | :lhx[porkwa] | waarom |
+:::
 
-Eigenschap
-
+:::lesson-card{title="Eigenschap"}
 |  |  |
 | --- | --- |
 | :lhx[frikil] | koud |
@@ -107,9 +108,9 @@ Eigenschap
 | :lhx[sol + zif] | zonnig |
 
 Altijd vóór het naamwoord, altijd onveranderd.
+:::
 
-Overleven
-
+:::lesson-card{title="Overleven"}
 |  |  |
 | --- | --- |
 | :lhx[hoy] | hallo |
@@ -120,6 +121,8 @@ Overleven
 | :lhx[konavenpifp] | proost |
 | :lhx[aduy] | tot ziens |
 
-:lhx[¡Dankas muko i aduy.]
-
+::::phrase{lhx="¡Dankas muko i aduy."}
 Dank je wel en tot ziens.
+::::
+:::
+::

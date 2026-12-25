@@ -2,11 +2,14 @@
 title: Welkom in het Lhexiaans
 order: 1
 lang: nl
+slug: welcome
 description: Lhexia staat op geen enkele kaart. De laatste cartograaf die het probeerde,
   ligt er begraven, met kaart en al.
 ---
 
+::sandbank
 De zandbank bij eb. Van links naar rechts: noord, zuid en dichtbij.
+::
 
 Het begon met mist. In één nacht liepen drie schepen vast op dezelfde zandbank: één uit het hoge noorden, één uit het warme zuiden en één van dichtbij, vol aardbeien, dat alleen de weg wilde vragen. De drie kapiteins kregen ruzie over wie er voorrang had. Ze duelleerden, en omdat ze alle drie uitstekend konden schieten, wonnen ze alle drie. Ze zijn rechtop begraven, om ruimte te sparen. Bij eb zie je de hoeden nog.
 
@@ -20,4 +23,6 @@ Ook de grammatica draagt de sporen van die nacht. Het werkwoord staat achteraan,
 
 Je hoeft er niet heen om de taal te leren. Dat komt goed uit, want er gaat geen boot. De laatste veerman is op de terugweg verdwaald en wordt sindsdien elk jaar herkozen als burgemeester. Deze handleiding is veiliger: dertien korte hoofdstukken, van je eerste :lhx[hoy] tot hele zinnen die ergens op slaan. De meeste lezers halen het einde.
 
-:lhx[¡Bienkom.]Het Lhexiaans Genootschap · afdeling overlevenden
+::signature{lhx="¡Bienkom."}
+Het Lhexiaans Genootschap · afdeling overlevenden
+::

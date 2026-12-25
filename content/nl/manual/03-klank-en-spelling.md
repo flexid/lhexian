@@ -2,6 +2,7 @@
 title: Klank en spelling
 order: 3
 lang: nl
+slug: sound-and-spelling
 chapter: 1
 description: Lhexiaans schrijf je zoals je het zegt. Wie Nederlands kan lezen, leest
   na deze bladzijde alles hardop voor.
@@ -45,8 +46,8 @@ Beide klinken als de Nederlandse j. Je schrijft **y** in een tweeklank (:lhx[dey
 
 Een vraag of uitroep krijgt maar één leesteken, vooraan en ondersteboven. Aan het eind staat een gewone punt: :lhx[¿Kwomo stas.] :lhx[¡Hoy.]
 
-Melodie
-
+::lesson-card{title="Melodie"}
 Zing de zin. Laat je stem stijgen op de beklemtoonde lettergreep en daarna rustig zakken, zoals ze dat in het noorden doen. Een zin die vlak wordt uitgesproken, klinkt in Lhexiaanse oren als een verwijt.
+::
 
 **Lees hardop:** :lhx[nessesitamos] :pron[nes-se-sie-TA-mos] · :lhx[pelikastrum] :pron[pe-lie-KAS-troem] · :lhx[nafkenzif] :pron[naf-KEN-zif]

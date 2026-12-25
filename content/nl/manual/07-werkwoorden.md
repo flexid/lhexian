@@ -2,13 +2,14 @@
 title: Werkwoorden
 order: 7
 lang: nl
+slug: verbs
 chapter: 5
 description: Lhexiaanse werkwoorden komen in twee soorten, en je herkent ze aan hun
   laatste twee letters.
 ---
 
-Doe-werkwoorden op -en
-
+::card-grid{columns="2"}
+:::lesson-card{title="Doe-werkwoorden op -en"}
 Alles wat je met handen, voeten of mond doet.
 
 |  |  |
@@ -17,9 +18,9 @@ Alles wat je met handen, voeten of mond doet.
 | :lhx[vagen] | gaan |
 | :lhx[zanten] | zingen |
 | :lhx[baylansen] | dansen |
+:::
 
-Voel-werkwoorden op -on
-
+:::lesson-card{title="Voel-werkwoorden op -on"}
 Alles wat zich in hoofd of hart afspeelt.
 
 |  |  |
@@ -28,6 +29,8 @@ Alles wat zich in hoofd of hart afspeelt.
 | :lhx[penkon] | denken |
 | :lhx[davelon] | zich herinneren |
 | :lhx[nessesiton] | nodig hebben |
+:::
+::
 
 ## Tegenwoordige tijd
 

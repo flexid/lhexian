@@ -2,6 +2,7 @@
 title: Bijzinnen en verbindingen
 order: 11
 lang: nl
+slug: clauses
 chapter: 9
 description: 'Een bijzin is een gewone zin met een voegwoord ervoor. De volgorde blijft
   dezelfde: het werkwoord achteraan.'
@@ -9,35 +10,35 @@ description: 'Een bijzin is een gewone zin met een voegwoord ervoor. De volgorde
 
 ## 1 · Dat-zinnen met ke
 
-:lhx[Jo sabeto, ke du kommas.]
-
+::phrase{lhx="Jo sabeto, ke du kommas."}
 Ik weet dat je komt.
+::
 
-:lhx[Hen desirar, ke hay pjør.]
-
+::phrase{lhx="Hen desirar, ke hay pjør."}
 Hij (of zij) zegt dat er bier is.
+::
 
 ## 2 · Die en dat
 
 Ook het betrekkelijk voornaamwoord is :lhx[ke], voor personen en dingen, enkelvoud en meervoud.
 
-:lhx[Dirlen, ke hiki vonirar, meyn brormano dast.]
-
+::phrase{lhx="Dirlen, ke hiki vonirar, meyn brormano dast."}
 De vriend die hier woont, is mijn broer.
+::
 
-:lhx[Libokin, ke du leeras, mojito.]
-
+::phrase{lhx="Libokin, ke du leeras, mojito."}
 Het boek dat je leest, is mooi.
+::
 
 ## 3 · Vragen in een zin
 
-:lhx[Jo inta sabeto, kwar hen vonirar.]
-
+::phrase{lhx="Jo inta sabeto, kwar hen vonirar."}
 Ik weet niet waar hij (of zij) woont.
+::
 
-:lhx[¿Sabetas, alsi treynen kommar.]
-
+::phrase{lhx="¿Sabetas, alsi treynen kommar."}
 Weet je of de trein komt?
+::
 
 ## 4 · De voegwoorden
 
@@ -67,9 +68,9 @@ Weet je of de trein komt?
 | :lhx[Aunke hen musado, hen traverkar.] | Hoewel hij moe is, werkt hij. |
 | :lhx[Anteke du vagas, ¡drikk un kofe.] | Drink een koffie voordat je gaat! |
 
-Geen naamvallen
-
+::lesson-card{title="Geen naamvallen"}
 Een naamwoord of voornaamwoord heeft in het Lhexiaans één vorm, wat het ook doet in de zin: :lhx[jo] is ‘ik’ en ‘mij’, :lhx[du] is ‘jij’ en ‘jou’. Wie wat doet, lees je af aan de volgorde (wie, wat, werkwoord) en aan de uitgang: :lhx[Du amo] is ‘ik hou van jou’, :lhx[Jo amas] is ‘jij houdt van mij’. De ontvanger krijgt het nastuk :lhx[-til]: :lhx[Jo dutil libokin daro], ik geef jou dit boek.
+::
 
 ## 6 · Vergelijken
 

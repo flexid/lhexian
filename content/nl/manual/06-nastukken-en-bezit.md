@@ -2,6 +2,7 @@
 title: Nastukken en bezit
 order: 6
 lang: nl
+slug: postpositions-and-possession
 chapter: 4
 description: Waar het Nederlands een voorzetsel vóór het woord zet, plakt het Lhexiaans
   een nastuk erachter. In het huis wordt dus huis-het-in.
@@ -22,9 +23,30 @@ description: Waar het Nederlands een voorzetsel vóór het woord zet, plakt het 
 
 ## Nog achttien nastukken
 
-:lhx[-sob] op:lhx[-baho] onder:lhx[-ariba] boven:lhx[-tras] achter:lhx[-ante] vóór:lhx[-nast] naast
-:lhx[-entre] tussen:lhx[-bey] bij:lhx[-deur] door:lhx[-rond] rond, om:lhx[-langs] langs:lhx[-fronte] tegenover
-:lhx[-om] over:lhx[-kontra] tegen:lhx[-desde] sinds:lhx[-na] na:lhx[-salvo] behalve:lhx[-segun] volgens
+::word-grid
+---
+first: lhx
+items:
+  - ["-sob", "op"]
+  - ["-baho", "onder"]
+  - ["-ariba", "boven"]
+  - ["-tras", "achter"]
+  - ["-ante", "vóór"]
+  - ["-nast", "naast"]
+  - ["-entre", "tussen"]
+  - ["-bey", "bij"]
+  - ["-deur", "door"]
+  - ["-rond", "rond, om"]
+  - ["-langs", "langs"]
+  - ["-fronte", "tegenover"]
+  - ["-om", "over"]
+  - ["-kontra", "tegen"]
+  - ["-desde", "sinds"]
+  - ["-na", "na"]
+  - ["-salvo", "behalve"]
+  - ["-segun", "volgens"]
+---
+::
 
 ## Voornaamwoorden
 
