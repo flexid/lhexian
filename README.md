@@ -40,7 +40,7 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
 | [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/`; the pages that only exist in the PDFs in `content/<language>/print/`; the page about contributing, with the guidelines, in `content/<language>/contribute/` |
 | [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
-| [`shared/`](shared/) | Dictionary lookup and search, the exercises, the flashcards and the layout of a printed dictionary entry: logic shared by the site, the scripts and the tests |
+| [`shared/`](shared/) | Dictionary lookup and search, the exercises, the flashcards, the rough translator and the layout of a printed dictionary entry: logic shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
 | [`i18n/`](i18n/) | Interface languages and their messages |
 | [`scripts/`](scripts/) | Build and validation scripts |
@@ -165,5 +165,5 @@ By opening a pull request you place your contribution under the licence of the f
 | 3 | Lessons, exercises, flashcards, phrasebook, the story | done |
 | 4 | PDF build, downloads, deployment | done, except the last step of the deploy: the host is not chosen yet |
 | 5 | Contribution flow: the page about contributing, guidelines, forms and templates, "improve this word" | done |
-| 6 | Translator and sentence builder | planned |
+| 6 | Sentence builder and rough translator, both without a server | done; the optional translator behind a server is an open decision and is not built |
 | 7 | Full English, more interface languages, accessibility, launch | planned |
