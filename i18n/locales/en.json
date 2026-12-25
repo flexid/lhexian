@@ -8,7 +8,20 @@
     "chooseLanguage": "Choose a language. Current language: {current}"
   },
   "home": {
-    "beginning": "Version {version} is a beginning, not a finished language. Anyone may help build it."
+    "beginning": "Version {version} is a beginning, not a finished language. Anyone may help build it.",
+    "entries": "Where to start",
+    "learn": {
+      "title": "Learn",
+      "text": "Thirteen short chapters, exercises and flashcards."
+    },
+    "lookup": {
+      "title": "Look up",
+      "text": "The dictionary, the phrasebook and tools that conjugate, build and count."
+    },
+    "contribute": {
+      "title": "Contribute",
+      "text": "A new word, a correction, a translation. No permission needed."
+    }
   },
   "footer": {
     "everyone": "Lhexian belongs to everyone. No owner, no permission needed.",
@@ -337,5 +350,60 @@
       "fillers": "Fillers"
     },
     "strength": "Strength {strength} of {strongest}"
+  },
+  "exercises": {
+    "title": "Exercises",
+    "intro": "{count} questions, made on the spot from the rules, the word lists and the sentences of the manual. Every round is different.",
+    "start": "Start",
+    "again": "Another round",
+    "failed": "The word list did not load. Try again in a moment.",
+    "position": "Question {position} of {total}",
+    "ask": {
+      "present": "Present tense, for: {person}",
+      "tense": "Put the verb in this tense: {tense}",
+      "mood": "Give this form: {mood}",
+      "noun": "Glue this to the word:",
+      "number": "Write this number in Lhexian",
+      "digits": "Write this number in digits",
+      "word": "What is this in Lhexian?",
+      "meaning": "What does this mean?",
+      "sentence": "Translate into Lhexian"
+    },
+    "answer": "Your answer",
+    "insert": "Insert the letter {letter}",
+    "check": "Check",
+    "right": "Right.",
+    "wrong": "Not quite. It is:",
+    "manualSays": "The manual puts it like this:",
+    "otherWays": "A subject that is left out or named can be right as well. The manual gives one way.",
+    "next": "Next",
+    "finish": "See the score",
+    "score": "{right} of {total} right."
+  },
+  "flashcards": {
+    "kicker": "Practise",
+    "title": "Flashcards",
+    "description": "Flashcards with spaced repetition for the core words, the words from nearby and the phrasebook. Your progress stays in your browser.",
+    "lead": "A card you knew comes back later, and later still each time. A card you did not know comes back today. That is all the method there is.",
+    "decks": "Decks",
+    "deck": {
+      "core": "Core words",
+      "regional": "From nearby",
+      "phrasebook": "Phrasebook"
+    },
+    "summary": "{due} due · {fresh} new · {known} known",
+    "direction": "Show the meaning first",
+    "start": "Start with {count} cards",
+    "nothing": "Nothing is due in this deck. Come back tomorrow.",
+    "left": "{count} to go",
+    "turn": "Turn the card",
+    "again": "Not yet",
+    "known": "Knew it",
+    "done": "That was the session.",
+    "another": "Another session",
+    "reset": "Forget this deck",
+    "resetConfirm": "Forget everything you learned in this deck? This cannot be undone.",
+    "loading": "Shuffling the cards…",
+    "failed": "The cards did not load. Try again in a moment."
   }
 }

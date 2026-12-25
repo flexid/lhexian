@@ -9,7 +9,20 @@
     "chooseLanguage": "Kies een taal. Huidige taal: {current}"
   },
   "home": {
-    "beginning": "Versie {version} is een begin, geen afgewerkte taal. Iedereen mag eraan meebouwen."
+    "beginning": "Versie {version} is een begin, geen afgewerkte taal. Iedereen mag eraan meebouwen.",
+    "entries": "Waar je begint",
+    "learn": {
+      "title": "Leren",
+      "text": "Dertien korte hoofdstukken, oefeningen en flitskaarten."
+    },
+    "lookup": {
+      "title": "Opzoeken",
+      "text": "Het woordenboek, de taalgids en hulpmiddelen die vervoegen, bouwen en tellen."
+    },
+    "contribute": {
+      "title": "Meewerken",
+      "text": "Een nieuw woord, een verbetering, een vertaling. Toestemming is niet nodig."
+    }
   },
   "footer": {
     "everyone": "Het Lhexiaans is van iedereen. Geen eigenaar, geen toestemming nodig.",
@@ -338,5 +351,60 @@
       "fillers": "Tussendoortjes"
     },
     "strength": "Sterkte {strength} van {strongest}"
+  },
+  "exercises": {
+    "title": "Oefeningen",
+    "intro": "{count} vragen, ter plekke gemaakt uit de regels, de woordenlijsten en de zinnen van de handleiding. Elke ronde is anders.",
+    "start": "Begin",
+    "again": "Nog een ronde",
+    "failed": "De woordenlijst wilde niet laden. Probeer het zo meteen opnieuw.",
+    "position": "Vraag {position} van {total}",
+    "ask": {
+      "present": "Tegenwoordige tijd, voor: {person}",
+      "tense": "Zet het werkwoord in deze tijd: {tense}",
+      "mood": "Geef deze vorm: {mood}",
+      "noun": "Plak dit aan het woord:",
+      "number": "Schrijf dit getal in het Lhexiaans",
+      "digits": "Schrijf dit getal in cijfers",
+      "word": "Wat is dit in het Lhexiaans?",
+      "meaning": "Wat betekent dit?",
+      "sentence": "Vertaal naar het Lhexiaans"
+    },
+    "answer": "Jouw antwoord",
+    "insert": "Voeg de letter {letter} in",
+    "check": "Controleer",
+    "right": "Goed.",
+    "wrong": "Niet helemaal. Het is:",
+    "manualSays": "De handleiding zegt het zo:",
+    "otherWays": "Een onderwerp dat je weglaat of juist noemt, kan ook goed zijn. De handleiding geeft één manier.",
+    "next": "Volgende",
+    "finish": "Bekijk de score",
+    "score": "{right} van {total} goed."
+  },
+  "flashcards": {
+    "kicker": "Oefenen",
+    "title": "Flitskaarten",
+    "description": "Flitskaarten met gespreide herhaling voor de kernwoorden, de woorden van dichtbij en de taalgids. Je voortgang blijft in je browser.",
+    "lead": "Een kaart die je wist, komt later terug, en elke keer nog wat later. Een kaart die je niet wist, komt vandaag terug. Meer methode is er niet.",
+    "decks": "Stapels",
+    "deck": {
+      "core": "Kernwoorden",
+      "regional": "Van dichtbij",
+      "phrasebook": "Taalgids"
+    },
+    "summary": "{due} aan de beurt · {fresh} nieuw · {known} gekend",
+    "direction": "Toon eerst de betekenis",
+    "start": "Begin met {count} kaarten",
+    "nothing": "In deze stapel is niets aan de beurt. Kom morgen terug.",
+    "left": "nog {count}",
+    "turn": "Draai de kaart om",
+    "again": "Nog niet",
+    "known": "Wist ik",
+    "done": "Dat was de sessie.",
+    "another": "Nog een sessie",
+    "reset": "Vergeet deze stapel",
+    "resetConfirm": "Alles vergeten wat je in deze stapel hebt geleerd? Dat kan niet ongedaan worden gemaakt.",
+    "loading": "De kaarten worden geschud…",
+    "failed": "De kaarten wilden niet laden. Probeer het zo meteen opnieuw."
   }
 }
