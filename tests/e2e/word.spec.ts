@@ -18,6 +18,28 @@ test.describe('word page', () => {
     await expect(page).toHaveTitle(/errepel · aardappel/)
   })
 
+  test('says how the word sounds and lists the forms of a noun', async ({ page }) => {
+    await page.goto('/nl/word/aardappel')
+    await expect(page.getByText('er-RE-pel', { exact: true })).toBeVisible()
+    const forms = page.locator('section[aria-labelledby="forms-title"]')
+    await expect(forms.getByRole('table')).toContainText('un errepel')
+    await expect(forms.getByRole('table')).toContainText('errepelen')
+    await expect(forms.getByRole('table')).toContainText('errepelosin')
+    await forms.getByRole('link', { name: 'Plak er een nastuk achter' }).click()
+    await expect(page).toHaveURL(/\/nl\/tools\/noun-builder\?word=errepel/)
+    await expect(page.getByTestId('built-noun')).toHaveText('errepelosenkon')
+  })
+
+  test('lists the present of a verb and leads to the conjugator', async ({ page }) => {
+    await page.goto('/en/word/drinken')
+    const forms = page.locator('section[aria-labelledby="forms-title"]')
+    await expect(forms.getByRole('table')).toContainText('drikkamos')
+    await expect(forms.getByRole('table')).toContainText('ha drikkado')
+    await forms.getByRole('link', { name: 'All tenses and moods' }).click()
+    await expect(page).toHaveURL(/\/en\/tools\/conjugator/)
+    await expect(page.getByRole('main').getByText('vade ha drikkado', { exact: true })).toBeVisible()
+  })
+
   test('lists lookup words as automatically matched', async ({ page }) => {
     await page.goto('/en/word/aardappel')
     await expect(page.getByRole('heading', { name: 'In other languages' })).toBeVisible()

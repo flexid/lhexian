@@ -48,6 +48,16 @@ test.describe('dictionary', () => {
     await expect(first).toContainText('matched automatically')
   })
 
+  test('leads an inflected form to its base word', async ({ page }) => {
+    await page.goto('/nl/dictionary')
+    await page.getByRole('searchbox').fill('drikkamos')
+    const results = page.getByRole('region', { name: 'Resultaten' })
+    await expect(results.getByText('is een vorm van')).toBeVisible()
+    await expect(results.getByRole('list', { name: 'Hoe het woord aan elkaar is geplakt' })).toContainText('amos')
+    await results.getByRole('link', { name: /drikken\s*drinken/ }).first().click()
+    await expect(page).toHaveURL(/\/nl\/word\/drinken$/)
+  })
+
   test('says honestly how much each language covers', async ({ page }) => {
     await page.goto('/en/dictionary')
     await expect(page.getByText(/English covers [\d,]+ of 250,000 headwords/)).toBeVisible()
