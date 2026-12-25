@@ -194,4 +194,4 @@ By opening a pull request you place your contribution under the licence of the f
 | 4 | PDF build, downloads, deployment | done |
 | 5 | Contribution flow: the page about contributing, guidelines, forms and templates, "improve this word" | done |
 | 6 | Sentence builder and rough translator, both without a server | done; the optional translator behind a server is an open decision and is not built |
-| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | The site is online in six interface languages, Lhexian among them, with the lessons in English and Dutch and the PDFs in both; still open: a contact address |
+| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | The site is online in six interface languages, Lhexian among them, with the lessons in Dutch, English, French, German and Spanish and the PDFs in Dutch and English; still open: a contact address |

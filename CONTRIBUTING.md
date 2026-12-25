@@ -253,9 +253,9 @@ Whoever contributes releases the contribution under the licence of the files it 
 ## Changing the guidelines or the file map
 
 The two sections above are not written here. Their source is
-[`content/nl/contribute/`](content/nl/contribute/) (Dutch, the source language) and its translation in
-[`content/en/contribute/`](content/en/contribute/); the site shows the same files on its page about contributing.
-Change them there, in both languages, and run `pnpm docs:sync` to bring this document up to date. A test fails when
+[`content/en/contribute/`](content/en/contribute/) (English, the source language) and its translations in
+`content/<code>/contribute/`; the site shows the same files on its page about contributing.
+Change them there, in every language, and run `pnpm docs:sync` to bring this document up to date. A test fails when
 the two have drifted apart.
 
 ## Changing the language itself
@@ -264,7 +264,7 @@ A change to the grammar or the spelling touches three places, and the tests hold
 
 - the rule in [`language/grammar/rules.yaml`](language/grammar/rules.yaml);
 - the expected results in [`tests/fixtures/grammar.json`](tests/fixtures/grammar.json);
-- the lesson that explains the rule, in [`content/nl/manual/`](content/nl/manual/).
+- the lesson that explains the rule, in [`content/en/manual/`](content/en/manual/) and its translations.
 
 The code that applies the rules is the grammar engine in [`packages/lhx/`](packages/lhx/). If you cannot change it
 yourself, say so in the pull request: it gets the label `waiting for engine` and someone else may finish it in a
