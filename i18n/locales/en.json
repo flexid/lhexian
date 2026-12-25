@@ -40,7 +40,8 @@
     "tools": "Tools",
     "learn": "Learn",
     "phrasebook": "Phrasebook",
-    "story": "The story"
+    "story": "The story",
+    "downloads": "Downloads"
   },
   "search": {
     "title": "Search the dictionary",
@@ -405,5 +406,24 @@
     "resetConfirm": "Forget everything you learned in this deck? This cannot be undone.",
     "loading": "Shuffling the cards…",
     "failed": "The cards did not load. Try again in a moment."
+  },
+  "downloads": {
+    "kicker": "On paper",
+    "title": "Downloads",
+    "description": "The manual and the dictionary as PDF: apart or in one file. Rebuilt whenever the language changes.",
+    "lead": "For those who would rather leaf than scroll. The PDFs are rebuilt with every change, from the same sources as this site, so they never fall behind.",
+    "dutchOnly": "The PDFs are in Dutch.",
+    "edition": "Version {version}, {date}",
+    "pages": "{count} pages",
+    "download": "Download",
+    "downloadFile": "Download {title} (PDF, {size})",
+    "kind": {
+      "manual": "Every lesson: pronunciation, grammar, phrases, exercises, the words from nearby, the cheat sheet and the list of core words.",
+      "dictionary": "Every Dutch headword with its word class, its Lhexian word and a short definition. In very small print.",
+      "combined": "The manual and the dictionary in one file, with page numbers that run on."
+    },
+    "licenceTitle": "What you may do with them",
+    "licence": "Anything. The manual and the Lhexian words belong to everyone (CC0). The short definitions in the dictionary come from Open Dutch WordNet and are licensed CC BY-SA 4.0: whoever passes the dictionary on keeps that licence and the credit.",
+    "missing": "The PDFs have not been built here yet. They appear the next time the site is published."
   }
 }

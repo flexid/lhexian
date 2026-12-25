@@ -41,7 +41,8 @@
     "tools": "Hulpmiddelen",
     "learn": "Leren",
     "phrasebook": "Taalgids",
-    "story": "Het verhaal"
+    "story": "Het verhaal",
+    "downloads": "Downloads"
   },
   "search": {
     "title": "Zoek in het woordenboek",
@@ -406,5 +407,24 @@
     "resetConfirm": "Alles vergeten wat je in deze stapel hebt geleerd? Dat kan niet ongedaan worden gemaakt.",
     "loading": "De kaarten worden geschud…",
     "failed": "De kaarten wilden niet laden. Probeer het zo meteen opnieuw."
+  },
+  "downloads": {
+    "kicker": "Op papier",
+    "title": "Downloads",
+    "description": "De handleiding en het woordenboek als PDF: los of in één bestand. Bij elke wijziging van de taal opnieuw gebouwd.",
+    "lead": "Voor wie liever bladert dan scrolt. De PDF’s worden bij elke wijziging opnieuw gebouwd uit dezelfde bronnen als deze site, dus ze lopen nooit achter.",
+    "dutchOnly": "De PDF’s zijn Nederlandstalig.",
+    "edition": "Versie {version}, {date}",
+    "pages": "{count} bladzijden",
+    "download": "Download",
+    "downloadFile": "Download {title} (PDF, {size})",
+    "kind": {
+      "manual": "Alle lessen: uitspraak, grammatica, zinnen, oefeningen, de woorden van dichtbij, de spiekbrief en de kernwoordenlijst.",
+      "dictionary": "Elk Nederlands trefwoord met zijn woordsoort, zijn Lhexiaanse woord en een korte uitleg. In zeer kleine letter.",
+      "combined": "De handleiding en het woordenboek achter elkaar, met doorlopende paginanummers."
+    },
+    "licenceTitle": "Wat je ermee mag",
+    "licence": "Alles. De handleiding en de Lhexiaanse woorden zijn van iedereen (CC0). De korte uitleg in het woordenboek komt uit Open Dutch WordNet en valt onder CC BY-SA 4.0: wie het woordenboek verder verspreidt, neemt die licentie en de bronvermelding mee.",
+    "missing": "De PDF’s zijn hier nog niet gebouwd. Ze verschijnen bij de volgende publicatie van de site."
   }
 }
