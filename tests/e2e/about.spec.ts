@@ -61,3 +61,27 @@ test.describe('pages about the site', () => {
     }
   })
 })
+
+test.describe('findability', () => {
+  test('every page says where it lives and what a shared link shows', async ({ request }) => {
+    const html = await (await request.get('/nl/tools/translator')).text()
+    expect(html).toMatch(/<link[^>]*rel="canonical"[^>]*href="https?:\/\/[^"]+\/nl\/tools\/translator"/)
+    expect(html).toMatch(/<meta property="og:image" content="https?:\/\/[^"]+\/og-image\.png"/)
+    expect(html).toContain('<link rel="icon" type="image/svg+xml" href="/favicon.svg">')
+    expect(html).toMatch(/hreflang="en"/)
+  })
+
+  test('the sitemap lists the pages and robots points at it', async ({ request }) => {
+    const sitemap = await (await request.get('/sitemap.xml')).text()
+    expect(sitemap).toMatch(/<loc>https?:\/\/[^<]+\/nl\/learn\/sentences<\/loc>/)
+    expect(sitemap).toMatch(/<loc>https?:\/\/[^<]+\/en\/about\/licences<\/loc>/)
+    expect(sitemap).not.toContain('/print/')
+    expect(await (await request.get('/robots.txt')).text()).toMatch(/Sitemap: https?:\/\/\S+\/sitemap\.xml/)
+  })
+
+  test('the icons and the share picture are there', async ({ request }) => {
+    for (const file of ['/favicon.svg', '/apple-touch-icon.png', '/og-image.png']) {
+      expect((await request.get(file)).status(), file).toBe(200)
+    }
+  })
+})
