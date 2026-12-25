@@ -21,6 +21,7 @@
     "lexicon:build": "node scripts/build-lexicon.ts",
     "lexicon:check": "node scripts/validate-lexicon.ts && node scripts/check-secrecy.ts",
     "check:secrecy": "node scripts/check-secrecy.ts",
+    "build:pdf": "node tools/pdf/build.ts",
     "commitlint": "commitlint",
     "postinstall": "nuxt prepare",
     "prepare": "husky"
