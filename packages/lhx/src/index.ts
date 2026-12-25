@@ -1,0 +1,37 @@
+/**
+ * lhx: the grammar of Lhexian as plain functions.
+ *
+ * Pure TypeScript without a framework and without file access. Hand it the parsed `rules.yaml` and it
+ * conjugates verbs, builds nouns, counts and reads the clock.
+ */
+import { buildNoun, needsLink, nounForms } from './nouns.ts'
+import type { NounOptions } from './nouns.ts'
+import { clock, numberToWords, ordinal, ordinalToNumber, wordsToNumber } from './numbers.ts'
+import type { Rules } from './rules.ts'
+import { conjugate, verbClass, verbStem } from './verbs.ts'
+
+export { readRules, ARTICLES, PERSONS, TENSES, VERB_CLASSES } from './rules.ts'
+export type { Article, Grapheme, Person, Postposition, Pronoun, Rules, Tense, VerbClass } from './rules.ts'
+export type { Conjugation } from './verbs.ts'
+export type { BuiltNoun, NounForms, NounOptions, NounPart, NounPartRole } from './nouns.ts'
+export { LARGEST_REGULAR_NUMBER } from './numbers.ts'
+
+/** Binds every function to one set of rules. */
+export function createGrammar(rules: Rules) {
+  return {
+    rules,
+    verbClass: (infinitive: string) => verbClass(rules, infinitive),
+    verbStem: (infinitive: string) => verbStem(rules, infinitive),
+    conjugate: (infinitive: string) => conjugate(rules, infinitive),
+    needsLink,
+    buildNoun: (options: NounOptions) => buildNoun(rules, options),
+    nounForms: (stem: string) => nounForms(rules, stem),
+    numberToWords: (value: number) => numberToWords(rules, value),
+    wordsToNumber: (words: string) => wordsToNumber(rules, words),
+    ordinal: (value: number) => ordinal(rules, value),
+    ordinalToNumber: (word: string) => ordinalToNumber(rules, word),
+    clock: (hour: number, minute: number) => clock(rules, hour, minute),
+  }
+}
+
+export type Grammar = ReturnType<typeof createGrammar>
