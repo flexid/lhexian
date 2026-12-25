@@ -1,0 +1,372 @@
+<script setup lang="ts">
+import { LOOKUP_LANGUAGES } from '#shared/lexicon/types'
+import type { LexiconEntry, Source } from '#shared/lexicon/types'
+
+/**
+ * The page of one word: the Lhexian word, what it means, how it is built, the words built with it,
+ * and a way to improve it.
+ */
+const { t } = useI18n()
+const route = useRoute()
+const localePath = useLocalePath()
+const { languageName, sortByName } = useLanguageNames()
+const { repoUrl } = useRuntimeConfig().public
+const lexicon = useLexicon()
+
+const headword = computed(() => String(route.params.nl))
+
+/** How many of the words built with this word are shown before the visitor asks for more. */
+const USES_SHOWN = 24
+
+const { data, status } = await useAsyncData(
+  () => `word-${headword.value}`,
+  async () => {
+    const entry = await lexicon.entry(headword.value)
+    if (!entry) return null
+    const [uses, sameForm] = await Promise.all([lexicon.uses(entry.nl), lexicon.headwordsOf(entry.lhx)])
+    return {
+      entry,
+      uses,
+      // Other headwords that share the Lhexian word.
+      sameForm: sameForm.filter(other => other.nl !== entry.nl),
+    }
+  },
+  { watch: [headword] },
+)
+
+const entry = computed<LexiconEntry | undefined>(() => data.value?.entry)
+const showAllUses = ref(false)
+const shownUses = computed(() => (showAllUses.value ? data.value?.uses.words : data.value?.uses.words.slice(0, USES_SHOWN)) ?? [])
+
+/** Lookup words per language, in alphabetical order of the language names. */
+const translations = computed(() =>
+  sortByName(LOOKUP_LANGUAGES)
+    .map(code => ({ code, words: entry.value?.tr?.[code] ?? [] }))
+    .filter(item => item.words.length > 0),
+)
+
+/** The file a contributor edits to change this word. */
+const SOURCE_FILES: Record<Source, string> = {
+  core: 'language/lexicon/core.yaml',
+  regional: 'language/lexicon/regional.yaml',
+  slang: 'language/lexicon/slang.yaml',
+  override: 'language/lexicon/overrides.yaml',
+  generated: 'language/lexicon/overrides.yaml',
+}
+
+/** "Improve this word": the file to edit on GitHub, and an issue with the word filled in for who prefers that. */
+const improve = computed(() => {
+  if (!entry.value) return undefined
+  const file = SOURCE_FILES[entry.value.source]
+  const title = `Improve: ${entry.value.nl} (${entry.value.lhx})`
+  const body = [
+    `Dutch headword: ${entry.value.nl}`,
+    `Lhexian now: ${entry.value.lhx}`,
+    `Word class: ${entry.value.pos}`,
+    '',
+    'What should change, and why?',
+    '',
+  ].join('\n')
+  return {
+    file,
+    editUrl: `${repoUrl}/edit/main/${file}`,
+    issueUrl: `${repoUrl}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
+  }
+})
+
+useHead({
+  title: () => (entry.value ? `${entry.value.lhx} · ${entry.value.nl}` : headword.value),
+})
+useSeoMeta({
+  description: () => (entry.value ? t('word.description', { lhx: entry.value.lhx, nl: entry.value.nl }) : t('word.notFoundTitle', { word: headword.value })),
+})
+</script>
+
+<template>
+  <UContainer class="max-w-3xl py-10 sm:py-14">
+    <UBreadcrumb
+      :items="[{ label: t('dictionary.title'), to: localePath('/dictionary') }, { label: headword }]"
+    />
+
+    <div
+      v-if="status === 'pending'"
+      class="mt-8 space-y-4"
+      aria-busy="true"
+    >
+      <USkeleton class="h-16 w-2/3" />
+      <USkeleton class="h-6 w-1/3" />
+      <USkeleton class="h-32 w-full" />
+      <p class="sr-only">
+        {{ t('search.searching') }}
+      </p>
+    </div>
+
+    <template v-else-if="entry && data">
+      <header class="mt-6 border-t-4 border-inverted bg-elevated px-6 py-6">
+        <p class="label-caps text-secondary">
+          {{ t(`pos.${entry.pos}`) }} · {{ t(`kind.${entry.kind}`) }}
+        </p>
+        <h1 class="mt-2 text-5xl sm:text-6xl">
+          <LhxText class="font-bold">
+            {{ entry.lhx }}
+          </LhxText>
+        </h1>
+        <p class="mt-3 text-xl">
+          <span class="text-muted">{{ t('word.headword') }}</span>
+          <span
+            lang="nl"
+            class="ms-2 font-semibold text-highlighted"
+          >{{ entry.nl }}</span>
+        </p>
+        <p
+          v-if="entry.lhx.startsWith('-')"
+          class="mt-3 text-toned"
+        >
+          {{ t('word.postposition') }}
+        </p>
+        <p
+          v-if="entry.note"
+          class="mt-3 text-toned"
+          lang="nl"
+        >
+          {{ entry.note }}
+        </p>
+        <p
+          v-if="entry.source === 'regional'"
+          class="mt-3 text-toned"
+        >
+          {{ t('word.regional') }}<template v-if="entry.group">
+            · {{ t(`regionalGroup.${entry.group}`) }}
+          </template>
+        </p>
+      </header>
+
+      <section
+        v-if="entry.gloss"
+        class="mt-8"
+        aria-labelledby="meaning-title"
+      >
+        <h2
+          id="meaning-title"
+          class="text-2xl"
+        >
+          {{ t('word.meaning') }}
+        </h2>
+        <p
+          class="mt-2 text-lg"
+          lang="nl"
+        >
+          {{ entry.gloss }}
+        </p>
+        <p class="mt-1 text-sm text-muted">
+          {{ t('word.glossCredit') }}
+        </p>
+      </section>
+
+      <section
+        v-if="translations.length > 0"
+        class="mt-8"
+        aria-labelledby="translations-title"
+      >
+        <h2
+          id="translations-title"
+          class="text-2xl"
+        >
+          {{ t('word.translations') }}
+        </h2>
+        <dl class="mt-2">
+          <div
+            v-for="item in translations"
+            :key="item.code"
+            class="flex gap-4 border-b border-default py-2"
+          >
+            <dt class="w-32 shrink-0 text-muted">
+              {{ languageName(item.code) }}
+            </dt>
+            <dd :lang="item.code">
+              {{ item.words.join(', ') }}
+            </dd>
+          </div>
+        </dl>
+        <p class="mt-2 text-sm text-muted">
+          {{ t('word.translationsNote') }}
+        </p>
+      </section>
+
+      <section
+        v-if="entry.parts?.length || entry.corners || entry.accent"
+        class="mt-8"
+        aria-labelledby="structure-title"
+      >
+        <h2
+          id="structure-title"
+          class="text-2xl"
+        >
+          {{ t('word.structure') }}
+        </h2>
+
+        <p
+          v-if="entry.parts?.length"
+          class="mt-2 flex flex-wrap items-center gap-2 text-lg"
+        >
+          <template
+            v-for="(part, index) in entry.parts"
+            :key="part"
+          >
+            <span
+              v-if="index > 0"
+              class="font-serif font-bold text-muted"
+              aria-hidden="true"
+            >+</span>
+            <span
+              v-if="part.startsWith('-') || part.endsWith('-')"
+              lang="nl"
+              class="border border-default px-2 py-1"
+            >{{ part }}</span>
+            <NuxtLink
+              v-else
+              :to="localePath(wordPath(part))"
+              lang="nl"
+              class="border border-accented px-2 py-1 underline decoration-primary underline-offset-4 hover:bg-elevated"
+            >{{ part }}</NuxtLink>
+          </template>
+        </p>
+
+        <p
+          v-if="entry.corners"
+          class="mt-2 flex flex-wrap items-center gap-2"
+        >
+          <span>{{ t('word.braidStart') }}</span>
+          <CornerBadge :corner="entry.corners[0]" />
+          <span>{{ t('word.braidEnd') }}</span>
+          <CornerBadge :corner="entry.corners[1]" />
+        </p>
+
+        <p
+          v-if="entry.accent"
+          class="mt-2 flex flex-wrap items-center gap-2"
+        >
+          <span>{{ t('word.accent') }}</span>
+          <CornerBadge :corner="entry.accent" />
+        </p>
+      </section>
+
+      <section
+        v-if="data.sameForm.length > 0"
+        class="mt-8"
+        aria-labelledby="same-form-title"
+      >
+        <h2
+          id="same-form-title"
+          class="text-2xl"
+        >
+          {{ t('word.sameForm') }}
+        </h2>
+        <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+          <li
+            v-for="other in data.sameForm"
+            :key="other.nl"
+          >
+            <NuxtLink
+              :to="localePath(wordPath(other.nl))"
+              lang="nl"
+              class="underline decoration-primary underline-offset-4"
+            >{{ other.nl }}</NuxtLink>
+          </li>
+        </ul>
+      </section>
+
+      <section
+        v-if="data.uses.total > 0"
+        class="mt-8"
+        aria-labelledby="uses-title"
+      >
+        <h2
+          id="uses-title"
+          class="text-2xl"
+        >
+          {{ t('word.uses', { count: data.uses.total }) }}
+        </h2>
+        <ul class="mt-2 grid gap-x-6 sm:grid-cols-2">
+          <li
+            v-for="word in shownUses"
+            :key="word.nl"
+            class="border-b border-default"
+          >
+            <NuxtLink
+              :to="localePath(wordPath(word.nl))"
+              class="flex items-baseline justify-between gap-3 py-1.5 hover:bg-elevated"
+            >
+              <span lang="nl">{{ word.nl }}</span>
+              <LhxText>{{ word.lhx }}</LhxText>
+            </NuxtLink>
+          </li>
+        </ul>
+        <UButton
+          v-if="!showAllUses && data.uses.words.length > USES_SHOWN"
+          class="mt-3"
+          color="neutral"
+          variant="outline"
+          :label="t('word.showMore', { count: data.uses.words.length - USES_SHOWN })"
+          @click="showAllUses = true"
+        />
+        <p
+          v-if="showAllUses && data.uses.total > data.uses.words.length"
+          class="mt-3 text-sm text-muted"
+        >
+          {{ t('word.usesCapped', { shown: data.uses.words.length, count: data.uses.total }) }}
+        </p>
+      </section>
+
+      <section
+        v-if="improve"
+        class="mt-12 border-l-4 border-gold-500 bg-elevated px-6 py-5"
+        aria-labelledby="improve-title"
+      >
+        <h2
+          id="improve-title"
+          class="text-2xl"
+        >
+          {{ t('word.improveTitle') }}
+        </h2>
+        <p class="mt-2 text-toned">
+          {{ t('word.improveText', { file: improve.file }) }}
+        </p>
+        <div class="mt-4 flex flex-wrap gap-3">
+          <UButton
+            :to="improve.editUrl"
+            target="_blank"
+            icon="i-lucide-pencil"
+            :label="t('word.improveEdit')"
+          />
+          <UButton
+            :to="improve.issueUrl"
+            target="_blank"
+            color="neutral"
+            variant="outline"
+            icon="i-lucide-message-square"
+            :label="t('word.improveIssue')"
+          />
+        </div>
+      </section>
+    </template>
+
+    <div
+      v-else
+      class="mt-8 border-l-4 border-gold-500 bg-elevated px-6 py-5"
+    >
+      <h1 class="text-3xl">
+        {{ t('word.notFoundTitle', { word: headword }) }}
+      </h1>
+      <p class="mt-2 text-toned">
+        {{ t('word.notFoundText') }}
+      </p>
+      <UButton
+        class="mt-4"
+        :to="{ path: localePath('/dictionary'), query: { q: headword } }"
+        icon="i-lucide-search"
+        :label="t('word.notFoundSearch', { word: headword })"
+      />
+    </div>
+  </UContainer>
+</template>
