@@ -56,15 +56,24 @@ test.describe('lesson', () => {
     await expect(page.getByRole('button', { name: 'Markeer als gedaan' })).toBeVisible()
   })
 
-  test('says so when it is not translated yet, and marks the language it is shown in', async ({ page }) => {
+  test('is shown in the language of the visitor when it is translated', async ({ page }) => {
     await page.goto('/en/learn/nouns')
     const main = page.getByRole('main')
-    await expect(main.getByText(/have not been translated into English yet/)).toBeVisible()
-    await expect(main.getByRole('link', { name: 'Help translate them.' })).toHaveAttribute('href', '/en/contribute')
-    await expect(main.getByRole('heading', { level: 1 })).toHaveText('Het zelfstandig naamwoord')
-    await expect(main.locator('.lesson')).toHaveAttribute('lang', 'nl')
+    await expect(main.getByRole('heading', { level: 1 })).toHaveText('The noun')
+    // The page is English already, so the lesson needs no language of its own.
+    await expect(main.locator('.lesson')).not.toHaveAttribute('lang')
     await expect(main.getByText('Chapter 3')).toBeVisible()
+    await expect(main.getByText('with the friends')).toBeVisible()
+    await expect(main.getByText(/have not been translated/)).toHaveCount(0)
     await expectAccessible(page)
+  })
+
+  test('keeps the same Lhexian in every language', async ({ request }) => {
+    const lhexianOf = (html: string) => [...html.matchAll(/<span[^>]*lang="x-lhx"[^>]*>([^<]*)</g)].map(match => match[1])
+    const dutch = lhexianOf(await (await request.get('/nl/learn/tenses')).text())
+    const english = lhexianOf(await (await request.get('/en/learn/tenses')).text())
+    expect(english.length).toBeGreaterThan(40)
+    expect(english).toEqual(dutch)
   })
 
   test('does not exist under an unknown address', async ({ page }) => {
