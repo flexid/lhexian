@@ -64,6 +64,50 @@ test.describe('word page', () => {
     await expect(page.getByText('Een woord met één bekende vorm')).toBeVisible()
   })
 
+  test('plays the recording of a word that has one, and shows no button where there is none', async ({ page }) => {
+    // No word has a recording yet, so the test gives one to a word on its way from the dictionary files.
+    const word = 'aaibaarheidsfactor'
+    await page.route('**/_lexicon/nl-*.json', async (route) => {
+      const response = await route.fetch()
+      const entries = await response.json() as [string, string, number, number, number, Record<string, unknown>?][]
+      const entry = entries.find(([nl]) => nl === word)
+      if (entry) entry[5] = { ...entry[5], u: 'test/word.wav' }
+      await route.fulfill({ response, json: entries })
+    })
+    // One second of silence.
+    const samples = 8000
+    const wav = Buffer.alloc(44 + samples)
+    wav.write('RIFF', 0)
+    wav.writeUInt32LE(36 + samples, 4)
+    wav.write('WAVEfmt ', 8)
+    wav.writeUInt32LE(16, 16)
+    wav.writeUInt16LE(1, 20)
+    wav.writeUInt16LE(1, 22)
+    wav.writeUInt32LE(8000, 24)
+    wav.writeUInt32LE(8000, 28)
+    wav.writeUInt16LE(1, 32)
+    wav.writeUInt16LE(8, 34)
+    wav.write('data', 36)
+    wav.writeUInt32LE(samples, 40)
+    wav.fill(128, 44)
+    let requested = false
+    await page.route('**/audio/test/word.wav', async (route) => {
+      requested = true
+      await route.fulfill({ contentType: 'audio/wav', body: wav })
+    })
+
+    await page.goto(`/nl/word/${word}`)
+    await page.getByRole('button', { name: 'Luister naar oiborheydsfaktor' }).click()
+    // While it plays, the same button stops it; when the recording is over, it offers it again.
+    await expect(page.getByRole('button', { name: 'Stop de opname' })).toHaveAttribute('aria-pressed', 'true')
+    expect(requested).toBe(true)
+    await expect(page.getByRole('button', { name: 'Luister naar oiborheydsfaktor' })).toHaveAttribute('aria-pressed', 'false')
+
+    await page.goto('/nl/word/aardappel')
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('errepel')
+    await expect(page.getByRole('button', { name: /^Luister naar/ })).toHaveCount(0)
+  })
+
   test('shows the corners of a braided word as badges', async ({ page }) => {
     await page.goto('/nl/word/aaien')
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('ayeken')

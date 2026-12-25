@@ -140,6 +140,12 @@ useSeoMeta({
             class="font-semibold text-highlighted"
           >{{ spoken.respelling }}</span>
           <span class="text-toned">/{{ spoken.ipa }}/</span>
+          <ListenButton
+            v-if="entry.audio"
+            :file="entry.audio"
+            :text="entry.lhx"
+            class="self-center"
+          />
           <NuxtLink
             :to="{ path: localePath('/tools/pronunciation'), query: { text: entry.lhx } }"
             class="text-sm underline decoration-primary underline-offset-4"

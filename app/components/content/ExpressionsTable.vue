@@ -42,7 +42,14 @@ const STRONGEST = 4
         >
           <span class="flex flex-col">
             <LhxText class="text-lg print:text-base">{{ expression.lhx }}</LhxText>
-            <span class="text-sm italic text-muted">{{ expression.pron }}</span>
+            <span class="flex items-center gap-1 text-sm italic text-muted">
+              {{ expression.pron }}
+              <ListenButton
+                v-if="expression.audio"
+                :file="expression.audio"
+                :text="expression.lhx"
+              />
+            </span>
           </span>
           <span
             class="flex flex-col"

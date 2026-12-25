@@ -35,7 +35,14 @@ const dutch = useDutchLang()
               <span class="sr-only">{{ t('phrasebook.pronunciation') }}: </span>{{ phrase.pron }}
             </span>
           </span>
-          <CopyButton :text="phrase.lhx" />
+          <span class="flex items-center">
+            <ListenButton
+              v-if="phrase.audio"
+              :file="phrase.audio"
+              :text="phrase.lhx"
+            />
+            <CopyButton :text="phrase.lhx" />
+          </span>
         </li>
       </ul>
     </section>

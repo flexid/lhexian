@@ -310,6 +310,10 @@
     "label": "Kopieer {text}",
     "done": "Gekopieerd"
   },
+  "audio": {
+    "listen": "Luister naar {text}",
+    "stop": "Stop de opname"
+  },
   "learn": {
     "kicker": "Leren",
     "title": "Lhexiaans leren",

@@ -309,6 +309,10 @@
     "label": "Copy {text}",
     "done": "Copied"
   },
+  "audio": {
+    "listen": "Listen to {text}",
+    "stop": "Stop the recording"
+  },
   "learn": {
     "kicker": "Learn",
     "title": "Learn Lhexian",
