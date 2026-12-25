@@ -1,6 +1,6 @@
 # Lhexian grammar in machine-readable form: the single source of truth for the grammar engine
 # (conjugator, noun builder, number converter, sentence builder, analyser). Keep in sync with the lessons.
-meta: {language: Lhexian, code: lhx, endonym: Lhexian, version: 1}
+meta: {language: Lhexian, code: lx, endonym: Lhexian, version: 1}
 
 orthography:
   not_used: [c, q]
