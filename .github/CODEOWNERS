@@ -1,0 +1,7 @@
+# Every change to the language is read by a maintainer, next to the guidelines in CONTRIBUTING.md and next to
+# nothing else.
+#
+# The rule below is switched off until the maintainers are named. To switch it on, put their GitHub names
+# behind the path and take away the "#" in front of the line.
+#
+# /language/  <maintainers>
