@@ -38,7 +38,7 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/grammar/rules.yaml`](language/grammar/rules.yaml) | The complete grammar in machine-readable form |
 | [`language/phrases/`](language/phrases/) | The phrasebook and the example sentences of the manual |
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
-| [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/`, and the pages that only exist in the PDFs in `content/<language>/print/` |
+| [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/`; the pages that only exist in the PDFs in `content/<language>/print/`; the page about contributing, with the guidelines, in `content/<language>/contribute/` |
 | [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
 | [`shared/`](shared/) | Dictionary lookup and search, the exercises, the flashcards and the layout of a printed dictionary entry: logic shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
@@ -46,6 +46,7 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`scripts/`](scripts/) | Build and validation scripts |
 | [`tools/pdf/`](tools/pdf/) | The build of the PDFs: the manual, the dictionary and both in one |
 | [`tests/`](tests/) | Unit tests and fixtures, including the expected results for the grammar engine |
+| [`.github/`](.github/) | Issue forms, the pull request template, labels and the workflows that check, summarise and deploy |
 
 The dictionary has 250,000 Dutch headwords. About 41,000 of them also have lookup words in six other languages:
 English, French, Italian, Portuguese, Spanish and Swedish.
@@ -69,10 +70,12 @@ Other commands:
 | `pnpm test` | Runs the unit tests |
 | `pnpm test:e2e` | Runs the browser tests against the static site (run `pnpm generate` first) |
 | `pnpm lexicon:check` | Validates the language files: schema, spelling rules, duplicates, order |
+| `pnpm lexicon:fix` | Puts the word files back in alphabetical order, then validates |
 | `pnpm lexicon:build` | Builds the search files of the dictionary into `public/_lexicon/` |
 | `pnpm build:pdf` | Builds the PDFs into `public/downloads/` (see [The PDFs](#the-pdfs)) |
 | `pnpm generate` | Builds the complete static site into `.output/public` |
 | `pnpm check:secrecy` | Runs the secrecy check (see below) |
+| `pnpm docs:sync` | Writes the guidelines of the site into `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` (`pnpm docs:check` only compares) |
 
 The site is fully static: `pnpm generate` produces plain files that any static host can serve. Configuration goes
 through environment variables; copy [`.env.example`](.env.example) to `.env` to change them.
@@ -102,26 +105,28 @@ When nothing it reads has changed, the build keeps the files it made last time. 
 
 ## Contributing
 
-Every kind of contribution is welcome: a new word, a correction, a proposal for the grammar or the spelling, lookup
+Every kind of contribution is welcome: a new word, an improvement, a proposal for the grammar or the spelling, lookup
 words in your own language, a translation of the interface or a lesson, a recording, a bug report.
 
-- **A word or a correction** is one line in a YAML file. New words go into
-  [`core.yaml`](language/lexicon/core.yaml), corrections to the large dictionary into
-  [`overrides.yaml`](language/lexicon/overrides.yaml):
+- **No git needed.** Fill in a form: [propose a word](../../issues/new?template=new-word.yml),
+  [improve a word](../../issues/new?template=improvement.yml) or
+  [report a bug on the site](../../issues/new?template=site-bug.yml). A maintainer does the rest.
+- **With git.** A word is one line in a YAML file:
 
   ```yaml
   - {nl: aardappel, lhx: errepel, pos: noun}
   ```
 
-- **A translation of a lesson** is a copy of a file from [`content/nl/manual/`](content/nl/manual/) in
-  `content/<language>/manual/`, with the same `slug` and the text in your language. Until it exists, the site shows
-  the Dutch lesson and says so.
-- **A change to the language itself** changes [`rules.yaml`](language/grammar/rules.yaml), the expected results in
-  [`tests/fixtures/`](tests/fixtures/) and the lesson that explains the rule.
-- **Code** follows the checks above. Code, comments and commit messages are in English; the source content is Dutch.
+  [`CONTRIBUTING.md`](CONTRIBUTING.md) says which file is for what, how to run the checks and what happens to a
+  pull request.
+- **Not sure yet.** Questions, practice sentences and half an idea belong in [Discussions](../../discussions).
 
-A contribution that follows the guidelines and passes the automatic checks is merged. Taste is not a reason to turn
-a word down. The full guidelines, issue forms and templates are being written and will live in `CONTRIBUTING.md`.
+[The guidelines](CONTRIBUTING.md#the-guidelines) are the only yardstick. A contribution that follows them and passes
+the automatic checks is merged; taste is not a reason to turn a word down, and a refusal names the guideline it is
+about. The site shows the same guidelines on its page about contributing: both come from
+[`content/<language>/contribute/`](content/en/contribute/), and a test fails when they drift apart.
+
+Everybody who takes part keeps to the [code of conduct](CODE_OF_CONDUCT.md).
 
 ### Commit messages
 
@@ -159,6 +164,6 @@ By opening a pull request you place your contribution under the licence of the f
 | 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser, pronunciation | done |
 | 3 | Lessons, exercises, flashcards, phrasebook, the story | done |
 | 4 | PDF build, downloads, deployment | done, except the last step of the deploy: the host is not chosen yet |
-| 5 | Contribution flow: guidelines, templates, "improve this word" | planned |
+| 5 | Contribution flow: the page about contributing, guidelines, forms and templates, "improve this word" | done |
 | 6 | Translator and sentence builder | planned |
 | 7 | Full English, more interface languages, accessibility, launch | planned |
