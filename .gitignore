@@ -10,7 +10,7 @@ node_modules/
 .data/
 .nitro/
 .cache/
-dist/
+dist
 
 # Built at deploy time, never committed
 /public/_lexicon/

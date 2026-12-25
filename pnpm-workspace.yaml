@@ -1,0 +1,7 @@
+permissions:
+  esbuild:
+    build: true
+  vue-demi:
+    build: false
+  vue-router:
+    skills: false
