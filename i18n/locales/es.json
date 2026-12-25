@@ -95,6 +95,7 @@
     "structure": "Cómo está construida",
     "braidStart": "Una palabra trenzada. Principio:",
     "braidEnd": "final:",
+    "braidWhole": "Una palabra trenzada. Principio y final, ambos:",
     "accent": "Una palabra con una sola forma conocida, con el acento de:",
     "sameForm": "La misma palabra también significa",
     "uses": "Ninguna palabra construida con esta palabra | Una palabra construida con esta palabra | {count} palabras construidas con esta palabra",
@@ -190,8 +191,8 @@
     },
     "person": {
       "jo": "yo",
-      "du": "tú",
-      "hen": "él, ella, ello",
+      "tu": "tú",
+      "el": "él, ella, ello",
       "nos": "nosotros",
       "jullos": "vosotros, ustedes",
       "elyos": "ellos, ellas"

@@ -95,6 +95,7 @@
     "structure": "Comment il est construit",
     "braidStart": "Un mot tressé. Début :",
     "braidEnd": "fin :",
+    "braidWhole": "Un mot tressé. Début et fin, tous deux :",
     "accent": "Un mot à une seule forme connue, avec l’accent de :",
     "sameForm": "Le même mot signifie aussi",
     "uses": "Aucun mot construit avec ce mot | Un mot construit avec ce mot | {count} mots construits avec ce mot",
@@ -190,8 +191,8 @@
     },
     "person": {
       "jo": "je",
-      "du": "tu",
-      "hen": "il, elle",
+      "tu": "tu",
+      "el": "il, elle",
       "nos": "nous",
       "jullos": "vous",
       "elyos": "ils, elles"

@@ -95,6 +95,7 @@
     "structure": "Wie es gebaut ist",
     "braidStart": "Ein Flechtwort. Anfang:",
     "braidEnd": "Ende:",
+    "braidWhole": "Ein Flechtwort. Anfang und Ende beide:",
     "accent": "Ein Wort mit einer bekannten Form, im Zungenschlag von:",
     "sameForm": "Dasselbe Wort bedeutet auch",
     "uses": "Keine Wörter, die mit diesem Wort gebaut sind | Ein Wort, das mit diesem Wort gebaut ist | {count} Wörter, die mit diesem Wort gebaut sind",
@@ -190,8 +191,8 @@
     },
     "person": {
       "jo": "ich",
-      "du": "du",
-      "hen": "er, sie, es",
+      "tu": "du",
+      "el": "er, sie, es",
       "nos": "wir",
       "jullos": "ihr",
       "elyos": "sie"

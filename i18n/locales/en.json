@@ -95,6 +95,7 @@
     "structure": "How it is built",
     "braidStart": "A braided word. Beginning:",
     "braidEnd": "end:",
+    "braidWhole": "A braided word. Beginning and end both:",
     "accent": "A word with one known form, in the accent of:",
     "sameForm": "The same word also means",
     "uses": "No words built with this word | One word built with this word | {count} words built with this word",
@@ -190,8 +191,8 @@
     },
     "person": {
       "jo": "I",
-      "du": "you",
-      "hen": "he, she, it",
+      "tu": "you",
+      "el": "he, she, it",
       "nos": "we",
       "jullos": "you (plural)",
       "elyos": "they"

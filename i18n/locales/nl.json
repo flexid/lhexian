@@ -95,6 +95,7 @@
     "structure": "Opbouw",
     "braidStart": "Een vlechtwoord. Begin:",
     "braidEnd": "einde:",
+    "braidWhole": "Een vlechtwoord. Begin en einde allebei:",
     "accent": "Een woord met één bekende vorm, in de tongval van:",
     "sameForm": "Hetzelfde woord betekent ook",
     "uses": "Geen woorden met dit woord | Eén woord met dit woord | {count} woorden met dit woord",
@@ -190,8 +191,8 @@
     },
     "person": {
       "jo": "ik",
-      "du": "jij",
-      "hen": "hij, zij, het",
+      "tu": "jij",
+      "el": "hij, zij, het",
       "nos": "wij",
       "jullos": "jullie",
       "elyos": "zij"
