@@ -190,3 +190,56 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
+
+/* A table without a header row, as Markdown always writes one: the empty row is left out. */
+.lesson thead:not(:has(th:not(:empty))) {
+  display: none;
+}
+
+/* A card spaces its own content: the first and the last block inside it need no margin of their own. */
+.lesson-card-body > :first-child {
+  margin-top: 0;
+}
+
+.lesson-card-body > :last-child {
+  margin-bottom: 0;
+}
+
+/* The cheat sheet fits a lot on little paper. */
+.lesson-compact td {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+@page {
+  margin: 12mm;
+}
+
+@media print {
+  /* Paper is light, whatever the screen was. */
+  :root,
+  .dark {
+    --ui-bg: #fff;
+    --ui-bg-muted: #fff;
+    --ui-bg-elevated: #fff;
+    --ui-bg-accented: var(--color-ink-200);
+    --ui-bg-inverted: var(--color-ink-900);
+    --ui-text-dimmed: #667080;
+    --ui-text-muted: var(--color-ink-500);
+    --ui-text-toned: var(--color-ink-700);
+    --ui-text: var(--color-ink-900);
+    --ui-text-highlighted: var(--color-ink-950);
+    --ui-border: var(--color-ink-200);
+    --ui-border-accented: var(--color-ink-400);
+    --ui-border-inverted: var(--color-ink-900);
+    --lhx-word: var(--color-ember-600);
+  }
+
+  body {
+    font-size: 10pt;
+  }
+
+  .lesson-card {
+    break-inside: avoid;
+  }
+}
