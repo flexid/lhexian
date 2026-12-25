@@ -21,6 +21,7 @@ if (!lesson.value) {
 
 const isStory = computed(() => props.slug === STORY_SLUG)
 const isCheatSheet = computed(() => props.slug === CHEAT_SHEET_SLUG)
+const exercises = computed(() => LESSON_EXERCISES[props.slug])
 /** Set when the lesson is written in another language than the page. */
 const lessonLang = computed(() => (lesson.value && lesson.value.lang !== locale.value ? lesson.value.lang : undefined))
 
@@ -107,6 +108,11 @@ function print() {
         class="lesson mt-8"
         :class="isCheatSheet ? 'lesson-compact' : ''"
         :lang="lessonLang"
+      />
+      <LessonExercises
+        v-if="exercises"
+        :plan="exercises"
+        :slug="slug"
       />
     </WarningGate>
 
