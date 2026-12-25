@@ -2,4 +2,4 @@
 # Never edit the generated files by hand: add or change a word here (or in core.yaml) and open a pull request.
 # Example:
 # - {nl: voorbeeld, lhx: ehemplo, pos: noun, reason: "generated form clashed with another word"}
-[]
+- {nl: wederkerend, lhx: refleksiv, pos: adj, reason: "the generated form repeated its ending; this is the word for reflexief"}
