@@ -1,0 +1,192 @@
+/*
+ * The Lhexian theme. This file is the single place where colours, fonts, radii and shadows are defined.
+ * Components never use the default palette of the component kit: they use the tokens below.
+ */
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Fonts are bundled with the site; no external font service is contacted. */
+@import "@fontsource-variable/fraunces/wght.css";
+@import "@fontsource-variable/fraunces/wght-italic.css";
+@import "@fontsource-variable/dm-sans/wght.css";
+@import "@fontsource-variable/dm-sans/wght-italic.css";
+
+@theme static {
+  --font-sans: "DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces Variable", "Fraunces", ui-serif, Georgia, serif;
+
+  /* tide: the blue of the mark. 500 is the brand value. */
+  --color-tide-50: #eef4fb;
+  --color-tide-100: #d9e6f5;
+  --color-tide-200: #b5ceeb;
+  --color-tide-300: #88afdd;
+  --color-tide-400: #568ccb;
+  --color-tide-500: #2f6db5;
+  --color-tide-600: #255a99;
+  --color-tide-700: #1f497c;
+  --color-tide-800: #1b3c64;
+  --color-tide-900: #182f4e;
+  --color-tide-950: #101e33;
+
+  /* gold: 500 is the brand value, 400 the brighter tint of the mark. */
+  --color-gold-50: #fef8e7;
+  --color-gold-100: #fcedc2;
+  --color-gold-200: #f9dc8a;
+  --color-gold-300: #f6cb57;
+  --color-gold-400: #f4b92b;
+  --color-gold-500: #ebaa1f;
+  --color-gold-600: #b87d12;
+  --color-gold-700: #8f5e0e;
+  --color-gold-800: #744c11;
+  --color-gold-900: #5e3e13;
+  --color-gold-950: #382308;
+
+  /* ember: 500 is the brand red, 400 the brighter tint of the mark, 600 the colour of Lhexian words. */
+  --color-ember-50: #fdf1ee;
+  --color-ember-100: #fadfd8;
+  --color-ember-200: #f5bfb2;
+  --color-ember-300: #ee9682;
+  --color-ember-400: #e4572e;
+  --color-ember-500: #d4482b;
+  --color-ember-600: #b5371b;
+  --color-ember-700: #952d18;
+  --color-ember-800: #782718;
+  --color-ember-900: #602216;
+  --color-ember-950: #350f09;
+
+  /* moss: a quiet green for confirmations, tuned to sit next to the three brand colours. */
+  --color-moss-50: #f0f6f1;
+  --color-moss-100: #dceadf;
+  --color-moss-200: #bad6c1;
+  --color-moss-300: #8fbc9b;
+  --color-moss-400: #609e72;
+  --color-moss-500: #3f8055;
+  --color-moss-600: #2f6644;
+  --color-moss-700: #275238;
+  --color-moss-800: #21422f;
+  --color-moss-900: #1c3728;
+  --color-moss-950: #0e1f16;
+
+  /* ink: the neutral scale, from cream paper (50) to ink (900). 200 is the line colour, 500 the muted text. */
+  --color-ink-50: #faf3e3;
+  --color-ink-100: #f3e9d2;
+  --color-ink-200: #e3dac6;
+  --color-ink-300: #cfc6b4;
+  --color-ink-400: #8e8672;
+  --color-ink-500: #5e6878;
+  --color-ink-600: #46526a;
+  --color-ink-700: #2c3a54;
+  --color-ink-800: #1f2e48;
+  --color-ink-900: #17243a;
+  --color-ink-950: #0f1828;
+
+  /* Flat, printed look: shadows are thin ink lines, only overlays float. */
+  --shadow-xs: 0 1px 0 0 rgb(23 36 58 / 0.06);
+  --shadow-sm: 0 1px 0 0 rgb(23 36 58 / 0.1);
+  --shadow-md: 0 2px 0 0 rgb(23 36 58 / 0.1);
+  --shadow-lg: 0 12px 28px -12px rgb(23 36 58 / 0.35);
+  --shadow-xl: 0 20px 40px -16px rgb(23 36 58 / 0.4);
+}
+
+:root {
+  /* Square corners, like the printed manual. */
+  --ui-radius: 0.125rem;
+  --ui-container: 72rem;
+
+  /* Shades chosen so that text in these colours meets WCAG AA on cream. */
+  --ui-primary: var(--ui-color-primary-500);
+  --ui-secondary: var(--ui-color-secondary-600);
+  --ui-success: var(--ui-color-success-600);
+  --ui-info: var(--ui-color-info-500);
+  --ui-warning: var(--ui-color-warning-700);
+  --ui-error: var(--ui-color-error-600);
+
+  --ui-bg: var(--color-ink-50);
+  --ui-bg-muted: #f6eedb;
+  --ui-bg-elevated: var(--color-ink-100);
+  --ui-bg-accented: var(--color-ink-200);
+  --ui-bg-inverted: var(--color-ink-900);
+
+  --ui-text-dimmed: #667080;
+  --ui-text-muted: var(--color-ink-500);
+  --ui-text-toned: var(--color-ink-700);
+  --ui-text: var(--color-ink-900);
+  --ui-text-highlighted: var(--color-ink-950);
+  --ui-text-inverted: var(--color-ink-50);
+
+  --ui-border: var(--color-ink-200);
+  --ui-border-muted: #ebe2cf;
+  --ui-border-accented: var(--color-ink-400);
+  --ui-border-inverted: var(--color-ink-900);
+
+  /* The colour of Lhexian words. */
+  --lhx-word: var(--color-ember-600);
+  /* The three colours of the mark. */
+  --lhx-mark-blue: var(--color-tide-500);
+  --lhx-mark-gold: var(--color-gold-400);
+  --lhx-mark-red: var(--color-ember-400);
+}
+
+.dark {
+  --ui-primary: var(--ui-color-primary-300);
+  --ui-secondary: var(--ui-color-secondary-300);
+  --ui-success: var(--ui-color-success-300);
+  --ui-info: var(--ui-color-info-300);
+  --ui-warning: var(--ui-color-warning-400);
+  --ui-error: var(--ui-color-error-300);
+
+  --ui-bg: var(--color-ink-950);
+  --ui-bg-muted: #141f33;
+  --ui-bg-elevated: #1b2a44;
+  --ui-bg-accented: var(--color-ink-700);
+  --ui-bg-inverted: var(--color-ink-50);
+
+  --ui-text-dimmed: #8a93a3;
+  --ui-text-muted: #a8b0bd;
+  --ui-text-toned: #cfc8b8;
+  --ui-text: #ede5d2;
+  --ui-text-highlighted: var(--color-ink-50);
+  --ui-text-inverted: var(--color-ink-950);
+
+  --ui-border: #26354f;
+  --ui-border-muted: #1f2d45;
+  --ui-border-accented: #6f7c93;
+  --ui-border-inverted: var(--color-ink-50);
+
+  --lhx-word: var(--color-ember-300);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--ui-text-highlighted);
+  }
+
+  /* Lhexian text is always marked with lang="x-lhx", so screen readers do not read it as another language. */
+  :lang(x-lhx) {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    color: var(--lhx-word);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Small capital labels, as used above cards and tables in the manual. */
+@utility label-caps {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
