@@ -3,6 +3,10 @@ name: Deploy
 # Every merge to main builds the site and the PDFs from the same state of the language, in this order:
 # checks → lexicon → PDFs → static site → tests against that site → publication.
 # A failure anywhere stops the run, so a site never goes out with PDFs of another version.
+#
+# The site is hosted by Vercel, which only receives what this workflow has built and tested: its own builds
+# on a push are switched off in vercel.json. The publication needs three secrets of the repository:
+# VERCEL_TOKEN, VERCEL_ORG_ID and VERCEL_PROJECT_ID.
 on:
   push:
     branches: [main]
@@ -76,11 +80,24 @@ jobs:
           path: playwright-report/
           retention-days: 7
 
-      # 6. Publication. The static site is kept as an artifact; the step that sends it to the host is
-      #    added here once the host is chosen.
+      # 6. Publication. The site that was tested above is packed unchanged in the layout the host takes as a
+      #    finished build, and uploaded; the host builds nothing itself.
       - name: Keep the static site
         uses: actions/upload-artifact@v7
         with:
           name: site
           path: .output/public
           retention-days: 14
+      - name: Pack the site for the host
+        run: pnpm site:pack
+      - name: Publish the site
+        run: |
+          if [ -z "$VERCEL_TOKEN" ] || [ -z "$VERCEL_ORG_ID" ] || [ -z "$VERCEL_PROJECT_ID" ]; then
+            echo "::error::The site is built but not published: set the repository secrets VERCEL_TOKEN, VERCEL_ORG_ID and VERCEL_PROJECT_ID."
+            exit 1
+          fi
+          pnpm dlx vercel@68 deploy --prebuilt --prod --archive=tgz --yes
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
