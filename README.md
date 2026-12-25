@@ -38,12 +38,13 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`language/grammar/rules.yaml`](language/grammar/rules.yaml) | The complete grammar in machine-readable form |
 | [`language/phrases/`](language/phrases/) | The phrasebook and the example sentences of the manual |
 | [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
-| [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/` |
+| [`content/`](content/) | The manual: one Markdown file per lesson in `content/<language>/manual/`, and the pages that only exist in the PDFs in `content/<language>/print/` |
 | [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
-| [`shared/`](shared/) | Dictionary lookup and search, the exercises and the flashcards: logic shared by the site, the scripts and the tests |
+| [`shared/`](shared/) | Dictionary lookup and search, the exercises, the flashcards and the layout of a printed dictionary entry: logic shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
 | [`i18n/`](i18n/) | Interface languages and their messages |
 | [`scripts/`](scripts/) | Build and validation scripts |
+| [`tools/pdf/`](tools/pdf/) | The build of the PDFs: the manual, the dictionary and both in one |
 | [`tests/`](tests/) | Unit tests and fixtures, including the expected results for the grammar engine |
 
 The dictionary has 250,000 Dutch headwords. About 41,000 of them also have lookup words in six other languages:
@@ -69,11 +70,35 @@ Other commands:
 | `pnpm test:e2e` | Runs the browser tests against the static site (run `pnpm generate` first) |
 | `pnpm lexicon:check` | Validates the language files: schema, spelling rules, duplicates, order |
 | `pnpm lexicon:build` | Builds the search files of the dictionary into `public/_lexicon/` |
+| `pnpm build:pdf` | Builds the PDFs into `public/downloads/` (see [The PDFs](#the-pdfs)) |
 | `pnpm generate` | Builds the complete static site into `.output/public` |
 | `pnpm check:secrecy` | Runs the secrecy check (see below) |
 
 The site is fully static: `pnpm generate` produces plain files that any static host can serve. Configuration goes
 through environment variables; copy [`.env.example`](.env.example) to `.env` to change them.
+
+## The PDFs
+
+The manual and the dictionary can be downloaded as PDFs. They are not kept in the repository: `pnpm build:pdf` builds
+them from the same sources as the site, and the deploy runs it before every publication.
+
+- **The manual** is printed from the lessons. The site has print pages that lay the lessons out on A4 sheets;
+  a headless browser (Chromium, through Playwright) turns them into a PDF. Run
+  `pnpm exec playwright install chromium` once to get that browser.
+- **The dictionary** has a quarter of a million entries, too many for a browser. Its pages are drawn directly:
+  five columns of very small print, with compounds listed under their first part.
+- **Both in one** has page numbers that run on from the manual into the dictionary.
+
+The build checks its own work and publishes nothing when a check fails: no page may overflow, every word that is
+printed as Lhexian must be known to the dictionary or the grammar engine, and the number of pages may not differ
+from [`tools/pdf/page-counts.json`](tools/pdf/page-counts.json) by more than one page in a hundred. A difference that
+is meant is recorded with `pnpm build:pdf --force --accept-pages`; commit the changed file with the change that
+explains it.
+
+A lesson that shows a piece of a word on its own (a letter, a beginning, an ending) marks it as
+`:lhx[ø]{piece}`; it looks the same, and the check does not take it for a word.
+
+When nothing it reads has changed, the build keeps the files it made last time. The PDFs are in Dutch for now.
 
 ## Contributing
 
@@ -133,7 +158,7 @@ By opening a pull request you place your contribution under the licence of the f
 | 1 | Lexicon pipeline, search, word pages | done |
 | 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser, pronunciation | done |
 | 3 | Lessons, exercises, flashcards, phrasebook, the story | done |
-| 4 | PDF build, downloads, deployment | planned |
+| 4 | PDF build, downloads, deployment | done, except the last step of the deploy: the host is not chosen yet |
 | 5 | Contribution flow: guidelines, templates, "improve this word" | planned |
 | 6 | Translator and sentence builder | planned |
 | 7 | Full English, more interface languages, accessibility, launch | planned |
