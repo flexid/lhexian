@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright'
-import { test as base, expect, type Page } from '@playwright/test'
+import { test as base, expect, type Locator, type Page } from '@playwright/test'
 
 /**
  * `test` with a page whose `goto` waits until the site is interactive. Without that wait a test could type
@@ -18,6 +18,17 @@ export const test = base.extend({
 })
 
 export { expect }
+
+/**
+ * The main menu of the Dutch site: in the header on a wide screen, behind a button on a phone. Links are
+ * looked for inside what this returns, so a link with the same name elsewhere on the page is never taken.
+ */
+export async function mainMenu(page: Page): Promise<Locator> {
+  const button = page.getByRole('button', { name: 'Menu openen' })
+  if (!(await button.isVisible())) return page.getByRole('banner')
+  await button.click()
+  return page.getByRole('dialog')
+}
 
 /** The language tag of Lhexian text. */
 const LHX_LANG = 'x-lhx'

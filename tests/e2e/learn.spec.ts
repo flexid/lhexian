@@ -1,12 +1,10 @@
-import { expect, expectAccessible, test } from './helpers'
+import { expect, expectAccessible, mainMenu, test } from './helpers'
 
 test.describe('course overview', () => {
   test('is in the main menu and lists the whole manual', async ({ page }) => {
     await page.goto('/nl')
-    // On a phone the menu is folded away behind a button.
-    const menu = page.getByRole('button', { name: 'Menu openen' })
-    if (await menu.isVisible()) await menu.click()
-    await page.getByRole('link', { name: 'Leren' }).filter({ visible: true }).first().click()
+    const menu = await mainMenu(page)
+    await menu.getByRole('link', { name: 'Leren', exact: true }).click()
     await expect(page).toHaveURL(/\/nl\/learn$/)
 
     const main = page.getByRole('main')
