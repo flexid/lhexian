@@ -6,19 +6,19 @@ Lhexian is a constructed language that belongs to everyone. This repository hold
 its grammar, its phrases and its lessons) and the website that lets you look it up, learn it, practise it and help
 build it.
 
-Version 1.0 is a beginning, not a finished language. Anyone may add words, propose changes to the grammar, translate
+Version 2.0 is a beginning, not a finished language. Anyone may add words, propose changes to the grammar, translate
 lessons or fix mistakes. Nobody owns Lhexian and nobody needs permission to use it.
 
-> **Status:** early development. The language data is complete for version 1.0; the website is being built in the
+> **Status:** early development. The language data is complete for version 2.0; the website is being built in the
 > open, phase by phase. See [Roadmap](#roadmap).
 
 ## What Lhexian looks like
 
 ```text
-¡Hoy. ¿Kwomo stas.                       Hello! How are you?
+¡Hallo. ¿Kwomo stas.                     Hello! How are you?
 Jo pokje Lhexian sprablo.                I speak a little Lhexian.
-Vandia solzif, mero frikil.              Sunny today, but cold.
-¿Du kofe kwilyas, noy.                   Would you like coffee?
+Vandia solzif, mero kalio.               Sunny today, but cold.
+¿Tu kofe kwilyas, nay.                   Would you like coffee?
 ```
 
 A question or exclamation takes one mark only, upside down and in front, and the sentence ends with a plain full
