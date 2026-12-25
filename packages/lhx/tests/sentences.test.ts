@@ -176,3 +176,14 @@ describe('buildSentence: the build-up word by word', () => {
     expect(grammar.buildSentence({ ...sentence, subject: { kind: 'noun', stem: 'dir', plural: true } }).person).toBe('elyos')
   })
 })
+
+describe('the small words of a sentence', () => {
+  it('reads the words around a comparison from the rules file', () => {
+    expect(grammar.rules.syntax.comparison).toEqual({ more: ['mas', 'ke'], less: ['menos', 'ke'], equal: ['tan', 'komo'] })
+  })
+
+  it('reads the postposition of the one who does it in a passive sentence', () => {
+    expect(grammar.rules.verbs.passiveAgent).toBe('por')
+    expect(grammar.rules.postpositions.map(postposition => postposition.lhx)).toContain(grammar.rules.verbs.passiveAgent)
+  })
+})

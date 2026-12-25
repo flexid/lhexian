@@ -33,6 +33,9 @@ export type TenseRecipe
     | { kind: 'suffix', suffix: string }
     | { kind: 'helpers', helpers: string[], form: 'participle' | 'infinitive' }
 
+export const COMPARISONS = ['more', 'less', 'equal'] as const
+export type Comparison = typeof COMPARISONS[number]
+
 export interface Grapheme {
   /** Approximate IPA. */
   ipa: string
@@ -102,6 +105,8 @@ export interface Rules {
     progressiveHelper: string
     /** The word that makes a verb passive or reflexive. */
     passive: string
+    /** The postposition of the one who does it in a passive sentence, without its hyphen. */
+    passiveAgent: string
     irregular: Record<string, IrregularVerb>
     modals: string[]
   }
@@ -111,6 +116,8 @@ export interface Rules {
     questionTag: string
     /** The word that closes a denial with "at all". */
     atAll: string
+    /** The two words around a quality in a comparison: "mas … ke", "menos … ke", "tan … komo". */
+    comparison: Record<Comparison, [string, string]>
   }
   adjectives: { fromNoun: string, superlative: string }
   numbers: {
@@ -280,6 +287,7 @@ export function readRules(raw: unknown): Rules {
       hortativeSuffix: besides(raw, 'verbs.moods.hortative', 'infinitive'),
       progressiveHelper: match(raw, 'verbs.moods.progressive', /^(\p{L}+)\b/u, 'sten (conjugated: …) + stem + ando/iendo')[0]!,
       passive: besides(raw, 'verbs.moods.passive', 'verb'),
+      passiveAgent: match(raw, 'verbs.moods.passive', /the agent takes -(\p{L}+)/u, 'se + verb; the agent takes -por')[0]!,
       irregular,
       modals: texts(raw, 'verbs.modals'),
     },
@@ -287,6 +295,10 @@ export function readRules(raw: unknown): Rules {
     syntax: {
       questionTag: match(raw, 'syntax.yes_no_question', /', (\p{L}+)'/u, 'statement order + \', noy\'')[0]!,
       atAll: match(raw, 'syntax.negation', /; (\p{L}+) at the very end/u, 'inta directly before the verb; sprut at the very end')[0]!,
+      comparison: Object.fromEntries(COMPARISONS.map(kind => [
+        kind,
+        match(raw, `syntax.comparison.${kind}`, /^(\p{L}+) \.\.\. (\p{L}+)$/u, 'mas ... ke'),
+      ])) as Record<Comparison, [string, string]>,
     },
     adjectives: {
       fromNoun: text(raw, 'adjectives.from_noun.suffix'),
