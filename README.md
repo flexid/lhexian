@@ -1,0 +1,131 @@
+# Lhexian
+
+**No one's mother tongue. Yet.**
+
+Lhexian is a constructed language that belongs to everyone. This repository holds the language itself (its words,
+its grammar, its phrases and its lessons) and the website that lets you look it up, learn it, practise it and help
+build it.
+
+Version 1.0 is a beginning, not a finished language. Anyone may add words, propose changes to the grammar, translate
+lessons or fix mistakes. Nobody owns Lhexian and nobody needs permission to use it.
+
+> **Status:** early development. The language data is complete for version 1.0; the website is being built in the
+> open, phase by phase. See [Roadmap](#roadmap).
+
+## What Lhexian looks like
+
+```text
+¡Hoy. ¿Kwomo stas.                       Hello! How are you?
+Jo pokje Lhexian sprablo.                I speak a little Lhexian.
+Vandia solzif, mero frikil.              Sunny today, but cold.
+¿Du kofe kwilyas, noy.                   Would you like coffee?
+```
+
+A question or exclamation takes one mark only, upside down and in front, and the sentence ends with a plain full
+stop. The verb comes last. There is no grammatical gender, no irregular plural, and the verb "to be" is usually left
+out. The manual explains the rest in thirteen short chapters, starting with
+[Welkom in het Lhexiaans](content/nl/handleiding/01-welkom-in-het-lhexiaans.md) (Dutch; English is on the way).
+
+## What is in this repository
+
+| Path | What it is |
+|---|---|
+| [`language/`](language/) | The source of truth for the language: lexicon, grammar rules, phrases, version |
+| [`language/lexicon/core.yaml`](language/lexicon/core.yaml) | The hand-made core vocabulary, one line per word |
+| [`language/lexicon/regional.yaml`](language/lexicon/regional.yaml), [`slang.yaml`](language/lexicon/slang.yaml) | Regional words, swearing and loose talk |
+| [`language/lexicon/generated/`](language/lexicon/generated/) | The large dictionary, one JSON line per headword. Never edited by hand |
+| [`language/lexicon/overrides.yaml`](language/lexicon/overrides.yaml) | Corrections to words in the large dictionary |
+| [`language/grammar/rules.yaml`](language/grammar/rules.yaml) | The complete grammar in machine-readable form |
+| [`language/phrases/`](language/phrases/) | The phrasebook and the example sentences of the manual |
+| [`language/third-party/`](language/third-party/) | Definitions and lookup words from other projects, under their own licences |
+| [`content/`](content/) | Lessons and fixed pages, one folder per interface language |
+| [`app/`](app/) | The website: pages, components, theme |
+| [`i18n/`](i18n/) | Interface languages and their messages |
+| [`scripts/`](scripts/) | Build and validation scripts |
+| [`tests/`](tests/) | Unit tests and fixtures, including the expected results for the grammar engine |
+
+The dictionary has 250,000 Dutch headwords. About 41,000 of them also have lookup words in six other languages:
+English, French, Italian, Portuguese, Spanish and Swedish.
+Those were matched automatically and contain mistakes, so corrections are welcome.
+
+## Getting started
+
+You need [Node.js](https://nodejs.org) 22 or newer and [pnpm](https://pnpm.io) (run `corepack enable pnpm` once).
+
+```bash
+pnpm install        # install dependencies and set up the git hooks
+pnpm dev            # start the site at http://localhost:3000
+```
+
+Other commands:
+
+| Command | What it does |
+|---|---|
+| `pnpm lint` | Checks code style with ESLint (`pnpm lint:fix` repairs what it can) |
+| `pnpm typecheck` | Type-checks the whole project |
+| `pnpm test` | Runs the unit tests |
+| `pnpm generate` | Builds the complete static site into `.output/public` |
+| `pnpm check:secrecy` | Runs the secrecy check (see below) |
+
+The site is fully static: `pnpm generate` produces plain files that any static host can serve. Configuration goes
+through environment variables; copy [`.env.example`](.env.example) to `.env` to change them.
+
+## Contributing
+
+Every kind of contribution is welcome: a new word, a correction, a proposal for the grammar or the spelling, lookup
+words in your own language, a translation of the interface or a lesson, a recording, a bug report.
+
+- **A word or a correction** is one line in a YAML file. New words go into
+  [`core.yaml`](language/lexicon/core.yaml), corrections to the large dictionary into
+  [`overrides.yaml`](language/lexicon/overrides.yaml):
+
+  ```yaml
+  - {nl: aardappel, lhx: errepel, pos: noun}
+  ```
+
+- **A change to the language itself** changes [`rules.yaml`](language/grammar/rules.yaml), the expected results in
+  [`tests/fixtures/`](tests/fixtures/) and the lesson that explains the rule.
+- **Code** follows the checks above. Code, comments and commit messages are in English; the source content is Dutch.
+
+A contribution that follows the guidelines and passes the automatic checks is merged. Taste is not a reason to turn
+a word down. The full guidelines, issue forms and templates are being written and will live in `CONTRIBUTING.md`.
+
+### Commit messages
+
+Commits follow [Conventional Commits](https://www.conventionalcommits.org): `type(scope): subject`, for example
+`feat(language): add the word for lighthouse`. A git hook checks the message when you commit, and CI checks every
+commit of a pull request. The allowed scopes are listed in [`commitlint.config.js`](commitlint.config.js).
+
+### Where Lhexian comes from
+
+Three ships ran aground on the same sandbank in one night: one from the far north, one from the warm south and one
+from nearby. Under which flags they sailed is a secret, and the project keeps it that way. Please do not speculate
+about it in issues, pull requests, code or documentation; an automatic check (`pnpm check:secrecy`) guards the
+repository. Its list of patterns lives outside the repository, so locally the check has nothing to compare against
+unless you provide your own list.
+
+## Licences
+
+Lhexian belongs to everyone.
+
+| What | Licence |
+|---|---|
+| The language and all texts: `language/` (except `language/third-party/`) and `content/` | [CC0 1.0](LICENSE-LANGUAGE): public domain, no attribution needed |
+| The code: everything else | [0BSD](LICENSE-CODE): do what you like, no attribution needed |
+| Third-party material: `language/third-party/` | Its own licences, see [`language/third-party/README.md`](language/third-party/README.md) and [`SOURCES.md`](SOURCES.md) |
+
+By opening a pull request you place your contribution under the licence of the files you change. The details are in
+[`LICENSING.md`](LICENSING.md).
+
+## Roadmap
+
+| Phase | What | State |
+|---|---|---|
+| 0 | Skeleton: site framework, theme, interface languages, CI, secrecy check, licences | in progress |
+| 1 | Lexicon pipeline, search, word pages | planned |
+| 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser | planned |
+| 3 | Lessons, exercises, flashcards, phrasebook | planned |
+| 4 | PDF build, downloads, deployment | planned |
+| 5 | Contribution flow: guidelines, templates, "improve this word" | planned |
+| 6 | Translator and sentence builder | planned |
+| 7 | Full English, more interface languages, accessibility, launch | planned |
