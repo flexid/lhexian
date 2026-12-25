@@ -1,3 +1,6 @@
+/** The last write to the address by any field; the next one waits for it. */
+let writing: Promise<unknown> = Promise.resolve()
+
 /**
  * A text field whose value lives in the URL, so a result can be shared and survives a reload.
  * A default value leaves the URL clean.
@@ -19,8 +22,11 @@ export function useQueryField(name: string, fallback: string): Ref<string> {
     if (read() !== field.value) field.value = read()
   })
   watch(field, (value) => {
-    const others = Object.fromEntries(Object.entries(route.query).filter(([key]) => key !== name))
-    router.replace({ query: value === fallback ? others : { ...others, [name]: value } })
+    // One after the other: two fields that change together would each write the address without the other.
+    writing = writing.then(() => {
+      const others = Object.fromEntries(Object.entries(router.currentRoute.value.query).filter(([key]) => key !== name))
+      return router.replace({ query: value === fallback ? others : { ...others, [name]: value } })
+    }).catch(() => undefined)
   })
   // A link to the same page with another value arrives through the URL.
   watch(() => route.query[name], () => {
