@@ -57,7 +57,7 @@ describe('isExempt', () => {
 
   it('scans everything else', () => {
     expect(isExempt('language/lexicon/core.yaml')).toBe(false)
-    expect(isExempt('content/nl/handleiding/01-welkom-in-het-lhexiaans.md')).toBe(false)
+    expect(isExempt('content/nl/manual/01-welkom-in-het-lhexiaans.md')).toBe(false)
     expect(isExempt('docs/SOURCES.md')).toBe(false)
   })
 })
