@@ -2,7 +2,8 @@
 import examples from '#build/language/examples.mjs'
 import phrasebook from '#build/language/phrasebook.mjs'
 import { isRight, makeQuestions } from '#shared/exercises/questions'
-import type { Question, Sentence } from '#shared/exercises/questions'
+import type { Question } from '#shared/exercises/questions'
+import type { Translations } from '#shared/language/types'
 
 /**
  * The exercises at the end of a lesson. Every question is made in the browser from the rules, the word
@@ -18,6 +19,11 @@ const { t } = useI18n()
 const lexicon = useLexicon()
 const grammar = useGrammar()
 const dutch = useDutchLang()
+const meanings = useMeanings()
+/** The language the meanings of this round are in, when it is not the language of the page. */
+const meaningLang = ref<string>()
+/** What each postposition means, by the postposition without its hyphen. */
+const postpositions = ref<Record<string, Meaning>>({})
 
 const questions = ref<Question[]>([])
 const position = ref(0)
@@ -36,7 +42,7 @@ const finished = computed(() => started.value && position.value >= questions.val
 const question = computed(() => questions.value[position.value])
 const wasRight = computed(() => given.value !== undefined && question.value !== undefined && isRight(given.value, question.value.answer))
 
-function sentences(): Sentence[] {
+function sentences(): { nl: string, lhx: string, tr?: Translations }[] {
   if (props.plan.sentences === 'phrasebook') return phrasebook.flatMap(group => group.phrases)
   if (props.plan.sentences === 'all') return examples.flatMap(chapter => chapter.sentences)
   return examples.filter(chapter => chapter.slug === props.slug).flatMap(chapter => chapter.sentences)
@@ -47,11 +53,29 @@ async function start() {
   failed.value = false
   try {
     const source = props.plan.words ?? 'core'
-    const words = (await lexicon.featured()).filter(entry => entry.source === source)
+    const featured = await lexicon.featured()
+    const words = featured.filter(entry => entry.source === source)
+    postpositions.value = Object.fromEntries(featured
+      .filter(entry => entry.pos === 'postposition')
+      .map((entry) => {
+        const { value, lang } = meanings.word(entry)
+        return [entry.lhx.replace(/^-/, ''), { value: value[0]!, lang }]
+      }))
+    // A round is asked in one language: the first that has every word and every sentence of it. The questions
+    // are made from whatever stands in the place of the Dutch meaning.
+    const pool = sentences()
+    const language = meanings.common([...words, ...pool])
+    meaningLang.value = language.lang
+    function inLanguage<T>(dutch: T, translated: Partial<Record<string, T>> | undefined): T {
+      return translated?.[language.code] ?? dutch
+    }
     questions.value = makeQuestions({
       kinds: props.plan.kinds,
       count: QUESTIONS_PER_ROUND,
-      pools: { words, sentences: sentences() },
+      pools: {
+        words: words.map(entry => ({ ...entry, nl: inLanguage([entry.nl], entry.tr)[0]! })),
+        sentences: pool.map(sentence => ({ lhx: sentence.lhx, nl: inLanguage(sentence.nl, sentence.tr) })),
+      },
       grammar,
       random: Math.random,
     })
@@ -174,14 +198,14 @@ const instruction = computed(() => {
           <LhxText>{{ question.prompt.verb }}</LhxText>
           <span
             class="text-base text-muted"
-            :lang="dutch"
+            :lang="meaningLang"
           >{{ question.prompt.meaning }}</span>
         </template>
         <template v-else-if="question.prompt.type === 'noun'">
           <LhxText>{{ question.prompt.stem }}</LhxText>
           <span
             class="text-base text-muted"
-            :lang="dutch"
+            :lang="meaningLang"
           >{{ question.prompt.meaning }}</span>
         </template>
         <span
@@ -197,7 +221,7 @@ const instruction = computed(() => {
         <span
           v-else
           class="font-serif font-bold text-highlighted"
-          :lang="dutch"
+          :lang="meaningLang"
         >{{ question.prompt.nl }}</span>
       </p>
 
@@ -222,7 +246,7 @@ const instruction = computed(() => {
           v-if="question.prompt.postposition"
           class="border border-accented px-2 py-0.5"
         >
-          {{ t('grammar.role.postposition') }}: <span :lang="dutch">{{ question.prompt.postposition.nl }}</span>
+          {{ t('grammar.role.postposition') }}: <span :lang="postpositions[question.prompt.postposition.lhx]?.lang ?? dutch">{{ postpositions[question.prompt.postposition.lhx]?.value ?? question.prompt.postposition.nl }}</span>
         </li>
       </ul>
 
@@ -252,7 +276,7 @@ const instruction = computed(() => {
             </LhxText>
             <span
               v-else
-              :lang="dutch"
+              :lang="meaningLang"
             >{{ choice }}</span>
           </button>
         </li>
@@ -322,7 +346,7 @@ const instruction = computed(() => {
               <span
                 v-else
                 class="font-serif font-bold text-highlighted"
-                :lang="question.answerLang === 'nl' ? dutch : undefined"
+                :lang="question.answerLang === 'nl' ? meaningLang : undefined"
               >{{ question.answer }}</span>
             </p>
             <p

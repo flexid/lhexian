@@ -116,6 +116,16 @@ test.describe('flashcards', () => {
     await expect(card.getByText('¡Hoy.')).toBeVisible()
   })
 
+  test('show the meaning in the language of the visitor', async ({ page }) => {
+    await page.goto('/fr/flashcards?deck=phrasebook')
+    await page.getByRole('button', { name: /cartes/ }).click()
+    const card = page.getByTestId('card')
+    await expect(card.locator('[lang="lx"]')).toHaveText('¡Hoy.')
+    await card.getByRole('button').first().click()
+    await expect(card.getByTestId('meaning')).toHaveText('Salut\u00A0!')
+    await expect(card.getByTestId('meaning')).not.toHaveAttribute('lang')
+  })
+
   test('forget a deck when asked, and only then', async ({ page }) => {
     await page.goto('/en/flashcards?deck=regional')
     const main = page.getByRole('main')

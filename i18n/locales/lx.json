@@ -70,7 +70,7 @@
   "dictionary": {
     "kicker": "Sobbuskaren",
     "title": "Palordlibok",
-    "description": "¡Sobbuskar un palord: Lhexian, olandes ofo eno zeis otro talengvasvan. Un kwarto milyon trefpalordos, i hay aunog ploats.",
+    "description": "¡Sobbuskar un palord: Lhexian, olandes ofo eno sieven otro talengvasvan. Un kwarto milyon trefpalordos, i hay aunog ploats.",
     "lead": "Eno felampo zhoompor. ¡Tip Lhexian ofo deyn talengva. Palordliboken selmo uytbuskarar, kwa kwa dast.",
     "searchLanguage": "Deyn talengva",
     "coverageAll": "{language} alla {count} trefpalordos koinekkar.",
@@ -443,7 +443,24 @@
     "description": "Kwa primo desiras: begrutuden, belig kedaren, venidomasen, beanellon i fareyd tomen. Uytionenkon.",
     "lead": "Sininosen un primo kwardepor. ¡Naklapp elyos. Grammatikalen kapipareltil 3 esperon kunar.",
     "pronunciation": "Uytion",
-    "dutchOnly": "Ferdesengtningosen nau olandesken staane. Uytionen olandes stellningken staar, pasitarefeepen felampakloonkon kapipasitaresken."
+    "respelling": "Uytionen olandes stellningken staar, pasitarefeepen felampakloonkon kapipasitaresken."
+  },
+  "travel": {
+    "title": "Palordos bahoveg",
+    "lead": "Primo palordosen un nyevo ploatspor. Kada palord palordlibokenken sidaina havar.",
+    "theme": {
+      "talk": "Klappen",
+      "questions": "Vraguntas",
+      "doing": "Masen",
+      "way": "Bahoveg",
+      "stay": "Dormapen",
+      "table": "Tafesa",
+      "money": "Geldero",
+      "help": "Julp",
+      "time": "Tido",
+      "numbers": "Sifalos",
+      "how": "Kwomo algo dast"
+    }
   },
   "expressions": {
     "section": {

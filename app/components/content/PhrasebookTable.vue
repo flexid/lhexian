@@ -3,7 +3,7 @@ import phrasebook from '#build/language/phrasebook.mjs'
 
 /** The phrasebook: every phrase with how to say it and a button to copy it. Read from the language data. */
 const { t } = useI18n()
-const dutch = useDutchLang()
+const { phrase: meaning } = useMeanings()
 </script>
 
 <template>
@@ -15,9 +15,9 @@ const dutch = useDutchLang()
     >
       <h2
         class="label-caps border-b border-inverted pb-1 font-sans text-secondary"
-        :lang="dutch"
+        :lang="meaning(group.group, group.tr).lang"
       >
-        {{ group.group }}
+        {{ meaning(group.group, group.tr).value }}
       </h2>
       <ul>
         <li
@@ -27,8 +27,8 @@ const dutch = useDutchLang()
         >
           <span
             class="col-span-2 text-toned sm:col-span-1"
-            :lang="dutch"
-          >{{ phrase.nl }}</span>
+            :lang="meaning(phrase.nl, phrase.tr).lang"
+          >{{ meaning(phrase.nl, phrase.tr).value }}</span>
           <span class="flex flex-col">
             <LhxText class="text-lg print:text-base">{{ phrase.lhx }}</LhxText>
             <span class="text-sm italic text-muted">

@@ -21,9 +21,17 @@ usePageHead(() => t('phrasebook.title'), () => t('phrasebook.description'))
       v-if="dutch"
       class="mt-6 border-l-4 border-gold-500 bg-elevated px-5 py-3"
     >
-      {{ t('phrasebook.dutchOnly') }}
+      {{ t('phrasebook.respelling') }}
     </p>
 
     <PhrasebookTable class="mt-8" />
+
+    <h2 class="mt-14 text-3xl">
+      {{ t('travel.title') }}
+    </h2>
+    <p class="mt-3 text-toned">
+      {{ t('travel.lead') }}
+    </p>
+    <TravelWords class="mt-6" />
   </UContainer>
 </template>

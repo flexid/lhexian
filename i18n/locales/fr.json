@@ -70,7 +70,7 @@
   "dictionary": {
     "kicker": "Chercher",
     "title": "Dictionnaire",
-    "description": "Cherchez un mot en lhexian, en néerlandais ou dans l’une de six autres langues. Un quart de million d’entrées, et de la place pour d’autres.",
+    "description": "Cherchez un mot en lhexian, en néerlandais ou dans l’une de sept autres langues. Un quart de million d’entrées, et de la place pour d’autres.",
     "lead": "Un seul champ pour tout. Tapez du lhexian ou votre langue ; le dictionnaire se charge de distinguer l’un de l’autre.",
     "searchLanguage": "Votre langue",
     "coverageAll": "{language} : la totalité des {count} entrées.",
@@ -443,7 +443,24 @@
     "description": "Ce qu’il faut dire d’abord : saluer, rester poli, faire connaissance, commander et partir. Avec la prononciation.",
     "lead": "Les phrases qui vous feront passer une première soirée. Répétez-les telles quelles ; la grammaire peut attendre le chapitre 3.",
     "pronunciation": "Prononciation",
-    "dutchOnly": "Pour l’instant, les traductions sont en néerlandais. La prononciation est notée à la néerlandaise, avec la syllabe accentuée en capitales."
+    "respelling": "La prononciation est notée à la néerlandaise, avec la syllabe accentuée en capitales."
+  },
+  "travel": {
+    "title": "Les mots du voyage",
+    "lead": "Les premiers mots dont vous avez besoin dans un endroit nouveau, thème par thème. Chaque mot a sa page dans le dictionnaire.",
+    "theme": {
+      "talk": "Parler",
+      "questions": "Questions",
+      "doing": "Faire",
+      "way": "En chemin",
+      "stay": "Dormir",
+      "table": "À table",
+      "money": "Argent",
+      "help": "Aide",
+      "time": "Le temps",
+      "numbers": "Nombres",
+      "how": "Comment sont les choses"
+    }
   },
   "expressions": {
     "section": {

@@ -70,7 +70,7 @@
   "dictionary": {
     "kicker": "Look up",
     "title": "Dictionary",
-    "description": "Look up a word in Lhexian, in Dutch or in one of six other languages. A quarter of a million headwords, and room for more.",
+    "description": "Look up a word in Lhexian, in Dutch or in one of seven other languages. A quarter of a million headwords, and room for more.",
     "lead": "One field for everything. Type Lhexian or your own language; the dictionary works out which is which.",
     "searchLanguage": "Your language",
     "coverageAll": "{language} covers all {count} headwords.",
@@ -443,7 +443,24 @@
     "description": "What to say first: greeting, staying polite, getting to know someone, ordering and leaving. With how it sounds.",
     "lead": "The phrases that get you through a first evening. Repeat them as they are; the grammar can wait until chapter 3.",
     "pronunciation": "Pronunciation",
-    "dutchOnly": "The translations are in Dutch for now. The pronunciation is spelled the Dutch way, with the stressed syllable in capitals."
+    "respelling": "The pronunciation is spelled the Dutch way, with the stressed syllable in capitals."
+  },
+  "travel": {
+    "title": "Words for the road",
+    "lead": "The first words you need in a new place, theme by theme. Every word has its own page in the dictionary.",
+    "theme": {
+      "talk": "Talking",
+      "questions": "Questions",
+      "doing": "Doing",
+      "way": "Getting around",
+      "stay": "Staying",
+      "table": "At the table",
+      "money": "Money",
+      "help": "Help",
+      "time": "Time",
+      "numbers": "Numbers",
+      "how": "How things are"
+    }
   },
   "expressions": {
     "section": {

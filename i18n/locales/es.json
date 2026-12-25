@@ -70,7 +70,7 @@
   "dictionary": {
     "kicker": "Consultar",
     "title": "Diccionario",
-    "description": "Busca una palabra en lhexian, en neerlandés o en una de otras seis lenguas. Un cuarto de millón de entradas, y sitio para más.",
+    "description": "Busca una palabra en lhexian, en neerlandés o en una de otras siete lenguas. Un cuarto de millón de entradas, y sitio para más.",
     "lead": "Un solo campo para todo. Escribe en lhexian o en tu propia lengua; el diccionario averigua cuál es cuál.",
     "searchLanguage": "Tu lengua",
     "coverageAll": "{language}: todas las entradas ({count}).",
@@ -443,7 +443,24 @@
     "description": "Lo que se dice primero: saludar, mantener la cortesía, conocer a alguien, pedir y marcharse. Con cómo suena.",
     "lead": "Las frases que te bastan para pasar una primera velada. Repítelas tal cual; la gramática puede esperar hasta el capítulo 3.",
     "pronunciation": "Pronunciación",
-    "dutchOnly": "Las traducciones están en neerlandés por ahora. La pronunciación se escribe a la neerlandesa, con la sílaba acentuada en mayúsculas."
+    "respelling": "La pronunciación se escribe a la neerlandesa, con la sílaba acentuada en mayúsculas."
+  },
+  "travel": {
+    "title": "Palabras para el camino",
+    "lead": "Las primeras palabras que necesitas en un lugar nuevo, tema por tema. Cada palabra tiene su página en el diccionario.",
+    "theme": {
+      "talk": "Hablar",
+      "questions": "Preguntas",
+      "doing": "Hacer",
+      "way": "De camino",
+      "stay": "Dormir",
+      "table": "En la mesa",
+      "money": "Dinero",
+      "help": "Ayuda",
+      "time": "El tiempo",
+      "numbers": "Números",
+      "how": "Cómo son las cosas"
+    }
   },
   "expressions": {
     "section": {

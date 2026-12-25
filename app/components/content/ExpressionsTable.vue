@@ -5,7 +5,7 @@ import type { ExpressionSection } from '#shared/language/types'
 
 /**
  * Expressions from the language data, section by section: what is said, how it sounds, what a speaker of
- * Dutch would say and what it says word for word.
+ * the visitor's language would say and what it says word for word.
  */
 const props = defineProps<{
   /** The sections to show, separated by commas, in the order given. */
@@ -15,7 +15,7 @@ const props = defineProps<{
 }>()
 
 const { t } = useI18n()
-const dutch = useDutchLang()
+const { phrase: meaning } = useMeanings()
 
 const shown = computed(() => props.sections.split(',')
   .map(name => name.trim())
@@ -51,15 +51,16 @@ const STRONGEST = 4
               />
             </span>
           </span>
-          <span
-            class="flex flex-col"
-            :lang="dutch"
-          >
-            <span class="text-default">{{ expression.nl }}</span>
+          <span class="flex flex-col">
+            <span
+              class="text-default"
+              :lang="meaning(expression.nl, expression.tr).lang"
+            >{{ meaning(expression.nl, expression.tr).value }}</span>
             <span
               v-if="expression.literal"
               class="text-sm text-muted"
-            >{{ expression.literal }}</span>
+              :lang="meaning(expression.literal, expression.literalTr).lang"
+            >{{ meaning(expression.literal, expression.literalTr).value }}</span>
             <span
               v-if="strength && expression.strength"
               class="mt-1 flex items-center gap-1"

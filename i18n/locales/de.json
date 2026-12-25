@@ -70,7 +70,7 @@
   "dictionary": {
     "kicker": "Nachschlagen",
     "title": "Wörterbuch",
-    "description": "Schlag ein Wort auf Lhexian, auf Niederländisch oder in einer von sechs weiteren Sprachen nach. Eine Viertelmillion Stichwörter, und Platz für mehr.",
+    "description": "Schlag ein Wort auf Lhexian, auf Niederländisch oder in einer von sieben weiteren Sprachen nach. Eine Viertelmillion Stichwörter, und Platz für mehr.",
     "lead": "Ein Feld für alles. Tippe Lhexian oder deine eigene Sprache; das Wörterbuch findet selbst heraus, was was ist.",
     "searchLanguage": "Deine Sprache",
     "coverageAll": "{language} deckt alle {count} Stichwörter ab.",
@@ -443,7 +443,24 @@
     "description": "Was du zuerst sagst: grüßen, höflich bleiben, jemanden kennenlernen, bestellen und gehen. Mit dem Klang dazu.",
     "lead": "Die Sätze, mit denen du einen ersten Abend überstehst. Sprich sie nach, wie sie sind; die Grammatik kann bis Kapitel 3 warten.",
     "pronunciation": "Aussprache",
-    "dutchOnly": "Die Übersetzungen sind vorerst auf Niederländisch. Die Aussprache ist auf niederländische Art geschrieben, mit der betonten Silbe in Großbuchstaben."
+    "respelling": "Die Aussprache ist auf niederländische Art geschrieben, mit der betonten Silbe in Großbuchstaben."
+  },
+  "travel": {
+    "title": "Wörter für unterwegs",
+    "lead": "Die ersten Wörter, die du an einem neuen Ort brauchst, nach Themen. Jedes Wort hat seine eigene Seite im Wörterbuch.",
+    "theme": {
+      "talk": "Reden",
+      "questions": "Fragen",
+      "doing": "Tun",
+      "way": "Unterwegs",
+      "stay": "Übernachten",
+      "table": "Bei Tisch",
+      "money": "Geld",
+      "help": "Hilfe",
+      "time": "Zeit",
+      "numbers": "Zahlen",
+      "how": "Wie etwas ist"
+    }
   },
   "expressions": {
     "section": {

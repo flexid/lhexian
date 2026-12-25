@@ -4,7 +4,7 @@ import { REGIONAL_GROUPS } from '#shared/lexicon/types'
 
 /** The words from nearby, group by group. Read from the language data. */
 const { t } = useI18n()
-const dutch = useDutchLang()
+const { pick } = useMeanings()
 const localePath = useLocalePath()
 
 const groups = REGIONAL_GROUPS.map(group => ({
@@ -37,8 +37,8 @@ const groups = REGIONAL_GROUPS.map(group => ({
           </NuxtLink>
           <span
             class="text-right text-toned"
-            :lang="dutch"
-          >{{ word.nl.join(', ') }}</span>
+            :lang="pick(word.nl, word.tr).lang"
+          >{{ pick(word.nl, word.tr).value.join(', ') }}</span>
         </li>
       </ul>
     </section>

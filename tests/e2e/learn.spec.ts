@@ -143,9 +143,41 @@ test.describe('phrasebook', () => {
     expect(await page.evaluate(() => navigator.clipboard.readText())).toBe('¡Brueno kwek.')
   })
 
-  test('says in another language that the translations are Dutch', async ({ page }) => {
+  for (const [code, heading, greeting, travel, station] of [
+    ['en', 'Greetings', 'Good morning!', 'Words for the road', 'station'],
+    ['de', 'Begrüßen', 'Guten Morgen!', 'Wörter für unterwegs', 'Bahnhof'],
+    ['es', 'Saludos', '¡Buenos días!', 'Palabras para el camino', 'estación'],
+    ['fr', 'Saluer', 'Bonjour\u00A0!', 'Les mots du voyage', 'gare'],
+  ] as const) {
+    test(`says in ${code} what the phrases and the words for on the way mean`, async ({ page }) => {
+      await page.goto(`/${code}/phrasebook`)
+      const main = page.getByRole('main')
+      await expect(main.getByRole('heading', { level: 2, name: heading, exact: true })).toBeVisible()
+      await expect(main.getByText(greeting, { exact: true }).first()).toBeVisible()
+      // Nothing of the phrasebook is left in Dutch.
+      await expect(main.locator('.phrasebook [lang="nl"]')).toHaveCount(0)
+
+      await expect(main.getByRole('heading', { level: 2, name: travel })).toBeVisible()
+      const way = main.locator('[data-theme="way"]')
+      await expect(way.locator('[lang="lx"]').first()).toHaveText('estasion')
+      await expect(way.getByRole('listitem').first()).toContainText(station)
+      await expect(main.locator('.travel-words [lang]:not([lang="lx"])')).toHaveCount(0)
+      // The word has a page of its own in this language too.
+      await way.getByRole('link', { name: 'estasion' }).click()
+      await expect(page).toHaveURL(new RegExp(`/${code}/word/station$`))
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    })
+  }
+
+  test('shows the meanings in English on the site in Lhexian, marked as English', async ({ page }) => {
+    await page.goto('/lx/phrasebook')
+    await expect(page.getByRole('main').locator('.phrasebook [lang="en"]').first()).toHaveText('Greetings')
+    await expectAccessible(page)
+  })
+
+  test('says in another language how the pronunciation is spelled', async ({ page }) => {
     await page.goto('/en/phrasebook')
-    await expect(page.getByRole('main').getByText(/translations are in Dutch/)).toBeVisible()
+    await expect(page.getByRole('main').getByText(/spelled the Dutch way/)).toBeVisible()
     await expectAccessible(page)
   })
 })

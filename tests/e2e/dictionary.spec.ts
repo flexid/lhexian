@@ -62,7 +62,16 @@ test.describe('dictionary', () => {
     await page.goto('/en/dictionary')
     await expect(page.getByText(/English covers [\d,]+ of 25\d,\d{3} headwords/)).toBeVisible()
     // One row per language you can search in, none left out.
-    await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(7)
+    await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(8)
+  })
+
+  test('finds the most basic words in a language that only has the basics', async ({ page }) => {
+    // German has no lookup words from elsewhere: what it finds, it finds in the meanings written by hand.
+    await page.goto('/de/dictionary?q=danke')
+    const results = page.getByRole('region', { name: 'Ergebnisse' })
+    await expect(results.locator('[lang="lx"]')).toContainText(['dankas'])
+    await page.goto('/en/dictionary?q=yes')
+    await expect(page.getByRole('region', { name: 'Results' }).locator('[lang="lx"]')).toContainText(['sja'])
   })
 
   test('keeps the query in the URL', async ({ page }) => {

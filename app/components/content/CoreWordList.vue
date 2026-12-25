@@ -2,18 +2,24 @@
 import { compareHeadwords, normalizeKey } from '#shared/lexicon/keys'
 
 /** The core words of the language from A to Z, in three narrow columns: the word list at the back of the manual. */
+const { locale } = useI18n()
 const lexicon = useLexicon()
-const dutch = useDutchLang()
+const { word: meaningOf } = useMeanings()
 
-const { data: letters } = await useAsyncData('core-word-list', async () => {
+// The list runs from A to Z in the language of the reader, so each language gets a list of its own.
+const { data: letters } = await useAsyncData(`core-word-list-${locale.value}`, async () => {
   const words = (await lexicon.featured())
     .filter(entry => entry.source === 'core')
-    .sort((a, b) => compareHeadwords(a.nl, b.nl))
-  const groups: { letter: string, words: { nl: string, lhx: string }[] }[] = []
-  for (const { nl, lhx } of words) {
-    const letter = normalizeKey(nl).slice(0, 1).toUpperCase()
+    .map((entry) => {
+      const { value, lang } = meaningOf(entry)
+      return { key: `${entry.nl} ${entry.lhx}`, meaning: value.join(', '), lang, lhx: entry.lhx }
+    })
+    .sort((a, b) => compareHeadwords(a.meaning, b.meaning))
+  const groups: { letter: string, words: typeof words }[] = []
+  for (const word of words) {
+    const letter = normalizeKey(word.meaning).slice(0, 1).toUpperCase()
     if (groups.at(-1)?.letter !== letter) groups.push({ letter, words: [] })
-    groups.at(-1)!.words.push({ nl, lhx })
+    groups.at(-1)!.words.push(word)
   }
   return groups
 }, { default: () => [] })
@@ -34,10 +40,10 @@ const { data: letters } = await useAsyncData('core-word-list', async () => {
       </p>
       <p
         v-for="word in group.words"
-        :key="`${word.nl} ${word.lhx}`"
+        :key="word.key"
         class="word-list-entry"
       >
-        <span :lang="dutch">{{ word.nl }}</span>
+        <span :lang="word.lang">{{ word.meaning }}</span>
         <LhxText>{{ word.lhx }}</LhxText>
       </p>
     </template>

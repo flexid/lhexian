@@ -13,8 +13,9 @@ type Deck = typeof DECKS[number]
 interface Card {
   id: string
   lhx: string
-  /** In Dutch. */
+  /** In the language of the visitor, or else in the language given. */
   meaning: string
+  meaningLang: string | undefined
   /** How it sounds, spelled the Dutch way. */
   pron: string
 }
@@ -26,7 +27,7 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const lexicon = useLexicon()
 const grammar = useGrammar()
-const dutch = useDutchLang()
+const meanings = useMeanings()
 const { state: boxes, ready } = useLocalStore<Partial<Record<Deck, DeckState>>>('flashcards', () => ({}))
 const deck = useQueryField('deck', 'core')
 
@@ -58,14 +59,21 @@ onMounted(async () => {
     const words = (source: 'core' | 'regional'): Card[] => {
       const byId = new Map(featured
         .filter(entry => entry.source === source && !entry.lhx.startsWith('-'))
-        .map(entry => [`${entry.lhx}|${entry.nl}`, { id: `${entry.lhx}|${entry.nl}`, lhx: entry.lhx, meaning: entry.nl, pron: grammar.respell(entry.lhx) }]))
+        .map((entry) => {
+          const { value, lang } = meanings.word(entry)
+          const id = `${entry.lhx}|${entry.nl}`
+          return [id, { id, lhx: entry.lhx, meaning: value.join(', '), meaningLang: lang, pron: grammar.respell(entry.lhx) }]
+        }))
       return steadyOrder([...byId.keys()]).map(id => byId.get(id)!)
     }
     cards.value = {
       core: words('core'),
       regional: words('regional'),
       // The phrasebook keeps its own order: it starts with a greeting, as one should.
-      phrasebook: phrasebook.flatMap(group => group.phrases).map(phrase => ({ id: phrase.lhx, lhx: phrase.lhx, meaning: phrase.nl, pron: phrase.pron })),
+      phrasebook: phrasebook.flatMap(group => group.phrases).map((phrase) => {
+        const { value, lang } = meanings.phrase(phrase.nl, phrase.tr)
+        return { id: phrase.lhx, lhx: phrase.lhx, meaning: value, meaningLang: lang, pron: phrase.pron }
+      }),
     }
     loaded.value = true
   }
@@ -204,7 +212,7 @@ usePageHead(() => t('flashcards.title'), () => t('flashcards.description'))
             v-if="meaningFirst || turned"
             class="text-xl text-highlighted"
             :class="meaningFirst && !turned ? 'font-serif text-3xl font-bold' : ''"
-            :lang="dutch"
+            :lang="card.meaningLang"
             data-testid="meaning"
           >{{ card.meaning }}</span>
         </div>

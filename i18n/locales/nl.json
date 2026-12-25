@@ -70,7 +70,7 @@
   "dictionary": {
     "kicker": "Opzoeken",
     "title": "Woordenboek",
-    "description": "Zoek een woord op in het Lhexiaans, in het Nederlands of in een van zes andere talen. Een kwart miljoen trefwoorden, en er is plaats voor meer.",
+    "description": "Zoek een woord op in het Lhexiaans, in het Nederlands of in een van zeven andere talen. Een kwart miljoen trefwoorden, en er is plaats voor meer.",
     "lead": "Eén veld voor alles. Typ Lhexiaans of je eigen taal; het woordenboek zoekt zelf uit wat wat is.",
     "searchLanguage": "Je taal",
     "coverageAll": "Het {language} dekt alle {count} trefwoorden.",
@@ -443,7 +443,24 @@
     "description": "Wat je eerst zegt: begroeten, beleefd blijven, kennismaken, bestellen en afscheid nemen. Met de uitspraak erbij.",
     "lead": "De zinnen waarmee je een eerste avond doorkomt. Praat ze gewoon na; de grammatica kan wachten tot hoofdstuk 3.",
     "pronunciation": "Uitspraak",
-    "dutchOnly": "De vertalingen staan in het Nederlands. De uitspraak is op zijn Nederlands gespeld, met de beklemtoonde lettergreep in hoofdletters."
+    "respelling": "De uitspraak is op zijn Nederlands gespeld, met de beklemtoonde lettergreep in hoofdletters."
+  },
+  "travel": {
+    "title": "Woorden voor onderweg",
+    "lead": "De eerste woorden die je nodig hebt op een nieuwe plek, per thema. Elk woord heeft zijn eigen pagina in het woordenboek.",
+    "theme": {
+      "talk": "Praten",
+      "questions": "Vragen",
+      "doing": "Doen",
+      "way": "Onderweg",
+      "stay": "Slapen",
+      "table": "Aan tafel",
+      "money": "Geld",
+      "help": "Hulp",
+      "time": "Tijd",
+      "numbers": "Getallen",
+      "how": "Hoe iets is"
+    }
   },
   "expressions": {
     "section": {

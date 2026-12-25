@@ -2,7 +2,10 @@
  * The small hand-written parts of the language that the lessons, the phrasebook and the exercises show:
  * phrases, example sentences, expressions and the regional words.
  */
-import type { PartOfSpeech, RegionalGroup } from '../lexicon/types.ts'
+import type { LookupLanguage, PartOfSpeech, RegionalGroup } from '../lexicon/types.ts'
+
+/** A text in other languages than Dutch, by language code. Written by hand, in `language/meanings/`. */
+export type Translations = Partial<Record<LookupLanguage, string>>
 
 export interface Phrase {
   /** Dutch. */
@@ -12,11 +15,13 @@ export interface Phrase {
   pron: string
   /** Path of a recording below `public/audio/`, when one exists. */
   audio?: string
+  tr?: Translations
 }
 
 export interface PhraseGroup {
   /** Name of the group, in Dutch. */
   group: string
+  tr?: Translations
   phrases: Phrase[]
 }
 
@@ -26,6 +31,7 @@ export interface Example {
   nl: string
   /** Speaker, for a line of a dialogue. */
   who?: string
+  tr?: Translations
 }
 
 export interface ExampleChapter {
@@ -43,6 +49,9 @@ export interface Expression {
   nl: string
   /** What it says word for word, in Dutch. */
   literal?: string
+  tr?: Translations
+  /** What it says word for word, in other languages. */
+  literalTr?: Translations
   /** 1 (polite) to 4 (unforgivable); 0 or absent when not rated. */
   strength?: number
   audio?: string
@@ -54,13 +63,15 @@ export type ExpressionSection = typeof EXPRESSION_SECTIONS[number]
 
 export interface Slang {
   expressions: Record<ExpressionSection, Expression[]>
-  dialogue: Required<Example>[]
+  dialogue: (Example & { who: string })[]
 }
 
 export interface RegionalWord {
   lhx: string
   /** Every Dutch headword it translates. */
   nl: string[]
+  /** What it means in other languages. */
+  tr?: Partial<Record<LookupLanguage, string[]>>
   group: RegionalGroup
   pos: PartOfSpeech
 }

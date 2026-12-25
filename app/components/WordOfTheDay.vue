@@ -10,6 +10,7 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const lexicon = useLexicon()
 const grammar = useGrammar()
+const { phrase: meaning } = useMeanings()
 
 const word = ref<DailyWord>()
 
@@ -47,7 +48,7 @@ onMounted(async () => {
       </NuxtLink>
       <span class="italic text-muted">{{ grammar.respell(word.lhx) }}</span>
       <span class="text-toned">
-        <span lang="nl">{{ word.nl }}</span> · {{ t(`pos.${word.pos}`) }}
+        <span :lang="meaning(word.nl, word.tr).lang">{{ meaning(word.nl, word.tr).value }}</span> · {{ t(`pos.${word.pos}`) }}
       </span>
     </p>
     <p
