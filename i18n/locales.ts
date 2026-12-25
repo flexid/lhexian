@@ -34,7 +34,12 @@ function language(code: string): LocaleObject {
  *   name      name of the language in the language itself;
  *   file      message file inside `i18n/locales/`.
  */
-export const interfaceLocales: LocaleObject[] = ['de', 'en', 'es', 'fr', 'nl'].map(language)
+export const interfaceLocales: LocaleObject[] = [
+  ...['de', 'en', 'es', 'fr'].map(language),
+  // Lhexian itself. No platform knows its name, so it is written here, as the language writes it.
+  { ...language(LHEXIAN_CODE), name: 'Lhexian' },
+  language('nl'),
+]
 
 /**
  * The language whose conventions format numbers, dates and the names of languages for an interface language.

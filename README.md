@@ -43,7 +43,7 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`packages/lhx/`](packages/lhx/) | The grammar engine: conjugation, nouns, numbers, pronunciation, analysis. Plain TypeScript |
 | [`shared/`](shared/) | Dictionary lookup and search, the exercises, the flashcards, the rough translator and the layout of a printed dictionary entry: logic shared by the site, the scripts and the tests |
 | [`app/`](app/) | The website: pages, components, theme |
-| [`i18n/`](i18n/) | Interface languages and their messages |
+| [`i18n/`](i18n/) | The interface languages and their messages: Dutch, English, French, German, Lhexian itself and Spanish. English is the reference; a test holds every other file against it, and every word of the Lhexian one against the language |
 | [`scripts/`](scripts/) | Build and validation scripts |
 | [`tools/pdf/`](tools/pdf/) | The build of the PDFs: the manual, the dictionary and both in one |
 | [`tests/`](tests/) | Unit tests and fixtures, including the expected results for the grammar engine |
@@ -188,4 +188,4 @@ By opening a pull request you place your contribution under the licence of the f
 | 4 | PDF build, downloads, deployment | done |
 | 5 | Contribution flow: the page about contributing, guidelines, forms and templates, "improve this word" | done |
 | 6 | Sentence builder and rough translator, both without a server | done; the optional translator behind a server is an open decision and is not built |
-| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | English is complete on the site; the launch itself waits for open decisions: a contact address and which further interface languages to start with. The PDFs exist in Dutch only |
+| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | The site is online in six interface languages, Lhexian among them, with the lessons in English and Dutch and the PDFs in both; still open: a contact address |

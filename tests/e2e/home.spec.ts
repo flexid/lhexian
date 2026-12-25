@@ -44,14 +44,15 @@ test.describe('home page', () => {
     await page.goto('/en')
     await page.getByRole('button', { name: /Choose a language/ }).click()
     const names = await page.getByRole('menuitem').allTextContents()
-    expect(names.map(name => name.trim())).toEqual(expect.arrayContaining(['Deutsch', 'English', 'Français', 'Nederlands']))
-    expect(names.length).toBeGreaterThanOrEqual(5)
+    expect(names.map(name => name.trim())).toEqual(expect.arrayContaining(['Deutsch', 'English', 'Français', 'Lhexian', 'Nederlands']))
+    expect(names.length).toBeGreaterThanOrEqual(6)
   })
 
   for (const [code, start, notice, brandLine] of [
     ['de', 'Wo du anfängst', /Auf Deutsch gibt es die Lektionen noch nicht/, 'Niemandes Muttersprache. Noch nicht.'],
     ['es', 'Por dónde empezar', /las lecciones aún no se han traducido/, 'La lengua materna de nadie. Todavía no.'],
     ['fr', 'Par où commencer', /n’ont pas encore été traduites/, 'La langue maternelle de personne. Pas encore.'],
+    ['lx', 'Kwar du empesaras', /Edukingosen aunog inta/, 'Modretalengva nadivan. Aunog inta.'],
   ] as const) {
     test(`speaks ${code}: the interface and the brand line in that language`, async ({ page }) => {
       await page.goto(`/${code}`)
@@ -73,6 +74,15 @@ test.describe('home page', () => {
       await expectAccessible(page)
     })
   }
+
+  test('the site in Lhexian looks like the others: only marked words look like vocabulary', async ({ page }) => {
+    const look = async (path: string) => {
+      await page.goto(path)
+      return await page.getByRole('navigation').first().evaluate(element => [getComputedStyle(element).fontFamily, getComputedStyle(element).fontWeight])
+    }
+    expect(await look('/lx')).toEqual(await look('/en'))
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+  })
 
   test('switches language and stays on the same page', async ({ page }) => {
     await page.goto('/en')

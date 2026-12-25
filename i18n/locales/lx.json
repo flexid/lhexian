@@ -1,0 +1,545 @@
+{
+  "site": {
+    "languageName": "Lhexian",
+    "brandLine": "Modretalengva nadivan. Aunog inta.",
+    "description": "¡Aprel Lhexian, un konartetalengva zhoomosvan: sobbuskar palordos, voto edukingosen, eheril i meybigau."
+  },
+  "a11y": {
+    "skipToContent": "Menaudentil",
+    "chooseLanguage": "¡Eleguts un talengva. Talengva nau: {current}"
+  },
+  "home": {
+    "beginning": "Version {version} un prinin, inta un voleto talengva. Zhoomos meybigauen podane.",
+    "entries": "Kwar du empesaras",
+    "learn": {
+      "title": "Aprelen",
+      "text": "Tiez-trie koriso kapiparelos, eherilningos i eugitskorartas."
+    },
+    "lookup": {
+      "title": "Sobbuskaren",
+      "text": "Palordliboken, talengvaguidialen i julpsinidjas, ke ferlenugane, bigauane i keknane."
+    },
+    "contribute": {
+      "title": "Meytraverken",
+      "text": "Un nyevo palord, un ferbeterning, un ferdesengtning. Tilakoremmning inta neudario."
+    }
+  },
+  "footer": {
+    "everyone": "Lhexian zhoomosvan. Ningo egaramo, ningo tilakoremmning neudario.",
+    "languageVersion": "Talengvaversion {version}",
+    "source": "Fuenonklavode",
+    "licences": "Fuenonos i lisensionos",
+    "privacy": "Privatliv",
+    "contact": "Relation"
+  },
+  "error": {
+    "notFoundTitle": "Sidainalin korartalensob inta staar",
+    "notFoundText": "Lhexia tamien inta, i estan aunog nadi ha kontratenado. Sidainalen, ke du buskarade, inta bestaar, ofo hen ha ferkedidado i naf ha desirado.",
+    "genericTitle": "Algo ha fihokaminado",
+    "genericText": "Algo ovenak ha misavagado. ¡Probeuk seffens keers.",
+    "home": "Trug prininentil"
+  },
+  "nav": {
+    "dictionary": "Palordlibok",
+    "tools": "Julpsinidjas",
+    "learn": "Aprelen",
+    "phrasebook": "Talengvaguidia",
+    "story": "Verhalen",
+    "downloads": "Dovnloados",
+    "contribute": "Meytraverken"
+  },
+  "search": {
+    "title": "Palordlibokenken buskaren",
+    "open": "Buskaren",
+    "submit": "Sobbuskaren",
+    "placeholder": "Un palord, Lhexian ofo deyn talengva",
+    "hint": "¡Tip un palord. Lhexian i deyn talengva tegelig se deurbuskarane.",
+    "results": "Resultoatos",
+    "searching": "Buskarando…",
+    "nothing": "Naf trovarado: ‘{query}’.",
+    "failed": "Palordliboken inta se ladoaden kunade. ¡Rever deyn feratindning i probeuk keers.",
+    "allResults": "Alla resultoatos: ‘{query}’",
+    "approximate": "kasi gelak",
+    "matchedAutomatically": "{language}, automatisk kindado",
+    "count": "Ningo resultoat | Eno resultoat | {count} resultoatos",
+    "formOf": "{form}: un forma palordenvan",
+    "baseWords": "Tierondpalord",
+    "baseOf": "tierondpalorden formalen {form}",
+    "propose": "Palordin veuranellon"
+  },
+  "dictionary": {
+    "kicker": "Sobbuskaren",
+    "title": "Palordlibok",
+    "description": "¡Sobbuskar un palord: Lhexian, olandes ofo eno zeis otro talengvasvan. Un kwarto milyon trefpalordos, i hay aunog ploats.",
+    "lead": "Eno felampo zhoompor. ¡Tip Lhexian ofo deyn talengva. Palordliboken selmo uytbuskarar, kwa kwa dast.",
+    "searchLanguage": "Deyn talengva",
+    "coverageAll": "{language} alla {count} trefpalordos koinekkar.",
+    "coveragePart": "{language}: {count} trefpalordos, total {total} ({share}). Reuden solo olandesken trovaras.",
+    "searchDutchInstead": "Olandesken buskaren",
+    "missingWord": "Talengvalen inta voleto. Alsi un palord desbrekar, du hen tillenugen podas.",
+    "tryThese": "¿Kwar empesaren. ¡Probeuk eno palordosinvan.",
+    "coverageTitle": "Kwa kada talengva koinekkar",
+    "coverageText": "Palordliboken olandes trefpalordossob staar. Sokpalordosen otro talengvasken automatisk kindado i solo un delarte koinekkane. Hay abuysos; ferbeterningos bienkom.",
+    "language": "Talengva",
+    "headwords": "Trefpalordos"
+  },
+  "word": {
+    "description": "{lhx}: Lhexian palorden olandes palordenpor {nl}.",
+    "headword": "Olandes:",
+    "postposition": "Strepkelen un nastuk anprisar: hen nambrepalordentras fakkar.",
+    "regional": "Un streekonapalord, serrabeyvan",
+    "meaning": "Menis",
+    "glossCredit": "Uytleg: Open Dutch WordNet, CC BY-SA 4.0.",
+    "translations": "Otro talengvasken",
+    "translationsNote": "Sokpalordosin automatisk kindado i verel dasten kunane. Ferbeterningos bienkom.",
+    "structure": "Estopbau",
+    "braidStart": "Un fletekpalord. Prinin:",
+    "braidEnd": "avseynde:",
+    "accent": "Un palord eno konosido formakon. Tunenguaval:",
+    "sameForm": "Mismo palorden tamien beframatar",
+    "uses": "Ningo palord palordinkon | Eno palord palordinkon | {count} palordos palordinkon",
+    "showMore": "Aunog {count} tonison",
+    "usesCapped": "Primo {shown} veras, total {count}.",
+    "improveTitle": "Palordin ferbeteren",
+    "improveText": "¿Penkas, ke hen otro dasten debar, noy. ¡Desir, kwa verel dast. Un GitHub akkaunt basta. Kwen kunar, regaden selmo anpassar: palorden tregilalenken {file} staar.",
+    "improveForm": "Un ferbeterning veuranellon",
+    "improveEdit": "Tregilalen betraverken",
+    "improveGuidelines": "¡Leer primo fihiklineynosen.",
+    "notFoundTitle": "‘{word}’ palordlibokenken inta staar",
+    "notFoundText": "Aunog inta. Talengvalen inta voleto: un desbrekando palord un uytinvigning.",
+    "notFoundSearch": "‘{word}’ buskaren",
+    "pronunciation": "Se oyar komo",
+    "pronunciationHow": "Kwomo estin se ha uytkonitido",
+    "forms": "Formas",
+    "formsNounMore": "Un nastuk tillenugen",
+    "formsVerbMore": "Alla tidos i modos"
+  },
+  "pos": {
+    "noun": "nambrepalord",
+    "verb": "traverkpalord",
+    "adj": "beylenuglikeyk nambrepalord",
+    "adv": "beyerb",
+    "pronoun": "veurnambrepalord",
+    "numeral": "eugelpalord",
+    "postposition": "nastuk",
+    "conjunction": "vugopalord",
+    "interjection": "entrekerpselo",
+    "article": "medidpalord"
+  },
+  "kind": {
+    "core": "koritpalord, handokon masado",
+    "braid": "fletekpalord",
+    "accent": "palord un tunenguavalkon",
+    "suffix": "palord un ferm salongkon",
+    "derived": "aflyedning",
+    "compound": "huntoanellning"
+  },
+  "corner": {
+    "north": {
+      "letter": "N",
+      "name": "noord"
+    },
+    "south": {
+      "letter": "Z",
+      "name": "zuydo"
+    },
+    "near": {
+      "letter": "D",
+      "name": "serrabey"
+    }
+  },
+  "regionalGroup": {
+    "eten": "Hof i tafesa",
+    "mensen": "Zhente",
+    "dingen": "Kosakos i ploatsos",
+    "doen": "Masen",
+    "hoe": "Kwomo algo dast",
+    "klein": "Kleynyo palordos"
+  },
+  "grammar": {
+    "chain": "Kwomo palorden hunto se ha fakkado",
+    "singular": "sinal",
+    "dutchMeanings": "Menisosen olandes fuenonenvan kommane i aunog inta se ha ferdesengtido.",
+    "role": {
+      "stem": "tronam",
+      "feminine": "damelig",
+      "plural": "pluraud",
+      "link": "l-regaden",
+      "article": "medidpalord",
+      "postposition": "nastuk",
+      "person": "persoon",
+      "past": "verutna",
+      "participle": "delartepalord",
+      "progressive": "duroforma",
+      "imperative": "imperativ",
+      "optative": "afanensforma",
+      "infinitive": "voleto traverkpalord",
+      "hortative": "ansporning",
+      "ordinal": "stateleugelpalord",
+      "quality": "un eygenskap masar",
+      "superlative": "superlativ",
+      "independent": "solo staar",
+      "word": "palord"
+    },
+    "article": {
+      "none": "ningo medidpalord",
+      "indefinite": "un",
+      "neutral": "-en",
+      "near": "-in",
+      "far": "-an"
+    },
+    "person": {
+      "jo": "jo",
+      "du": "du",
+      "hen": "hen",
+      "nos": "nos",
+      "jullos": "jullos",
+      "elyos": "elyos"
+    },
+    "class": {
+      "do": "Mastraverkpalord, -en: kwa du handoskon, fotieskon ofo bakkeskon masas",
+      "feel": "Senttraverkpalord, -on: kwa hovezalenken ofo hertenken gebeunar"
+    },
+    "tense": {
+      "present": "Nuvig",
+      "past": "Verutna",
+      "perfect": "Voltoyd",
+      "pluperfect": "Voltoyd verutna",
+      "future": "Tukid",
+      "future_perfect": "Voltoyd tukid",
+      "conditional": "Veuranfeirdelig",
+      "conditional_perfect": "Veuranfeirdelig voltoyd"
+    },
+    "mood": {
+      "imperative": "Imperativ",
+      "prohibition": "Verbod",
+      "optative": "Afanensforma",
+      "hortative": "Ansporning",
+      "progressive": "Duroforma",
+      "passive": "Passiv, nau i verutnalenken",
+      "quality": "Komo eygenskap un nambrepalordante"
+    },
+    "category": {
+      "pronoun": "veurnambrepalord",
+      "possessive": "innionelig veurnambrepalord",
+      "independent": "innionelig veurnambrepalord, ke solo staar",
+      "reflexive": "refleksiv i passiv",
+      "demonstrative": "demonstrativ veurnambrepalord",
+      "question": "vraguntapalord",
+      "conjunction": "vugopalord",
+      "auxiliary": "julppalorden tidolen",
+      "existential": "hay, hayde",
+      "article": "medidpalord",
+      "negation": "deskonosning",
+      "helper": "julptraverkpalorden duroformalen",
+      "name": "nambrelen talengvalen"
+    }
+  },
+  "tools": {
+    "kicker": "Gebenden",
+    "title": "Julpsinidjas",
+    "description": "¡Ferlenug un traverkpalord, bigau un nambrepalord ofo un voleto sinin, kekn, ontlej un sinin, ver, kwar felampakloonen kaerar, i vragunt un rusero ferdesengtning. Zhoom deyn brovsareken traverkar.",
+    "lead": "Alla julpsinidjas mismo grammatikasob traverkane i regadosen talengvalen pasitarelentil votoane. Estan mas ke veulste sprablares veulste talengvasvan masane. Solo ferdesengtarelen hokkar, i hen estan desirar.",
+    "tryOne": "Probeuken:",
+    "result": "Verekto",
+    "notInDictionary": "Palordlibokenken inta staar. Formasen aunog regadosen votoane.",
+    "conjugator": {
+      "title": "Ferlenugare",
+      "description": "Alla tidos i alla modos un traverkpalordvan. Lhexian eno oregadpropoatig traverkpalord havar, i hen traverkpalorden, ke du feresperas.",
+      "field": "Un traverkpalord, komo hen palordlibokenken staar",
+      "fieldHelp": "Voleto traverkpalorden -en ofo -on havar.",
+      "notAVerb": "Estan inta un voleto traverkpalord. Un Lhexian traverkpalord -en (mastraverkpalordos) ofo -on (senttraverkpalordos) havar.",
+      "irregular": "Traverkpalordin nuvig tidolenken, verutnalenken i delartepalordenken regadosen inta votoar.",
+      "presentNote": "Salongen alya desirar, kwen algo masar, dunke asunekten mukoves vegdehas.",
+      "otherTenses": "Otro tidosen",
+      "otherTensesNote": "Eno forma zhoomospor. ¡Menemn asunekten, pos traverkpalorden hen nau inta masar.",
+      "moods": "Modos i spesial formas"
+    },
+    "nounBuilder": {
+      "title": "Nambrepalordbigauare",
+      "description": "Tronam, pluraud, medidpalord i nastuk, un ferm votoordordeken hunto fakkado. L-regaden veras, kwar hen tilslaar.",
+      "field": "Un nambrepalord, komo hen palordlibokenken staar",
+      "noPostposition": "ningo nastuk",
+      "feminine": "Damelig",
+      "feminineHelp": "Podar, inta debar, i solo persoonosbey.",
+      "notAWord": "¡Tip eno palord, solo pasitares.",
+      "linkYes": "Palorden medidpalordenante {letter} havar. Alsi estan un konavare ofo r dast, un l medidpalordenante kommar.",
+      "linkNo": "Palorden medidpalordenante {letter} havar. Solo un konavare ofo r un l vraguntar, dunke naf kommar.",
+      "allArticles": "Alla medidpalordos"
+    },
+    "sentenceBuilder": {
+      "title": "Sininbigauare",
+      "description": "¡Eleguts kwen, kwa, kwando i kwal traverkpalord. Sininen Lhexian votoordordelenken kommar: traverkpalorden leste, soke nadi demas vrupano algo belovabar.",
+      "verb": "Traverkpalord",
+      "tense": "Tido",
+      "whoOrWhat": "Veurnambrepalord ofo nambrepalord",
+      "aNoun": "un nambrepalord",
+      "none": "ningo",
+      "noun": "Nambrepalord, komo hen palordlibokenken staar",
+      "adjective": "Eygenskap henante (nafkenzif kedaren podar)",
+      "dropSubject": "Asunekten vegdehen",
+      "dropSubjectHelp": "Solo un veurnambrepalordbey nuvig tidolenken: dali salongen alya desirar, kwen algo masar.",
+      "complementHelp": "Kwenkon, kwarhenne, kwenpor. Nastuken palordentras fakkar.",
+      "around": "Kwando, deskonosning i vragunta",
+      "question": "Vragunta",
+      "noQuestion": "ningo vragunta",
+      "yesNo": "sja ofo noy ({tag})",
+      "negation": "Deskonosning ({word})",
+      "atAll": "Helagones inta ({word})",
+      "role": {
+        "question": "Vraguntapalord",
+        "time": "Kwando",
+        "subject": "Kwen",
+        "complement": "Kwenkon, kwarhenne",
+        "object": "Kwa",
+        "negation": "Deskonosning",
+        "verb": "Traverkpalord",
+        "emphasis": "Helagones inta",
+        "tag": "Vragunta"
+      },
+      "buildUp": "Estopbaulen, palord palordna",
+      "why": "¿Porkwa.",
+      "analyse": "Sininin ontlejen",
+      "lesson": "Regadosen kapiparelenken 8, Sininbigau, staane.",
+      "notes": {
+        "verbLast": "Traverkpalorden leste staar. Henante tido, kwen i kwa kommane, votoordordelanken.",
+        "subjectDropped": "Asunekten se ha vegdehado: salongen traverkpalorden alya desirar, kwen algo masar.",
+        "subjectNamed": "Nuvig tidolensalvo traverkpalorden eno forma zhoomospor havar. Dunke asunekten dali staar.",
+        "thirdPerson": "Un nambrepalordna traverkpalorden salongen henpor resivar, ofo elyospor, alsi hay mas ke eno.",
+        "helper": "Julppalorden tidolen traverkpalordenante staar i zhoomospor gelak dast.",
+        "negation": "{negation} traverkpalordenante staar, i dunke tamien julppalordenante.",
+        "atAll": "{atAll} sininen serrarar: ningo sprut, helagones inta.",
+        "yesNo": "Un vragunta sja ofo noypor votoordordelen un vanun sininvan tenar. ¿ primo kommar i {tag} leste, i sininen un puntkon terutar.",
+        "questionWord": "Un vraguntapalord primo staar. Sininen primo ¿ havar i un vanun puntkon terutar."
+      }
+    },
+    "numbers": {
+      "title": "Sifalos",
+      "description": "Seyiffrasvan Lhexian palordostil i trug, stateleugelpalordoskon i klokohenkon.",
+      "toWords": "Seyiffrasvan Lhexian palordostil",
+      "digits": "Un sifal",
+      "notANumber": "¡Tip un voleto sifal, solo seyiffras.",
+      "notSettled": "Lhexian regadosensegun sifaltil {largest} keknar i palordosen hondro, dusil i milyon havar. Kwomo du otro sifalosen desiras, aunog inta se ha fihoponado. Kwen hen fihoponar, un pull request abriren podar.",
+      "toDigits": "Lhexian palordosvan seyiffrastil",
+      "words": "Un Lhexian sifal ofo stateleugelpalord",
+      "notRead": "Estan inta un Lhexian sifal.",
+      "clock": "Klokohen",
+      "hour": "Ura",
+      "half": "i halvo",
+      "clockNote": "Un halvo ura uralensob kommar: 3.30 trie i halvo dast. Minutosenpor Lhexian aunog ningo setier havar."
+    },
+    "analyser": {
+      "title": "Ontlejare",
+      "description": "¡Fakk un Lhexian sinin i ver palordper, kwa tierondpalorden dast i kwa hentil se ha fakkado.",
+      "field": "Un Lhexian sinin",
+      "fieldHelp": "Inta mas ke {count} palordos kongper.",
+      "submit": "Ontlejen",
+      "or": "ofo",
+      "unknown": "Inta rekonosido. Miskis un nambre, un bofikfautel, ofo un palord, ke talengvalen aunog inta havar.",
+      "empty": "Dali ningo palord staar."
+    },
+    "pronunciation": {
+      "title": "Uytion",
+      "description": "Kwar felampakloonen kaerar i kwomo un palord se oyar, regadosensegun uytkonitido. Inta hay aunog opnionos.",
+      "field": "Un Lhexian palord ofo sinin",
+      "respelling": "Olandes stellningken",
+      "ipa": "IPA, rusero",
+      "empty": "¡Tip un palord.",
+      "stressTitle": "Felampakloonen trie stegosken",
+      "stress1": "{suffix} altiempre felampakloonen resivar.",
+      "stress2": "Otro un doble skrivado konavare (kaar, keers, zhoom, tamien) hen resivar.",
+      "stress3": "Otro pasitarefeepen leste pasitarefeepenante hen resivar. Alsi algo un palordtras fakkas, felampakloonen mey ferkedidar.",
+      "soundsTitle": "Pasitares, ke otro se oyane",
+      "soundsNote": "Kada otro pasitare komo olandesken leeras. Anprisningosen un olandes palord mismo kludkon menemnane.",
+      "letters": "Skrivado",
+      "soundsLike": "Se oyar komo"
+    },
+    "translator": {
+      "title": "Ferdesengtare",
+      "description": "Olandes i Lhexian, henne i trug, servaresin. Hen palordosen sobbuskarar, traverkpalorden leste ponar i fakkar, kwa se fakken debar. Hen naf begrendar.",
+      "rough": "rusero ferdesengtning",
+      "wordForWord": "palord palordna, Lhexian votoordordelenken",
+      "toLhexian": "Olandes → Lhexian",
+      "toDutch": "Lhexian → Olandes",
+      "swap": "Omreurekton",
+      "field": "Deyn teketra",
+      "helpDutch": "Olandes, inta mas ke {count} teras. Koriso, voleto sininos bruenoste vagane.",
+      "helpLhexian": "Lhexian, inta mas ke {count} palordos.",
+      "submit": "Ferdesengton",
+      "dropSubject": "Asunekten vegdehen, kwar salongen alya desirar, kwen algo masar",
+      "empty": "¡Tip algo.",
+      "analyse": "Ferdesengtningen ontlejen",
+      "analyseAll": "Kada leerning ontlejarelenken bemirakon",
+      "missingTitle": "Inta trovarado",
+      "missingText": "Palordosin palordlibokenken inta staane. Sininenken elyos hoakokosentre staane, inta ferdesengtido.",
+      "propose": "{word} veuranellon",
+      "pieces": "Palord palordna",
+      "notFound": "inta trovarado",
+      "fromPhrasebook": "talengvaguidialenvan",
+      "name": "nambre, inta ferdesengtido",
+      "also": "Ofo:",
+      "leftOut": "Ningo palord ferdesengtningenken:",
+      "cut": "Reuden se ha vegdehado: inta mas ke {count} palordos kongper.",
+      "did": "Kwa ferdesengtarelen masade",
+      "notes": {
+        "phrase": "Sininin talengvaguidialenken staar i pasitarelig se ha overtomado.",
+        "verbLast": "Traverkpalorden leste staar.",
+        "copula": "‘Dasten’ nuvig tidolenken se vegdehar.",
+        "article": "Medidpalorden nambrepalordentras fakkar.",
+        "postposition": "Veurponselolen un nastuk ha vordado i heyn palordtras fakkar.",
+        "helper": "Julppalorden tidolen traverkpalordenante staar i zhoomospor gelak dast.",
+        "negation": "{negation} traverkpalordenante staar. Alsi inta hay traverkpalord: palordenante, ke se deskonosar.",
+        "question": "Un vragunta primo ¿ havar i un puntkon terutar. Un vragunta sja ofo noypor leste {tag} resivar.",
+        "existential": "‘Er is’ {existential} dast, i estan primo staar.",
+        "possession": "Innion ningo eygen palord havar: primo innionen, entons besentarelen. ‘Meyne’ eno palord.",
+        "passive": "Passiv: {passive} i traverkpalorden. Kwen hen masar, -{agent} resivar.",
+        "command": "Un imperativ traverkpalordenkon empesarar, komo skalvo tronam.",
+        "subjectDropped": "Asunekten se ha vegdehado: salongen traverkpalorden alya desirar, kwen algo masar."
+      },
+      "limitsTitle": "Kwa hen inta kunar",
+      "limits": "Ferdesengtarelen palordosen i regadosen konosar, inta bedolningen. Hen uytdrukarmningos pasitarelig tomar i deleyable traverkpalordos deleyar. Alsi un palord tvos menisos havar, hen eno elegutsar, miskis inta deyne. ¡Gebend hen prininenpor i namirak ontlejarelenkon ofo edukingosenkon. Kwen hen un tatueringsob ponar i primo inta namirakar, estan heyn risksob masar.",
+      "dutchOnly": "Ferdesengtarelen nau olandes leerar i skrivar: palordliboken olandesken staar, i otro talengvasen solo sokpalordos havane."
+    }
+  },
+  "copy": {
+    "label": "{text} kopieren",
+    "done": "Kopierado"
+  },
+  "audio": {
+    "listen": "{text} eskukon",
+    "stop": "Opnionen paren"
+  },
+  "learn": {
+    "kicker": "Aprelen",
+    "title": "Lhexian aprelen",
+    "description": "Un kursus tiez-trie koriso kapiparelosken, streekonapalordoskon, vlukomoskon, lossa proatkon i un espiekbrivkon.",
+    "lead": "Tiez-trie koriso kapiparelos, deyn primo heludovan voleto sininostil, ke algo beframatane. Veulste lezoros avseyndelen bereykane.",
+    "notTranslated": "Edukingosen aunog inta talengvalenken {language} staane; dunke du elyos talengvalenken {shown} leeras.",
+    "helpTranslate": "¡Ayudar ferdesengton.",
+    "start": "Hiki empesaren",
+    "course": "Kapiparelosen",
+    "extras": "Kursusennast",
+    "chapter": "Kapiparel {number}",
+    "progress": "{done} masado, total {total}",
+    "done": "Masado",
+    "markDone": "Komo masado ponen",
+    "progressNote": "Deyn brovsareken bevoarado. Nadi otro hen sabetar.",
+    "otherLessons": "Otro edukingos",
+    "previous": "Vorig",
+    "next": "Nesior",
+    "print": "Espiekbriven afdrukarmen",
+    "rude": "Grof",
+    "wordOfTheDay": "Palorden dagen"
+  },
+  "warning": {
+    "title": "Anteke mas leeras",
+    "text": "Sidainalinsob se vlukakar, Lhexian palordoskon i ferdesengtningken. Solo eno kong sja desiren debas; deyn brovsare hen davelar i nadi otro hen sabetar.",
+    "accept": "Tonison",
+    "back": "Trug kursusentil"
+  },
+  "phrasebook": {
+    "kicker": "Desiren",
+    "title": "Talengvaguidia",
+    "description": "Kwa primo desiras: begrutuden, belig kedaren, venidomasen, beanellon i fareyd tomen. Uytionenkon.",
+    "lead": "Sininosen un primo kwardepor. ¡Naklapp elyos. Grammatikalen kapipareltil 3 esperon kunar.",
+    "pronunciation": "Uytion",
+    "dutchOnly": "Ferdesengtningosen nau olandesken staane. Uytionen olandes stellningken staar, pasitarefeepen felampakloonkon kapipasitaresken."
+  },
+  "expressions": {
+    "section": {
+      "expletives": "Krafuersabeginos, milenvan oreanellabletil",
+      "insults": "Skehen",
+      "curses": "Fervenesningos",
+      "shrugs": "Skuftsobhoaluppnoen",
+      "fillers": "Entredeurkes"
+    },
+    "strength": "Fueraft {strength}; vigarkste: {strongest}"
+  },
+  "exercises": {
+    "title": "Eherilningos",
+    "intro": "{count} vraguntas, nau masado regadosenvan, palordliseysosenvan i sininosenvan handolyedningen. Kada vuelonde otro.",
+    "start": "Empesaren",
+    "again": "Vuelondelenkeers",
+    "failed": "Palordliseysen inta ladoaden kwilyade. ¡Probeuk seffens keers.",
+    "position": "Vragunta {position}, total {total}",
+    "ask": {
+      "present": "Nuvig tido, persoon: {person}",
+      "tense": "Traverkpalorden tidolinken ponen: {tense}",
+      "mood": "Formalin daren: {mood}",
+      "noun": "Estin palordentil fakken:",
+      "number": "Sifalin Lhexian palordoskon skriven",
+      "digits": "Sifalin seyiffraskon skriven",
+      "word": "¿Kwal Lhexian palord estin.",
+      "meaning": "¿Kwa estin beframatar.",
+      "sentence": "Sininin Lhexian desiren"
+    },
+    "answer": "Deyn antvesta",
+    "insert": "Pasitarelen {letter} enlenugen",
+    "check": "Reveron",
+    "right": "Brueno.",
+    "wrong": "Kasi. Hen dast:",
+    "manualSays": "Handolyedningen desirar:",
+    "otherWays": "Un asunekt, ke du vegdehas ofo menemnas, tamien brueno dasten kunar. Handolyedningen eno setier darar.",
+    "next": "Nesior",
+    "finish": "Betotalen bemirakon",
+    "score": "{right} brueno, total {total}."
+  },
+  "flashcards": {
+    "kicker": "Eherilon",
+    "title": "Eugitskorartas",
+    "description": "Eugitskorartas espreyado rehoaluppnoningkon, koritpalordosenpor, streekonapalordosenpor i talengvaguidialenpor. Deyn adegonang deyn brovsareken kedarar.",
+    "lead": "Un korarta, ke du sabetade, mas tardo trugkommar, i kada kong aunog mas tardo. Un korarta, ke du inta sabetade, vandia trugkommar. Inta hay mas metod.",
+    "decks": "Monelos",
+    "deck": {
+      "core": "Koritpalordos",
+      "regional": "Serrabeyvan",
+      "phrasebook": "Talengvaguidia"
+    },
+    "summary": "{due} esperiendo · {fresh} nyevo · {known} konosido",
+    "direction": "Primo menisen tonison",
+    "start": "{count} korartaskon empesaren",
+    "nothing": "Monelinken nau naf esperar. ¡Trugkomm morganya.",
+    "left": "aunog {count}",
+    "turn": "Korartalen omreurekton",
+    "again": "Aunog inta",
+    "known": "Jo sabetade",
+    "done": "Estan sessionen dade.",
+    "another": "Sessionenkeers",
+    "reset": "Monelin vergidon",
+    "resetConfirm": "¿Zhoom vergidon, ke du monelinken ha aprelado, noy. Estan inta trugkommar.",
+    "loading": "Korartasen se skakuddane…",
+    "failed": "Korartasen inta ladoaden kwilyade. ¡Probeuk seffens keers."
+  },
+  "contribute": {
+    "kicker": "Zhoomosvan",
+    "onThisPage": "Sidainalinsob",
+    "notTranslated": "Sidainalin aunog inta voleto talengvalenken {language} staar; dunke un delarte talengvalenken {shown} leeras.",
+    "forms": {
+      "label": "Formulerosen",
+      "newWord": "Un palord veuranellon",
+      "improvement": "Un palord ferbeteren",
+      "siteBug": "Un abuys eksingensob rapiben"
+    }
+  },
+  "downloads": {
+    "kicker": "Papelsob",
+    "title": "Dovnloados",
+    "description": "Handolyedningen i palordliboken komo PDF: eksig ofo eno tregilaken. Alsi talengvalen feranderar, keers bigauado.",
+    "lead": "Zhoomospor, ke papel mas ke un betalya amane. PDF tregilasen kada feranderningna mismo fuenonosvan komo eksingin keers se bigauane, dunke elyos nunka traskaminane.",
+    "edition": "Version {version}, {date}",
+    "pages": "{count} sidainas",
+    "download": "Banken",
+    "downloadFile": "{title} banken (PDF, {size})",
+    "kind": {
+      "manual": "Alla edukingos: uytion, grammatika, sininos, eherilningos, streekonapalordosen, espiekbriven i koritpalordliseysen.",
+      "dictionary": "Kada olandes trefpalord heyn palordtipokon, heyn Lhexian palordkon i un koriso uytlegkon. Muy kleynyo pasitaresken.",
+      "combined": "Handolyedningen i palordliboken eno tregilaken, deurkaminando sidainanummeroskon."
+    },
+    "licenceTitle": "Kwa du elyoskon masen podas",
+    "licence": "Zhoom. Handolyedningen i Lhexian palordosen zhoomosvan (CC0). Koriso uytlegosen palordlibokenken fuenonenvan Open Dutch WordNet kommane i lisensionenbaho CC BY-SA 4.0 kaerane: kwen palordliboken ferespreyar, lisensionan i fuenonferrapibningen tenar.",
+    "missing": "PDF tregilasen hiki aunog inta se ha bigauado. Elyos nesior publikasionenton ferskeyinane."
+  },
+  "about": {
+    "kicker": "Eksinginom"
+  }
+}
