@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ARTICLES, PERSONS } from '#lhx'
 import { LOOKUP_LANGUAGES } from '#shared/lexicon/types'
 import type { LexiconEntry, Source } from '#shared/lexicon/types'
 
@@ -12,6 +13,7 @@ const localePath = useLocalePath()
 const { languageName, sortByName } = useLanguageNames()
 const { repoUrl } = useRuntimeConfig().public
 const lexicon = useLexicon()
+const grammar = useGrammar()
 
 const headword = computed(() => String(route.params.nl))
 
@@ -44,6 +46,17 @@ const translations = computed(() =>
     .map(code => ({ code, words: entry.value?.tr?.[code] ?? [] }))
     .filter(item => item.words.length > 0),
 )
+
+/** How the word sounds, worked out from the rules. */
+const spoken = computed(() => {
+  if (!entry.value) return undefined
+  return { respelling: grammar.respell(entry.value.lhx), ipa: grammar.ipa(entry.value.lhx) }
+})
+
+/** Forms are listed for a single word; an expression of several words has none of its own. */
+const isSingleWord = computed(() => /^\p{L}+$/u.test(entry.value?.lhx ?? ''))
+const nounForms = computed(() => (entry.value?.pos === 'noun' && isSingleWord.value ? grammar.nounForms(entry.value.lhx) : undefined))
+const conjugation = computed(() => (entry.value?.pos === 'verb' && isSingleWord.value ? grammar.conjugate(entry.value.lhx) : undefined))
 
 /** The file a contributor edits to change this word. */
 const SOURCE_FILES: Record<Source, string> = {
@@ -119,6 +132,21 @@ useSeoMeta({
           >{{ entry.nl }}</span>
         </p>
         <p
+          v-if="spoken"
+          class="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1"
+        >
+          <span class="text-muted">{{ t('word.pronunciation') }}</span>
+          <span
+            lang="nl"
+            class="font-semibold text-highlighted"
+          >{{ spoken.respelling }}</span>
+          <span class="text-toned">/{{ spoken.ipa }}/</span>
+          <NuxtLink
+            :to="{ path: localePath('/tools/pronunciation'), query: { text: entry.lhx } }"
+            class="text-sm underline decoration-primary underline-offset-4"
+          >{{ t('word.pronunciationHow') }}</NuxtLink>
+        </p>
+        <p
           v-if="entry.lhx.startsWith('-')"
           class="mt-3 text-toned"
         >
@@ -191,6 +219,131 @@ useSeoMeta({
         <p class="mt-2 text-sm text-muted">
           {{ t('word.translationsNote') }}
         </p>
+      </section>
+
+      <section
+        v-if="nounForms"
+        class="mt-8"
+        aria-labelledby="forms-title"
+      >
+        <h2
+          id="forms-title"
+          class="text-2xl"
+        >
+          {{ t('word.forms') }}
+        </h2>
+        <table class="mt-2 w-full text-left">
+          <thead>
+            <tr class="border-b border-inverted">
+              <td />
+              <th
+                scope="col"
+                class="label-caps py-2 text-muted"
+              >
+                {{ t('grammar.singular') }}
+              </th>
+              <th
+                scope="col"
+                class="label-caps py-2 text-muted"
+              >
+                {{ t('grammar.role.plural') }}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-default">
+              <th
+                scope="row"
+                class="py-2 pe-4 font-normal text-muted"
+              >
+                {{ t('grammar.article.indefinite') }}
+              </th>
+              <td><LhxText>{{ nounForms.indefinite }}</LhxText></td>
+              <td><LhxText>{{ nounForms.plural }}</LhxText></td>
+            </tr>
+            <tr
+              v-for="article in ARTICLES"
+              :key="article"
+              class="border-b border-default"
+            >
+              <th
+                scope="row"
+                class="py-2 pe-4 font-normal text-muted"
+              >
+                {{ t(`grammar.article.${article}`) }}
+              </th>
+              <td><LhxText>{{ nounForms.definite[article] }}</LhxText></td>
+              <td><LhxText>{{ nounForms.pluralDefinite[article] }}</LhxText></td>
+            </tr>
+          </tbody>
+        </table>
+        <UButton
+          class="mt-3"
+          color="neutral"
+          variant="outline"
+          icon="i-lucide-link"
+          :to="{ path: localePath('/tools/noun-builder'), query: { word: entry.lhx } }"
+          :label="t('word.formsNounMore')"
+        />
+      </section>
+
+      <section
+        v-if="conjugation"
+        class="mt-8"
+        aria-labelledby="forms-title"
+      >
+        <h2
+          id="forms-title"
+          class="text-2xl"
+        >
+          {{ t('word.forms') }}
+        </h2>
+        <p class="mt-1 text-sm text-muted">
+          {{ t(`grammar.class.${conjugation.class}`) }}
+        </p>
+        <table class="mt-2 w-full text-left">
+          <tbody>
+            <tr
+              v-for="person in PERSONS"
+              :key="person"
+              class="border-b border-default"
+            >
+              <th
+                scope="row"
+                class="w-1/2 py-2 pe-4 font-normal text-muted"
+              >
+                {{ t(`grammar.person.${person}`) }}
+              </th>
+              <td><LhxText>{{ conjugation.present[person] }}</LhxText></td>
+            </tr>
+            <tr class="border-b border-default">
+              <th
+                scope="row"
+                class="py-2 pe-4 font-normal text-muted"
+              >
+                {{ t('grammar.tense.past') }}
+              </th>
+              <td><LhxText>{{ conjugation.past }}</LhxText></td>
+            </tr>
+            <tr class="border-b border-default">
+              <th
+                scope="row"
+                class="py-2 pe-4 font-normal text-muted"
+              >
+                {{ t('grammar.tense.perfect') }}
+              </th>
+              <td><LhxText>{{ conjugation.perfect }}</LhxText></td>
+            </tr>
+          </tbody>
+        </table>
+        <UButton
+          class="mt-3"
+          color="neutral"
+          variant="outline"
+          icon="i-lucide-table"
+          :to="{ path: localePath('/tools/conjugator'), query: { verb: entry.lhx } }"
+          :label="t('word.formsVerbMore')"
+        />
       </section>
 
       <section
