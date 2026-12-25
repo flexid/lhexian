@@ -2,11 +2,12 @@
  * lhx: the grammar of Lhexian as plain functions.
  *
  * Pure TypeScript without a framework and without file access. Hand it the parsed `rules.yaml` and it
- * conjugates verbs, builds nouns, counts and reads the clock.
+ * conjugates verbs, builds nouns, counts, reads the clock and says how words sound.
  */
 import { buildNoun, needsLink, nounForms } from './nouns.ts'
 import type { NounOptions } from './nouns.ts'
 import { clock, numberToWords, ordinal, ordinalToNumber, wordsToNumber } from './numbers.ts'
+import { ipaPhrase, pronounce, respellPhrase } from './pronunciation.ts'
 import type { Rules } from './rules.ts'
 import { conjugate, verbClass, verbStem } from './verbs.ts'
 
@@ -14,6 +15,7 @@ export { readRules, ARTICLES, PERSONS, TENSES, VERB_CLASSES } from './rules.ts'
 export type { Article, Grapheme, Person, Postposition, Pronoun, Rules, Tense, VerbClass } from './rules.ts'
 export type { Conjugation } from './verbs.ts'
 export type { BuiltNoun, NounForms, NounOptions, NounPart, NounPartRole } from './nouns.ts'
+export type { Pronunciation } from './pronunciation.ts'
 export { LARGEST_REGULAR_NUMBER } from './numbers.ts'
 
 /** Binds every function to one set of rules. */
@@ -31,6 +33,9 @@ export function createGrammar(rules: Rules) {
     ordinal: (value: number) => ordinal(rules, value),
     ordinalToNumber: (word: string) => ordinalToNumber(rules, word),
     clock: (hour: number, minute: number) => clock(rules, hour, minute),
+    pronounce: (word: string) => pronounce(rules, word),
+    respell: (phrase: string) => respellPhrase(rules, phrase),
+    ipa: (phrase: string) => ipaPhrase(rules, phrase),
   }
 }
 
