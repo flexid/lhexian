@@ -189,15 +189,15 @@ This is the whole yardstick. There is no second list. A contribution that follow
 - Before an r you write ei and not ey: `eirbizzem`.
 - A question or an exclamation gets one mark, in front and upside down, and ends with a plain full stop: `¿Kwomo stas.` `¡Hoy.`
 
-The full explanation is in [Sound and spelling](content/nl/manual/03-klank-en-spelling.md). The automatic check knows these rules too, and it is less forgiving than the lesson.
+The full explanation is in [Sound and spelling](content/en/manual/03-sound-and-spelling.md). The automatic check knows these rules too, and it is less forgiving than the lesson.
 
 ### 2. It sounds like Lhexian
 
 Three rules of thumb:
 
-1. **You can read it aloud.** Whoever knows [Sound and spelling](content/nl/manual/03-klank-en-spelling.md) pronounces your word without you standing next to it: `badjor` is *BA-djor* and `badjorlen` is *ba-DJOR-len*. A word that needs instructions is not finished.
+1. **You can read it aloud.** Whoever knows [Sound and spelling](content/en/manual/03-sound-and-spelling.md) pronounces your word without you standing next to it: `badjor` is *BA-djor* and `badjorlen` is *ba-DJOR-len*. A word that needs instructions is not finished.
 2. **It takes the endings.** A noun carries a plural and an article: `diros`, `badjorlen`. A verb ends in `-en` when it is something you do (`traverken`) and in `-on` when it happens in the head or the heart (`penkon`).
-3. **What you can build, you build.** When the parts exist, glue them together and do not make up a new root: `pjørbadjor` is `pjør` plus `badjor`, `husake` is `husa` with `-ke` behind it and `dirskap` is what you have with a `dir`. How that works is in [Word formation](content/nl/manual/13-woordvorming.md).
+3. **What you can build, you build.** When the parts exist, glue them together and do not make up a new root: `pjørbadjor` is `pjør` plus `badjor`, `husake` is `husa` with `-ke` behind it and `dirskap` is what you have with a `dir`. How that works is in [Word formation](content/en/manual/13-word-formation.md).
 
 ### 3. It is not taken over
 
@@ -228,7 +228,7 @@ Not welcome, in the dictionary or on the site:
 
 ### 7. The origin stays on the sandbank
 
-Lhexian comes from the north, from the south and from nearby. Under which flags the three ships sailed is a secret; so says [the story](content/nl/manual/01-welkom-in-het-lhexiaans.md). So do not name a language as the source of a word, not even as a joke, and do not guess at it in an issue, a pull request, code or text. The automatic check keeps an eye on it.
+Lhexian comes from the north, from the south and from nearby. Under which flags the three ships sailed is a secret; so says [the story](content/en/manual/01-welcome-to-lhexian.md). So do not name a language as the source of a word, not even as a joke, and do not guess at it in an issue, a pull request, code or text. The automatic check keeps an eye on it.
 
 ### 8. What you contribute, you give away
 
