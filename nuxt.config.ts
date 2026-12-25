@@ -20,6 +20,8 @@ const manualLocales = localesWith('manual')
 const printLocales = localesWith('print')
 // The languages the page about contributing is written in.
 const contributeLocales = localesWith('contribute')
+// The languages the pages about the site itself are written in.
+const aboutLocales = localesWith('about')
 
 // The pages the PDFs are printed from. `pnpm build:pdf` builds only these, into a folder of its own.
 const printRoutes = printLocales.flatMap(code => [`/${code}/print/manual`, `/${code}/print/dictionary`])
@@ -60,6 +62,7 @@ export default defineNuxtConfig({
       manualLocales,
       printLocales,
       contributeLocales,
+      aboutLocales,
       // The day of the build, shown in the colophon of the PDFs.
       buildDate: process.env.LHX_BUILD_DATE || new Date().toISOString().slice(0, 10),
     },

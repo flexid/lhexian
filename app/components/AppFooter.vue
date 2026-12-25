@@ -8,6 +8,9 @@ const localePath = useLocalePath()
 const links = [
   { to: '/contribute', label: 'nav.contribute' },
   { to: '/downloads', label: 'nav.downloads' },
+  { to: '/about/licences', label: 'footer.licences' },
+  { to: '/about/privacy', label: 'footer.privacy' },
+  { to: '/about/contact', label: 'footer.contact' },
 ]
 </script>
 
