@@ -17,8 +17,8 @@ description: Where English puts a preposition before the word, Lhexian glues a p
 | :lhx[-van] | out of, from, of | :lhx[marzeelenvan] | out of the sea |
 | :lhx[-kon] | with | :lhx[dirlenkon] | with the friend |
 | :lhx[-sin] | without | :lhx[gelderosin] | without money |
-| :lhx[-por] | for | :lhx[dupor] | for you |
-| :lhx[-ton] | during, in the time of | :lhx[nakton] | at night, tonight |
+| :lhx[-por] | for | :lhx[tupor] | for you |
+| :lhx[-ton] | during, in the time of | :lhx[nakoton] | at night, tonight |
 | :lhx[-keers] | another, again | :lhx[pjørlenkeers] | another beer |
 
 ## Eighteen more postpositions
@@ -53,13 +53,13 @@ items:
 |  | Subject and object | Possessive | Standing on its own |
 | --- | --- | --- | --- |
 | I, me | :lhx[jo] | :lhx[meyn] | :lhx[meyne] |
-| you (one person) | :lhx[du] | :lhx[deyn] | :lhx[deyne] |
-| he, she, it | :lhx[hen] | :lhx[heyn] | :lhx[heyne] |
+| you (one person) | :lhx[tu] | :lhx[deyn] | :lhx[deyne] |
+| he, she, it | :lhx[el] | :lhx[heyn] | :lhx[heyne] |
 | we, us | :lhx[nos] | :lhx[noseyn] | :lhx[noseyne] |
 | you (more than one) | :lhx[jullos] | :lhx[julleyn] | :lhx[julleyne] |
 | they, them | :lhx[elyos] | :lhx[elyeyn] | :lhx[elyeyne] |
 
-:lhx[hen] is he, she and it. There are no cases: :lhx[jo] is ‘I’ as well as ‘me’ (see chapter 9).
+:lhx[el] is he, she and it. There are no cases: :lhx[jo] is ‘I’ as well as ‘me’ (see chapter 9).
 
 ## Whose is it?
 

@@ -30,7 +30,7 @@ description: Lhexiaans schrijf je zoals je het zegt. Wie Nederlands kan lezen, l
 
 Let op drie dingen: de :lhx[g]{piece} is nooit de Nederlandse keel-g, de :lhx[r]{piece} rolt met de tongpunt en de :lhx[ø]{piece} staat alleen nog in :lhx[pjør]. Elders schrijf je gewoon eu (:lhx[pyeur], :lhx[kleuro]). Vóór een r schrijf je ei in plaats van ey: :lhx[eirbizzem] klinkt met een lange è.
 
-Alle andere letters lees je zoals in het Nederlands: klinkers kort in een gesloten lettergreep (:lhx[nak], :lhx[dir]), lang in een open lettergreep (:lhx[ka-so], :lhx[a-mo]) en altijd lang als ze dubbel staan (:lhx[kaar], :lhx[keers], :lhx[zhoom]). De letters c, q en x gebruikt het Lhexiaans niet. De enige x van de taal zit in haar eigen naam, net als de :lhx[lh]: een l met een zuchtje ervoor.
+Alle andere letters lees je zoals in het Nederlands: klinkers kort in een gesloten lettergreep (:lhx[dag], :lhx[dir]), lang in een open lettergreep (:lhx[ka-so], :lhx[a-mo]) en altijd lang als ze dubbel staan (:lhx[kaar], :lhx[keers], :lhx[zhoom]). De letters c, q en x gebruikt het Lhexiaans niet. De enige x van de taal zit in haar eigen naam, net als de :lhx[lh]: een l met een zuchtje ervoor.
 
 ## Klemtoon in drie stappen
 
@@ -40,11 +40,11 @@ Alle andere letters lees je zoals in het Nederlands: klinkers kort in een geslot
 
 ## j of y?
 
-Beide klinken als de Nederlandse j. Je schrijft **y** in een tweeklank (:lhx[deyne], :lhx[hoy]) en na l, n en p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). In alle andere gevallen schrijf je **j** (:lhx[jo], :lhx[badjor], :lhx[pokje]). Alleen :lhx[pjør] houdt zijn oude spelling.
+Beide klinken als de Nederlandse j. Je schrijft **y** in een tweeklank (:lhx[deyne], :lhx[nay]) en na l, n en p (:lhx[alyer], :lhx[banyo], :lhx[pyeur]). In alle andere gevallen schrijf je **j** (:lhx[jo], :lhx[badjor], :lhx[pokje]). Alleen :lhx[pjør] houdt zijn oude spelling.
 
 ## Leestekens
 
-Een vraag of uitroep krijgt maar één leesteken, vooraan en ondersteboven. Aan het eind staat een gewone punt: :lhx[¿Kwomo stas.] :lhx[¡Hoy.]
+Een vraag of uitroep krijgt maar één leesteken, vooraan en ondersteboven. Aan het eind staat een gewone punt: :lhx[¿Kwomo stas.] :lhx[¡Hallo.]
 
 ::lesson-card{title="Melodie"}
 Zing de zin. Laat je stem stijgen op de beklemtoonde lettergreep en daarna rustig zakken, zoals ze dat in het noorden doen. Een zin die vlak wordt uitgesproken, klinkt in Lhexiaanse oren als een verwijt.

@@ -23,9 +23,9 @@ The comparative takes a small word of its own (:lhx[mas]), the superlative an en
 ---
 first: lhx
 items:
-  - ["frikil", "cold"]
-  - ["mas frikil", "colder"]
-  - ["frikilste", "coldest"]
+  - ["kalio", "cold"]
+  - ["mas kalio", "colder"]
+  - ["kalioste", "coldest"]
 ---
 ::
 

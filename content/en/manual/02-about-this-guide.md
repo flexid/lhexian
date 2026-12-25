@@ -36,7 +36,7 @@ The long double vowels (:lhx[kaar], :lhx[zhoom]), the diminutive in :lhx[-ke], t
 The explanation is in English. Everything printed [like this]{.lhx-look} is Lhexian. The pronunciation is written :pron[like this], with the stressed syllable in CAPITALS. It follows Dutch spelling, as the dictionary does; chapter 1 tells you how to read it.
 
 ::lesson-card{title="This is how it sounds"}
-:::phrase{lhx="¡Hoy. ¿Kwomo stas."}
+:::phrase{lhx="¡Hallo. ¿Kwomo stas."}
 Hello! How are you?
 :::
 
@@ -44,7 +44,7 @@ Hello! How are you?
 I speak a little Lhexian.
 :::
 
-:::phrase{lhx="Vandia solzif, mero frikil."}
+:::phrase{lhx="Vandia solzif, mero kalio."}
 Today it is sunny, but cold.
 :::
 
@@ -52,7 +52,7 @@ Today it is sunny, but cold.
 My mother lives in a small town.
 :::
 
-:::phrase{lhx="¿Du kofe kwilyas, noy."}
+:::phrase{lhx="¿Tu kofe kwilyas, nay."}
 Do you want coffee?
 :::
 

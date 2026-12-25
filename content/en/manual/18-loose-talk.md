@@ -17,8 +17,8 @@ description: Not every conversation in Lhexia is about life and death; most are 
 | --- | --- | --- |
 | Mateo | :lhx[¡Tje. Pjørlen nafkenzif.] | Hey! The beer is gone. |
 | Fenna | :lhx[¡Kutjabrol. ¿Alya.] | What a shit mess! Already? |
-| Mateo | :lhx[Sja. Inta meyn ankato.] | Yes. Not my problem. |
-| Fenna | :lhx[¡Du klotudo. Du zhoom ha drikkado.] | You bastard! You drank all of it. |
+| Mateo | :lhx[Joa. Inta meyn ankato.] | Yes. Not my problem. |
+| Fenna | :lhx[¡Tu klotudo. Tu zhoom ha drebado.] | You bastard! You drank all of it. |
 | Mateo | :lhx[Alya dade. ¡Lugilo. Morganya hay pjør.] | What is done is done. Easy now! Tomorrow there is beer. |
 | Fenna | :lhx[Mjerda mismo. ¡Dalee, vagenpifp.] | I could not care less. Come on, let's go! |
 

@@ -36,7 +36,7 @@ De lange dubbele klinkers (:lhx[kaar], :lhx[zhoom]), het verkleinwoord op :lhx[-
 De uitleg is Nederlands. Alles wat [zo gedrukt]{.lhx-look} staat is Lhexiaans. De uitspraak staat :pron[zo], met de beklemtoonde lettergreep in HOOFDLETTERS.
 
 ::lesson-card{title="Zo klinkt het"}
-:::phrase{lhx="¡Hoy. ¿Kwomo stas."}
+:::phrase{lhx="¡Hallo. ¿Kwomo stas."}
 Hallo! Hoe gaat het?
 :::
 
@@ -44,7 +44,7 @@ Hallo! Hoe gaat het?
 Ik spreek een beetje Lhexiaans.
 :::
 
-:::phrase{lhx="Vandia solzif, mero frikil."}
+:::phrase{lhx="Vandia solzif, mero kalio."}
 Vandaag is het zonnig, maar koud.
 :::
 
@@ -52,7 +52,7 @@ Vandaag is het zonnig, maar koud.
 Mijn moeder woont in een kleine stad.
 :::
 
-:::phrase{lhx="¿Du kofe kwilyas, noy."}
+:::phrase{lhx="¿Tu kofe kwilyas, nay."}
 Wil je koffie?
 :::
 

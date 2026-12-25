@@ -2,13 +2,13 @@
 title: Contribute
 slug: index
 lang: en
-description: Lhexian belongs to everyone. Version 1.0 is a beginning; the language
+description: Lhexian belongs to everyone. Version 2.0 is a beginning; the language
   grows with the people who use it.
 ---
 
 Lhexian has no owner, no trademark and no counter to queue at. Words, grammar, phrases, lessons and the story are yours to use, change and pass on, without asking and without naming anyone. The details are in :repo-link[the licences]{path="LICENSING.md"}.
 
-Version 1.0 is a beginning. The crews had one night and one barrel, and it shows: words are missing, some words could be better, and the grammar has corners where nobody has been yet. The language grows with the people who use it. You need no permission; a proposal will do.
+Version 2.0 is a beginning. The crews had one night and one barrel, and it shows: words are missing, some words could be better, and the grammar has corners where nobody has been yet. The language grows with the people who use it. You need no permission; a proposal will do.
 
 ## What you can contribute
 

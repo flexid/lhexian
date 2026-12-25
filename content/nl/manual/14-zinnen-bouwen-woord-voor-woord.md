@@ -15,7 +15,7 @@ words:
   - ["kwek·ton", "ochtend·tijdens"]
   - ["jo", "ik"]
   - ["kofe", "koffie"]
-  - ["drikk·o", "drinken·ik"]
+  - ["dreb·o", "drinken·ik"]
   - ["i", "en"]
   - ["bropan", "brood"]
   - ["komet·o", "eten·ik"]
@@ -31,7 +31,7 @@ words:
   - ["pjør·len", "bier·het"]
   - ["dir·len·por", "vriend·de·door"]
   - ["se", "zich"]
-  - ["drikk·ade", "drinken·verleden"]
+  - ["dreb·ade", "drinken·verleden"]
 translation: "Het bier werd door de vriend gedronken."
 ---
 lijdende vorm met **se** en **-por** (h. 7) · verleden tijd op **-ade** (h. 6)
@@ -43,7 +43,7 @@ number: 3
 words:
   - ["alyer", "gisteren"]
   - ["nos", "wij"]
-  - ["treyn·en·kon", "trein·de·met"]
+  - ["tren·en·kon", "trein·de·met"]
   - ["marzee·len·til", "zee·de·naar"]
   - ["vag·ade", "gaan·verleden"]
 translation: "Gisteren gingen we met de trein naar de zee."
@@ -102,15 +102,15 @@ gebiedende wijs vooraan (h. 7) · de ontvanger krijgt **-til**, want naamvallen 
 ---
 number: 7
 words:
-  - ["¿du", "jij"]
+  - ["¿tu", "jij"]
   - ["meyn", "mijn"]
   - ["nambre", "naam"]
   - ["ha", "hebben"]
   - ["vergid·ido,", "vergeten·voltooid"]
-  - ["noy.", "nee"]
+  - ["nay.", "nee"]
 translation: "Ben je mijn naam vergeten?"
 ---
-voltooide tijd met **ha** + **-ido** (h. 6) · ja-neevraag met **noy** (h. 8)
+voltooide tijd met **ha** + **-ido** (h. 6) · ja-neevraag met **nay** (h. 8)
 ::
 
 ::gloss

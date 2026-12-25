@@ -21,7 +21,7 @@ Under which flags the three ships sailed is a secret. The last one to say it out
 
 The grammar carries the marks of that night too. The verb comes last, so that whoever dies halfway through a sentence has at least promised nothing yet. The subject may go, because sooner or later most subjects there do. And for ‘to be’ people prefer to use no word at all: in Lhexia, existing does not count as an achievement.
 
-You do not have to go there to learn the language. That is just as well, because there is no boat. The last ferryman lost his way on the return trip and has been re-elected mayor every year since. This manual is safer: thirteen short chapters, from your first :lhx[hoy] to whole sentences that mean something. Most readers reach the end.
+You do not have to go there to learn the language. That is just as well, because there is no boat. The last ferryman lost his way on the return trip and has been re-elected mayor every year since. This manual is safer: thirteen short chapters, from your first :lhx[hallo] to whole sentences that mean something. Most readers reach the end.
 
 ::signature{lhx="¡Bienkom."}
 The Lhexian Society · survivors' branch

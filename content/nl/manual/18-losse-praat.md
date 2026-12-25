@@ -17,8 +17,8 @@ description: Niet elk gesprek in Lhexia gaat over leven en dood; de meeste gaan 
 | --- | --- | --- |
 | Mateo | :lhx[¡Tje. Pjørlen nafkenzif.] | Hé! Het bier is op. |
 | Fenna | :lhx[¡Kutjabrol. ¿Alya.] | Kutzooi! Nu al? |
-| Mateo | :lhx[Sja. Inta meyn ankato.] | Ja. Niet mijn probleem. |
-| Fenna | :lhx[¡Du klotudo. Du zhoom ha drikkado.] | Klootzak! Jij hebt alles opgedronken. |
+| Mateo | :lhx[Joa. Inta meyn ankato.] | Ja. Niet mijn probleem. |
+| Fenna | :lhx[¡Tu klotudo. Tu zhoom ha drebado.] | Klootzak! Jij hebt alles opgedronken. |
 | Mateo | :lhx[Alya dade. ¡Lugilo. Morganya hay pjør.] | Gedane zaken. Rustig maar! Morgen is er bier. |
 | Fenna | :lhx[Mjerda mismo. ¡Dalee, vagenpifp.] | Boeit me niet. Vooruit, we gaan! |
 

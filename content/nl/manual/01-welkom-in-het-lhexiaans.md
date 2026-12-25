@@ -21,7 +21,7 @@ Onder welke vlaggen de drie schepen voeren, is geheim. De laatste die het hardop
 
 Ook de grammatica draagt de sporen van die nacht. Het werkwoord staat achteraan, zodat wie halverwege een zin overlijdt tenminste nog niets heeft beloofd. Het onderwerp mag weg, want dat doen de meeste onderwerpen daar vroeg of laat toch. En voor ‘zijn’ gebruikt men liefst geen woord: bestaan geldt in Lhexia niet als een prestatie.
 
-Je hoeft er niet heen om de taal te leren. Dat komt goed uit, want er gaat geen boot. De laatste veerman is op de terugweg verdwaald en wordt sindsdien elk jaar herkozen als burgemeester. Deze handleiding is veiliger: dertien korte hoofdstukken, van je eerste :lhx[hoy] tot hele zinnen die ergens op slaan. De meeste lezers halen het einde.
+Je hoeft er niet heen om de taal te leren. Dat komt goed uit, want er gaat geen boot. De laatste veerman is op de terugweg verdwaald en wordt sindsdien elk jaar herkozen als burgemeester. Deze handleiding is veiliger: dertien korte hoofdstukken, van je eerste :lhx[hallo] tot hele zinnen die ergens op slaan. De meeste lezers halen het einde.
 
 ::signature{lhx="¡Bienkom."}
 Het Lhexiaans Genootschap · afdeling overlevenden

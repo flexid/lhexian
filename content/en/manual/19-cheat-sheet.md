@@ -16,7 +16,7 @@ description: The whole grammar on one page, for your inside pocket.
 | :lhx[badjorlan] | that glass |
 | :lhx[diros · husas] | plural |
 
-An l in between after a vowel or r, otherwise not: :lhx[naken].
+An l in between after a vowel or r, otherwise not: :lhx[kweken].
 :::
 
 :::lesson-card{title="Postpositions"}
@@ -35,8 +35,8 @@ Stem + plural + article + postposition: :lhx[dir·os·en·kon].
 |  |  |
 | --- | --- |
 | :lhx[jo · meyn] | I, me · my |
-| :lhx[du · deyn] | you · your |
-| :lhx[hen · heyn] | he/she/it |
+| :lhx[tu · deyn] | you · your |
+| :lhx[el · heyn] | he/she/it |
 | :lhx[nos · noseyn] | we |
 | :lhx[jullos · julleyn] | you (plural) |
 | :lhx[elyos · elyeyn] | they |
@@ -47,12 +47,12 @@ Possession without ‘of’: :lhx[badjorlen dirlen].
 :::lesson-card{title="Verb now"}
 |  |  |
 | --- | --- |
-| :lhx[drikko] | I drink |
-| :lhx[drikkas] | you drink |
-| :lhx[drikkar] | he/she drinks |
-| :lhx[drikkamos] | we drink |
-| :lhx[drikkays] | you (plural) drink |
-| :lhx[drikkane] | they drink |
+| :lhx[drebo] | I drink |
+| :lhx[drebas] | you drink |
+| :lhx[drebar] | he/she drinks |
+| :lhx[drebamos] | we drink |
+| :lhx[drebays] | you (plural) drink |
+| :lhx[drebane] | they drink |
 
 The subject may be left out.
 :::
@@ -60,16 +60,16 @@ The subject may be left out.
 :::lesson-card{title="Other forms"}
 |  |  |
 | --- | --- |
-| :lhx[drikkade] | past |
-| :lhx[ha drikkado] | perfect |
-| :lhx[hade drikkado] | pluperfect |
-| :lhx[va drikken] | future |
-| :lhx[vade drikken] | would |
-| :lhx[sto drikkando] | am busy |
-| :lhx[se drikkar] | is being drunk |
-| :lhx[¡Drikk.] | command |
-| :lhx[drikka] | wish |
-| :lhx[drikkenpifp] | let's … |
+| :lhx[drebade] | past |
+| :lhx[ha drebado] | perfect |
+| :lhx[hade drebado] | pluperfect |
+| :lhx[va dreben] | future |
+| :lhx[vade dreben] | would |
+| :lhx[sto drebando] | am busy |
+| :lhx[se drebar] | is being drunk |
+| :lhx[¡Dreb.] | command |
+| :lhx[dreba] | wish |
+| :lhx[drebenpifp] | let's … |
 
 Feel-verbs: :lhx[ha amido].
 :::
@@ -82,7 +82,7 @@ Feel-verbs: :lhx[ha amido].
 | :lhx[dast] | is, may be left out |
 | :lhx[inta] + verb | not |
 | :lhx[… sprut] | not at all |
-| :lhx[¿ … , noy.] | yes-no question |
+| :lhx[¿ … , nay.] | yes-no question |
 | :lhx[Hay …] | there is … |
 :::
 
@@ -101,9 +101,9 @@ Feel-verbs: :lhx[ha amido].
 :::lesson-card{title="Quality"}
 |  |  |
 | --- | --- |
-| :lhx[frikil] | cold |
-| :lhx[mas frikil] | colder |
-| :lhx[frikilste] | coldest |
+| :lhx[kalio] | cold |
+| :lhx[mas kalio] | colder |
+| :lhx[kalioste] | coldest |
 | :lhx[mas … ke] | more … than |
 | :lhx[sol] + :lhx[zif]{piece} | sunny |
 
@@ -113,11 +113,11 @@ Always before the noun, always unchanged.
 :::lesson-card{title="Survival"}
 |  |  |
 | --- | --- |
-| :lhx[hoy] | hello |
+| :lhx[hallo] | hello |
 | :lhx[dankas] | thank you |
 | :lhx[alsjevor] | please |
 | :lhx[perdona] | sorry |
-| :lhx[sja · noy] | yes · no |
+| :lhx[joa · nay] | yes · no |
 | :lhx[konavenpifp] | cheers |
 | :lhx[aduy] | goodbye |
 

@@ -1,6 +1,6 @@
 # Contributing to Lhexian
 
-Lhexian belongs to everyone, and version 1.0 is a beginning. A new word, an improvement, a proposal for the grammar
+Lhexian belongs to everyone, and version 2.0 is a beginning. A new word, an improvement, a proposal for the grammar
 or the spelling, lookup words in your own language, a translation, a lesson, a recording, a bug report: all of it is
 welcome, and none of it needs permission.
 
@@ -89,7 +89,7 @@ The word classes are `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postpo
 If the word is in `core.yaml`, `regional.yaml` or `slang.yaml`, change its line there. If it is in none of the three, it comes from the large list in `language/lexicon/generated/`. Nobody edits that by hand. Put your improvement in `language/lexicon/overrides.yaml`; what is there wins.
 
 ```yaml
-- {nl: vuurtoren, lhx: elamatorn, pos: noun, reason: "why the old form had to go"}
+- {nl: vuurtoren, lhx: vuramatore, pos: noun, reason: "why the old form had to go"}
 ```
 
 The example shows the word as it is now. Your line has the new form.
@@ -175,7 +175,7 @@ A lesson is a new file in `content/en/manual/`; English is the source language. 
 The sound file goes below `public/audio/`, its name in the field `audio` of the word or the phrase. A recording is of a person; we do not take a synthetic voice.
 
 ```yaml
-- {nl: Hallo!, lhx: ¡Hoy., pron_nl: hoi, audio: phrases/hoy.mp3}
+- {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
 ```
 
 ### A bug on the site
@@ -193,9 +193,9 @@ This is the whole yardstick. There is no second list. A contribution that follow
 - Lhexian does not use the letters c, q and x.
 - A w only comes after a k (`kwek`) and in a handful of words from nearby (`awel`).
 - The `ø` only lives in `pjør`. Elsewhere you write eu: `pyeur`.
-- A y stands in a diphthong (`hoy`, `deyne`) and after l, n and p (`alyer`, `banyo`, `pyeur`). Everywhere else it is a j: `jo`, `badjor`.
+- A y stands in a diphthong (`nay`, `deyne`) and after l, n and p (`alyer`, `banyo`, `pyeur`). Everywhere else it is a j: `jo`, `badjor`.
 - Before an r you write ei and not ey: `eirbizzem`.
-- A question or an exclamation gets one mark, in front and upside down, and ends with a plain full stop: `¿Kwomo stas.` `¡Hoy.`
+- A question or an exclamation gets one mark, in front and upside down, and ends with a plain full stop: `¿Kwomo stas.` `¡Hallo.`
 
 The full explanation is in [Sound and spelling](content/en/manual/03-sound-and-spelling.md). The automatic check knows these rules too, and it is less forgiving than the lesson.
 
@@ -205,7 +205,7 @@ Three rules of thumb:
 
 1. **You can read it aloud.** Whoever knows [Sound and spelling](content/en/manual/03-sound-and-spelling.md) pronounces your word without you standing next to it: `badjor` is *BA-djor* and `badjorlen` is *ba-DJOR-len*. A word that needs instructions is not finished.
 2. **It takes the endings.** A noun carries a plural and an article: `diros`, `badjorlen`. A verb ends in `-en` when it is something you do (`traverken`) and in `-on` when it happens in the head or the heart (`penkon`).
-3. **What you can build, you build.** When the parts exist, glue them together and do not make up a new root: `pjørbadjor` is `pjør` plus `badjor`, `husake` is `husa` with `-ke` behind it and `dirskap` is what you have with a `dir`. How that works is in [Word formation](content/en/manual/13-word-formation.md).
+3. **What you can build, you build.** When the parts exist, glue them together and do not make up a new root: `pjørbadjor` is `pjør` plus `badjor`, `husake` is `husa` with `-ke` behind it and `diransa` is what you have with a `dir`. How that works is in [Word formation](content/en/manual/13-word-formation.md).
 
 ### 3. It is not taken over
 

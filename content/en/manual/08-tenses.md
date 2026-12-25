@@ -10,18 +10,18 @@ description: 'Lhexian has eight tenses and builds them from four building blocks
 
 | Tense | Recipe | Do-verb | Feel-verb | Meaning |
 | --- | --- | --- | --- | --- |
-| Present | stem + :lhx[-o], :lhx[-as], :lhx[-ar] … | :lhx[jo drikko] | :lhx[jo amo] | I drink |
-| Past | stem + :lhx[-ade] | :lhx[jo drikkade] | :lhx[jo amade] | I drank |
-| Perfect | :lhx[ha] + participle | :lhx[jo ha drikkado] | :lhx[jo ha amido] | I have drunk |
-| Pluperfect | :lhx[hade] + participle | :lhx[jo hade drikkado] | :lhx[jo hade amido] | I had drunk |
-| Future | :lhx[va] + whole verb | :lhx[jo va drikken] | :lhx[jo va amon] | I will drink |
-| Future perfect | :lhx[va ha] + participle | :lhx[jo va ha drikkado] | :lhx[jo va ha amido] | I will have drunk |
-| Conditional | :lhx[vade] + whole verb | :lhx[jo vade drikken] | :lhx[jo vade amon] | I would drink |
-| Conditional perfect | :lhx[vade ha] + participle | :lhx[jo vade ha drikkado] | :lhx[jo vade ha amido] | I would have drunk |
+| Present | stem + :lhx[-o], :lhx[-as], :lhx[-ar] … | :lhx[jo drebo] | :lhx[jo amo] | I drink |
+| Past | stem + :lhx[-ade] | :lhx[jo drebade] | :lhx[jo amade] | I drank |
+| Perfect | :lhx[ha] + participle | :lhx[jo ha drebado] | :lhx[jo ha amido] | I have drunk |
+| Pluperfect | :lhx[hade] + participle | :lhx[jo hade drebado] | :lhx[jo hade amido] | I had drunk |
+| Future | :lhx[va] + whole verb | :lhx[jo va dreben] | :lhx[jo va amon] | I will drink |
+| Future perfect | :lhx[va ha] + participle | :lhx[jo va ha drebado] | :lhx[jo va ha amido] | I will have drunk |
+| Conditional | :lhx[vade] + whole verb | :lhx[jo vade dreben] | :lhx[jo vade amon] | I would drink |
+| Conditional perfect | :lhx[vade ha] + participle | :lhx[jo vade ha drebado] | :lhx[jo vade ha amido] | I would have drunk |
 
 ## The participle
 
-Stem + :lhx[-ado] for do-verbs, stem + :lhx[-ido] for feel-verbs: :lhx[drikkado], :lhx[amido]. It never changes.
+Stem + :lhx[-ado] for do-verbs, stem + :lhx[-ido] for feel-verbs: :lhx[drebado], :lhx[amido]. It never changes.
 
 ## The helper words
 
@@ -40,7 +40,7 @@ Stem + :lhx[-ado] for do-verbs, stem + :lhx[-ido] for feel-verbs: :lhx[drikkado]
 |  |  |
 | --- | --- |
 | :lhx[Alyer jo veul traverkade.] | Yesterday I worked a lot. |
-| :lhx[Du hade alya kometado, kwando nos kommade.] | You had already eaten when we came. |
+| :lhx[Tu hade alya kometado, kwando nos kommade.] | You had already eaten when we came. |
 | :lhx[Morganya elyos stadadentil va vagen.] | Tomorrow they will go to town. |
 | :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | If I had money, I would buy a house. |
-| :lhx[Kwando du kommas, nos alya va ha kometado.] | When you come, we will already have eaten. |
+| :lhx[Kwando tu kommas, nos alya va ha kometado.] | When you come, we will already have eaten. |

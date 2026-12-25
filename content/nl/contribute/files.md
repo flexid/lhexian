@@ -24,7 +24,7 @@ De woordsoorten zijn `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postpo
 Staat het woord in `core.yaml`, `regional.yaml` of `slang.yaml`, verander dan daar de regel. Staat het in geen van de drie, dan komt het uit de grote lijst in `language/lexicon/generated/`. Die bewerkt niemand met de hand. Zet je verbetering in `language/lexicon/overrides.yaml`; wat daar staat, wint.
 
 ```yaml
-- {nl: vuurtoren, lhx: elamatorn, pos: noun, reason: "waarom de oude vorm weg moest"}
+- {nl: vuurtoren, lhx: vuramatore, pos: noun, reason: "waarom de oude vorm weg moest"}
 ```
 
 Het voorbeeld toont het woord zoals het nu is. In jouw regel staat de nieuwe vorm.
@@ -110,7 +110,7 @@ Een les is een nieuw bestand in `content/en/manual/`; het Engels is de brontaal.
 Het geluidsbestand komt onder `public/audio/`, zijn naam in het veld `audio` van het woord of de zin. Een opname is van een mens; een nagemaakte stem nemen we niet op.
 
 ```yaml
-- {nl: Hallo!, lhx: ¡Hoy., pron_nl: hoi, audio: phrases/hoy.mp3}
+- {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
 ```
 
 ### Een fout op de site

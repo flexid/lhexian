@@ -14,7 +14,7 @@ Everything you do with hands, feet or mouth.
 
 |  |  |
 | --- | --- |
-| :lhx[drikken] | to drink |
+| :lhx[dreben] | to drink |
 | :lhx[vagen] | to go |
 | :lhx[zanten] | to sing |
 | :lhx[baylansen] | to dance |
@@ -36,18 +36,18 @@ Everything that goes on in the head or the heart.
 
 Take off :lhx[-en] or :lhx[-on] and put the ending on the stem. The endings are the same for both kinds.
 
-|  |  | Ending | drikken | amon |
+|  |  | Ending | dreben | amon |
 | --- | --- | --- | --- | --- |
-| I | :lhx[jo] | :lhx[-o] | :lhx[drikko] | :lhx[amo] |
-| you (one person) | :lhx[du] | :lhx[-as] | :lhx[drikkas] | :lhx[amas] |
-| he, she, it | :lhx[hen] | :lhx[-ar] | :lhx[drikkar] | :lhx[amar] |
-| we | :lhx[nos] | :lhx[-amos] | :lhx[drikkamos] | :lhx[amamos] |
-| you (more than one) | :lhx[jullos] | :lhx[-ays] | :lhx[drikkays] | :lhx[amays] |
-| they | :lhx[elyos] | :lhx[-ane] | :lhx[drikkane] | :lhx[amane] |
+| I | :lhx[jo] | :lhx[-o] | :lhx[drebo] | :lhx[amo] |
+| you (one person) | :lhx[tu] | :lhx[-as] | :lhx[drebas] | :lhx[amas] |
+| he, she, it | :lhx[el] | :lhx[-ar] | :lhx[drebar] | :lhx[amar] |
+| we | :lhx[nos] | :lhx[-amos] | :lhx[drebamos] | :lhx[amamos] |
+| you (more than one) | :lhx[jullos] | :lhx[-ays] | :lhx[drebays] | :lhx[amays] |
+| they | :lhx[elyos] | :lhx[-ane] | :lhx[drebane] | :lhx[amane] |
 
 ## The subject may be left out
 
-The ending already says who is doing it, so you usually leave the subject out. :lhx[Drikko] is ‘I drink’ all by itself. Add :lhx[jo] and you stress it: *I* drink.
+The ending already says who is doing it, so you usually leave the subject out. :lhx[Drebo] is ‘I drink’ all by itself. Add :lhx[jo] and you stress it: *I* drink.
 
 ## To be and to have
 
@@ -57,8 +57,8 @@ The ending already says who is doing it, so you usually leave the subject out. :
 
 |  |  |
 | --- | --- |
-| :lhx[Kofe drikko.] | I drink coffee. |
+| :lhx[Kofe drebo.] | I drink coffee. |
 | :lhx[Vinyo kwilyamos.] | We want wine. |
 | :lhx[Elyos muzika amane.] | They love music. |
-| :lhx[Hen un hondero havar.] | He (or she) has a dog. |
+| :lhx[El un hondero havar.] | He (or she) has a dog. |
 | :lhx[Pjørlenkeers nessesitamos.] | We need another beer. |

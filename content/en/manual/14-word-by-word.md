@@ -15,7 +15,7 @@ words:
   - ["kwek·ton", "morning·during"]
   - ["jo", "I"]
   - ["kofe", "coffee"]
-  - ["drikk·o", "drink·I"]
+  - ["dreb·o", "drink·I"]
   - ["i", "and"]
   - ["bropan", "bread"]
   - ["komet·o", "eat·I"]
@@ -31,7 +31,7 @@ words:
   - ["pjør·len", "beer·the"]
   - ["dir·len·por", "friend·the·by"]
   - ["se", "itself"]
-  - ["drikk·ade", "drink·past"]
+  - ["dreb·ade", "drink·past"]
 translation: "The beer was drunk by the friend."
 ---
 passive with **se** and **-por** (ch. 7) · past tense in **-ade** (ch. 6)
@@ -43,7 +43,7 @@ number: 3
 words:
   - ["alyer", "yesterday"]
   - ["nos", "we"]
-  - ["treyn·en·kon", "train·the·with"]
+  - ["tren·en·kon", "train·the·with"]
   - ["marzee·len·til", "sea·the·to"]
   - ["vag·ade", "go·past"]
 translation: "Yesterday we went to the sea by train."
@@ -102,15 +102,15 @@ command in front (ch. 7) · the receiver takes **-til**, because there are no ca
 ---
 number: 7
 words:
-  - ["¿du", "you"]
+  - ["¿tu", "you"]
   - ["meyn", "my"]
   - ["nambre", "name"]
   - ["ha", "have"]
   - ["vergid·ido,", "forget·perfect"]
-  - ["noy.", "no"]
+  - ["nay.", "no"]
 translation: "Have you forgotten my name?"
 ---
-perfect with **ha** + **-ido** (ch. 6) · yes-no question with **noy** (ch. 8)
+perfect with **ha** + **-ido** (ch. 6) · yes-no question with **nay** (ch. 8)
 ::
 
 ::gloss

@@ -17,8 +17,8 @@ description: Waar het Nederlands een voorzetsel vóór het woord zet, plakt het 
 | :lhx[-van] | uit, van | :lhx[marzeelenvan] | uit de zee |
 | :lhx[-kon] | met | :lhx[dirlenkon] | met de vriend |
 | :lhx[-sin] | zonder | :lhx[gelderosin] | zonder geld |
-| :lhx[-por] | voor | :lhx[dupor] | voor jou |
-| :lhx[-ton] | tijdens, in de tijd van | :lhx[nakton] | ’s nachts, vannacht |
+| :lhx[-por] | voor | :lhx[tupor] | voor jou |
+| :lhx[-ton] | tijdens, in de tijd van | :lhx[nakoton] | ’s nachts, vannacht |
 | :lhx[-keers] | nog een, opnieuw | :lhx[pjørlenkeers] | nog een bier |
 
 ## Nog achttien nastukken
@@ -53,13 +53,13 @@ items:
 |  | Onderwerp en voorwerp | Bezittelijk | Zelfstandig |
 | --- | --- | --- | --- |
 | ik, mij | :lhx[jo] | :lhx[meyn] | :lhx[meyne] |
-| jij, jou | :lhx[du] | :lhx[deyn] | :lhx[deyne] |
-| hij, zij, het | :lhx[hen] | :lhx[heyn] | :lhx[heyne] |
+| jij, jou | :lhx[tu] | :lhx[deyn] | :lhx[deyne] |
+| hij, zij, het | :lhx[el] | :lhx[heyn] | :lhx[heyne] |
 | wij, ons | :lhx[nos] | :lhx[noseyn] | :lhx[noseyne] |
 | jullie | :lhx[jullos] | :lhx[julleyn] | :lhx[julleyne] |
 | zij, hen (meervoud) | :lhx[elyos] | :lhx[elyeyn] | :lhx[elyeyne] |
 
-:lhx[hen] is hij, zij én het. Naamvallen bestaan niet: :lhx[jo] is ‘ik’ én ‘mij’ (zie hoofdstuk 9).
+:lhx[el] is hij, zij én het. Naamvallen bestaan niet: :lhx[jo] is ‘ik’ én ‘mij’ (zie hoofdstuk 9).
 
 ## Van wie is het?
 

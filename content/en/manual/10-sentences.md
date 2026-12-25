@@ -9,7 +9,7 @@ description: 'The Lhexian sentence has one main rule: the verb comes last.'
 
 ## 1 · The verb comes last
 
-English says ‘today we drink cold beer’. Lhexian keeps the verb for the end: today we cold beer *drink*. Every sentence is built that way. Only a command or a wish starts with the verb: :lhx[¡Drikk vagva.] :lhx[¡Leva pjørlen.]
+English says ‘today we drink cold beer’. Lhexian keeps the verb for the end: today we cold beer *drink*. Every sentence is built that way. Only a command or a wish starts with the verb: :lhx[¡Dreb vagva.] :lhx[¡Leva pjørlen.]
 
 ::chain
 ---
@@ -17,8 +17,8 @@ join: none
 parts:
   - ["Vandia", "time"]
   - ["nos", "who"]
-  - ["frikil pjør", "what"]
-  - ["drikkamos.", "verb"]
+  - ["kalio pjør", "what"]
+  - ["drebamos.", "verb"]
 meaning: Today we drink cold beer.
 ---
 ::
@@ -27,15 +27,15 @@ meaning: Today we drink cold beer.
 
 |  |  |
 | --- | --- |
-| :lhx[Pjørlen frikil.] | The beer is cold. |
-| :lhx[Pjørlen frikil dast.] | The beer *is* cold. |
-| :lhx[Pjørlen frikil dade.] | The beer was cold. |
+| :lhx[Pjørlen kalio.] | The beer is cold. |
+| :lhx[Pjørlen kalio dast.] | The beer *is* cold. |
+| :lhx[Pjørlen kalio dade.] | The beer was cold. |
 
 ::phrase{lhx="Alyer zhoom pelikastrum."}
 Yesterday everything was a glorious mess.
 ::
 
-In the last sentence the time word makes :lhx[dade] unnecessary. And mind the order: :lhx[frikil pjørlen] is ‘the cold beer’, :lhx[pjørlen frikil] is ‘the beer is cold’.
+In the last sentence the time word makes :lhx[dade] unnecessary. And mind the order: :lhx[kalio pjørlen] is ‘the cold beer’, :lhx[pjørlen kalio] is ‘the beer is cold’.
 
 ## 3 · Saying no
 
@@ -44,21 +44,21 @@ In the last sentence the time word makes :lhx[dade] unnecessary. And mind the or
 |  |  |
 | --- | --- |
 | :lhx[Jo inta traverko.] | I do not work. |
-| :lhx[Pjørlen inta frikil.] | The beer is not cold. |
+| :lhx[Pjørlen inta kalio.] | The beer is not cold. |
 | :lhx[Jo inta traverko sprut.] | I do not work at all. |
 
 ## 4 · Asking
 
-A question starts with ¿. In a yes-no question the sentence stays as it is and :lhx[noy] is added at the end. A question word comes first.
+A question starts with ¿. In a yes-no question the sentence stays as it is and :lhx[nay] is added at the end. A question word comes first.
 
 |  |  |
 | --- | --- |
-| :lhx[¿Du kofe kwilyas, noy.] | Do you want coffee? |
-| :lhx[¿Kwa drikkas.] | What are you drinking? |
+| :lhx[¿Tu kofe kwilyas, nay.] | Do you want coffee? |
+| :lhx[¿Kwa drebas.] | What are you drinking? |
 
 |  |  |
 | --- | --- |
-| :lhx[¿Kwar treynen.] | Where is the train? |
+| :lhx[¿Kwar trenen.] | Where is the train? |
 | :lhx[¿Porkwa risakas.] | Why are you laughing? |
 
 ::word-grid

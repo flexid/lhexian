@@ -2,13 +2,13 @@
 title: Meewerken
 slug: index
 lang: nl
-description: Het Lhexiaans is van iedereen. Versie 1.0 is een begin; de taal groeit
+description: Het Lhexiaans is van iedereen. Versie 2.0 is een begin; de taal groeit
   met wie haar gebruikt.
 ---
 
 Het Lhexiaans heeft geen eigenaar, geen merk en geen loket. Woorden, grammatica, zinnen, lessen en het verhaal mag je gebruiken, veranderen en doorgeven zonder iets te vragen en zonder iemand te noemen. Hoe dat precies zit, staat in :repo-link[de licenties]{path="LICENSING.md"}.
 
-Versie 1.0 is een begin. De bemanningen hadden één nacht en één vat, en dat is eraan te zien: er ontbreken woorden, sommige woorden kunnen beter en in de grammatica zijn hoeken waar nog niemand is geweest. De taal groeit met wie haar gebruikt. Toestemming is niet nodig; een voorstel volstaat.
+Versie 2.0 is een begin. De bemanningen hadden één nacht en één vat, en dat is eraan te zien: er ontbreken woorden, sommige woorden kunnen beter en in de grammatica zijn hoeken waar nog niemand is geweest. De taal groeit met wie haar gebruikt. Toestemming is niet nodig; een voorstel volstaat.
 
 ## Wat je kunt bijdragen
 

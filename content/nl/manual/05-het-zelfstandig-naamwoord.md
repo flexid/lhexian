@@ -33,7 +33,7 @@ Eindigt het woord op een klinker of op r, dan schuift er een **l** tussen. Na el
 
 | Woord | Betekenis | de / het | deze / dit | die / dat |
 | --- | --- | --- | --- | --- |
-| :lhx[nak] | nacht | :lhx[naken] | :lhx[nakin] | :lhx[nakan] |
+| :lhx[nako] | nacht | :lhx[nakolen] | :lhx[nakolin] | :lhx[nakolan] |
 | :lhx[kwek] | ochtend | :lhx[kweken] | :lhx[kwekin] | :lhx[kwekan] |
 | :lhx[dir] | vriend | :lhx[dirlen] | :lhx[dirlin] | :lhx[dirlan] |
 | :lhx[per] | moment | :lhx[perlen] | :lhx[perlin] | :lhx[perlan] |

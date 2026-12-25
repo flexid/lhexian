@@ -24,9 +24,9 @@ De vergrotende trap krijgt een los woordje (:lhx[mas]), de overtreffende een uit
 ---
 first: lhx
 items:
-  - ["frikil", "koud"]
-  - ["mas frikil", "kouder"]
-  - ["frikilste", "koudst"]
+  - ["kalio", "koud"]
+  - ["mas kalio", "kouder"]
+  - ["kalioste", "koudst"]
 ---
 ::
 

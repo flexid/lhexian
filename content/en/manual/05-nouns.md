@@ -33,7 +33,7 @@ When the word ends in a vowel or in r, an **l** slides in between. After any oth
 
 | Word | Meaning | the | this | that |
 | --- | --- | --- | --- | --- |
-| :lhx[nak] | night | :lhx[naken] | :lhx[nakin] | :lhx[nakan] |
+| :lhx[nako] | night | :lhx[nakolen] | :lhx[nakolin] | :lhx[nakolan] |
 | :lhx[kwek] | morning | :lhx[kweken] | :lhx[kwekin] | :lhx[kwekan] |
 | :lhx[dir] | friend | :lhx[dirlen] | :lhx[dirlin] | :lhx[dirlan] |
 | :lhx[per] | moment | :lhx[perlen] | :lhx[perlin] | :lhx[perlan] |

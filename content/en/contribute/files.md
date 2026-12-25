@@ -24,7 +24,7 @@ The word classes are `noun`, `verb`, `adj`, `adv`, `pronoun`, `numeral`, `postpo
 If the word is in `core.yaml`, `regional.yaml` or `slang.yaml`, change its line there. If it is in none of the three, it comes from the large list in `language/lexicon/generated/`. Nobody edits that by hand. Put your improvement in `language/lexicon/overrides.yaml`; what is there wins.
 
 ```yaml
-- {nl: vuurtoren, lhx: elamatorn, pos: noun, reason: "why the old form had to go"}
+- {nl: vuurtoren, lhx: vuramatore, pos: noun, reason: "why the old form had to go"}
 ```
 
 The example shows the word as it is now. Your line has the new form.
@@ -110,7 +110,7 @@ A lesson is a new file in `content/en/manual/`; English is the source language. 
 The sound file goes below `public/audio/`, its name in the field `audio` of the word or the phrase. A recording is of a person; we do not take a synthetic voice.
 
 ```yaml
-- {nl: Hallo!, lhx: ¡Hoy., pron_nl: hoi, audio: phrases/hoy.mp3}
+- {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo, audio: phrases/hallo.mp3}
 ```
 
 ### A bug on the site
