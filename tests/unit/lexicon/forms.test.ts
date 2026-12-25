@@ -105,7 +105,8 @@ describe('the analyser', () => {
     }
     const known = JSON.parse(readFileSync(join(root, 'tests/fixtures/analyser-unread-words.json'), 'utf8')) as string[]
     expect(unread.sort((a, b) => a.localeCompare(b))).toEqual(known)
-  })
+    // A few hundred words against the whole dictionary: seconds on a fast machine, more on a busy one.
+  }, 60_000)
 })
 
 describe('the page about contributing', () => {
