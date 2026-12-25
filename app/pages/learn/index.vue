@@ -161,6 +161,15 @@ useSeoMeta({ description: () => t('learn.description') })
         </li>
         <li>
           <NuxtLink
+            :to="localePath('/downloads')"
+            class="flex h-full flex-col border-t-4 border-inverted bg-elevated px-5 py-4 hover:bg-accented"
+          >
+            <span class="font-serif text-xl font-bold text-highlighted">{{ t('downloads.title') }}</span>
+            <span class="mt-1 text-sm text-toned">{{ t('downloads.description') }}</span>
+          </NuxtLink>
+        </li>
+        <li>
+          <NuxtLink
             :to="localePath('/phrasebook')"
             class="flex h-full flex-col border-t-4 border-inverted bg-elevated px-5 py-4 hover:bg-accented"
           >
