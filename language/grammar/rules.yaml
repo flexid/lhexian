@@ -3,7 +3,7 @@
 meta: {language: Lhexian, code: lhx, endonym: Lhexian, version: 1}
 
 orthography:
-  not_used: [c, q, x]
+  not_used: [c, q]
   rules:
     - "w only after k (kw) and in a handful of regional words (awel)"
     - "ø only in pjør; elsewhere the same sound is written eu"
