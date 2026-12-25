@@ -18,7 +18,7 @@ words:
   - ["dreb·o", "trink·ich"]
   - ["i", "und"]
   - ["bropan", "Brot"]
-  - ["komet·o", "ess·ich"]
+  - ["eyt·o", "ess·ich"]
 translation: "Morgens trinke ich Kaffee und esse Brot."
 ---
 Postposition **-ton** (Kap. 4) · Endung **-o** (Kap. 5) · das Verb schließt jeden Teil des Satzes ab (Kap. 8)

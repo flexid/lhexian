@@ -40,7 +40,7 @@ Stamm + :lhx[-ado] bei Tu-Verben, Stamm + :lhx[-ido] bei Fühl-Verben: :lhx[dreb
 |  |  |
 | --- | --- |
 | :lhx[Alyer jo veul traverkade.] | Gestern habe ich viel gearbeitet. |
-| :lhx[Tu hade alya kometado, kwando nos kommade.] | Du hattest schon gegessen, als wir kamen. |
+| :lhx[Tu hade alya eytado, kwando nos kommade.] | Du hattest schon gegessen, als wir kamen. |
 | :lhx[Morganya elyos stadadentil va vagen.] | Morgen werden sie in die Stadt gehen. |
 | :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | Wenn ich Geld hätte, würde ich ein Haus kaufen. |
-| :lhx[Kwando tu kommas, nos alya va ha kometado.] | Wenn du kommst, werden wir schon gegessen haben. |
+| :lhx[Kwando tu kommas, nos alya va ha eytado.] | Wenn du kommst, werden wir schon gegessen haben. |

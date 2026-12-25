@@ -18,7 +18,7 @@ words:
   - ["dreb·o", "boire·je"]
   - ["i", "et"]
   - ["bropan", "pain"]
-  - ["komet·o", "manger·je"]
+  - ["eyt·o", "manger·je"]
 translation: "Le matin, je bois du café et je mange du pain."
 ---
 postposition **-ton** (ch. 4) · terminaison **-o** (ch. 5) · le verbe ferme chaque partie de la phrase (ch. 8)

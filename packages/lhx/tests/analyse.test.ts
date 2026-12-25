@@ -67,8 +67,8 @@ describe('analyse', () => {
 
   it('reads the past, the participles and the progressive forms', () => {
     expect(read('traverkade')).toContain('traverken: traverk+ade')
-    expect(read('kometado')).toEqual(expect.arrayContaining(['kometen: komet+ado']))
-    expect(read('kometado')).not.toContain('kometon: komet+ado')
+    expect(read('eytado')).toEqual(expect.arrayContaining(['eyten: eyt+ado']))
+    expect(read('eytado')).not.toContain('eyton: eyt+ado')
     expect(read('vergidido')).toContain('vergidon: vergid+ido')
     expect(read('dormapando')).toContain('dormapen: dormap+ando')
     expect(read('amiendo')).toContain('amon: am+iendo')

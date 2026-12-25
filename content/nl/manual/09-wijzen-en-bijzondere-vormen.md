@@ -47,7 +47,7 @@ Mogen we binnenkomen?
 ::
 
 ::lesson-card{title="Waar komt -pifp vandaan?"}
-Het achtervoegsel bootst het geluid na van een fles die opengaat. Het maakt van elk werkwoord een voorstel waar niemand nee tegen zegt: :lhx[vagenpifp] (laten we gaan), :lhx[kometenpifp] (laten we eten) en :lhx[konavenpifp] (laten we klinken), het gewone woord voor proost.
+Het achtervoegsel bootst het geluid na van een fles die opengaat. Het maakt van elk werkwoord een voorstel waar niemand nee tegen zegt: :lhx[vagenpifp] (laten we gaan), :lhx[eytenpifp] (laten we eten) en :lhx[konavenpifp] (laten we klinken), het gewone woord voor proost.
 ::
 
 ## In de praktijk: de ochtend erna

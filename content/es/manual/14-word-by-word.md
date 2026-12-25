@@ -17,7 +17,7 @@ words:
   - ["dreb·o", "beber·yo"]
   - ["i", "y"]
   - ["bropan", "pan"]
-  - ["komet·o", "comer·yo"]
+  - ["eyt·o", "comer·yo"]
 translation: "Por la mañana bebo café y como pan."
 ---
 posposición **-ton** (cap. 4) · terminación **-o** (cap. 5) · el verbo cierra cada parte de la frase (cap. 8)

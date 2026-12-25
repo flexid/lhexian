@@ -18,7 +18,7 @@ words:
   - ["dreb·o", "drink·I"]
   - ["i", "and"]
   - ["bropan", "bread"]
-  - ["komet·o", "eat·I"]
+  - ["eyt·o", "eat·I"]
 translation: "In the morning I drink coffee and eat bread."
 ---
 postposition **-ton** (ch. 4) · ending **-o** (ch. 5) · the verb closes each part of the sentence (ch. 8)

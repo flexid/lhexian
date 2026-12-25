@@ -40,7 +40,7 @@ Stam + :lhx[-ado] bij doe-werkwoorden, stam + :lhx[-ido] bij voel-werkwoorden: :
 |  |  |
 | --- | --- |
 | :lhx[Alyer jo veul traverkade.] | Gisteren werkte ik veel. |
-| :lhx[Tu hade alya kometado, kwando nos kommade.] | Jij had al gegeten toen wij kwamen. |
+| :lhx[Tu hade alya eytado, kwando nos kommade.] | Jij had al gegeten toen wij kwamen. |
 | :lhx[Morganya elyos stadadentil va vagen.] | Morgen zullen zij naar de stad gaan. |
 | :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | Als ik geld had, zou ik een huis kopen. |
-| :lhx[Kwando tu kommas, nos alya va ha kometado.] | Als jij komt, zullen wij al gegeten hebben. |
+| :lhx[Kwando tu kommas, nos alya va ha eytado.] | Als jij komt, zullen wij al gegeten hebben. |

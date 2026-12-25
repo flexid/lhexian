@@ -47,7 +47,7 @@ Pouvons-nous entrer ?
 ::
 
 ::lesson-card{title="D’où vient -pifp ?"}
-Le suffixe imite le bruit d’une bouteille qu’on ouvre. Il fait de n’importe quel verbe une proposition à laquelle personne ne dit non : :lhx[vagenpifp] (allons-y), :lhx[kometenpifp] (mangeons) et :lhx[konavenpifp] (trinquons), le mot ordinaire pour dire santé.
+Le suffixe imite le bruit d’une bouteille qu’on ouvre. Il fait de n’importe quel verbe une proposition à laquelle personne ne dit non : :lhx[vagenpifp] (allons-y), :lhx[eytenpifp] (mangeons) et :lhx[konavenpifp] (trinquons), le mot ordinaire pour dire santé.
 ::
 
 ## En pratique : le lendemain matin

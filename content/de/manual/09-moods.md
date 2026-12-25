@@ -47,7 +47,7 @@ Dürfen wir hereinkommen?
 ::
 
 ::lesson-card{title="Woher kommt -pifp?"}
-Die Endung ahmt das Geräusch einer Flasche nach, die geöffnet wird. Sie macht aus jedem Verb einen Vorschlag, zu dem niemand Nein sagt: :lhx[vagenpifp] (lass uns gehen), :lhx[kometenpifp] (lass uns essen) und :lhx[konavenpifp] (lass uns anstoßen), das gewöhnliche Wort für Prost.
+Die Endung ahmt das Geräusch einer Flasche nach, die geöffnet wird. Sie macht aus jedem Verb einen Vorschlag, zu dem niemand Nein sagt: :lhx[vagenpifp] (lass uns gehen), :lhx[eytenpifp] (lass uns essen) und :lhx[konavenpifp] (lass uns anstoßen), das gewöhnliche Wort für Prost.
 ::
 
 ## In der Praxis: der Morgen danach

@@ -40,7 +40,7 @@ Radical + :lhx[-ado] pour les verbes de faire, radical + :lhx[-ido] pour les ver
 |  |  |
 | --- | --- |
 | :lhx[Alyer jo veul traverkade.] | Hier, j’ai beaucoup travaillé. |
-| :lhx[Tu hade alya kometado, kwando nos kommade.] | Tu avais déjà mangé quand nous sommes arrivés. |
+| :lhx[Tu hade alya eytado, kwando nos kommade.] | Tu avais déjà mangé quand nous sommes arrivés. |
 | :lhx[Morganya elyos stadadentil va vagen.] | Demain, ils iront en ville. |
 | :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | Si j’avais de l’argent, j’achèterais une maison. |
-| :lhx[Kwando tu kommas, nos alya va ha kometado.] | Quand tu viendras, nous aurons déjà mangé. |
+| :lhx[Kwando tu kommas, nos alya va ha eytado.] | Quand tu viendras, nous aurons déjà mangé. |

@@ -46,7 +46,7 @@ No debes ir.
 ::
 
 ::lesson-card{title="¿De dónde viene -pifp?"}
-El sufijo imita el sonido de una botella al abrirse. Convierte cualquier verbo en una propuesta a la que nadie dice que no: :lhx[vagenpifp] (vámonos), :lhx[kometenpifp] (comamos) y :lhx[konavenpifp] (brindemos), la palabra corriente para decir salud.
+El sufijo imita el sonido de una botella al abrirse. Convierte cualquier verbo en una propuesta a la que nadie dice que no: :lhx[vagenpifp] (vámonos), :lhx[eytenpifp] (comamos) y :lhx[konavenpifp] (brindemos), la palabra corriente para decir salud.
 ::
 
 ## En la práctica: la mañana siguiente

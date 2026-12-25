@@ -39,7 +39,7 @@ Raíz + :lhx[-ado] para los verbos de hacer, raíz + :lhx[-ido] para los verbos 
 |  |  |
 | --- | --- |
 | :lhx[Alyer jo veul traverkade.] | Ayer trabajé mucho. |
-| :lhx[Tu hade alya kometado, kwando nos kommade.] | Ya habías comido cuando llegamos. |
+| :lhx[Tu hade alya eytado, kwando nos kommade.] | Ya habías comido cuando llegamos. |
 | :lhx[Morganya elyos stadadentil va vagen.] | Mañana irán a la ciudad. |
 | :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | Si tuviera dinero, compraría una casa. |
-| :lhx[Kwando tu kommas, nos alya va ha kometado.] | Cuando vengas, ya habremos comido. |
+| :lhx[Kwando tu kommas, nos alya va ha eytado.] | Cuando vengas, ya habremos comido. |

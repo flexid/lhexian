@@ -47,7 +47,7 @@ May we come in?
 ::
 
 ::lesson-card{title="Where does -pifp come from?"}
-The suffix imitates the sound of a bottle being opened. It turns any verb into a proposal nobody says no to: :lhx[vagenpifp] (let's go), :lhx[kometenpifp] (let's eat) and :lhx[konavenpifp] (let's clink), the ordinary word for cheers.
+The suffix imitates the sound of a bottle being opened. It turns any verb into a proposal nobody says no to: :lhx[vagenpifp] (let's go), :lhx[eytenpifp] (let's eat) and :lhx[konavenpifp] (let's clink), the ordinary word for cheers.
 ::
 
 ## In practice: the morning after

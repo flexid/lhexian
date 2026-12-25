@@ -18,7 +18,7 @@ words:
   - ["dreb·o", "drinken·ik"]
   - ["i", "en"]
   - ["bropan", "brood"]
-  - ["komet·o", "eten·ik"]
+  - ["eyt·o", "eten·ik"]
 translation: "’s Ochtends drink ik koffie en eet ik brood."
 ---
 nastuk **-ton** (h. 4) · uitgang **-o** (h. 5) · het werkwoord sluit elk zinsdeel af (h. 8)

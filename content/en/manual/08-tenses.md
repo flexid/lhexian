@@ -40,7 +40,7 @@ Stem + :lhx[-ado] for do-verbs, stem + :lhx[-ido] for feel-verbs: :lhx[drebado],
 |  |  |
 | --- | --- |
 | :lhx[Alyer jo veul traverkade.] | Yesterday I worked a lot. |
-| :lhx[Tu hade alya kometado, kwando nos kommade.] | You had already eaten when we came. |
+| :lhx[Tu hade alya eytado, kwando nos kommade.] | You had already eaten when we came. |
 | :lhx[Morganya elyos stadadentil va vagen.] | Tomorrow they will go to town. |
 | :lhx[Alsi jo geldero havade, jo vade un husa kompren.] | If I had money, I would buy a house. |
-| :lhx[Kwando tu kommas, nos alya va ha kometado.] | When you come, we will already have eaten. |
+| :lhx[Kwando tu kommas, nos alya va ha eytado.] | When you come, we will already have eaten. |
