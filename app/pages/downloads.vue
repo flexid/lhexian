@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import manifests from '#build/downloads.mjs'
+import { fallbackLocale } from '~~/i18n/locales'
 
 /**
  * The PDFs: what is in each, and how large it is. The lists come from the manifests that `pnpm build:pdf`
  * writes, one per language; the PDFs are rebuilt for every publication of the site, from the same state of
  * the language.
  */
-const { t, locale, fallbackLocale } = useI18n()
+const { t, locale } = useI18n()
 const formats = useFormatLocale()
 const { baseURL } = useRuntimeConfig().app
 const { languageName } = useLanguageNames()
@@ -15,7 +16,7 @@ usePageHead(() => t('downloads.title'), () => t('downloads.description'))
 
 /** The editions: first the one in the language of the visitor, or else the one in the fallback language. */
 const editions = computed(() => {
-  const own = manifests[locale.value] ?? manifests[String(fallbackLocale.value)]
+  const own = manifests[locale.value] ?? manifests[fallbackLocale]
   return [...(own ? [own] : []), ...Object.values(manifests).filter(manifest => manifest !== own)]
 })
 /** The month of the build, in the language of the visitor. */
