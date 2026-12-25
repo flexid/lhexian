@@ -68,8 +68,9 @@ describe('the built lexicon', () => {
 
   it('counts a quarter of a million headwords', async () => {
     const index = await lexicon.index()
-    expect(index.stats.entries).toBe(250_000)
-    expect(index.stats.sources.core).toBe(480)
+    // Hand-made words are added over time, so these are floors, not exact numbers.
+    expect(index.stats.entries).toBeGreaterThanOrEqual(250_000)
+    expect(index.stats.sources.core).toBeGreaterThanOrEqual(480)
     expect(Object.keys(index.stats.covered)).toEqual(['en', 'es', 'fr', 'it', 'pt', 'sv'])
   })
 
@@ -147,7 +148,8 @@ describe('the built lexicon', () => {
 
   it('offers the hand-made words, without slang', async () => {
     const featured = await lexicon.featured()
-    expect(featured.length).toBe(480 + 118)
+    const { core } = (await lexicon.index()).stats.sources
+    expect(featured.length).toBe(core + 118)
     expect(featured.some(entry => entry.source === 'slang')).toBe(false)
   })
 

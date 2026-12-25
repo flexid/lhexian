@@ -49,7 +49,7 @@ out. The manual explains the rest in thirteen short chapters, starting with
 | [`tests/`](tests/) | Unit tests and fixtures, including the expected results for the grammar engine |
 | [`.github/`](.github/) | Issue forms, the pull request template, labels and the workflows that check, summarise and deploy |
 
-The dictionary has 250,000 Dutch headwords. About 41,000 of them also have lookup words in six other languages:
+The dictionary has about 250,000 Dutch headwords. About 41,000 of them also have lookup words in six other languages:
 English, French, Italian, Portuguese, Spanish and Swedish.
 Those were matched automatically and contain mistakes, so corrections are welcome.
 

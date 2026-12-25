@@ -71,6 +71,7 @@
 - {nl: dit, lhx: estin, pos: pronoun}
 - {nl: doei, lhx: aduy, pos: interjection}
 - {nl: doen, lhx: masen, pos: verb}
+- {nl: doe-werkwoord, lhx: mastraverkpalord, pos: noun}
 - {nl: donderdag, lhx: jovdag, pos: noun}
 - {nl: dorp, lhx: durp, pos: adj}
 - {nl: drie, lhx: trie, pos: numeral}
@@ -83,6 +84,7 @@
 - {nl: duizend, lhx: dusil, pos: numeral}
 - {nl: dus, lhx: dunke, pos: conjunction}
 - {nl: duur, lhx: duro, pos: noun}
+- {nl: duurvorm, lhx: duroforma, pos: noun}
 - {nl: een, lhx: un, pos: article, note_nl: 'un; telwoord: eno'}
 - {nl: eergisteren, lhx: antealyer, pos: adv}
 - {nl: eerste, lhx: primo, pos: numeral}
@@ -145,6 +147,7 @@
 - {nl: horen, lhx: oyon, pos: verb}
 - {nl: houden, lhx: tenen, pos: verb}
 - {nl: huis, lhx: husa, pos: noun}
+- {nl: hulpwoord, lhx: julppalord, pos: noun}
 - {nl: hun, lhx: elyeyn, pos: pronoun}
 - {nl: ieder, lhx: kada, pos: pronoun}
 - {nl: iedereen, lhx: zhoomos, pos: pronoun}
@@ -170,6 +173,7 @@
 - {nl: kelk, lhx: bolleke, pos: noun}
 - {nl: kennen, lhx: konoson, pos: verb}
 - {nl: kerel, lhx: kadee, pos: noun}
+- {nl: kernwoordenlijst, lhx: koritpalordliseys, pos: noun}
 - {nl: kijken, lhx: miraken, pos: verb}
 - {nl: kikker, lhx: puyt, pos: noun}
 - {nl: kind, lhx: kinyo, pos: noun}
@@ -209,6 +213,7 @@
 - {nl: liggen, lhx: lihen, pos: verb}
 - {nl: links, lhx: linkerda, pos: adv}
 - {nl: lopen, lhx: kaminen, pos: verb}
+- {nl: l-regel, lhx: l-regad, pos: noun}
 - {nl: luiaard, lhx: luyeird, pos: noun}
 - {nl: luisteren, lhx: eskukon, pos: verb}
 - {nl: maan, lhx: lunaan, pos: verb}
@@ -249,6 +254,7 @@
 - {nl: muziek, lhx: muzika, pos: noun}
 - {nl: na, lhx: -na, pos: postposition}
 - {nl: naam, lhx: nambre, pos: noun}
+- {nl: naamwoordbouwer, lhx: nambrepalordbigauare, pos: noun}
 - {nl: naar, lhx: -til, pos: postposition}
 - {nl: naast, lhx: -nast, pos: postposition}
 - {nl: nacht, lhx: nak, pos: noun}
@@ -279,6 +285,7 @@
 - {nl: ondanks, lhx: -trots, pos: postposition}
 - {nl: onder, lhx: -baho, pos: postposition}
 - {nl: ons, lhx: noseyn, pos: pronoun}
+- {nl: ontleder, lhx: ontlejare, pos: noun}
 - {nl: onze, lhx: noseyn, pos: pronoun}
 - {nl: onzin, lhx: zever, pos: noun}
 - {nl: oog, lhx: ogo, pos: noun}
@@ -308,6 +315,7 @@
 - {nl: puinhoop, lhx: pelikastrum, pos: noun}
 - {nl: rechtdoor, lhx: derekdeur, pos: adv}
 - {nl: rechts, lhx: derek, pos: adv}
+- {nl: regelbestand, lhx: regadtregila, pos: noun}
 - {nl: regenworm, lhx: pier, pos: noun}
 - {nl: rekening, lhx: kwenta, pos: noun}
 - {nl: rijden, lhx: reyen, pos: verb}
@@ -346,6 +354,7 @@
 - {nl: stoppen, lhx: paren, pos: verb}
 - {nl: straat, lhx: stralye, pos: noun}
 - {nl: straks, lhx: seffens, pos: noun}
+- {nl: streekwoord, lhx: streekonapalord, pos: noun}
 - {nl: taal, lhx: talengva, pos: noun}
 - {nl: tachtig, lhx: oktotiez, pos: numeral}
 - {nl: tafel, lhx: tafesa, pos: noun}
@@ -386,15 +395,18 @@
 - {nl: verdrietig, lhx: verdrist, pos: adj}
 - {nl: vergeten, lhx: vergidon, pos: verb}
 - {nl: verliefd, lhx: kaarmorzif, pos: adj}
+- {nl: vervoeger, lhx: ferlenugare, pos: noun}
 - {nl: vier, lhx: kwier, pos: numeral}
 - {nl: vijf, lhx: vinko, pos: numeral}
 - {nl: vijftien, lhx: tiez-vinko, pos: numeral}
 - {nl: vijftig, lhx: vinkotiez, pos: numeral}
 - {nl: vinden, lhx: trovaren, pos: verb}
 - {nl: vis, lhx: visko, pos: noun}
+- {nl: vlechtwoord, lhx: fletekpalord, pos: noun}
 - {nl: vliegen, lhx: volaren, pos: verb}
 - {nl: vlinder, lhx: pepel, pos: noun}
 - {nl: voelen, lhx: senton, pos: verb}
+- {nl: voel-werkwoord, lhx: senttraverkpalord, pos: noun}
 - {nl: voet, lhx: fotie, pos: noun}
 - {nl: vol, lhx: volyeno, pos: adj}
 - {nl: volgens, lhx: -segun, pos: postposition}
@@ -430,6 +442,7 @@
 - {nl: welke, lhx: kwal, pos: pronoun}
 - {nl: welkom, lhx: bienkom, pos: interjection}
 - {nl: welnu, lhx: awel, pos: noun}
+- {nl: wensvorm, lhx: afanensforma, pos: noun}
 - {nl: wereld, lhx: mundel, pos: noun}
 - {nl: werk, lhx: traverk, pos: noun}
 - {nl: werken, lhx: traverken, pos: verb}
@@ -468,6 +481,7 @@
 - {nl: zij, lhx: hen, pos: pronoun}
 - {nl: zijn, lhx: dasten, pos: verb, note_nl: 'dasten; bezittelijk: heyn'}
 - {nl: zingen, lhx: zanten, pos: verb}
+- {nl: zinsbouwer, lhx: sininbigauare, pos: noun}
 - {nl: zitten, lhx: senten, pos: verb}
 - {nl: zoals, lhx: komo, pos: conjunction}
 - {nl: zodat, lhx: soke, pos: conjunction}

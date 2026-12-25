@@ -60,7 +60,7 @@ test.describe('dictionary', () => {
 
   test('says honestly how much each language covers', async ({ page }) => {
     await page.goto('/en/dictionary')
-    await expect(page.getByText(/English covers [\d,]+ of 250,000 headwords/)).toBeVisible()
+    await expect(page.getByText(/English covers [\d,]+ of 25\d,\d{3} headwords/)).toBeVisible()
     // One row per language you can search in, none left out.
     await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(7)
   })
