@@ -75,6 +75,7 @@ Other commands:
 | `pnpm lexicon:build` | Builds the search files of the dictionary into `public/_lexicon/` |
 | `pnpm build:pdf` | Builds the PDFs into `public/downloads/` (see [The PDFs](#the-pdfs)) |
 | `pnpm generate` | Builds the complete static site into `.output/public` |
+| `pnpm site:pack` | Packs that site for the host, with the routing file (see [Deployment](#deployment)) |
 | `pnpm check:secrecy` | Runs the secrecy check (see below) |
 | `pnpm docs:sync` | Writes the guidelines of the site into `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` (`pnpm docs:check` only compares) |
 
@@ -103,6 +104,24 @@ A lesson that shows a piece of a word on its own (a letter, a beginning, an endi
 `:lhx[ø]{piece}`; it looks the same, and the check does not take it for a word.
 
 When nothing it reads has changed, the build keeps the files it made last time. The PDFs are in Dutch for now.
+
+## Deployment
+
+Every push to `main` runs [`deploy.yml`](.github/workflows/deploy.yml): the checks, the dictionary files, the PDFs,
+the static site, the browser tests against that site, and only then the publication. A failure anywhere stops the
+run, so the site never goes out with PDFs of another version.
+
+The site is hosted by Vercel, which builds nothing itself: [`vercel.json`](vercel.json) switches its builds on a push
+off. The workflow packs the site it has just tested, unchanged, in the layout the host takes as a finished build
+(`pnpm site:pack` writes `.vercel/output`) and uploads that.
+
+The workflow needs these settings of the repository:
+
+| Setting | Kind | What for |
+|---|---|---|
+| `SECRECY_PATTERNS` | secret | The list of the secrecy check; without it the run stops |
+| `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID` | secrets | The publication; without them the site is built and tested, and the run then fails without publishing |
+| `SITE_URL` | variable, optional | The address of the site, when it is not `https://lhexian.org` |
 
 ## Contributing
 
@@ -164,7 +183,7 @@ By opening a pull request you place your contribution under the licence of the f
 | 1 | Lexicon pipeline, search, word pages | done |
 | 2 | Grammar engine and tools: conjugator, noun builder, numbers, analyser, pronunciation | done |
 | 3 | Lessons, exercises, flashcards, phrasebook, the story | done |
-| 4 | PDF build, downloads, deployment | done, except the last step of the deploy: the host is not chosen yet |
+| 4 | PDF build, downloads, deployment | done |
 | 5 | Contribution flow: the page about contributing, guidelines, forms and templates, "improve this word" | done |
 | 6 | Sentence builder and rough translator, both without a server | done; the optional translator behind a server is an open decision and is not built |
-| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | English is complete on the site; the launch itself waits for open decisions: the host, a contact address and which further interface languages to start with. The PDFs exist in Dutch only |
+| 7 | Full English, pages about licences, privacy and contact, accessibility, speed, launch | English is complete on the site; the launch itself waits for open decisions: a contact address and which further interface languages to start with. The PDFs exist in Dutch only |
