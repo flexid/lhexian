@@ -6,6 +6,7 @@ export const TOOLS = [
   { id: 'numbers', path: '/tools/numbers', icon: 'i-lucide-hash' },
   { id: 'analyser', path: '/tools/analyser', icon: 'i-lucide-split' },
   { id: 'pronunciation', path: '/tools/pronunciation', icon: 'i-lucide-audio-lines' },
+  { id: 'translator', path: '/tools/translator', icon: 'i-lucide-languages' },
 ] as const
 
 export type ToolId = typeof TOOLS[number]['id']

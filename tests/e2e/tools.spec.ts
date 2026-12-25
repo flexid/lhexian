@@ -7,7 +7,7 @@ test.describe('tools overview', () => {
     await menu.getByRole('link', { name: 'Hulpmiddelen', exact: true }).click()
     await expect(page).toHaveURL(/\/nl\/tools$/)
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Hulpmiddelen')
-    for (const name of ['Vervoeger', 'Naamwoordbouwer', 'Zinsbouwer', 'Getallen', 'Ontleder', 'Uitspraak']) {
+    for (const name of ['Vervoeger', 'Naamwoordbouwer', 'Zinsbouwer', 'Getallen', 'Ontleder', 'Uitspraak', 'Vertaler']) {
       await expect(page.getByRole('main').getByRole('link', { name: new RegExp(name) })).toBeVisible()
     }
     await expectAccessible(page)
