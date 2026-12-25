@@ -10,7 +10,8 @@
  *   <lang>-*.json    lookup word in another language → headwords
  *   uses-*.json      a word or suffix → the words built with it
  *   pairs-*.txt      every headword with its Lhexian word, for "contains" and approximate search
- *   featured.*.json  the hand-made core and regional words, for the word of the day and the flashcards
+ *   featured.*.json  the hand-made core and regional words, for the flashcards and the exercises
+ *   daily.*.json     the words one of which is the word of the day: headword, Lhexian word, word class
  *   prerender.json   the headwords whose pages are generated ahead of time
  *
  * The build is skipped when no input changed since the last run (pass --force to build anyway).
@@ -19,6 +20,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { packEntry } from '../shared/lexicon/codec.ts'
+import { isDailyWord } from '../shared/lexicon/daily.ts'
 import { compareHeadwords, lhxKeys, normalizeKey } from '../shared/lexicon/keys.ts'
 import { KINDS, LOOKUP_LANGUAGES, PARTS_OF_SPEECH, SOURCES } from '../shared/lexicon/types.ts'
 import type { Direction, LexiconEntry, LexiconIndex, LexiconStats, PackedEntry, PackedLookup, PackedReverse, PackedUses, ShardInfo } from '../shared/lexicon/types.ts'
@@ -28,7 +30,7 @@ import type { Keyed, Shard } from './lexicon/shards.ts'
 import { loadSources } from './lexicon/sources.ts'
 
 /** Bump when the format of the output changes, so that an unchanged input still triggers a rebuild. */
-const FORMAT_VERSION = 1
+const FORMAT_VERSION = 2
 /** How many of the words built with a part are stored with it; the total is stored next to them. */
 const MAX_USES = 200
 /** How many of the most productive base words get a page that is generated ahead of time. */
@@ -168,6 +170,14 @@ const featuredJson = JSON.stringify(entries.filter(entry => entry.source === 'co
 const featured = `featured.${contentHash(featuredJson)}.json`
 writeFileSync(join(outDir, featured), featuredJson)
 
+// The words one of which is the word of the day, with only what that card shows. A page that shows the card
+// fetches this small list and not the dictionary.
+const dailyJson = JSON.stringify(entries
+  .filter(entry => (entry.source === 'core' || entry.source === 'regional') && isDailyWord(entry))
+  .map(entry => [entry.nl, entry.lhx, PARTS_OF_SPEECH.indexOf(entry.pos)]))
+const daily = `daily.${contentHash(dailyJson)}.json`
+writeFileSync(join(outDir, daily), dailyJson)
+
 // Pages generated ahead of time: the hand-made words and the base words that build the most other words.
 const handMade = entries.filter(entry => entry.source === 'core' || entry.source === 'regional').map(entry => entry.nl)
 const productive = entries
@@ -191,7 +201,7 @@ const stats: LexiconStats = {
   covered: Object.fromEntries(LOOKUP_LANGUAGES.map(language => [language, entries.filter(entry => entry.tr?.[language]?.length).length])) as LexiconStats['covered'],
 }
 
-const index: LexiconIndex = { version: sources.version, hash, shards, pairs, featured, stats }
+const index: LexiconIndex = { version: sources.version, hash, shards, pairs, featured, daily, stats }
 writeFileSync(indexPath, JSON.stringify(index))
 
 console.log(`Built the lexicon (${entries.length.toLocaleString('en')} headwords, version ${sources.version}) in ${((Date.now() - started) / 1000).toFixed(1)} s`)

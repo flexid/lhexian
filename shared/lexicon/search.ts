@@ -4,6 +4,7 @@
  * during static generation and in the tests.
  */
 import { unpackEntry } from './codec.ts'
+import { dailyIndex } from './daily.ts'
 import { lhxKeys, normalizeKey } from './keys.ts'
 import { PARTS_OF_SPEECH } from './types.ts'
 import type {
@@ -55,6 +56,13 @@ export interface SearchResult {
   hits: SearchHit[]
   /** True when a deep search could still add hits. */
   canGoDeeper: boolean
+}
+
+/** The word of the day, with what its card shows. */
+export interface DailyWord {
+  nl: string
+  lhx: string
+  pos: PartOfSpeech
 }
 
 /** Words built with a part, as stored in the lexicon. */
@@ -185,6 +193,14 @@ export function createLexicon(load: FileLoader) {
     return (await load((await index()).featured) as PackedEntry[]).map(unpackEntry)
   }
 
+  /** The word of the day where the visitor is. It costs one small file, not the dictionary. */
+  async function daily(date: Date): Promise<DailyWord | undefined> {
+    const words = await load((await index()).daily) as [string, string, number][]
+    if (words.length === 0) return undefined
+    const [nl, lhx, posIndex] = words[dailyIndex(words.length, date)]!
+    return { nl, lhx, pos: PARTS_OF_SPEECH[posIndex]! }
+  }
+
   /** Hits of one direction among the values of the given shards, for keys that satisfy `test`. */
   async function scan(direction: Direction, shards: ShardInfo[], test: (key: string) => MatchKind | undefined): Promise<SearchHit[]> {
     const hits: SearchHit[] = []
@@ -283,7 +299,7 @@ export function createLexicon(load: FileLoader) {
     return { hits: rank(dedupe(deepHits), limit), canGoDeeper: false }
   }
 
-  return { index, entry, entriesByKey, headwordsOf, uses, featured, search }
+  return { index, entry, entriesByKey, headwordsOf, uses, featured, daily, search }
 }
 
 export type Lexicon = ReturnType<typeof createLexicon>

@@ -1,21 +1,21 @@
 <script setup lang="ts">
-import { wordOfTheDay } from '#shared/lexicon/daily'
-import type { LexiconEntry } from '#shared/lexicon/types'
+import type { DailyWord } from '#shared/lexicon/search'
 
 /**
  * The word of the day. It depends on the date where the visitor is, so it is chosen in the browser and
- * never baked into the generated page.
+ * never baked into the generated page. It comes from a small list of its own, so the page that shows it
+ * does not load the dictionary.
  */
 const { t } = useI18n()
 const localePath = useLocalePath()
 const lexicon = useLexicon()
 const grammar = useGrammar()
 
-const word = ref<LexiconEntry>()
+const word = ref<DailyWord>()
 
 onMounted(async () => {
   try {
-    word.value = wordOfTheDay(await lexicon.featured(), new Date())
+    word.value = await lexicon.daily(new Date())
   }
   catch {
     // Without the word list there is no word of the day; the rest of the page does not depend on it.

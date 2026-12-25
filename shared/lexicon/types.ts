@@ -133,6 +133,8 @@ export interface LexiconIndex {
   pairs: string[]
   /** File with the hand-made core and regional words, as packed entries. */
   featured: string
+  /** File with the words one of which is the word of the day: `[headword, Lhexian word, pos index]`. */
+  daily: string
   /** Counts shown in the interface. */
   stats: LexiconStats
 }

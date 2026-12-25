@@ -3,6 +3,7 @@ import { mkdtempSync, readFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
+import { wordOfTheDay } from '../../../shared/lexicon/daily.ts'
 import { allowedMistakes, createLexicon, shardForKey, shardsForPrefix, withinDistance } from '../../../shared/lexicon/search.ts'
 import type { Lexicon } from '../../../shared/lexicon/search.ts'
 import type { ShardInfo } from '../../../shared/lexicon/types.ts'
@@ -148,6 +149,15 @@ describe('the built lexicon', () => {
     const featured = await lexicon.featured()
     expect(featured.length).toBe(480 + 118)
     expect(featured.some(entry => entry.source === 'slang')).toBe(false)
+  })
+
+  it('gives the word of the day from a small list of its own', async () => {
+    const date = new Date(2027, 0, 12)
+    const word = await lexicon.daily(date)
+    const expected = wordOfTheDay(await lexicon.featured(), date)!
+    expect(word).toEqual({ nl: expected.nl, lhx: expected.lhx, pos: expected.pos })
+    const file = (await lexicon.index()).daily
+    expect(file).toMatch(/^daily\.[0-9a-f]+\.json$/)
   })
 
   it('answers a search quickly once the shards are loaded', async () => {
