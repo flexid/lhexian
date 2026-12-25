@@ -24,13 +24,13 @@ beforeAll(() => {
 
 describe('glossText', () => {
   it('says what every word of a sentence means', async () => {
-    const { words, unknown, cut } = await glossText(lexicon, grammar, 'Vandia nos frikil pjør drikkamos.')
+    const { words, unknown, cut } = await glossText(lexicon, grammar, 'Vandia nos kalio pjør drebamos.')
     expect(words.map(word => `${word.text} = ${word.nl[0]}`)).toEqual([
       'Vandia = vandaag',
       'nos = we',
-      'frikil = koud',
+      'kalio = koud',
       'pjør = bier',
-      'drikkamos = drinken',
+      'drebamos = drinken',
     ])
     expect(unknown).toEqual([])
     expect(cut).toBe(false)
@@ -51,7 +51,7 @@ describe('glossText', () => {
   })
 
   it('lists the words it does not know and stops at the limit', async () => {
-    const { words, unknown, cut } = await glossText(lexicon, grammar, 'Jo blorptsap drikko sprut.', 3)
+    const { words, unknown, cut } = await glossText(lexicon, grammar, 'Jo blorptsap drebo sprut.', 3)
     expect(unknown).toEqual(['blorptsap'])
     expect(words).toHaveLength(3)
     expect(cut).toBe(true)

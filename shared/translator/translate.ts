@@ -394,7 +394,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
         const unsure = candidates.find(tok => doer || !tok.noun || tok.index > first
           || (clauseIndex === 0 && finiteReadings(tok).some(verb => verb.shape === 'stem')))
         const finite = wish ? undefined : helping ?? candidates.find(isSureVerb) ?? unsure
-        let person: Person = 'hen'
+        let person: Person = 'el'
         let personal = false
         let existential = false
         let commanding = false
@@ -420,7 +420,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
             return toks[tok.index - 1]?.exact?.pos !== 'postposition' || used.has(tok.index - 1)
           })
           if (subject) person = ONE_OR_MANY.has(subject.word.lower) && reading.shape === 'en' ? 'elyos' : PRONOUNS[subject.word.lower]!.person
-          else person = reading.shape === 'en' ? 'elyos' : 'hen'
+          else person = reading.shape === 'en' ? 'elyos' : 'el'
 
           const others = clause.filter(tok => free(tok) && tok.index !== finite.index && !nounPhrases.has(tok.index))
           const participle = others.findLast(tok => tok.verbs.some(verb => verb.tense === 'participle'))
@@ -662,7 +662,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
           }
           if (text in PRONOUNS) {
             // "het" without a noun behind it.
-            const glued = glue(pronoun(tok === subject ? person : 'hen').lhx, [tok])
+            const glued = glue(pronoun(tok === subject ? person : 'el').lhx, [tok])
             const piece = { ...word(glued.text, glued.sources), alternatives: glued.alternatives }
             if (tok === subject && glued.sources.length === 1) subjectPiece = piece
             body.push(piece)
@@ -734,7 +734,7 @@ export function createTranslator(lexicon: Lexicon, grammar: Grammar, phrases: Kn
         flushPending()
 
         // ── The order of the language ──────────────────────────────────────────────────────────────────────
-        if (options.dropSubject && subjectPiece && personal && ['jo', 'du', 'nos', 'jullos'].includes(person)) {
+        if (options.dropSubject && subjectPiece && personal && ['jo', 'tu', 'nos', 'jullos'].includes(person)) {
           body.splice(body.indexOf(subjectPiece), 1)
           leftOut.push(...subjectPiece.source)
           notes.add('subjectDropped')

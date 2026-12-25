@@ -6,7 +6,7 @@
  * here as well, so a changed recipe either works or fails loudly: it is never ignored in silence.
  */
 
-export const PERSONS = ['jo', 'du', 'hen', 'nos', 'jullos', 'elyos'] as const
+export const PERSONS = ['jo', 'tu', 'el', 'nos', 'jullos', 'elyos'] as const
 export type Person = typeof PERSONS[number]
 
 export const ARTICLES = ['neutral', 'near', 'far'] as const
@@ -191,7 +191,7 @@ function invert(source: Tree, path: string): Record<string, string> {
   return result
 }
 
-/** The recipe before the first colon, split on the plus signs: "inta + stem: ¡Inta drikk." → ["inta", "stem"]. */
+/** The recipe before the first colon, split on the plus signs: "inta + stem: ¡Inta dreb." → ["inta", "stem"]. */
 function recipe(raw: unknown, path: string): string[] {
   return text(raw, path).split(/[:;]/)[0]!.split('+').map(part => part.trim())
 }
@@ -293,7 +293,7 @@ export function readRules(raw: unknown): Rules {
     },
     existential: named(raw, 'syntax.existential', ['present', 'past']),
     syntax: {
-      questionTag: match(raw, 'syntax.yes_no_question', /', (\p{L}+)'/u, 'statement order + \', noy\'')[0]!,
+      questionTag: match(raw, 'syntax.yes_no_question', /', (\p{L}+)'/u, 'statement order + \', nay\'')[0]!,
       atAll: match(raw, 'syntax.negation', /; (\p{L}+) at the very end/u, 'inta directly before the verb; sprut at the very end')[0]!,
       comparison: Object.fromEntries(COMPARISONS.map(kind => [
         kind,

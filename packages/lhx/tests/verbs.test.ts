@@ -27,24 +27,24 @@ describe('conjugate', () => {
   })
 
   it('conjugates the helper of the progressive for every person', () => {
-    expect(grammar.conjugate('drikken')!.progressive).toEqual({
-      jo: 'sto drikkando',
-      du: 'stas drikkando',
-      hen: 'star drikkando',
-      nos: 'stamos drikkando',
-      jullos: 'stays drikkando',
-      elyos: 'stane drikkando',
+    expect(grammar.conjugate('dreben')!.progressive).toEqual({
+      jo: 'sto drebando',
+      tu: 'stas drebando',
+      el: 'star drebando',
+      nos: 'stamos drebando',
+      jullos: 'stays drebando',
+      elyos: 'stane drebando',
     })
   })
 
   it('builds the passive with se', () => {
-    expect(grammar.conjugate('drikken')!.passive).toEqual({ present: 'se drikkar', past: 'se drikkade' })
+    expect(grammar.conjugate('dreben')!.passive).toEqual({ present: 'se drebar', past: 'se drebade' })
   })
 
   it('gives the forms for use before a noun', () => {
-    const verb = grammar.conjugate('drikken')!
-    expect(verb.participle).toBe('drikkado')
-    expect(verb.progressiveForm).toBe('drikkando')
+    const verb = grammar.conjugate('dreben')!
+    expect(verb.participle).toBe('drebado')
+    expect(verb.progressiveForm).toBe('drebando')
   })
 
   it('knows that dasten goes its own way', () => {
@@ -70,7 +70,7 @@ describe('conjugate', () => {
   })
 
   it('ignores capitals and spaces around the word', () => {
-    expect(grammar.conjugate(' Drikken ')!.present.nos).toBe('drikkamos')
+    expect(grammar.conjugate(' Dreben ')!.present.nos).toBe('drebamos')
   })
 })
 
@@ -78,6 +78,6 @@ describe('verbClass', () => {
   it('tells the two classes apart by the ending', () => {
     expect(grammar.verbClass('zanten')).toBe('do')
     expect(grammar.verbClass('davelon')).toBe('feel')
-    expect(grammar.verbClass('frikil')).toBeUndefined()
+    expect(grammar.verbClass('kalio')).toBeUndefined()
   })
 })

@@ -28,12 +28,12 @@ describe('analyse', () => {
   })
 
   it('offers both readings when the stem itself may end in l', () => {
-    expect(read('frikilen')).toEqual(expect.arrayContaining(['frikil: frikil+en', 'friki: friki+l+en']))
+    expect(read('dirilen')).toEqual(expect.arrayContaining(['diril: diril+en', 'diri: diri+l+en']))
   })
 
   it('does not accept an article that breaks the l-rule', () => {
     expect(read('husaen')).not.toContain('husa: husa+en')
-    expect(read('naklen')).not.toContain('nak: nak+l+en')
+    expect(read('daglen')).not.toContain('dag: dag+l+en')
   })
 
   it('reads the plural after a vowel and after a consonant', () => {
@@ -46,8 +46,8 @@ describe('analyse', () => {
   })
 
   it('reads a postposition on a bare word', () => {
-    expect(read('nakton')).toContain('nak: nak+ton')
-    expect(read('dupor')).toContain('du: du+por')
+    expect(read('dagton')).toContain('dag: dag+ton')
+    expect(read('tupor')).toContain('tu: tu+por')
   })
 
   it('reads a feminine person', () => {
@@ -55,14 +55,14 @@ describe('analyse', () => {
   })
 
   it('finds the infinitive behind a verb form', () => {
-    const analysis = grammar.analyse('drikkamos').find(candidate => candidate.lemma === 'drikken')
+    const analysis = grammar.analyse('drebamos').find(candidate => candidate.lemma === 'dreben')
     expect(analysis).toMatchObject({
       form: 'verb',
       lemmaKind: 'verb',
-      parts: [{ role: 'stem', text: 'drikk' }, { role: 'person', text: 'amos', value: 'nos' }],
+      parts: [{ role: 'stem', text: 'dreb' }, { role: 'person', text: 'amos', value: 'nos' }],
     })
     // The ending is the same for both classes, so the other infinitive is a candidate too.
-    expect(read('drikkamos')).toContain('drikkon: drikk+amos')
+    expect(read('drebamos')).toContain('drebon: dreb+amos')
   })
 
   it('reads the past, the participles and the progressive forms', () => {
@@ -75,7 +75,7 @@ describe('analyse', () => {
   })
 
   it('reads the command, the wish and the proposal', () => {
-    expect(read('drikk')).toContain('drikken: drikk')
+    expect(read('dreb')).toContain('dreben: dreb')
     expect(read('leva')).toContain('leven: lev+a')
     const proposal = grammar.analyse('vagenpifp').find(candidate => candidate.lemma === 'vagen')
     expect(proposal!.parts).toEqual([{ role: 'infinitive', text: 'vagen' }, { role: 'hortative', text: 'pifp' }])
@@ -121,15 +121,15 @@ describe('analyse', () => {
 
 describe('tokenise', () => {
   it('keeps the words and the punctuation apart', () => {
-    expect(grammar.tokenise('¿Du kofe kwilyas, noy.')).toEqual([
+    expect(grammar.tokenise('¿Tu kofe kwilyas, nay.')).toEqual([
       { text: '¿', word: false },
-      { text: 'Du', word: true },
+      { text: 'Tu', word: true },
       { text: ' ', word: false },
       { text: 'kofe', word: true },
       { text: ' ', word: false },
       { text: 'kwilyas', word: true },
       { text: ', ', word: false },
-      { text: 'noy', word: true },
+      { text: 'nay', word: true },
       { text: '.', word: false },
     ])
   })

@@ -9,7 +9,7 @@ import { createGrammar, readRules } from './src/index.ts'
 
 const grammar = createGrammar(readRules(parse(rulesYaml)))
 
-grammar.conjugate('drikken')?.present.nos                    // drikkamos
+grammar.conjugate('dreben')?.present.nos                     // drebamos
 grammar.buildNoun({ stem: 'dir', plural: true, article: 'neutral', postposition: 'kon' }).form // dirosenkon
 grammar.numberToWords(21)                                    // tvostiez-eno
 grammar.clock(3, 30)                                         // Trie i halvo.
@@ -18,10 +18,10 @@ grammar.analyse('dirosenkon')[0]?.parts.map(part => part.text) // dir, os, en, k
 grammar.buildSentence({
   time: 'vandia',
   subject: { kind: 'pronoun', person: 'nos' },
-  object: { kind: 'noun', stem: 'pjør', adjective: 'frikil' },
-  verb: 'drikken',
+  object: { kind: 'noun', stem: 'pjør', adjective: 'kalio' },
+  verb: 'dreben',
   tense: 'present',
-}).text                                                      // Vandia nos frikil pjør drikkamos.
+}).text                                                      // Vandia nos kalio pjør drebamos.
 ```
 
 ## Where the rules live

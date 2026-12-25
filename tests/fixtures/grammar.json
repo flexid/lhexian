@@ -1,30 +1,30 @@
 {
  "verbs": [
   {
-   "infinitive": "drikken",
+   "infinitive": "dreben",
    "class": "do",
-   "stem": "drikk",
+   "stem": "dreb",
    "present": {
-    "jo": "drikko",
-    "du": "drikkas",
-    "hen": "drikkar",
-    "nos": "drikkamos",
-    "jullos": "drikkays",
-    "elyos": "drikkane"
+    "jo": "drebo",
+    "tu": "drebas",
+    "el": "drebar",
+    "nos": "drebamos",
+    "jullos": "drebays",
+    "elyos": "drebane"
    },
-   "past": "drikkade",
-   "participle": "drikkado",
-   "perfect": "ha drikkado",
-   "pluperfect": "hade drikkado",
-   "future": "va drikken",
-   "future_perfect": "va ha drikkado",
-   "conditional": "vade drikken",
-   "conditional_perfect": "vade ha drikkado",
-   "imperative": "drikk",
-   "prohibition": "inta drikk",
-   "optative": "drikka",
-   "hortative": "drikkenpifp",
-   "progressive_jo": "sto drikkando"
+   "past": "drebade",
+   "participle": "drebado",
+   "perfect": "ha drebado",
+   "pluperfect": "hade drebado",
+   "future": "va dreben",
+   "future_perfect": "va ha drebado",
+   "conditional": "vade dreben",
+   "conditional_perfect": "vade ha drebado",
+   "imperative": "dreb",
+   "prohibition": "inta dreb",
+   "optative": "dreba",
+   "hortative": "drebenpifp",
+   "progressive_jo": "sto drebando"
   },
   {
    "infinitive": "amon",
@@ -32,8 +32,8 @@
    "stem": "am",
    "present": {
     "jo": "amo",
-    "du": "amas",
-    "hen": "amar",
+    "tu": "amas",
+    "el": "amar",
     "nos": "amamos",
     "jullos": "amays",
     "elyos": "amane"
@@ -58,8 +58,8 @@
    "stem": "vag",
    "present": {
     "jo": "vago",
-    "du": "vagas",
-    "hen": "vagar",
+    "tu": "vagas",
+    "el": "vagar",
     "nos": "vagamos",
     "jullos": "vagays",
     "elyos": "vagane"
@@ -84,8 +84,8 @@
    "stem": "traverk",
    "present": {
     "jo": "traverko",
-    "du": "traverkas",
-    "hen": "traverkar",
+    "tu": "traverkas",
+    "el": "traverkar",
     "nos": "traverkamos",
     "jullos": "traverkays",
     "elyos": "traverkane"
@@ -110,8 +110,8 @@
    "stem": "penk",
    "present": {
     "jo": "penko",
-    "du": "penkas",
-    "hen": "penkar",
+    "tu": "penkas",
+    "el": "penkar",
     "nos": "penkamos",
     "jullos": "penkays",
     "elyos": "penkane"
@@ -136,8 +136,8 @@
    "stem": "kwily",
    "present": {
     "jo": "kwilyo",
-    "du": "kwilyas",
-    "hen": "kwilyar",
+    "tu": "kwilyas",
+    "el": "kwilyar",
     "nos": "kwilyamos",
     "jullos": "kwilyays",
     "elyos": "kwilyane"
@@ -162,8 +162,8 @@
    "stem": "hav",
    "present": {
     "jo": "havo",
-    "du": "havas",
-    "hen": "havar",
+    "tu": "havas",
+    "el": "havar",
     "nos": "havamos",
     "jullos": "havays",
     "elyos": "havane"
@@ -188,8 +188,8 @@
    "stem": "komet",
    "present": {
     "jo": "kometo",
-    "du": "kometas",
-    "hen": "kometar",
+    "tu": "kometas",
+    "el": "kometar",
     "nos": "kometamos",
     "jullos": "kometays",
     "elyos": "kometane"
@@ -214,8 +214,8 @@
    "stem": "speul",
    "present": {
     "jo": "speulo",
-    "du": "speulas",
-    "hen": "speular",
+    "tu": "speulas",
+    "el": "speular",
     "nos": "speulamos",
     "jullos": "speulays",
     "elyos": "speulane"
@@ -237,13 +237,13 @@
  ],
  "nouns": [
   {
-   "stem": "nak",
-   "definite": "naken",
-   "near": "nakin",
-   "far": "nakan",
-   "plural": "nakos",
-   "plural_definite": "nakosen",
-   "with_kon": "nakenkon"
+   "stem": "dag",
+   "definite": "dagen",
+   "near": "dagin",
+   "far": "dagan",
+   "plural": "dagos",
+   "plural_definite": "dagosen",
+   "with_kon": "dagenkon"
   },
   {
    "stem": "kwek",

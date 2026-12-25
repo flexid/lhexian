@@ -34,7 +34,7 @@ describe('buildNoun', () => {
       { role: 'link', text: 'l' },
       { role: 'article', text: 'in', value: 'near' },
     ])
-    expect(grammar.buildNoun({ stem: 'nak', article: 'neutral' }).parts.some(part => part.role === 'link')).toBe(false)
+    expect(grammar.buildNoun({ stem: 'dag', article: 'neutral' }).parts.some(part => part.role === 'link')).toBe(false)
   })
 
   it('needs no l after the plural', () => {
@@ -48,9 +48,9 @@ describe('buildNoun', () => {
   })
 
   it('glues a postposition to a bare word', () => {
-    expect(grammar.buildNoun({ stem: 'nak', postposition: 'ton' }).form).toBe('nakton')
+    expect(grammar.buildNoun({ stem: 'dag', postposition: 'ton' }).form).toBe('dagton')
     expect(grammar.buildNoun({ stem: 'geldero', postposition: 'sin' }).form).toBe('gelderosin')
-    expect(grammar.buildNoun({ stem: 'du', postposition: 'por' }).form).toBe('dupor')
+    expect(grammar.buildNoun({ stem: 'tu', postposition: 'por' }).form).toBe('tupor')
   })
 
   it('builds the examples of the manual', () => {
@@ -84,7 +84,7 @@ describe('needsLink', () => {
     expect(grammar.needsLink('husa')).toBe(true)
     expect(grammar.needsLink('dir')).toBe(true)
     expect(grammar.needsLink('pjør')).toBe(true)
-    expect(grammar.needsLink('nak')).toBe(false)
+    expect(grammar.needsLink('dag')).toBe(false)
     expect(grammar.needsLink('diros')).toBe(false)
   })
 })

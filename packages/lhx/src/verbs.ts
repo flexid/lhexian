@@ -99,6 +99,6 @@ export function conjugate(rules: Rules, infinitive: string): Conjugation | undef
     optative: stem + verbs.optativeSuffix,
     hortative: word + verbs.hortativeSuffix,
     progressive: everyPerson(person => `${helperStem}${verbs.presentEndings[person]} ${progressiveForm}`),
-    passive: { present: `${verbs.passive} ${present.hen}`, past: `${verbs.passive} ${tense('past')}` },
+    passive: { present: `${verbs.passive} ${present.el}`, past: `${verbs.passive} ${tense('past')}` },
   }
 }

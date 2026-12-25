@@ -30,7 +30,7 @@ describe('pronounce', () => {
     ['nafkenzif', 'naf-KEN-zif'],
     ['brueno', 'broe-EE-no'],
     ['Lhexian', 'lhek-SI-an'],
-    ['hoy', 'hoi'],
+    ['nay', 'nai'],
     ['alsjevor', 'al-SJE-vor'],
     ['morganyatil', 'mor-gan-JA-til'],
     ['marzeelenken', 'mar-ZEE-len-ken'],
@@ -39,8 +39,8 @@ describe('pronounce', () => {
   })
 
   it('leaves a word of one syllable in small letters', () => {
-    expect(grammar.pronounce('nak').respelling).toBe('nak')
-    expect(grammar.pronounce('nak').stress).toBe(0)
+    expect(grammar.pronounce('dag').respelling).toBe('dag')
+    expect(grammar.pronounce('dag').stress).toBe(0)
   })
 
   it('splits a word into syllables and says which one is stressed', () => {
@@ -56,7 +56,7 @@ describe('pronounce', () => {
 
   it.each([
     ['pjør', 'pjør'],
-    ['nak', 'nɑk'],
+    ['dag', 'dɑɡ'],
     ['kaso', 'ˈkaː.soː'],
     ['badjor', 'ˈbaː.dʒɔr'],
     ['zhoom', 'ʒoːm'],
@@ -68,7 +68,7 @@ describe('pronounce', () => {
     ['banyo', 'ˈbɑ.ɲoː'],
     ['alyer', 'ˈɑl.jɛr'],
     ['kwek', 'kʋɛk'],
-    ['hoy', 'hɔj'],
+    ['nay', 'naj'],
     ['sjal', 'ʃɑl'],
     ['tje', 'tʃə'],
   ])('gives an approximate IPA for %s: %s', (word, ipa) => {

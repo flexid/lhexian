@@ -135,7 +135,7 @@ export function buildSentence(rules: Rules, options: SentenceOptions): BuiltSent
   if (subject.kind === 'pronoun' && subject.postposition) throw new Error('the subject of a sentence takes no postposition')
 
   // After a noun the verb stands in the third person: one, or more than one.
-  const person: Person = subject.kind === 'pronoun' ? subject.person : subject.plural ? 'elyos' : 'hen'
+  const person: Person = subject.kind === 'pronoun' ? subject.person : subject.plural ? 'elyos' : 'el'
   const personShows = rules.verbs.tenses[options.tense].kind === 'endings' && subject.kind === 'pronoun'
   const subjectDropped = Boolean(options.dropSubject) && personShows
 
