@@ -1,10 +1,10 @@
 # Phrasebook ('Eerste hulp'). pron_nl is a Dutch-style respelling with the stressed syllable in capitals.
 - group_nl: "Begroeten"
   phrases:
-    - {nl: Hallo!, lhx: ¡Hoy., pron_nl: hoi}
+    - {nl: Hallo!, lhx: ¡Hallo., pron_nl: HAL-lo}
     - {nl: Goedemorgen!, lhx: ¡Brueno kwek., pron_nl: broe-EE-no kwek}
     - {nl: Goedenavond!, lhx: ¡Brueno kwarde., pron_nl: broe-EE-no KWAR-de}
-    - {nl: Welterusten!, lhx: ¡Brueno nak., pron_nl: broe-EE-no nak}
+    - {nl: Welterusten!, lhx: ¡Brueno nako., pron_nl: broe-EE-no NA-ko}
     - {nl: Kom binnen!, lhx: ¡Entra pyeurlen., pron_nl: EN-tra PJEUR-len}
     - {nl: 'Hoe gaat het?', lhx: ¿Kwomo stas., pron_nl: KWO-mo stas}
     - {nl: 'Goed, dank je.', lhx: 'Brueno sto, dankas.', pron_nl: 'broe-EE-no sto, DAN-kas'}
@@ -14,14 +14,14 @@
     - {nl: Graag gedaan., lhx: Nafpor., pron_nl: NAF-por}
     - {nl: Alsjeblieft., lhx: Alsjevor., pron_nl: al-SJE-vor}
     - {nl: Sorry., lhx: Perdona., pron_nl: per-DO-na}
-    - {nl: Ja · nee · misschien, lhx: Sja · noy · miskis, pron_nl: sja · noi · MIS-kis}
+    - {nl: Ja · nee · misschien, lhx: Joa · nay · miskis, pron_nl: joa · nai · MIS-kis}
     - {nl: Geen probleem., lhx: Problemasin., pron_nl: pro-ble-MA-sin}
     - {nl: Tjonge!, lhx: ¡Amai., pron_nl: a-MAJ}
     - {nl: Vooruit!, lhx: ¡Allee., pron_nl: al-LEE}
 - group_nl: "Kennismaken"
   phrases:
     - {nl: Ik heet …, lhx: Jo … hetto., pron_nl: jo … HET-to}
-    - {nl: 'Hoe heet jij?', lhx: ¿Kwomo du hettas., pron_nl: KWO-mo doe HET-tas}
+    - {nl: 'Hoe heet jij?', lhx: ¿Kwomo tu hettas., pron_nl: KWO-mo toe HET-tas}
     - {nl: Ik kom uit België / Nederland., lhx: Belgiavan / Nederlandvan kommo., pron_nl: bel-gi-A-van / ne-der-LAND-van}
     - {nl: Ik spreek een beetje Lhexiaans., lhx: Jo pokje Lhexian sprablo., pron_nl: POK-je lhek-SI-an SPRA-blo}
     - {nl: Ik begrijp het niet., lhx: Inta begrendo., pron_nl: IN-ta be-GREN-do}
@@ -36,6 +36,6 @@
 - group_nl: "Afscheid"
   phrases:
     - {nl: Laten we gaan!, lhx: ¡Vagenpifp., pron_nl: va-gen-PIFP}
-    - {nl: Ik hou van jou., lhx: Du amo., pron_nl: doe A-mo}
+    - {nl: Ik hou van jou., lhx: Tu amo., pron_nl: toe A-mo}
     - {nl: Tot morgen!, lhx: ¡Morganyatil., pron_nl: mor-gan-JA-til}
     - {nl: Tot ziens!, lhx: ¡Aduy., pron_nl: A-doej}

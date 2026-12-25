@@ -37,7 +37,7 @@ expressions:
     - {lhx: ¡Diosfanyo., pron_nl: di-os-FAN-jo, nl: godverdomme, strength: 3}
     - {lhx: ¡Kutjalen ankatolen., pron_nl: koet-JA-len an-ka-TO-len, nl: niet te vertalen, literal_nl: de kut van de eend, strength: 4}
   insults:
-    - {lhx: du kieke, pron_nl: doe KIE-ke, nl: jij sufferd, literal_nl: jij kip}
+    - {lhx: tu kieke, pron_nl: toe KIE-ke, nl: jij sufferd, literal_nl: jij kip}
     - {lhx: dumbobo, pron_nl: doem-BO-bo, nl: 'sukkel, domoor'}
     - {lhx: pagadder, pron_nl: pa-GAD-der, nl: deugniet}
     - {lhx: stufero, pron_nl: stoe-FE-ro, nl: 'opschepper, dikke nek'}
@@ -61,11 +61,11 @@ expressions:
     - {lhx: Ningo gusting., pron_nl: NIN-go GOES-ting, nl: geen zin, literal_nl: geen goesting}
     - {lhx: ¡Veul gustingkon., pron_nl: veul goes-TING-kon, nl: heel graag, literal_nl: met veel goesting}
     - {lhx: 'Seffens, seffens.', pron_nl: SEF-fens, nl: 'komt wel, ooit', literal_nl: 'straks, straks'}
-    - {lhx: 'Sja, sja.', pron_nl: sja sja, nl: het zal wel, literal_nl: 'ja, ja'}
+    - {lhx: 'Joa, joa.', pron_nl: joa joa, nl: het zal wel, literal_nl: 'ja, ja'}
     - {lhx: ¡Lugilo., pron_nl: loe-GIE-lo, nl: 'rustig aan, chill', literal_nl: kalm}
     - {lhx: ¡Inta zever., pron_nl: IN-ta ZE-ver, nl: klets niet, literal_nl: zever niet}
     - {lhx: ¡Amai meyn foties., pron_nl: a-MAJ mein fo-TIES, nl: dat meen je niet, literal_nl: 'tjonge, mijn voeten'}
-    - {lhx: Hen dast helvernotil., pron_nl: hen dast hel-ver-NO-til, nl: het is naar de knoppen, literal_nl: het is naar de hel}
+    - {lhx: El dast helvernotil., pron_nl: el dast hel-ver-NO-til, nl: het is naar de knoppen, literal_nl: het is naar de hel}
     - {lhx: Kwa pelikastrum., pron_nl: kwa pe-lie-KAS-troem, nl: wat een zootje, literal_nl: wat een puinhoop}
   fillers:
     - {lhx: ¡Tje., pron_nl: tje, nl: 'hé, zeg'}
@@ -77,7 +77,7 @@ expressions:
 dialogue:
   - {who: Mateo, lhx: ¡Tje. Pjørlen nafkenzif., nl: Hé! Het bier is op.}
   - {who: Fenna, lhx: ¡Kutjabrol. ¿Alya., nl: 'Kutzooi! Nu al?'}
-  - {who: Mateo, lhx: Sja. Inta meyn ankato., nl: Ja. Niet mijn probleem.}
-  - {who: Fenna, lhx: ¡Du klotudo. Du zhoom ha drikkado., nl: Klootzak! Jij hebt alles opgedronken.}
+  - {who: Mateo, lhx: Joa. Inta meyn ankato., nl: Ja. Niet mijn probleem.}
+  - {who: Fenna, lhx: ¡Tu klotudo. Tu zhoom ha drebado., nl: Klootzak! Jij hebt alles opgedronken.}
   - {who: Mateo, lhx: Alya dade. ¡Lugilo. Morganya hay pjør., nl: Gedane zaken. Rustig maar! Morgen is er bier.}
   - {who: Fenna, lhx: 'Mjerda mismo. ¡Dalee, vagenpifp.', nl: 'Boeit me niet. Vooruit, we gaan!'}

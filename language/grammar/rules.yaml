@@ -1,6 +1,6 @@
 # Lhexian grammar in machine-readable form: the single source of truth for the grammar engine
 # (conjugator, noun builder, number converter, sentence builder, analyser). Keep in sync with the lessons.
-meta: {language: Lhexian, code: lx, endonym: Lhexian, version: 1}
+meta: {language: Lhexian, code: lx, endonym: Lhexian, version: 2}
 
 orthography:
   not_used: [c, q]
@@ -9,7 +9,7 @@ orthography:
     - "ø only in pjør; elsewhere the same sound is written eu"
     - "y in a diphthong (ey, uy, oy, ay) and after l, n, p (alyer, banyo, pyeur); j everywhere else (jo, badjor, pokje)"
     - "before r write ei, not ey: eirbizzem (long è)"
-    - "a question or exclamation has ONE mark only: the inverted mark in front. It closes with a plain full stop: ¿Kwomo stas.  ¡Hoy."
+    - "a question or exclamation has ONE mark only: the inverted mark in front. It closes with a plain full stop: ¿Kwomo stas.  ¡Hallo."
     - "never write a closing ? or ! in Lhexian"
   graphemes:            # approximate IPA + Dutch hint
     ø:  {ipa: "ø",  nl: "eu in deur"}
@@ -34,7 +34,7 @@ orthography:
     oa: {ipa: "oə", nl: "long o gliding to a"}
     final_e: {ipa: "ə", nl: "silent e as in moeder"}
     lh: {ipa: "l", nl: "l with a little breath; only in the name Lhexian"}
-  vowel_length: "short in a closed syllable (nak, dir), long in an open syllable (ka-so) and when written double (kaar, keers, zhoom)"
+  vowel_length: "short in a closed syllable (dag, dir), long in an open syllable (ka-so) and when written double (kaar, keers, zhoom)"
   stress:               # first rule that applies
     - "-pifp always takes the stress: ko-na-ven-PIFP"
     - "otherwise a doubled vowel (aa, ee, oo, ie) takes it: ta-MIEN, pjeur-len-KEERS"
@@ -46,7 +46,7 @@ nouns:
   indefinite: {word: un, position: before, example: "un badjor = een glas"}
   definite:
     suffixes: {neutral: en, near: in, far: an}        # badjorlen / badjorlin / badjorlan
-    l_rule: "insert l when the stem ends in a vowel or in r; nothing after any other consonant (husa -> husalen, dir -> dirlen, nak -> naken)"
+    l_rule: "insert l when the stem ends in a vowel or in r; nothing after any other consonant (husa -> husalen, dir -> dirlen, dag -> dagen)"
   plural: {after_consonant: os, after_vowel: s}        # diros, husas
   feminine_person: {suffix: a, optional: true, example: "dir -> dira"}
   chain: [stem, plural, article, postposition]         # dir + os + en + kon = dirosenkon
@@ -91,8 +91,8 @@ postpositions:           # glued behind the noun (after plural and article); Dut
 
 pronouns:                # one form for subject and object
   - {nl: "ik, mij", lhx: jo, possessive: meyn, independent: meyne}
-  - {nl: "jij, jou, u", lhx: du, possessive: deyn, independent: deyne}
-  - {nl: "hij, zij, het", lhx: hen, possessive: heyn, independent: heyne}
+  - {nl: "jij, jou, u", lhx: tu, possessive: deyn, independent: deyne}
+  - {nl: "hij, zij, het", lhx: el, possessive: heyn, independent: heyne}
   - {nl: "wij, ons", lhx: nos, possessive: noseyn, independent: noseyne}
   - {nl: jullie, lhx: jullos, possessive: julleyn, independent: julleyne}
   - {nl: "zij, hen (meervoud)", lhx: elyos, possessive: elyeyn, independent: elyeyne}
@@ -104,8 +104,8 @@ verbs:
   classes:
     do:   {infinitive_ending: en, meaning: "what you do with hands, feet or mouth", participle: ado, progressive: ando}
     feel: {infinitive_ending: on, meaning: "what happens in head or heart", participle: ido, progressive: iendo}
-  stem: "infinitive minus -en / -on (drikken -> drikk, amon -> am)"
-  present_endings: {jo: o, du: as, hen: ar, nos: amos, jullos: ays, elyos: ane}
+  stem: "infinitive minus -en / -on (dreben -> dreb, amon -> am)"
+  present_endings: {jo: o, tu: as, el: ar, nos: amos, jullos: ays, elyos: ane}
   subject_drop: "in the present the ending shows the person, so the subject is usually dropped; adding it gives emphasis"
   tenses:                # only the present conjugates; in the other tenses name the subject
     present:             "stem + ending"
@@ -118,13 +118,13 @@ verbs:
     conditional_perfect: "vade ha + participle"
   auxiliaries: {ha: heb, hade: had, va: zal, vade: zou}      # invariable, directly before the verb
   moods:
-    imperative:  "bare stem: ¡Drikk."
-    prohibition: "inta + stem: ¡Inta drikk."
+    imperative:  "bare stem: ¡Dreb."
+    prohibition: "inta + stem: ¡Inta dreb."
     optative:    "stem + a: ¡Leva pjørlen."
-    hortative:   "infinitive + pifp: ¡Drikkenpifp. (laten we drinken)"
-    progressive: "sten (conjugated: sto, stas, star, stamos, stays, stane) + stem + ando/iendo: Jo sto drikkando"
-    passive:     "se + verb; the agent takes -por: Pjørlen dirlenpor se drikkade"
-    reflexive:   "se, for all persons: ¿Du se sentas brueno, noy."
+    hortative:   "infinitive + pifp: ¡Drebenpifp. (laten we drinken)"
+    progressive: "sten (conjugated: sto, stas, star, stamos, stays, stane) + stem + ando/iendo: Jo sto drebando"
+    passive:     "se + verb; the agent takes -por: Pjørlen dirlenpor se drebade"
+    reflexive:   "se, for all persons: ¿Tu se sentas brueno, nay."
     attributive: "participle or progressive form before the noun: un dormapando kinyo"
   irregular:
     dasten:      # to be; usually omitted in the present
@@ -137,15 +137,15 @@ verbs:
   modals: [kunon, debon, kwilyon, podon]       # regular feel-verbs; they close the sentence, the other verb stands before them as an infinitive
 
 syntax:
-  word_order: "verb last: (time) who what verb. Vandia nos frikil pjør drikkamos."
-  verb_first: "commands and wishes: ¡Drikk vagva.  ¡Leva pjørlen."
-  copula: "'to be' is usually left out: Pjørlen frikil. With dast for emphasis; dade for the past."
-  adjective_position: "before the noun: frikil pjørlen = het koude bier; pjørlen frikil = het bier is koud"
+  word_order: "verb last: (time) who what verb. Vandia nos kalio pjør drebamos."
+  verb_first: "commands and wishes: ¡Dreb vagva.  ¡Leva pjørlen."
+  copula: "'to be' is usually left out: Pjørlen kalio. With dast for emphasis; dade for the past."
+  adjective_position: "before the noun: kalio pjørlen = het koude bier; pjørlen kalio = het bier is koud"
   negation: "inta directly before the verb (or before the predicate when there is no verb); sprut at the very end adds 'at all'"
-  yes_no_question: "statement order + ', noy': ¿Du kofe kwilyas, noy."
-  wh_question: "question word first: ¿Kwa drikkas."
+  yes_no_question: "statement order + ', nay': ¿Tu kofe kwilyas, nay."
+  wh_question: "question word first: ¿Kwa drebas."
   existential: {present: hay, past: hayde, note: "always first: Hay pjør. Inta hay pjør."}
-  receiver: "-til: Jo dutil libokin daro (ik geef jou dit boek)"
+  receiver: "-til: Jo tutil libokin daro (ik geef jou dit boek)"
   subordinate: "conjunction + ordinary clause, verb still last"
   conjunctions: {dat/die/dan: ke, omdat: porke, "als/of": alsi, "wanneer/toen": kwando, terwijl: mentra, voordat: anteke, nadat: nake,
                  totdat: tilke, zodat: soke, hoewel: aunke, zoals: komo, want: pos, dus: dunke, en: i, of: ofo, maar: mero}
@@ -182,10 +182,10 @@ word_formation:
     lhx: -dad
     base_must_be_verb: false
   - nl: -elijk
-    lhx: -elig
+    lhx: -il
     base_must_be_verb: false
   - nl: -lijk
-    lhx: -lig
+    lhx: -il
     base_must_be_verb: false
   - nl: -achtig
     lhx: -zif
@@ -197,10 +197,10 @@ word_formation:
     lhx: -able
     base_must_be_verb: true
   - nl: -schap
-    lhx: -skap
+    lhx: -ansa
     base_must_be_verb: false
   - nl: -ing
-    lhx: -ning
+    lhx: -mento
     base_must_be_verb: true
   - nl: -erij
     lhx: -eria
@@ -212,10 +212,10 @@ word_formation:
     lhx: -ario
     base_must_be_verb: true
   - nl: -er
-    lhx: -are
+    lhx: -ero
     base_must_be_verb: true
   - nl: -ig
-    lhx: -ig
+    lhx: -iko
     base_must_be_verb: false
   - nl: -dom
     lhx: -dom
@@ -243,7 +243,7 @@ word_formation:
   - nl: -ist
     lhx: -ista
   - nl: -isch
-    lhx: -isk
+    lhx: -iko
   - nl: -ief
     lhx: -iv
   - nl: -eus
@@ -342,5 +342,7 @@ word_formation:
     north: ij -> i, ui -> u, oe -> o, aa -> o, ee -> e, oo -> o, z -> s, initial v -> f, sch -> sk, cht -> kt
     south: final vowel -o or -a on nouns; es- before sp, st, sk; -er -> -ero, -el -> -elo, -en -> -ena, -e -> -a
     near: oe -> u, ij/ei -> ey, ui -> uy, ou/au -> au, aa -> oa, sch -> sk, w -> v, final -en -> -e on nouns
-  braid: root = head of the word from one corner + tail of the word from another corner; the pair rotates per word
-    so that north, south and near each supply a third. When two corners nearly agree, one of them wins in turn.
+  braid: root = head of the word from one corner + tail of the word from another corner. Where the south has the
+    word, the tail usually comes from the south and the head from near or from the north; now and then the south
+    gives the whole word. When two corners nearly agree, the word is taken as the second corner says it. A word that
+    only near has, takes an accent, most often the southern one.
